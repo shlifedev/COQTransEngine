@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<skills Lang="ko" Encoding="utf-8">
+  <skill Name="Acrobatics" DisplayName="곡예" Description="곡예에 능숙하다." Snippet="곡예">
+    <power Name="Swift Reflexes" DisplayName="재빠른 반사" Description="원거리 공격을 피해 몸을 움츠릴 때 회피도에 +5 보너스를 얻는다." Snippet="재빠른 반응" />
+    <power Name="Spry" DisplayName="날렵함" Description="회피도에 +2 보너스를 얻는다." Snippet="날렵함" />
+    <power Name="Jump" DisplayName="도약" Description="사거리 2 이내의 빈 칸으로 도약한다. 비행처럼 도약을 강화하는 능력이 없다면 생물이 있는 칸을 뛰어넘을 수 없다." Snippet="도약" />
+    <power Name="Tumble" DisplayName="구르기" Description="회피도에 +1 보너스를 얻는다. 또한 제치기의 재사용 대기시간이 20으로 줄어든다." Snippet="구르기" />
+  </skill>
+  <skill Name="Axe" DisplayName="도끼" Description="도끼에 능숙하다." Snippet="도끼">
+    <power Name="Axe Proficiency" DisplayName="도끼 숙련" Description="도끼로 공격할 때 명중 +2를 얻는다." Snippet="도끼" />
+    <power Name="Cleave" DisplayName="쪼개기" Description="도끼로 적을 맞힐 때마다 75% 확률로 적의 방어구를 쪼개 방어도에 -1 페널티를 준다. 이 페널티는 힘 수정치의 절반(올림)까지 중첩되며, 치명타 시 +1 추가된다." Snippet="쪼개기" />
+    <power Name="Charging Strike" DisplayName="돌진 타격" Description="도끼로 돌진해 적을 맞혔을 때 방어구를 쪼개면 방어도에 추가로 -1 페널티를 준다. 사지 절단을 익혔다면 도끼 돌진 시 사지 절단 확률이 두 배가 된다. 곤봉으로 돌진해 적을 맞히면 자동으로 적을 멍하게 만든다." Snippet="돌진 타격" />
+    <power Name="Dismember" DisplayName="사지 절단" Description="발동형 · 재사용 대기시간 30턴. 도끼 공격. 적중해 관통하면 적의 사지 하나를 무작위로 절단하고 출혈을 일으킨다(턴당 1-2 피해. 건강 내성 굴림; 난이도 35). 또한 관통한 도끼 공격은 일정 확률로 사지를 절단한다: 한손 도끼 3%, 양손 도끼 6%." Snippet="사지 절단" />
+    <power Name="Hook and Drag" DisplayName="걸어 끌기" Description="발동형 · 재사용 대기시간 50턴. 도끼날 아래쪽 턱으로 적의 사지를 건다. 성공하면 이동할 때 적을 함께 끌고 가며 도끼로 덤 공격을 가한다. 적은 강제 이동에 저항할 기회(힘 내성 굴림; 난이도 20 + 힘 수정치)와 자신의 턴 시작 시 풀려날 기회(같은 내성 굴림)를 얻는다. 9턴 동안, 또는 적의 사지를 절단할 때까지 지속된다." Snippet="걸어 끌기" />
+    <power Name="Decapitate" DisplayName="참수" Description="절단할 수 있는 사지 목록에 머리가 추가된다. 머리가 하나뿐인 생물의 머리를 베어내면 즉시 처치한다. 머리가 여러 개인 생물은 심한 출혈을 일으킨다(턴당 2-3 피해. 건강 내성 굴림; 난이도 35)." Snippet="참수" />
+    <power Name="Berserk!" DisplayName="광분!" Description="발동형 · 재사용 대기시간 100턴.&#10;피의 광란에 빠져 5턴 동안 도끼 공격의 사지 절단 확률이 100%가 된다. 광분을 쓰려면 사지 절단이 재사용 대기시간 중이 아니어야 하며, 광분을 쓰면 사지 절단이 재사용 대기시간에 들어간다." Snippet="광분" />
+  </skill>
+  <skill Name="Bow and Rifle" DisplayName="활과 소총" Description="활과 소총에 능숙하다." Snippet="활과 소총">
+    <power Name="Steady Hands" DisplayName="흔들림 없는 손" Description="활과 소총의 명중률을 계산할 때 민첩이 4 더 높은 것으로 취급한다." Snippet="활과 소총" />
+    <power Name="Draw a Bead" DisplayName="겨누기" Description="1턴을 써서 대상을 겨누어 표적으로 삼는다. 표적이 된 대상을 활이나 소총으로 쏠 때마다 명중률을 계산할 때 민첩이 2 더 높은 것으로 취급한다. 한 번에 한 대상만 표적으로 삼을 수 있다. 시야에서 놓친 대상은 표적이 해제된다." Snippet="겨누기" />
+    <power Name="Suppressive Fire" DisplayName="제압 사격" Description="표적이 된 대상에게 사격한다. 사격이 관통하면 대상은 제압됨 상태가 되어 3-5턴 동안 이동할 수 없다. 그 뒤 대상의 표적이 해제된다." Snippet="제압 사격" />
+    <power Name="Flattening Fire" DisplayName="눕히기 사격" Description="대상이 단단한 장애물 6개 이상에 둘러싸여 있으면 제압 사격이 눕히기 사격으로 강화된다. 눕히기 사격은 추가로 대상을 넘어짐 상태로 만들고 무장을 해제한다." Snippet="눕히기 사격" />
+    <power Name="Wounding Fire" DisplayName="부상 사격" Description="표적이 된 대상에게 사격한다. 적중한 사격의 관통 1회마다 대상은 턴당 1 피해를 주는 출혈에 걸린다(내성 굴림: 20 + 무기의 최대 피해). 그 뒤 대상의 표적이 해제된다." Snippet="부상 사격" />
+    <power Name="Disorienting Fire" DisplayName="교란 사격" Description="대상이 같은 세력 동료를 보거나 들을 수 없는 동안 부상 사격이 교란 사격으로 강화된다. 교란 사격은 추가로 대상의 회피도와 정신 방어도를 4 감소시킨다." Snippet="교란 사격" />
+    <power Name="Sure Fire" DisplayName="정확 사격" Description="표적이 된 대상을 명중률 페널티 없이 사격한다(무기 자체의 명중률은 여전히 적용된다). 이후 대상의 표적 상태가 해제된다." Snippet="정확 사격" />
+    <power Name="Beacon Fire" DisplayName="봉화 사격" Description="대상이 불타거나 빛나거나 인광을 띠는 동안 정확 사격이 봉화 사격으로 강화된다. 봉화 사격은 추가로 치명타로 판정된다." Snippet="봉화 사격" />
+    <power Name="Ultra Fire" DisplayName="극한 사격" Description="발동형 · 재사용 대기시간 100턴. 표적이 된 대상을 사격한다. 보유한 다른 모든 사격 기술의 효과가 이 사격에 합쳐진다." Snippet="극한 사격" />
+  </skill>
+  <skill Name="Cooking and Gathering" DisplayName="요리와 채집" Description="요리와 식사 재료 채집에 능숙하다." Snippet="요리와 채집">
+    <power Name="Meal Preparation" DisplayName="식사 준비" Description="모닥불 앞에서 요리법대로 요리하거나, 재료를 최대 두 가지 골라 요리하고, 신선한 음식을 저장식으로 만들 수 있다.&#10;요리법대로 만든 식사는 특별한 상태 효과를 부여한다. 재료를 골라 만든 식사는 동적으로 생성되는 상태 효과를 부여한다.&#10;저장 처리한 음식은 식사 재료로 쓰인다." Snippet="식사 준비" />
+    <power Name="Harvestry" DisplayName="수확술" Description="식물에서 신선한 재료와 그 밖의 쓸모 있는 부위를 수확할 수 있다." Snippet="수확술" />
+    <power Name="Butchery" DisplayName="도축" Description="동물 시체에서 신선한 재료와 그 밖의 쓸모 있는 부위를 도축해 얻을 수 있다." Snippet="도축" />
+    <power Name="Spicer" DisplayName="향신료 장인" Description="요리에 쓸 재료를 고를 때 두 가지 대신 최대 세 가지까지 고를 수 있다. 세 가지 재료로 만든 식사는 더 강력한 상태 효과를 부여한다." Snippet="향신료 다루기" />
+    <power Name="Carbide Chef" DisplayName="카바이드 셰프" Description="레벨이 오를 때마다, 그리고 새 지도를 탐험할 때 5% 확률로 이틀 동안 영감에 찬다. 영감에 찬 상태에서 다음에 재료를 골라 식사를 요리할 때 동적으로 생성되는 효과 세 가지 중 하나를 고를 수 있으며, 고른 효과의 요리법을 새로 만든다." Snippet="카바이드 셰프" />
+  </skill>
+  <skill Name="Cudgel" DisplayName="곤봉" Description="분쇄 및 타격 무기에 능숙하다." Snippet="곤봉">
+    <power Name="Cudgel Proficiency" DisplayName="곤봉 숙련" Description="곤봉으로 공격할 때 명중 +2를 얻는다." Snippet="곤봉" />
+    <power Name="Bludgeon" DisplayName="후려치기" Description="곤봉으로 공격을 맞힐 때마다 50% 확률로 상대가 3~4턴 동안 멍함 상태가 된다(지능 -4, 민첩 -4, 이동 속도 -10). 이미 멍함 상태인 상대를 다시 멍하게 만들면 대신 1턴 동안 기절한다(행동 불가, DV 0)." Snippet="후려치기" />
+    <power Name="Charging Strike" DisplayName="돌진 타격" Description="곤봉으로 돌진해 맞히면 상대를 자동으로 멍하게 만든다. 도끼로 돌진해 맞혀 방어구를 쪼개면 상대의 방어도가 추가로 -1 감소한다. 사지 절단 기술이 있으면 도끼로 돌진할 때 사지 절단 확률이 두 배가 된다." Snippet="돌진 타격" />
+    <power Name="Conk" DisplayName="머리 치기" Description="발동형 · 재사용 대기시간 10턴.&#10;인접한 상대를 곤봉으로 공격한다. 맞히면 3~4턴 동안 자동으로 멍하게 만든다. 이미 멍함 상태인 상대를 멍하게 만들면 기절한다. 기절한 상대를 이 기술로 맞히면 대신 30~40턴 동안 의식을 잃는다(의식을 잃은 상대는 피해를 받으면 멍함 상태로 깨어난다)." Snippet="머리 치기" />
+    <power Name="Backswing" DisplayName="되돌려치기" Description="주 손으로 곤봉 공격을 할 때마다 25% 확률로 같은 손으로 덤 공격을 1회 더 가한다." Snippet="되돌려치기" />
+    <power Name="Slam" DisplayName="밀어치기" Description="발동형 · 재사용 대기시간 50턴. 인접한 상대를 관통 굴림 +1로 곤봉 공격한다. 맞히면 상대를 뒤로 최대 3칸 밀쳐내며, 경로의 다른 생물도 밀어내고 벽의 방어도가 힘 수정치의 5배 미만이면 벽을 부수고 지나간다. 밀려난 상대는 기본 1턴에 밀려난 칸 수만큼 턴을 더해 기절한다. 벽을 뚫거나 벽에 부딪혀 밀려난 상대는 벽 하나당 추가 무기 피해를 받는다. 거대한 상대는 밀려나지 않지만 1턴 동안 기절한다. 방어도가 힘 수정치의 5배 미만인 벽이나 문은 파괴한다." Snippet="밀어치기" />
+    <power Name="Demolish" DisplayName="때려 부수기" Description="발동형 · 재사용 대기시간 100턴.&#10;다음 5턴 동안 곤봉 공격으로 상대를 멍하게 만들 확률이 100%가 되며, 밀어치기의 재사용 대기시간이 사라진다. 때려 부수기를 쓰려면 밀어치기가 재사용 대기 중이 아니어야 하며, 때려 부수기를 쓰면 밀어치기가 재사용 대기 상태가 된다." Snippet="때려 부수기" />
+  </skill>
+  <skill Name="Customs and Folklore" DisplayName="관습과 민속" Description="쿼드의 관습과 민속에 밝다." Snippet="관습과 민속">
+    <power Name="Tactful" DisplayName="처세술" Description="새로운 생물과 물의 의식을 시작할 때마다 평판 25를 추가로 얻는다. 이미 물의 의식을 치른 생물이라면, 이 기술을 익힌 뒤 다음에 다시 의식을 치를 때 평판 25를 추가로 얻는다." Snippet="처세술" />
+    <power Name="Trash Divining" DisplayName="쓰레기 점술" Description="쓰레기를 뒤질 때마다 5% 확률로 단서를 맞춰 무작위 비밀 하나를 알아낸다." Snippet="쓰레기 점술" />
+  </skill>
+  <skill Name="Single Weapon Fighting" DisplayName="단일 무기술" Description="단일 무기의 숙련을 얻는 대신 보조 손 공격을 하지 않기로 선택할 수 있다." Snippet="단일 무기술">
+    <power Name="Opportune Attacks" DisplayName="기회 공격" Description="단일 무기술 상태에서 근접 무기로 치명타를 낼 때마다 무작위 무기나 방패 기술 최대 2개의 재사용 대기시간이 즉시 초기화된다." Snippet="기회 공격" />
+    <power Name="Weapon Expertise" DisplayName="무기 정통" Description="단일 무기술 상태에서 근접 공격을 할 때마다 50% 확률로 즉시 덤 공격을 1회 더 가한다." Snippet="단일 무기 정통" />
+    <power Name="Penetrating Strikes" DisplayName="관통 타격" Description="단일 무기술 상태에서는 근접 공격이 항상 1회 더 관통한다." Snippet="관통 타격" />
+    <power Name="Weapon Mastery" DisplayName="무기 통달" Description="단일 무기술 상태에서 근접 공격을 할 때마다 즉시 덤 공격을 1회 더 가한다." Snippet="단일 무기 통달" />
+  </skill>
+  <skill Name="Multiweapon Fighting" DisplayName="다중 무기술" Description="다중 무기술에 능숙하다. 보조 손 무기로 공격할 확률이 높아진다." Snippet="다중 무기술">
+    <power Name="Flurry" DisplayName="난격" Description="발동형 · 재사용 대기시간 60턴. 변이나 기술로 얻은 추가 사지를 포함해, 무기를 든 모든 사지로 공격한다." Snippet="난격" />
+    <power Name="Multiweapon Proficiency" DisplayName="다중 무기 숙련" Description="각 보조 손 무기로 공격할 확률이 20% 증가한다." Snippet="다중 무기 숙련" />
+    <power Name="Multiweapon Expertise" DisplayName="다중 무기 정통" Description="각 보조 손 무기로 공격할 확률이 35% 증가한다." Snippet="다중 무기 정통" />
+    <power Name="Multiweapon Mastery" DisplayName="다중 무기 통달" Description="각 보조 손 무기로 공격할 확률이 50% 증가한다." Snippet="다중 무기 통달" />
+  </skill>
+  <skill Name="Endurance" DisplayName="지구력" Description="가혹한 환경과 상황을 견뎌 내는 데 능숙하다." Snippet="지구력">
+    <power Name="Shake It Off" DisplayName="훌훌 털어내기" Description="멍함이나 기절 상태일 때 매 턴 (건강-10)% 확률로 효과를 털어 낸다. 또한 독으로 받는 피해가 25% 감소한다." Snippet="털어 내기" />
+    <power Name="Swimming" DisplayName="수영" Description="수영할 때의 이동 속도 페널티(기본 50)를 25 줄인다." Snippet="수영" />
+    <power Name="Poison Tolerance" DisplayName="독 내성" Description="독으로 받는 피해가 25% 감소한다." Snippet="독 내성" />
+    <power Name="Weathered" DisplayName="풍파를 견딘 몸" Description="가열 및 냉각 효과로 받는 피해가 15% 감소한다. 또한 온도를 바꾸는 효과의 강도가 15% 줄어든다." Snippet="악천후 견디기" />
+    <power Name="Juicer" DisplayName="약쟁이" Description="이미 맞은 강장제와 부작용을 일으키지 않고 강장제를 하나 더 투여할 수 있다." Snippet="강장제 투여" />
+    <power Name="Calloused" DisplayName="굳은살" Description="자연 방어도가 1로 오른다." Snippet="굳은살" />
+    <power Name="Longstrider" DisplayName="먼길 걷기" Description="전력 질주를 10턴 더 지속할 수 있다." Snippet="먼길 걷기" />
+  </skill>
+  <skill Name="Physic" DisplayName="의술" Description="의술에 능숙하다." Snippet="의술">
+    <power Name="Staunch Wounds" DisplayName="지혈" Description="감은 붕대가 출혈을 훨씬 더 잘 멎게 한다." Snippet="지혈" />
+    <power Name="Nostrums" DisplayName="비약" Description="모닥불에서 자신과 동료의 출혈, 중독, 몸살, 그리고 질병 발병을 치료할 수 있다." Snippet="비약 조제" />
+    <power Name="Amputate Limb" DisplayName="사지 절제" Description="자신의 사지와 감염된 동료의 사지를 스스로 절단할 수 있다." Snippet="사지 절제" />
+    <power Name="Apothecary" DisplayName="약제사" Description="사용한 치유 강장제의 지속 시간이 1턴 늘어난다." Snippet="치유술" />
+  </skill>
+  <skill Name="Heavy Weapon" DisplayName="중화기" Description="중화기에 능숙하다." Snippet="중화기">
+    <power Name="Strapping Shoulders" DisplayName="다부진 어깨" Description="무기를 어깨에 더 능숙하게 멘다. 중화기는 하중에 무게의 절반만 반영된다." Snippet="억센 어깨" />
+    <power Name="Tank" DisplayName="탱크" Description="중화기를 들고 있어도 이동 페널티를 받지 않는다." Snippet="전차처럼 버티기" />
+    <power Name="Sweep" DisplayName="휩쓸어 쏘기" Description="중화기로 90도 부채꼴 범위를 휩쓸며 5발을 발사한다. 매 발사 전에 중화기가 재장전된다." Snippet="총을 좌우로 휩쓸기" />
+  </skill>
+  <skill Name="Long Blade" DisplayName="장검" Description="찌르고 베는 긴 칼날 무기에 능숙하다." Snippet="장검">
+    <power Name="Long Blade Proficiency" DisplayName="장검 숙련" Description="두 가지 자세를 사용할 수 있다.&#10;공격 자세: 주 손에 장검을 들고 있으면 장검과 단검 공격 시 관통 굴림 +1을 얻지만 명중 -2 페널티를 받는다.&#10;방어 자세: 주 손에 장검을 들고 있는 동안 DV +2를 얻는다." Snippet="장검" />
+    <power Name="Lunge" DisplayName="찌르기" Description="발동형 · 재사용 대기시간 15턴.&#10;공격 자세: 빈 공간을 가로질러 적에게 파고들어 관통 굴림 +2로 공격한다. 반드시 빈 공간을 지나야 한다.&#10;방어 자세: 적을 공격한 뒤 2칸 뒤로 물러난다.&#10;결투 자세: 관통 굴림 +1로 적을 공격한다. 이 공격은 반드시 명중하며 최소 1회 관통한다." Snippet="찌르기" />
+    <power Name="Swipe" DisplayName="휘둘러 베기" Description="발동형 · 재사용 대기시간 15턴.&#10;공격 자세: 인접한 모든 적을 공격한다.&#10;방어 자세: 인접한 모든 생물을 1칸 밀어내고 적을 넘어뜨리려 시도한다(힘/민첩 내성 굴림; 난이도 30).&#10;결투 자세: 적을 공격하고 무장을 해제하려 시도한다(힘 내성 굴림; 난이도 25 + 민첩 수정치). 이 공격은 반드시 명중하며 최소 1회 관통한다." Snippet="휘둘러 베기" />
+    <power Name="Dueling Stance" DisplayName="결투 자세" Description="결투 자세를 사용할 수 있다. 주 손에 장검을 들고 있는 동안 장검과 단검 공격 시 명중 +2를 얻는다." Snippet="결투 자세" />
+    <power Name="Improved Aggressive Stance" DisplayName="향상된 공격 자세" Description="공격 자세의 관통 보너스가 +2로 증가하지만, 명중 페널티도 -3으로 증가한다." Snippet="향상된 공격 자세" />
+    <power Name="Improved Defensive Stance" DisplayName="향상된 방어 자세" Description="방어 자세의 DV 보너스가 +3으로 증가한다." Snippet="향상된 방어 자세" />
+    <power Name="Improved Dueling Stance" DisplayName="향상된 결투 자세" Description="결투 자세의 명중 보너스가 +3으로 증가한다." Snippet="향상된 결투 자세" />
+    <power Name="En Garde!" DisplayName="앙 가르드!" Description="발동형 · 재사용 대기시간 100턴. 다음 10턴 동안 찌르기와 휘둘러 베기의 재사용 대기시간이 사라진다." Snippet="'앙 가르드!' 외치기" />
+  </skill>
+  <skill Name="Persuasion" DisplayName="설득" Description="남을 설득하는 데 능숙하다." Snippet="설득">
+    <power Name="Menacing Stare" DisplayName="섬뜩한 눈초리" Description="가까운 적을 노려보아 공포에 질려 달아나게 한다." Snippet="섬뜩한 눈초리" />
+    <power Name="Intimidate" DisplayName="겁주기" Description="발동형 · 재사용 대기시간 50턴. 인접한 적대적인 생물에게 공포를 심으려 시도한다(1d8 + [자아 수정치] 관통 굴림 대 MA). 성공하면 겁에 질린 생물이 6d4턴 동안 달아난다." Snippet="위협하기" />
+    <power Name="Berate" DisplayName="호통" Description="발동형 · 재사용 대기시간 50턴. 가까운 생물을 6d6턴 동안 망신 주어 DV, 명중, 자아, 의지에 -4 페널티, 신속에 -10% 페널티를 준다." Snippet="호통" />
+    <power Name="Snake Oiler" DisplayName="약장수" Description="물물교환 시 자아를 4 높은 것으로 취급한다." Snippet="흥정하기" />
+    <power Name="Proselytize" DisplayName="포교" Description="지능이 있는 생물을 설득해 동료로 삼는다." Snippet="포교하기" />
+    <power Name="Inspiring Presence" DisplayName="고무하는 풍모" Description="말로 동료의 용기를 북돋운다." Snippet="사기 북돋우기" />
+  </skill>
+  <skill Name="Pistol" DisplayName="권총" Description="각종 권총에 능숙하다." Snippet="권총">
+    <power Name="Steady Hand" DisplayName="침착한 손" Description="권총 명중률을 계산할 때 민첩을 4 높은 것으로 취급한다." Snippet="권총" />
+    <power Name="Akimbo" DisplayName="쌍권총" Description="여러 총을 들고 원거리 공격을 할 때마다 각 총으로 1발씩 발사한다." Snippet="쌍권총" />
+    <power Name="Weak Spotter" DisplayName="약점 포착" Description="권총으로 치명타를 낼 확률이 5% 높아진다(기본 확률은 5%다)." Snippet="약점 포착" />
+    <power Name="Sling and Run" DisplayName="달리며 쏘기" Description="달리면서 권총을 쏴도 명중률 페널티를 받지 않는다." Snippet="달리며 쏘기" />
+    <power Name="Disarming Shot" DisplayName="무장 해제 사격" Description="권총 공격이 명중할 때 민첩에 따른 확률로 상대의 무장을 해제한다." Snippet="총으로 무장 해제하기" />
+    <power Name="Dead Shot" DisplayName="명사수" Description="권총 치명타가 더 치명적이 된다." Snippet="치명적인 조준" />
+    <power Name="Empty the Clips" DisplayName="탄창 비우기" Description="발동형 · 재사용 대기시간 200턴. 20턴 동안 권총을 쏘는 데 1턴이 아니라 0.5턴만 든다." Snippet="탄창 비우기" />
+    <power Name="Fastest Gun in the Rust" DisplayName="녹슨 땅에서 가장 빠른 총" Description="권총 발사의 행동 비용이 25% 감소한다." Snippet="번개 같은 속사" />
+  </skill>
+  <skill Name="Self-discipline" DisplayName="자기 수양" Description="자기 수양을 유지하는 데 능숙하다." Snippet="자기 수양">
+    <power Name="Meditate" DisplayName="명상" Description="명상 중에는 3배 빠르게 재생하고, 해로운 상태 효과도 3배 빠르게 사라진다. 명상 중에 할 수 있는 행동은 대기뿐이다. 한 턴에 (의지*3)-60을 넘는 피해를 받으면 명상이 중단된다. 10턴 이상 휴식하면 자동으로 명상을 시작한다." Snippet="명상" />
+    <power Name="Fasting Way" DisplayName="단식의 길" Description="허기와 갈증이 평소의 절반 속도로 쌓인다.&#10;식사의 대사 효과가 2배 오래 지속된다." Snippet="단식" />
+    <power Name="Iron Mind" DisplayName="무쇠 정신" Description="혼란 상태일 때 매 턴 (의지-10)% 확률로 효과를 떨쳐낸다." Snippet="무쇠 정신" />
+    <power Name="Lionheart" DisplayName="사자의 심장" Description="공포 상태일 때 매 턴 (의지-10)% 확률로 효과를 떨쳐낸다." Snippet="사자의 심장" />
+    <power Name="Conatus" DisplayName="코나투스" Description="전력 질주를 10턴 더 지속할 수 있다." Snippet="코나투스" />
+    <power Name="Mind over Body" DisplayName="육체를 다스리는 정신" Description="허기와 갈증이 평소의 1/6 속도로 쌓인다.&#10;식사의 대사 효과가 6배 오래 지속된다.&#10;굶주림 상태가 되어도 페널티를 받지 않는다." Snippet="정신으로 육체를 다스리기" />
+  </skill>
+  <skill Name="Shield" DisplayName="방패" Description="방패를 다루는 데 능숙하다." Snippet="방패">
+    <power Name="Block" DisplayName="막기" Description="방패를 들고 있는 동안 매 턴 근접 공격 1회를 50% 확률로 막는다. 공격을 막으면 그 공격에 한해 방패의 방어도 보너스를 자신의 방어도에 더한다. 방패를 여러 개 장착했다면 턴당 1회 막기 제한은 방패마다 적용되며, 각 공격은 사용 가능한 가장 좋은 방패 하나로만 한 번 막기를 시도할 수 있다." Snippet="막기" />
+    <power Name="Shield Slam" DisplayName="방패 치기" Description="발동형 · 재사용 대기시간 40턴. 적을 넘어뜨리려 시도하고 (힘 수정치)d2 + 방패의 AV 보너스만큼 피해를 준다. 적은 저항할 수 있다(힘 내성 굴림; 난이도 20 + 힘 수정치). 방패를 장착한 채 적에게 돌진할 때마다 무료로 방패 치기 공격을 1회 가한다." Snippet="방패 치기" />
+    <power Name="Deft Blocking" DisplayName="능숙한 막기" Description="방패로 막을 확률이 75%로 높아진다." Snippet="능숙한 막기" />
+    <power Name="Swift Blocking" DisplayName="신속한 막기" Description="방패마다 턴당 공격을 1회 더 막을 수 있다." Snippet="재빠른 막기" />
+    <power Name="Staggering Block" DisplayName="막기로 상대를 휘청이게 하기" Description="적의 공격을 막을 때마다 (힘*2)-35% 확률로 적이 1d2턴 동안 기절한다." Snippet="막기로 상대를 휘청이게 하기" />
+    <power Name="Shield Wall" DisplayName="방패벽" Description="다음 3턴 동안 들어오는 모든 근접 공격을 자동으로 막는다(버클러로는 사용할 수 없다)." Snippet="방패로 벽 세우기" />
+  </skill>
+  <skill Name="Short Blade" DisplayName="단검" Description="작은 한손 칼과 칼날 무기에 능숙하다." Snippet="단검">
+    <power Name="Short Blade Expertise" DisplayName="단검 정통" Description="단검 공격 시 명중 +1을 얻는다. 또한 주 손에 든 단검으로 공격할 때 행동 비용이 25% 감소한다." Snippet="단검" />
+    <power Name="Bloodletter" DisplayName="피 뽑기" Description="관통한 단검 공격은 75% 확률로 적을 출혈 상태로 만든다(턴당 0-1 피해. 건강 내성 굴림; 난이도 20 + 민첩 수정치). 적은 매 턴 출혈을 멈추기 위해 내성 굴림을 하며, 내성 굴림 난이도는 매 턴 1씩 낮아진다. 이 효과는 1 + 민첩 수정치만큼 중첩된다." Snippet="피 뽑기" />
+    <power Name="Jab" DisplayName="빠른 찌르기" Description="보조 손으로 단검 공격을 할 때마다 즉시 같은 무기로 한 번 더 공격한다. 난격 공격에는 발동하지 않는다." Snippet="짧게 찌르기" />
+    <power Name="Hobble" DisplayName="발목 베기" Description="주 손의 단검으로 적 방어구의 약점을 노려 공격한다. 명중하면 정확히 1회 관통하고 발목을 벤다(16-20턴 동안 이동 속도 -50%)." Snippet="발목 베기" />
+    <power Name="Pointed Circle" DisplayName="칼끝의 원" Description="주 손에 단검을 들고 적을 제칠 때마다 덤 공격을 1회 가한다. 피 뽑기가 있으면 이 공격이 출혈을 일으킬 확률이 100%가 된다." Snippet="칼끝의 원" />
+    <power Name="Rejoinder" DisplayName="응수" Description="턴마다 한 번, 적의 근접 공격이 빗나가면 40% 확률로 들고 있는 단검으로 덤 공격을 가한다." Snippet="응수" />
+    <power Name="Shank" DisplayName="쑤시기" Description="발동형 · 재사용 대기시간 10턴(주 손) 또는 20턴(보조 손). 주 손(우선)이나 보조 손에 든 단검으로 근접 공격을 가한다. 적중하면 상대가 겪고 있는 해로운 상태 효과마다 관통 굴림이 +2 증가한다." Snippet="급소 찌르기" />
+  </skill>
+  <skill Name="Tactics" DisplayName="전술" Description="기본적인 전투 전술에 밝다." Snippet="전술">
+    <power Name="Hurdle" DisplayName="뛰어넘기" Description="전력 질주 중에도 회피도에 불이익을 받지 않으며, 전력 질주를 끊지 않고 도약할 수 있다." Snippet="뛰어넘기" />
+    <power Name="Deft Throwing" DisplayName="능숙한 투척" Description="투척 사거리가 3 늘어나고, 투척 사거리 안의 대상을 향해 던질 때 투척 편차가 절반으로 줄어든다." Snippet="투척" />
+    <power Name="Charge" DisplayName="돌진" Description="앞으로 2칸 또는 3칸 돌진한 뒤, 관통 굴림에 +1을 받고 근접 공격을 가한다." Snippet="돌진" />
+    <power Name="Kickback" DisplayName="걷어차 밀기" Description="근접 사거리 안의 대상에게 원거리 무기를 쏠 때마다 대상을 뒤로 걷어차 밀어내려 한다." Snippet="뒤로 차기" />
+    <power Name="Juke" DisplayName="제치기" Description="발동형 · 재사용 대기시간 40턴. 행동 비용 없이 1칸 이동한다. 적대적인 상대와 칸을 맞바꿀 수 있다." Snippet="제치기" />
+  </skill>
+  <skill Name="Tinkering" DisplayName="땜질" Description="유물을 조사하고, 제작하고, 수리하고, 개조하는 데 능숙하다." Snippet="땜질">
+    <power Name="Gadget Inspector" DisplayName="장치 감정사" Description="유물 조사에 훨씬 잘 성공하며, 배선을 설치할 수 있다." Snippet="장치 조사" />
+    <power Name="Disassemble" DisplayName="분해" Description="고철과 유물을 분해해 비트를 얻을 수 있다. 물건 설계도의 최상위 비트 1개를 얻고, 남은 비트는 각 50% 확률로 얻는다." Snippet="분해" />
+    <power Name="Reverse Engineer" DisplayName="역설계" Description="물건을 분해할 때마다 25% 확률로 그 물건의 제작법을 배운다. 개조된 물건이라면 개조마다 15% 확률로 그 개조법도 배운다." Snippet="역설계" />
+    <power Name="Scavenger" DisplayName="넝마주이" Description="쓰레기 위를 지나갈 때마다 눈썰미 있게 뒤져 가끔 고철을 찾아낸다. 파괴한 로봇에게서도 고철을 추가로 수확한다." Snippet="폐품 수집" />
+    <power Name="Repair" DisplayName="수리" Description="비트로 부서진 물건을 수리할 수 있다." Snippet="수리" />
+    <power Name="Deploy Turret" DisplayName="포탑 설치" Description="원거리 무기를 고정 포탑으로 배치할 수 있다." Snippet="포탑 설치" />
+    <power Name="Lay Mine / Set Bomb" DisplayName="지뢰 매설 / 폭탄 설치" Description="수류탄을 지뢰로 묻거나 폭탄으로 설치할 수 있다." Snippet="지뢰 매설과 폭탄 설치" />
+    <power Name="Tinker I" DisplayName="땜질 I" Description="저급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다. 에너지 전지와 축전기를 충전할 수도 있다." Snippet="땜질" />
+    <power Name="Tinker II" DisplayName="땜질 II" Description="중급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다." Snippet="고급 땜질" />
+    <power Name="Tinker III" DisplayName="땜질 III" Description="고급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다." Snippet="장인의 땜질" />
+  </skill>
+  <skill Name="Wayfaring" DisplayName="야외 생존" Description="야외 생존에 능숙하다." Snippet="야외 생존">
+    <power Name="Make Camp" DisplayName="야영" Description="모닥불을 피워 식사를 요리하고 음식을 보존한다." Snippet="야영" />
+    <power Name="Mind's Compass" DisplayName="마음의 나침반" Description="길을 잃었을 때 방향을 되찾을 확률이 두 배가 된다.&#10;길을 잃을 확률이 약 15% 줄어든다.&#10;세계 지도에서 두 배 빠르게 이동한다." Snippet="마음의 나침반" />
+    <power Name="Wilderness Lore: Flower Fields" DisplayName="황야 지식: 꽃밭" Description="세계 지도에서 꽃밭을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;꽃밭에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 꽃밭을 두 배 빠르게 이동한다." Snippet="꽃밭 길 찾기" />
+    <power Name="Wilderness Lore: Marshes" DisplayName="황야 지식: 습지" Description="세계 지도에서 염습지와 물덩굴 밭을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;염습지와 물덩굴 밭에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 염습지와 물덩굴 밭을 두 배 빠르게 이동한다." Snippet="습지 길 찾기" />
+    <power Name="Wilderness Lore: Hills and Mountains" DisplayName="황야 지식: 언덕과 산" Description="세계 지도에서 언덕과 산맥을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;언덕과 산맥에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 언덕과 산맥을 두 배 빠르게 이동한다." Snippet="언덕과 산맥 길 찾기" />
+    <power Name="Wilderness Lore: Canyons" DisplayName="황야 지식: 협곡" Description="세계 지도에서 사막 협곡을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;사막 협곡에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 사막 협곡을 두 배 빠르게 이동한다." Snippet="사막 협곡 길 찾기" />
+    <power Name="Wilderness Lore: Salt Dunes" DisplayName="황야 지식: 소금 사구" Description="세계 지도에서 소금 사구를 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;소금 사구에서 길을 잃을 확률이 기본 10%에서 1%로 줄어든다.&#10;세계 지도에서 소금 사구를 두 배 빠르게 이동한다." Snippet="소금 사막 길 찾기" />
+    <power Name="Wilderness Lore: Jungles" DisplayName="황야 지식: 밀림" Description="세계 지도에서 밀림을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;밀림에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 밀림을 두 배 빠르게 이동한다." Snippet="밀림 길 찾기" />
+    <power Name="Wilderness Lore: Rivers and Lakes" DisplayName="황야 지식: 강과 호수" Description="세계 지도에서 강과 호수를 건널 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;강과 호수에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 강과 호수를 두 배 빠르게 이동한다." Snippet="강과 호수 길 찾기" />
+    <power Name="Wilderness Lore: Ruins" DisplayName="황야 지식: 폐허" Description="세계 지도에서 크롬 폐허를 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.&#10;폐허에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.&#10;세계 지도에서 폐허를 두 배 빠르게 이동한다." Snippet="폐허 길 찾기" />
+  </skill>
+  <skill Name="Nonlinearity" DisplayName="비선형성" Description="뻗어 나간다." Snippet="비선형성">
+    <power Name="Tomorrowful" DisplayName="내일을 품은 자" Description="예지 환영이 두 배 오래 지속된다." Snippet="내일을 오늘 겪기" />
+  </skill>
+</skills>

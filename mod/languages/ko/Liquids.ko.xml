@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<liquids Lang="ko" Encoding="utf-8">
+  <liquid Name="Acid">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{G|산}}</displayName>
+    <adjective>{{G|산성}}</adjective>
+    <waterRitualName>산성 가스</waterRitualName>
+    <smearedAdjective>{{G|산성}}</smearedAdjective>
+    <smearedName>{{G|산에 뒤덮인}}</smearedName>
+    <stainedName>{{G|산}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{G|타들어간다!}}" />
+    <part Name="DamageOnDrink" Message="{{G|산을 마셔서}}" />
+    <part Name="AcidEating" DamageMessage="{{G|산}} 때문에" />
+  </liquid>
+  <liquid Name="Asphalt">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{K|아스팔트}}</displayName>
+    <adjective>{{K|타르 섞인}}</adjective>
+    <waterRitualName>타르</waterRitualName>
+    <smearedAdjective>{{K|타르 묻은}}</smearedAdjective>
+    <smearedName>{{K|타르에 뒤덮인}}</smearedName>
+    <stainedName>{{K|타르}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{K|타는 듯 쓰라리다!}}" />
+    <part Name="DamageOnDrink" Message="{{K|아스팔트를 마셔서}}" />
+  </liquid>
+  <liquid Name="Algae">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{g|조류}}</displayName>
+    <adjective>{{g|조류 낀}}</adjective>
+    <waterRitualName>조류(藻類)</waterRitualName>
+    <smearedAdjective>{{g|조류 낀}}</smearedAdjective>
+    <smearedName>{{g|조류에 뒤덮인}}</smearedName>
+    <stainedName>{{g|조류}}</stainedName>
+    <part Name="SnackOnDrink" Message="염수가 입안을 따갑게 찌르고 숨결을 호수 공기로 채운다." />
+  </liquid>
+  <liquid Name="Blood">
+    <circulatoryLossTerm>출혈</circulatoryLossTerm>
+    <circulatoryLossNoun>출혈</circulatoryLossNoun>
+    <displayName>{{r|피}}</displayName>
+    <adjective>{{r|피 섞인}}</adjective>
+    <waterRitualName>피</waterRitualName>
+    <smearedAdjective>{{r|피 묻은}}</smearedAdjective>
+    <smearedName>{{r|피 묻은}}</smearedName>
+    <stainedName>{{r|피}}</stainedName>
+    <part Name="MessageOnDrink" Message="쇠 맛이 난다." />
+  </liquid>
+  <liquid Name="BrainBrine">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{brainbrine|뇌 염수}}</displayName>
+    <adjective>{{nervous|신경 곤두선}}</adjective>
+    <waterRitualName>뇌 염수</waterRitualName>
+    <smearedAdjective>{{nervous|신경 곤두선}}</smearedAdjective>
+    <smearedName>{{nervous|신경 곤두선}}</smearedName>
+    <stainedName>{{brainbrine|뇌 염수}}</stainedName>
+  </liquid>
+  <liquid Name="Cider">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{cider|사과주}}</displayName>
+    <adjective>{{cider|향신료 든}}</adjective>
+    <waterRitualName>사과주</waterRitualName>
+    <smearedAdjective>{{cider|향긋한}}</smearedAdjective>
+    <smearedName>{{cider|향긋한}}</smearedName>
+    <stainedName>{{cider|사과주}}</stainedName>
+    <part Name="DrankWine" Message="알싸하고 맛있다." />
+  </liquid>
+  <liquid Name="CloningDraught">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{cloning|복제 물약}}</displayName>
+    <adjective>{{cloning|균질화된}}</adjective>
+    <waterRitualName>물약</waterRitualName>
+    <smearedAdjective>{{cloning|균질화된}}</smearedAdjective>
+    <smearedName>{{cloning|균질화된}}</smearedName>
+    <stainedName>{{cloning|복제 물약}}</stainedName>
+    <part Name="CloningBehaviors" DrinkMessage="섬뜩할 만큼 양가적인 감정이 든다." />
+  </liquid>
+  <liquid Name="Convalessence">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{C|회복액}}</displayName>
+    <adjective>{{C|발광하는}}</adjective>
+    <waterRitualName>회복액</waterRitualName>
+    <smearedAdjective>{{C|발광하는}}</smearedAdjective>
+    <smearedName>{{C|발광하는}}</smearedName>
+    <stainedName>{{C|회복액}}</stainedName>
+    <part Name="MessageOnDrink" Message="톡 쏘며 거품이 인다!" />
+    <freezeObject Name="CryoGas">
+      <verb>승화했다</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Gel">
+    <slipperyMessage>{{Y|=subject.name|이= 겔에 미끄러졌다!}}</slipperyMessage>
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{Y|겔}}</displayName>
+    <adjective>{{Y|미끌미끌한}}</adjective>
+    <waterRitualName>겔</waterRitualName>
+    <smearedAdjective>{{Y|미끌미끌한}}</smearedAdjective>
+    <smearedName>{{Y|미끌미끌한}}</smearedName>
+    <stainedName>{{Y|겔}}</stainedName>
+    <part Name="MessageOnDrink" Message="몹시 기름지다." />
+  </liquid>
+  <liquid Name="GreenGoo">
+    <circulatoryLossTerm>삼출</circulatoryLossTerm>
+    <circulatoryLossNoun>점액체</circulatoryLossNoun>
+    <displayName>{{G|녹색 끈끈이}}</displayName>
+    <adjective>{{G|끈끈이 섞인}}</adjective>
+    <waterRitualName>녹색 끈끈이</waterRitualName>
+    <smearedAdjective>{{G|끈끈이 묻은}}</smearedAdjective>
+    <smearedName>{{G|끈끈이 묻은}}</smearedName>
+    <stainedName>{{G|녹색 끈끈이}}</stainedName>
+    <part Name="PoisonOnGoingProne" Message="독성 녹색 끈끈이에 눈이 타는 듯 쓰라렸다." />
+    <part Name="PoisonOnDrink" Message="혈관을 타고 독이 퍼지는 느낌이 들었다!" />
+    <part Name="MessageOnDrink" Message="끔찍한 맛이다!" />
+  </liquid>
+  <liquid Name="Honey">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{w|꿀}}</displayName>
+    <adjective>{{w|꿀 섞인}}</adjective>
+    <waterRitualName>꿀</waterRitualName>
+    <smearedAdjective>{{w|끈적한}}</smearedAdjective>
+    <smearedName>{{w|끈적한}}</smearedName>
+    <stainedName>{{w|꿀}}</stainedName>
+    <part Name="SnackOnDrink" Message="맛있다!" />
+  </liquid>
+  <liquid Name="Ink">
+    <slipperyMessage>{{K|=subject.name|이= 먹물에 미끄러졌다!}}</slipperyMessage>
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{K|먹물}}</displayName>
+    <adjective>{{K|먹물 섞인}}</adjective>
+    <waterRitualName>먹물</waterRitualName>
+    <smearedAdjective>{{K|먹물 묻은}}</smearedAdjective>
+    <smearedName>{{K|먹물 묻은}}</smearedName>
+    <stainedName>{{K|먹물}}</stainedName>
+    <part Name="MessageOnDrink" Message="먹물 맛이 아주 진하다." />
+  </liquid>
+  <liquid Name="Lava">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{lava|용암}}</displayName>
+    <adjective>{{lava|용암 섞인}}</adjective>
+    <waterRitualName>용암</waterRitualName>
+    <smearedAdjective>{{lava|용암 묻은}}</smearedAdjective>
+    <smearedName>{{lava|용암에 뒤덮인}}</smearedName>
+    <stainedName>{{lava|용암}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{lava|타들어 간다!}}" />
+    <part Name="DamageOnDrink" Message="{{lava|용암을 마셔서}}" />
+    <part Name="AccomplishmentOnDrink">
+      <accomplishment>이유는 알 수 없으나, 용암을 마셨다.</accomplishment>
+      <muralText>주관적 경험의 스핑크스가 비밀로 간직한 까닭에, =name|은= 금단의 차를 마셨다.</muralText>
+      <gospelText>=player.zone.name|을= 여행하던 중, =name|은= =landmark.nearest=의 선술집에 들렀다. 그곳에서 내기에 져 수줍게 용암 한 드램을 마셨다. 기적적으로 아무 상처 없이 선술집을 나섰다.</gospelText>
+    </part>
+    <freezeObject Name="SmallBoulder">
+      <verb>굳었다</verb>
+    </freezeObject>
+    <freezeObject Name="MediumBoulder">
+      <verb>굳었다</verb>
+    </freezeObject>
+    <freezeObject Name="Shale">
+      <verb>굳었다</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="NeutronFlux">
+    <circulatoryLossTerm>플럭스 유출</circulatoryLossTerm>
+    <circulatoryLossNoun>플럭스 유출</circulatoryLossNoun>
+    <displayName>{{neutronic|중성자}} {{Y|플럭스}}</displayName>
+    <adjective>{{neutronic|중성자}}</adjective>
+    <waterRitualName>플럭스</waterRitualName>
+    <smearedAdjective>{{neutronic|중성자}}</smearedAdjective>
+    <smearedName>{{neutronic|중성화된}}</smearedName>
+    <stainedName>{{neutronic|플럭스}}</stainedName>
+  </liquid>
+  <liquid Name="Oil">
+    <slipperyMessage>{{C|=subject.name|이= 기름에 미끄러졌다!}}</slipperyMessage>
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{K|기름}}</displayName>
+    <adjective>{{K|기름 섞인}}</adjective>
+    <waterRitualName>기름</waterRitualName>
+    <smearedAdjective>{{K|기름 묻은}}</smearedAdjective>
+    <smearedName>{{K|기름 묻은}}</smearedName>
+    <stainedName>{{K|기름}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{K|역겹다!}}" />
+  </liquid>
+  <liquid Name="Ooze">
+    <circulatoryLossTerm>진액 유출</circulatoryLossTerm>
+    <circulatoryLossNoun>점액체</circulatoryLossNoun>
+    <displayName>{{K|검은 진액}}</displayName>
+    <adjective>{{K|진액 흐르는}}</adjective>
+    <waterRitualName>점액체</waterRitualName>
+    <smearedAdjective>{{K|진액 흐르는}}</smearedAdjective>
+    <smearedName>{{K|진액 흐르는}}</smearedName>
+    <stainedName>{{K|검은 진액}}</stainedName>
+    <part Name="MessageOnDrink" Message="구역질 나는 맛이다!" />
+    <part Name="DiseaseOnGoingProne" Message="부패한 검은 진액이 입안으로 튀어 들어왔다. 끔찍한 맛에 헛구역질을 했다." />
+    <part Name="DiseaseOnDrink" Message="속이 메스꺼워졌다!" />
+  </liquid>
+  <liquid Name="PrimordialSoup">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{c|원시 수프}}</displayName>
+    <adjective>{{c|수프 섞인}}</adjective>
+    <waterRitualName>수프</waterRitualName>
+    <smearedAdjective>{{c|수프 묻은}}</smearedAdjective>
+    <smearedName>{{c|수프 묻은}}</smearedName>
+    <stainedName>{{c|수프}}</stainedName>
+    <part Name="SoupSludgeSpawner">
+      <spawnMessage>반응하던 액체가 엉겨 붙어 =object.name:withTitles|이= 되었다.</spawnMessage>
+      <stopMessage>액체의 반응이 멈췄다.</stopMessage>
+      <startMessage>=subject.to.the.direction= 있는 원시 수프가 =liquid.name|과= 반응하기 시작했다.</startMessage>
+    </part>
+    <part Name="HydrateOnDrink" Message="뱃속에서 수프가 출렁이는 느낌이 들었다." />
+  </liquid>
+  <liquid Name="Putrescence">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{putrid|썩은 물}}</displayName>
+    <adjective>{{putrid|부패한}}</adjective>
+    <waterRitualName>썩은 물</waterRitualName>
+    <smearedAdjective>{{putrid|부패한}}</smearedAdjective>
+    <smearedName>{{putrid|부패한}}</smearedName>
+    <stainedName>{{putrid|썩은 물}}</stainedName>
+    <part Name="VomitOnDrink" Message="역겨운 맛이다!" />
+  </liquid>
+  <liquid Name="Salt">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{Y|소금}}</displayName>
+    <adjective>{{Y|짠}}</adjective>
+    <waterRitualName>소금</waterRitualName>
+    <smearedAdjective>{{Y|소금 묻은}}</smearedAdjective>
+    <smearedName>{{Y|소금 낀}}</smearedName>
+    <stainedName>{{Y|소금}}</stainedName>
+    <part Name="SaltOnDrink" Message="으엑, 짜다!" />
+    <part Name="AltAdjectiveWhenPurityBelow" Alt="{{w|찝찔한}}" />
+    <freezeObject Name="Halite">
+      <verb>굳었다</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Sap">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{W|수액}}</displayName>
+    <adjective>{{W|달콤한}}</adjective>
+    <waterRitualName>수액</waterRitualName>
+    <smearedAdjective>{{W|수액 묻은}}</smearedAdjective>
+    <smearedName>{{W|수액 묻은}}</smearedName>
+    <stainedName>{{W|수액}}</stainedName>
+    <part Name="SnackOnDrink" Message="달콤한 맛이 난다." />
+  </liquid>
+  <liquid Name="Slime">
+    <slipperyMessage>{{slimy|=subject.name|이= 점액에 미끄러졌다!}}</slipperyMessage>
+    <circulatoryLossTerm>배어남</circulatoryLossTerm>
+    <circulatoryLossNoun>점액체</circulatoryLossNoun>
+    <displayName>{{slimy|점액}}</displayName>
+    <adjective>{{slimy|점액 섞인}}</adjective>
+    <waterRitualName>액체</waterRitualName>
+    <smearedAdjective>{{slimy|점액 묻은}}</smearedAdjective>
+    <smearedName>{{slimy|점액 묻은}}</smearedName>
+    <stainedName>{{g|점액}}</stainedName>
+    <part Name="ConfuseOnDrink" Message="역겹도록 미끈거린다!" />
+  </liquid>
+  <liquid Name="Sludge">
+    <circulatoryLossTerm>배어남</circulatoryLossTerm>
+    <circulatoryLossNoun>점액체</circulatoryLossNoun>
+    <displayName>{{w|갈색 곤죽}}</displayName>
+    <adjective>{{w|곤죽 섞인}}</adjective>
+    <waterRitualName>갈색 곤죽</waterRitualName>
+    <smearedAdjective>{{w|곤죽 묻은}}</smearedAdjective>
+    <smearedName>{{w|곤죽 묻은}}</smearedName>
+    <stainedName>{{w|갈색 곤죽}}</stainedName>
+    <part Name="RustOnGoingProne" Message="갈색 곤죽이 입안으로 튀어 들어왔다. 쇠맛에 인상을 찌푸렸다." />
+    <part Name="PoisonOnDrink" Message="속이 메스껍다!" />
+    <part Name="MessageOnDrink" Message="끔찍하다!" />
+  </liquid>
+  <liquid Name="Sunslag">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{sunslag|태양 용재}}</displayName>
+    <adjective>{{radiant|찬란한}}</adjective>
+    <waterRitualName>태양 용재</waterRitualName>
+    <smearedAdjective>{{radiant|찬란한}}</smearedAdjective>
+    <smearedName>{{radiant|찬란한}}</smearedName>
+    <stainedName>{{sunslag|태양 용재}}</stainedName>
+    <part Name="SunSlagOnDrink">
+      <tooMuchMessage>눈부신 빛이 입안을 태웠지만, 더는 기운을 끌어올릴 수 없다.</tooMuchMessage>
+      <noStatMessage>눈부신 빛이 입안을 태웠다.</noStatMessage>
+      <boostedMessage>
+        눈부신 빛이 입안을 태우며 생기를 불어넣었다.
+
+        신속이 영구히 {{rules|=boost=}} 증가했다.
+      </boostedMessage>
+      <accomplishmentText>팔라듐 산호초의 눈부신 진액을 마시고 신속해졌다.</accomplishmentText>
+      <muralText>성읍의 뼈를 쪼개어 골수를 마시는 =player.name|을= 보라! 우리의 사드여, 성읍의 생혈로 신속해지라!</muralText>
+      <gospelText>=terrain.t|을= 여행하던 =player.name|은= =landmark.nearest=의 선술집에 들렀다. 그곳에서 내기에 이겨 의기양양하게 태양 용재 한 드램을 들이켰다. 이내 신속해져 도무지 쫓을 수 없는 속도로 선술집을 떠났다.</gospelText>
+    </part>
+  </liquid>
+  <liquid Name="Water">
+    <slipperyMessage>{{C|=subject.name|이= 얼음에 미끄러졌다!}}</slipperyMessage>
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{B|물}}</displayName>
+    <adjective>{{Y|묽은}}</adjective>
+    <waterRitualName>물</waterRitualName>
+    <smearedAdjective>{{B|젖은}}</smearedAdjective>
+    <smearedName>{{B|젖은}}</smearedName>
+    <stainedName>{{B|물}}</stainedName>
+    <part Name="WaterHydration">
+      <amphibiousMessage>=subject.name|이= 몸에 물을 부었다!</amphibiousMessage>
+      <freshMessage>아, 상쾌하다!</freshMessage>
+    </part>
+    <part Name="AltSmearedAdjectiveWhenSecondaryTo" Alt="{{B|젖은}}" />
+    <part Name="AltSmearedAdjectiveWhenMixed" Alt="{{Y|묽은}}" />
+    <part Name="AltNameWhenPure" Alt="{{B|맑은 물}}" />
+  </liquid>
+  <liquid Name="Wax">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{Y|녹은 밀랍}}</displayName>
+    <adjective>{{Y|밀랍 섞인}}</adjective>
+    <waterRitualName>밀랍</waterRitualName>
+    <smearedAdjective>{{Y|밀랍 묻은}}</smearedAdjective>
+    <smearedName>{{Y|밀랍 묻은}}</smearedName>
+    <stainedName>{{Y|밀랍}}</stainedName>
+    <part Name="TemperatureChangeOnDrink" Message="뜨겁고 역겹다." />
+    <freezeObject Name="Wax Nodule">
+      <verb>엉겼다</verb>
+    </freezeObject>
+    <freezeObject Name="Wax Block">
+      <verb>굳었다</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Wine">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{m|포도주}}</displayName>
+    <adjective>{{m|포도주 섞인}}</adjective>
+    <waterRitualName>포도주</waterRitualName>
+    <smearedAdjective>{{m|포도주에 젖은}}</smearedAdjective>
+    <smearedName>{{m|포도주에 젖은}}</smearedName>
+    <stainedName>{{m|포도주}}</stainedName>
+    <part Name="HydrateOnDrink" Message="몸을 데우는 한 모금에 얼굴이 달아올랐다!" />
+  </liquid>
+  <liquid Name="WarmStatic">
+    <circulatoryLossTerm>누출</circulatoryLossTerm>
+    <circulatoryLossNoun>누출</circulatoryLossNoun>
+    <displayName>{{Y|따뜻한 정전기}}</displayName>
+    <adjective>{{Y|엔트로피 섞인}}</adjective>
+    <waterRitualName>따뜻한 정전기</waterRitualName>
+    <smearedAdjective>{{Y|엔트로피 묻은}}</smearedAdjective>
+    <smearedName>{{Y|엔트로피 묻은}}</smearedName>
+    <stainedName>{{Y|따뜻한 정전기}}</stainedName>
+    <part Name="GlitchOnPour">
+      <messageObject>=subject.name|이= 오류를 일으켜 =object.name|로= 변했다.</messageObject>
+      <messageZone>주변 공간에 오류가 일어나기 시작했다.</messageZone>
+      <accomplishmentObject>우주의 날 엔트로피를 사물에 부어, 오류가 일어나며 다른 것으로 변하게 했다.</accomplishmentObject>
+      <accomplishmentZone>우주의 날 엔트로피를 땅에 부어 주변 공간에 오류가 일어나게 했다.</accomplishmentZone>
+    </part>
+  </liquid>
+</liquids>

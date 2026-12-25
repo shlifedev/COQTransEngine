@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<pronounsets Lang="ko" Encoding="utf-8">
+  <pronounset Name="player" Subjective="당신" Objective="당신" PossessiveAdjective="당신의" SubstantivePossessive="당신 것" Reflexive="당신 자신" />
+  <pronounset Name="plural/player" Subjective="당신들" Objective="당신들" PossessiveAdjective="당신들의" SubstantivePossessive="당신들 것" Reflexive="당신들 자신" />
+  <pronounset Name="sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor" Subjective="그이" Objective="그이" PossessiveAdjective="그이의" SubstantivePossessive="그이의 것" Reflexive="자신" />
+  <pronounset Name="xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor" Subjective="그이" Objective="그이" PossessiveAdjective="그이의" SubstantivePossessive="그이의 것" Reflexive="자신" />
+  <pronounset Name="ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor" Subjective="그이" Objective="그이" PossessiveAdjective="그이의" SubstantivePossessive="그이의 것" Reflexive="자신" />
+</pronounsets>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<factions Lang="ko" Encoding="utf-8">
+  <faction Name="Prey" DisplayName="풀 뜯는 쾌락주의자" />
+  <faction Name="Joppa" DisplayName="조파 마을 사람들" FormatWithArticle="true" />
+  <faction Name="Kyakukya" DisplayName="캬쿠캬 마을 사람들" FormatWithArticle="true" />
+  <faction Name="Ezra" DisplayName="에즈라 마을 사람들" FormatWithArticle="true" />
+  <faction Name="Snapjaws" DisplayName="스냅조" />
+  <faction Name="Baboons" DisplayName="개코원숭이" />
+  <faction Name="Apes" DisplayName="유인원" Parent="Beasts" InitialPlayerReputation="0" />
+  <faction Name="Crabs" DisplayName="게" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Bears" DisplayName="곰" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Winged Mammals" DisplayName="날개 달린 포유류" Parent="Beasts" InitialPlayerReputation="0" />
+  <faction Name="Birds" DisplayName="새" Parent="Beasts" InitialPlayerReputation="0" />
+  <faction Name="Fish" DisplayName="물고기" Parent="Beasts" InitialPlayerReputation="-400">
+    <interests>
+      <interest Tags="opalduskwaters,riveryonth,riversvy,mountainstream,riveropal" MatchAny="true" Description="물이 많은 곳" />
+    </interests>
+  </faction>
+  <faction Name="Insects" DisplayName="곤충" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Swine" DisplayName="돼지" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Unshelled Reptiles" DisplayName="껍데기 없는 파충류" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Cannibals" DisplayName="식인종" Parent="Beasts" InitialPlayerReputation="-500" />
+  <faction Name="Arachnids" DisplayName="거미류" />
+  <faction Name="Cats" DisplayName="고양이" Parent="Beasts" InitialPlayerReputation="-300" />
+  <faction Name="Dogs" DisplayName="개" Parent="Beasts" InitialPlayerReputation="300" />
+  <faction Name="Cragmensch" DisplayName="크래그멘슈" />
+  <faction Name="Mollusks" DisplayName="연체동물" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Tortoises" DisplayName="거북" />
+  <faction Name="Robots" DisplayName="로봇" />
+  <faction Name="Baetyls" DisplayName="베틸" />
+  <faction Name="Dromad" DisplayName="드로마드 상인" />
+  <faction Name="Entropic" DisplayName="엔트로피가 극도로 높은 존재" />
+  <faction Name="Antelopes" DisplayName="영양" Parent="Beasts" InitialPlayerReputation="0" />
+  <faction Name="Worms" DisplayName="벌레" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Oozes" DisplayName="점액체" />
+  <faction Name="Equines" DisplayName="말" Parent="Prey" />
+  <faction Name="Newly Sentient Beings" DisplayName="갓 지각을 얻은 존재">
+    <interests Blurb=" 모두 아무것도 모른다" />
+  </faction>
+  <faction Name="Goatfolk" DisplayName="염소인" />
+  <faction Name="Hermits" DisplayName="은둔자" Parent="Humanoids" InitialPlayerReputation="-100" />
+  <faction Name="Frogs" DisplayName="개구리" Parent="Beasts" InitialPlayerReputation="-475" />
+  <faction Name="Svardym" DisplayName="스바르딤">
+    <interests>
+      <interest Tags="gyreplagues" WillBuy="false" WillSell="true" Description="소용돌이의 역병" />
+    </interests>
+  </faction>
+  <faction Name="Naphtaali" DisplayName="나프탈리 부족" FormatWithArticle="true" Plural="false" />
+  <faction Name="Trolls" DisplayName="트롤" Parent="Humanoids" InitialPlayerReputation="-475" />
+  <faction Name="Issachari" DisplayName="이사카리 부족" FormatWithArticle="true" Plural="false" />
+  <faction Name="Strangers" DisplayName="수수께끼의 이방인" Parent="Humanoids" InitialPlayerReputation="0" />
+  <faction Name="Pariahs" DisplayName="외톨이" />
+  <faction Name="Hindren" DisplayName="베이 라의 힌드렌" FormatWithArticle="true" />
+  <faction Name="Mopango" DisplayName="모팡고" FormatWithArticle="true" />
+  <faction Name="Girsh" DisplayName="기르시" FormatWithArticle="true" />
+  <faction Name="Barathrumites" DisplayName="바라스룸 문하" FormatWithArticle="true">
+    <ranks>
+      <rank Name="apprentice" DisplayName="수습생" />
+      <rank Name="journeyfriend" DisplayName="길동무" />
+      <rank Name="disciple" DisplayName="문하생" />
+      <rank Name="meyvn" DisplayName="메이븐" />
+    </ranks>
+  </faction>
+  <faction Name="Consortium" DisplayName="초목 연합" FormatWithArticle="true" Plural="false" />
+  <faction Name="Templar" DisplayName="푸투스 성전기사단" FormatWithArticle="true">
+    <interests>
+      <interest Tags="ruins,tech,historic,sultan,cybernetics,rebekah,sultanTombPropaganda" WillBuy="true" WillSell="false" MatchAny="true" Inverse="true" Description="현대 세계" />
+    </interests>
+  </faction>
+  <faction Name="Mechanimists" DisplayName="메카니미스트" FormatWithArticle="true" />
+  <faction Name="Gyre Wights" DisplayName="소용돌이 망령" FormatWithArticle="true" />
+  <faction Name="Mamon" DisplayName="마몬의 아이들" FormatWithArticle="true" />
+  <faction Name="Seekers" DisplayName="눈먼 길의 구도자" FormatWithArticle="true" />
+  <faction Name="Wardens" DisplayName="파수꾼 동지회" FormatWithArticle="true" Plural="false" Parent="Joppa" InitialPlayerReputation="-150" />
+  <faction Name="Water" DisplayName="물 남작" />
+  <faction Name="Flowers" DisplayName="꽃" Parent="Plants" InitialPlayerReputation="0" />
+  <faction Name="Roots" DisplayName="뿌리" Parent="Plants" InitialPlayerReputation="-475" />
+  <faction Name="Fungi" DisplayName="균류" Parent="Plants" InitialPlayerReputation="0" />
+  <faction Name="Vines" DisplayName="덩굴" Parent="Plants" InitialPlayerReputation="-475" />
+  <faction Name="Urchins" DisplayName="성게" Parent="Plants" InitialPlayerReputation="-500" />
+  <faction Name="Succulents" DisplayName="다육식물" />
+  <faction Name="Trees" DisplayName="나무" Parent="Plants" InitialPlayerReputation="-300" />
+  <faction Name="Merchants" DisplayName="상인 길드" FormatWithArticle="true" Plural="false" />
+  <faction Name="Farmers" DisplayName="농부 길드" FormatWithArticle="true" Plural="false" Parent="Joppa" InitialPlayerReputation="0" />
+  <faction Name="Resheph" DisplayName="똬리 튼 어린양 교단" FormatWithArticle="true" Plural="false" />
+  <faction Name="Daughters" DisplayName="추방의 딸들" FormatWithArticle="true" Plural="true" />
+  <faction Name="YdFreehold" DisplayName="이드 자유령 주민" FormatWithArticle="true" />
+  <faction Name="Chavvah" DisplayName="생명의 나무 하바" FormatWithArticle="false" Plural="false" />
+</factions>

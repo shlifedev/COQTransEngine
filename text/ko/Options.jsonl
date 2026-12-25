@@ -1,0 +1,448 @@
+{"k": "Options#option[OptionMasterVolume]@DisplayText", "h": "dda3debddf", "ko": "전체 음량"}
+{"k": "Options#option[OptionMasterVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionSound]@DisplayText", "h": "a41e30af5e", "ko": "효과음"}
+{"k": "Options#option[OptionSound]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionSoundVolume]@DisplayText", "h": "a3034f6d8e", "ko": "효과음 음량"}
+{"k": "Options#option[OptionSoundVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionMusic]@DisplayText", "h": "131260cbfb", "ko": "음악"}
+{"k": "Options#option[OptionMusic]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionMusicVolume]@DisplayText", "h": "0d49fceb8d", "ko": "음악 음량"}
+{"k": "Options#option[OptionMusicVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionAmbient]@DisplayText", "h": "55d24b66db", "ko": "환경음"}
+{"k": "Options#option[OptionAmbient]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionAmbientVolume]@DisplayText", "h": "6861cdd850", "ko": "환경음 음량"}
+{"k": "Options#option[OptionAmbientVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionUseInterfaceSounds]@DisplayText", "h": "2406c6e6f4", "ko": "인터페이스 소리"}
+{"k": "Options#option[OptionUseInterfaceSounds]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionInterfaceVolume]@DisplayText", "h": "5e1362a1bd", "ko": "인터페이스 음량"}
+{"k": "Options#option[OptionInterfaceVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionUseCombatSounds]@DisplayText", "h": "96566e5b6a", "ko": "전투 소리"}
+{"k": "Options#option[OptionUseCombatSounds]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionCombatVolume]@DisplayText", "h": "b36acaacfb", "ko": "전투 음량"}
+{"k": "Options#option[OptionCombatVolume]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionPlayFireSounds]@DisplayText", "h": "bd25712ced", "ko": "불 파직거리는 소리"}
+{"k": "Options#option[OptionPlayFireSounds]@Category", "h": "b4e3efeba1", "ko": "소리"}
+{"k": "Options#option[OptionDisplayBrightness]@DisplayText", "h": "e1a2b65df8", "ko": "밝기"}
+{"k": "Options#option[OptionDisplayBrightness]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayContrast]@DisplayText", "h": "c4fc37ad99", "ko": "대비"}
+{"k": "Options#option[OptionDisplayContrast]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayFullscreen]@DisplayText", "h": "bb08d10b00", "ko": "전체 화면"}
+{"k": "Options#option[OptionDisplayFullscreen]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayResolution]@DisplayText", "h": "b6013811c9", "ko": "전체 화면 해상도"}
+{"k": "Options#option[OptionDisplayResolution]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayFramerate]@DisplayText", "h": "a245d8795d", "ko": "프레임률"}
+{"k": "Options#option[OptionDisplayFramerate]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionUseTiles]@DisplayText", "h": "d423dc969f", "ko": "타일 그래픽 사용"}
+{"k": "Options#option[OptionUseTiles]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayVignette]@DisplayText", "h": "32421a8bed", "ko": "비네트 효과 표시"}
+{"k": "Options#option[OptionDisplayVignette]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisplayScanlines]@DisplayText", "h": "eed2d2479f", "ko": "스캔라인 표시"}
+{"k": "Options#option[OptionDisplayScanlines]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionUseOverlayCombatEffects]@DisplayText", "h": "a49e5392da", "ko": "전투 애니메이션 표시"}
+{"k": "Options#option[OptionUseOverlayCombatEffects]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionUseOverlayDamageText]@DisplayText", "h": "69758e3626", "ko": "떠오르는 피해 수치 표시"}
+{"k": "Options#option[OptionUseOverlayDamageText]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionUseParticleVFX]@DisplayText", "h": "49506d3976", "ko": "최신 시각 효과 표시"}
+{"k": "Options#option[OptionUseParticleVFX]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionUseTextParticleVFX]@DisplayText", "h": "b9d403b93f", "ko": "아스키 시각 효과 표시"}
+{"k": "Options#option[OptionUseTextParticleVFX]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisableFloorTextures]@DisplayText", "h": "baf08b57df", "ko": "바닥 텍스처 끄기"}
+{"k": "Options#option[OptionDisableFloorTextures]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisableBloodsplatter]@DisplayText", "h": "a834ba360c", "ko": "피 얼룩 끄기"}
+{"k": "Options#option[OptionDisableBloodsplatter]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisableSmoke]@DisplayText", "h": "f5b8c8ae3b", "ko": "연기 효과 끄기"}
+{"k": "Options#option[OptionDisableSmoke]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionDisableImposters]@DisplayText", "h": "bfa9a3f2eb", "ko": "현대식 타일 기반 그래픽 효과 끄기"}
+{"k": "Options#option[OptionDisableImposters]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionMainMenuBackground]@DisplayText", "h": "2ad2bd15f9", "ko": "메인 메뉴 배경 그림"}
+{"k": "Options#option[OptionMainMenuBackground]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionImposterChars]@Category", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Options#option[OptionsKeybindings]@DisplayText", "h": "15632dcbd6", "ko": "조작 키 설정"}
+{"k": "Options#option[OptionsKeybindings]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionsKeybindings]@SearchKeywords", "h": "2c66938e06", "ko": "조작 키 지정"}
+{"k": "Options#option[OptionKeyRepeatDelay]@DisplayText", "h": "f3bec8d687", "ko": "키 반복 지연"}
+{"k": "Options#option[OptionKeyRepeatDelay]@ConsoleDisplayText", "h": "d267aa4fe9", "ko": "버튼 반복 지연"}
+{"k": "Options#option[OptionKeyRepeatDelay]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionKeyRepeatRate]@DisplayText", "h": "025df325f1", "ko": "키 반복 속도"}
+{"k": "Options#option[OptionKeyRepeatRate]@ConsoleDisplayText", "h": "b1d1fd2d3c", "ko": "버튼 반복 속도"}
+{"k": "Options#option[OptionKeyRepeatRate]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionMouseInput]@DisplayText", "h": "e31b29aaf5", "ko": "마우스 입력 허용"}
+{"k": "Options#option[OptionMouseInput]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionMouseMovement]@DisplayText", "h": "0eda77d61a", "ko": "마우스 이동 허용"}
+{"k": "Options#option[OptionMouseMovement]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionMouseScrollWheel]@DisplayText", "h": "04fb9fd5a0", "ko": "스크롤 휠로 확대/축소 허용"}
+{"k": "Options#option[OptionMouseScrollWheel]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionCapInputBuffer]@DisplayText", "h": "8b6f03f85f", "ko": "입력 버퍼를 명령 2개로 제한"}
+{"k": "Options#option[OptionCapInputBuffer]@Category", "h": "bee75ca77f", "ko": "조작"}
+{"k": "Options#option[OptionDisableFullscreenColorEffects]@DisplayText", "h": "c9d548b77d", "ko": "전체 화면 색상 효과 끄기 (색각 이상용)"}
+{"k": "Options#option[OptionDisableFullscreenColorEffects]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionAlphanumericBits]@DisplayText", "h": "25f19d3714", "ko": "비트를 점 대신 영숫자로 표시 (색각 이상용)"}
+{"k": "Options#option[OptionAlphanumericBits]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionDisableTextAnimationEffects]@DisplayText", "h": "bdef2320ed", "ko": "대부분의 타일 기반 깜박임 효과 끄기"}
+{"k": "Options#option[OptionDisableTextAnimationEffects]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionDisableAllIdleTileAnimations]@DisplayText", "h": "7a08599b93", "ko": "모든 대기 상태 타일 애니메이션 끄기"}
+{"k": "Options#option[OptionDisableAllIdleTileAnimations]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionDisableTextWarpEffects]@DisplayText", "h": "18948ec6cd", "ko": "타일 기반 화면 왜곡 효과 끄기"}
+{"k": "Options#option[OptionDisableTextWarpEffects]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionDisableFullscreenWarpEffects]@DisplayText", "h": "ff5bee8675", "ko": "전체 화면 왜곡 효과 끄기"}
+{"k": "Options#option[OptionDisableFullscreenWarpEffects]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionBrighterGreyWeights]@Category", "h": "d660049bc1", "ko": "접근성"}
+{"k": "Options#option[OptionModernUI]@DisplayText", "h": "3827ec5f7e", "ko": "신형 인터페이스 사용"}
+{"k": "Options#option[OptionModernUI]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionPrereleaseStageScale]@DisplayText", "h": "b24ae33d07", "ko": "인터페이스 배율"}
+{"k": "Options#option[OptionPrereleaseStageScale]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionModernCharacterSheet]@DisplayText", "h": "4361a99ef5", "ko": "신형 인터페이스 캐릭터 시트 사용"}
+{"k": "Options#option[OptionModernCharacterSheet]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionCharacterSheetAdditionalScale]@DisplayText", "h": "ddd2d740b9", "ko": "캐릭터 시트 배율(%)"}
+{"k": "Options#option[OptionCharacterSheetAdditionalScale]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionPlayScale]@DisplayText", "h": "4728bf5a3c", "ko": "플레이 영역 배율"}
+{"k": "Options#option[OptionPlayScale]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionPlayScale]@SearchKeywords", "h": "050fb24146", "ko": "맞춤 채우기 픽셀 완벽"}
+{"k": "Options#option[OptionPlayScale]/helptext@#", "h": "3431197846", "ko": "\n        인터페이스가 차지하지 않는 영역에서 플레이 영역의 배율을 조절한다.\n\n        {{W|맞춤}}: 플레이 영역 전체를 화면에 맞춘다. 여백이 생길 수 있다.\n        {{W|채우기}}: 플레이 영역이 화면을 가득 채우게 한다. 여백을 최소화한다.\n        {{W|픽셀 완벽}}: 플레이 영역을 픽셀 아트의 정수 배율로 맞춘다. 선명도를 극대화한다.\n      "}
+{"k": "Options#option[OptionTileScale]@DisplayText", "h": "83bdfcfa9e", "ko": "픽셀 완벽 타일 그래픽 배율"}
+{"k": "Options#option[OptionTileScale]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionAbilityBarMode]@DisplayText", "h": "b9c782d86c", "ko": "능력 단축 막대 모드"}
+{"k": "Options#option[OptionAbilityBarMode]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayMinimap]@DisplayText", "h": "5ccbefe706", "ko": "미니맵 표시"}
+{"k": "Options#option[OptionOverlayMinimap]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayNearbyObjects]@DisplayText", "h": "b77b792ae2", "ko": "주변 물체 목록 표시"}
+{"k": "Options#option[OptionOverlayNearbyObjects]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayNearbyObjectsLocal]@DisplayText", "h": "a1c8e860a4", "ko": "주변 물체 목록: 현재 칸의 내용만 표시"}
+{"k": "Options#option[OptionOverlayNearbyObjectsLocal]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayNearbyObjectsPools]@DisplayText", "h": "23c11e8924", "ko": "주변 물체 목록: 액체 웅덩이 표시"}
+{"k": "Options#option[OptionOverlayNearbyObjectsPools]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayNearbyObjectsPlants]@DisplayText", "h": "64117223f0", "ko": "주변 물체 목록: 식물 표시"}
+{"k": "Options#option[OptionOverlayNearbyObjectsPlants]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionOverlayNearbyObjectsTakeable]@DisplayText", "h": "10f8e38692", "ko": "주변 물체 목록: 가져갈 수 있는 물체만 표시"}
+{"k": "Options#option[OptionOverlayNearbyObjectsTakeable]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionMessageLineLogScale]@DisplayText", "h": "e4bb255c47", "ko": "메시지 로그 글꼴 크기(포인트)"}
+{"k": "Options#option[OptionMessageLineLogScale]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionDockMovable]@DisplayText", "h": "2765627747", "ko": "메시지 로그 및 미니맵 고정"}
+{"k": "Options#option[OptionDockMovable]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionDockOpacity]@DisplayText", "h": "209ba607c6", "ko": "고정 창 배경 불투명도"}
+{"k": "Options#option[OptionDockOpacity]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionMouseCursor]@DisplayText", "h": "a9e3bf84f4", "ko": "마우스 커서 모양"}
+{"k": "Options#option[OptionMouseCursor]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionMouseAutoHideCursorEnabled]@DisplayText", "h": "ca7a1da767", "ko": "사용하지 않을 때 마우스 커서 자동 숨기기"}
+{"k": "Options#option[OptionMouseAutoHideCursorEnabled]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionControllerFont]@DisplayText", "h": "b525843629", "ko": "게임패드 버튼 모양"}
+{"k": "Options#option[OptionControllerFont]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionFloatingKeyboard]@DisplayText", "h": "3603c0df51", "ko": "지원 기기에서 입력용 오버레이 키보드 표시"}
+{"k": "Options#option[OptionFloatingKeyboard]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionZoomSensitivity]@DisplayText", "h": "5434f7a172", "ko": "확대/축소 감도"}
+{"k": "Options#option[OptionZoomSensitivity]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionTooltipDelay]@DisplayText", "h": "31a505d4fc", "ko": "툴팁 지연 시간(밀리초)"}
+{"k": "Options#option[OptionTooltipDelay]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[Option@HPColor]@DisplayText", "h": "79f192c45c", "ko": "체력 상태에 따라 캐릭터 기호 색상 표시"}
+{"k": "Options#option[Option@HPColor]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[Option@AlwaysHPColor]@DisplayText", "h": "97af4c9f75", "ko": "체력 상태 외의 캐릭터 기호 색상 변경 효과 모두 무시"}
+{"k": "Options#option[Option@AlwaysHPColor]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[Option@MutationColor]@DisplayText", "h": "d942e0c684", "ko": "변이에 따른 캐릭터 기호 색상 변경 허용"}
+{"k": "Options#option[Option@MutationColor]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionDisplayMousableZoneTransitionBorder]@DisplayText", "h": "954f00ee7e", "ko": "마우스로 클릭할 수 있는 구역 이동 화살표 표시"}
+{"k": "Options#option[OptionDisplayMousableZoneTransitionBorder]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionShiftHidesSidebar]@DisplayText", "h": "48e9aaa849", "ko": "시프트 키를 누르면 사이드바 숨기기"}
+{"k": "Options#option[OptionShiftHidesSidebar]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionShiftShowsMoreAbilities]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionAllowFramelessZoomOut]@DisplayText", "h": "5282027445", "ko": "최대로 축소했을 때 메인 게임 화면의 인터페이스 틀 제거"}
+{"k": "Options#option[OptionAllowFramelessZoomOut]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionHighlightStairs]@DisplayText", "h": "c751abf55b", "ko": "계단 항상 강조 표시"}
+{"k": "Options#option[OptionHighlightStairs]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionLogTurnSeparator]@DisplayText", "h": "5c911418ef", "ko": "전투 중 매 턴이 끝날 때 구분선 추가"}
+{"k": "Options#option[OptionLogTurnSeparator]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionIndentBodyParts]@DisplayText", "h": "84c3ff15d8", "ko": "장비 화면에서 연결 구조에 따라 신체 부위 들여쓰기"}
+{"k": "Options#option[OptionIndentBodyParts]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionShowDetailedWeaponStats]@DisplayText", "h": "f73e8361e6", "ko": "무기 이름에 상세 관통과 피해 표시"}
+{"k": "Options#option[OptionShowDetailedWeaponStats]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionTakeallCorpses]@DisplayText", "h": "920935ac22", "ko": "'모두 가져가기' 명령 사용 시 시체 포함"}
+{"k": "Options#option[OptionTakeallCorpses]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionDropAll]@DisplayText", "h": "37d4346073", "ko": "인벤토리 물건에 '모두 떨어뜨리기' 상호작용 활성화"}
+{"k": "Options#option[OptionDropAll]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionNavigateInventoryAndEquipmentWithPagination]@DisplayText", "h": "524585ee2d", "ko": "이동 키 대신 좌우 페이지 넘기기로 인벤토리와 장비 창 이동"}
+{"k": "Options#option[OptionNavigateInventoryAndEquipmentWithPagination]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionPressingRightInInventoryEquips]@DisplayText", "h": "195e64c5ac", "ko": "장비 화면에서 오른쪽/왼쪽 키로 선택한 물건 장착/해제"}
+{"k": "Options#option[OptionPressingRightInInventoryEquips]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionExpandHighlightedInventoryAndEquipmentPane]@DisplayText", "h": "9544b12f39", "ko": "선택한 장비 또는 인벤토리 창 확장"}
+{"k": "Options#option[OptionExpandHighlightedInventoryAndEquipmentPane]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionStatusScreenSize]@DisplayText", "h": "c2968b7d53", "ko": "캐릭터 시트 크기"}
+{"k": "Options#option[OptionStatusScreenSize]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionTutorialComplete]@DisplayText", "h": "a77aff16e8", "ko": "게임 모드 목록 맨 뒤로 튜토리얼 옮기기"}
+{"k": "Options#option[OptionTutorialComplete]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionShowCollectionBadges]@DisplayText", "h": "ce01e861d1", "ko": "메인 메뉴에 수집가 인장 표시"}
+{"k": "Options#option[OptionShowCollectionBadges]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionEnableEquipmentSets]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Options#option[OptionShowSidebarAbilities]@DisplayText", "h": "2fb534dd58", "ko": "사이드바에 능력 아이콘 표시"}
+{"k": "Options#option[OptionShowSidebarAbilities]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionShowCurrentCellPopup]@DisplayText", "h": "bb7e8efd0e", "ko": "현재 칸의 내용을 팝업으로 표시"}
+{"k": "Options#option[OptionShowCurrentCellPopup]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionShowMonsterHPHearts]@DisplayText", "h": "6da9634652", "ko": "대상의 남은 체력에 따라 타격 하트 색상 표시"}
+{"k": "Options#option[OptionShowMonsterHPHearts]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionShowNumberOfItems]@DisplayText", "h": "698ea45578", "ko": "인벤토리 갈래별 물건 개수 표시"}
+{"k": "Options#option[OptionShowNumberOfItems]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionLocationIntseadOfName]@DisplayText", "h": "56d1830c23", "ko": "사이드바에 이름 대신 위치 표시"}
+{"k": "Options#option[OptionLocationIntseadOfName]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionMapDirectionsToKeypad]@DisplayText", "h": "3b5584f016", "ko": "방향키를 항상 숫자 키패드에 지정"}
+{"k": "Options#option[OptionMapDirectionsToKeypad]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionMapShiftDirectionToPage]@DisplayText", "h": "4edd92708a", "ko": "시프트+방향키를 메뉴 페이지 넘기기에 지정 (숫자 키패드에는 적용되지 않음)"}
+{"k": "Options#option[OptionMapShiftDirectionToPage]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionPushAZHotkeys]@DisplayText", "h": "a9ef44c271", "ko": "A-Z 단축키를 항상 구형 인터페이스로 전달"}
+{"k": "Options#option[OptionPushAZHotkeys]@Category", "h": "4c9c0b1a39", "ko": "구형 인터페이스"}
+{"k": "Options#option[OptionAutoexploreMode]@DisplayText", "h": "e2c7628ea5", "ko": "자동 탐험 모드"}
+{"k": "Options#option[OptionAutoexploreMode]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoSip]@DisplayText", "h": "a53489c0df", "ko": "목이 마를 때 맑은 물 자동으로 마시기"}
+{"k": "Options#option[OptionAutoSip]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoSipLevel]@DisplayText", "h": "e46853b4c0", "ko": "자동 음용 갈증 기준"}
+{"k": "Options#option[OptionAutoSipLevel]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoTorch]@DisplayText", "h": "9a67a778b1", "ko": "횃불 자동으로 켜고 끄기"}
+{"k": "Options#option[OptionAutoTorch]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoDisassembleScrap]@DisplayText", "h": "f5257424be", "ko": "고철 자동 분해"}
+{"k": "Options#option[OptionAutoDisassembleScrap]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreIgnoreEasyEnemies]@DisplayText", "h": "bcb2bb1d58", "ko": "적대적인 생물 무시 난이도 기준"}
+{"k": "Options#option[OptionAutoexploreIgnoreEasyEnemies]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreIgnoreDistantEnemies]@DisplayText", "h": "2ef29ae30d", "ko": "적대적인 생물 무시 거리 기준"}
+{"k": "Options#option[OptionAutoexploreIgnoreDistantEnemies]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreAttackIgnoredAdjacentEnemies]@DisplayText", "h": "2d25705c25", "ko": "자동 탐험 중 무시한 적대적인 생물과 인접하면 공격하기"}
+{"k": "Options#option[OptionAutoexploreAttackIgnoredAdjacentEnemies]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionInterruptHeldMovement]@DisplayText", "h": "3913bc3b3a", "ko": "주변에 적대적인 생물이 있으면 연속 이동 중단"}
+{"k": "Options#option[OptionInterruptHeldMovement]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionInterruptHeldMovementOnZoneTransition]@DisplayText", "h": "92e8f4cb3a", "ko": "미탐험 구역에 진입하면 연속 이동 중단"}
+{"k": "Options#option[OptionInterruptHeldMovementOnZoneTransition]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionUseTextAutowalkThreatIndicator]@DisplayText", "h": "499fbec92c", "ko": "깜빡이는 빨간 상자 대신 글자로 자동 행동 중단 표시"}
+{"k": "Options#option[OptionUseTextAutowalkThreatIndicator]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreChests]@DisplayText", "h": "f18bddcc2e", "ko": "자동 탐험 중 보관함 탐색"}
+{"k": "Options#option[OptionAutoexploreChests]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionDigOnMove]@DisplayText", "h": "79b9fc147b", "ko": "채굴 도구를 든 채 벽으로 이동하면 자동으로 파내기"}
+{"k": "Options#option[OptionDigOnMove]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutosaveInterval]@DisplayText", "h": "4d75005304", "ko": "다른 구역으로 이동할 때 자동 저장"}
+{"k": "Options#option[OptionAutosaveInterval]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreRate]@DisplayText", "h": "eb5ce5f62f", "ko": "초당 최대 자동 이동 칸 수 및 자동 공격 행동 수"}
+{"k": "Options#option[OptionAutoexploreRate]@Category", "h": "a15fde5173", "ko": "자동화"}
+{"k": "Options#option[OptionAutoexploreRate]@SearchKeywords", "h": "a83767047c", "ko": "자동 행동 자동 탐험 프레임 속도"}
+{"k": "Options#option[OptionAutogetAmmo]@DisplayText", "h": "fa8587b444", "ko": "탄약 자동 줍기"}
+{"k": "Options#option[OptionAutogetAmmo]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetPrimitiveAmmo]@DisplayText", "h": "b1cf718404", "ko": "원시 탄약 자동 줍기"}
+{"k": "Options#option[OptionAutogetPrimitiveAmmo]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetNuggets]@DisplayText", "h": "0b36390a2f", "ko": "구리, 은, 금 덩이 자동 줍기"}
+{"k": "Options#option[OptionAutogetNuggets]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetTradeGoods]@DisplayText", "h": "1ac0d85f33", "ko": "교역품 자동 줍기"}
+{"k": "Options#option[OptionAutogetTradeGoods]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetFood]@DisplayText", "h": "d162a3b876", "ko": "음식 자동 줍기"}
+{"k": "Options#option[OptionAutogetFood]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetFreshWater]@DisplayText", "h": "8ccd235e3d", "ko": "맑은 물 자동 줍기"}
+{"k": "Options#option[OptionAutogetFreshWater]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetDroppedLiquid]@DisplayText", "h": "1dcc35acff", "ko": "버린 용기에서 액체 자동 줍기"}
+{"k": "Options#option[OptionAutogetDroppedLiquid]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetSpecialItems]@DisplayText", "h": "4601d63a9f", "ko": "특수 물건 자동 줍기"}
+{"k": "Options#option[OptionAutogetSpecialItems]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetArtifacts]@DisplayText", "h": "b79ca4f7c9", "ko": "유물 자동 줍기"}
+{"k": "Options#option[OptionAutogetArtifacts]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetScrap]@DisplayText", "h": "9e3306d85e", "ko": "고철 자동 줍기"}
+{"k": "Options#option[OptionAutogetScrap]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetBooks]@DisplayText", "h": "ca8518b411", "ko": "책 자동 줍기"}
+{"k": "Options#option[OptionAutogetBooks]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetZeroWeight]@DisplayText", "h": "021e1f7c95", "ko": "무게가 없는 물건 자동 줍기"}
+{"k": "Options#option[OptionAutogetZeroWeight]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetIfHostiles]@DisplayText", "h": "faf89e4e45", "ko": "주변에 적대적인 생물이 있어도 자동 줍기"}
+{"k": "Options#option[OptionAutogetIfHostiles]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutogetFromNearby]@DisplayText", "h": "732caefa3d", "ko": "인접한 칸에서 자동 줍기"}
+{"k": "Options#option[OptionAutogetFromNearby]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAutomationAdvancedOptions]@Category", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Options#option[OptionAskForWorldmap]@DisplayText", "h": "dad29fc796", "ko": "세계 지도로 이동하기 전에 확인 창 표시"}
+{"k": "Options#option[OptionAskForWorldmap]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionAskAutostair]@DisplayText", "h": "bbf27a8cec", "ko": "계단으로 자동 이동하기 전에 확인 창 표시"}
+{"k": "Options#option[OptionAskAutostair]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionConfirmSwimming]@DisplayText", "h": "8bd0f5d67d", "ko": "수영하기 전에 확인 창 표시"}
+{"k": "Options#option[OptionConfirmSwimming]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionConfirmDangerousLiquid]@DisplayText", "h": "c3840177b4", "ko": "위험한 액체를 마시거나 그 안으로 이동하기 전에 확인 창 표시"}
+{"k": "Options#option[OptionConfirmDangerousLiquid]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionAskForOneItem]@DisplayText", "h": "0962f9f04b", "ko": "바닥에서 물건을 주울 때 하나만 있어도 목록 표시"}
+{"k": "Options#option[OptionAskForOneItem]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionPromptFavoriteRecipe]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionDisplayHPWarning]@DisplayText", "h": "2ebf524eb6", "ko": "낮은 체력 경고 기준"}
+{"k": "Options#option[OptionDisplayHPWarning]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionDismemberAsPopup]@DisplayText", "h": "665b7b5b28", "ko": "내가 상대의 사지를 자르거나 참수할 때 팝업 표시"}
+{"k": "Options#option[OptionDismemberAsPopup]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionAbilityCooldownWarningAsMessage]@DisplayText", "h": "952d4eecf3", "ko": "능력 재사용 대기 알림을 팝업 대신 메시지 로그로 표시"}
+{"k": "Options#option[OptionAbilityCooldownWarningAsMessage]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionShowScavengeItemAsMessage]@DisplayText", "h": "b452fb18df", "ko": "수집한 물건을 팝업 대신 메시지 로그로 표시"}
+{"k": "Options#option[OptionShowScavengeItemAsMessage]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionPopupJournalNote]@DisplayText", "h": "ec30e29640", "ko": "일지에 정보를 기록할 때 팝업 표시"}
+{"k": "Options#option[OptionPopupJournalNote]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionDisplayLedLevelUp]@DisplayText", "h": "570de8acf7", "ko": "동료의 상세 레벨 업 메시지 표시"}
+{"k": "Options#option[OptionDisplayLedLevelUp]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionDefaultDeathToViewFinalMessages]@DisplayText", "h": "110622748f", "ko": "역할극 모드 사망 확인 창의 기본 선택을 '체크포인트 다시 불러오기' 대신 '마지막 메시지 보기'로 설정"}
+{"k": "Options#option[OptionDefaultDeathToViewFinalMessages]@Category", "h": "eea5311d72", "ko": "확인 창"}
+{"k": "Options#option[OptionEnableMods]@DisplayText", "h": "29b8065a7f", "ko": "모드 활성화"}
+{"k": "Options#option[OptionEnableMods]@Category", "h": "cc459f63a7", "ko": "모드"}
+{"k": "Options#option[OptionAllowCSMods]@DisplayText", "h": "b66544e9af", "ko": "스크립트 모드 허용 (스크립트 모드에는 악성 코드가 포함될 수 있음!)"}
+{"k": "Options#option[OptionAllowCSMods]@Category", "h": "cc459f63a7", "ko": "모드"}
+{"k": "Options#option[OptionOutputModAssembly]@DisplayText", "h": "388969adde", "ko": "컴파일된 모드 어셈블리를 디스크에 저장"}
+{"k": "Options#option[OptionOutputModAssembly]@Category", "h": "cc459f63a7", "ko": "모드"}
+{"k": "Options#option[OptionHarmonyDebug]@DisplayText", "h": "2ef7bfb559", "ko": "하모니 디버그 출력 활성화"}
+{"k": "Options#option[OptionHarmonyDebug]@Category", "h": "cc459f63a7", "ko": "모드"}
+{"k": "Options#option[OptionCheckMemory]@DisplayText", "h": "8b7bbf95b5", "ko": "메모리 사용량 확인 및 과다 사용 시 경고 표시"}
+{"k": "Options#option[OptionCheckMemory]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionCacheEarly]@DisplayText", "h": "51be8fa828", "ko": "구역을 캐시로 조기 비우기 (저메모리 환경용)"}
+{"k": "Options#option[OptionCacheEarly]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionCollectEarly]@DisplayText", "h": "98a1febe77", "ko": "구역을 비울 때마다 가비지 수집 실행 (저메모리 환경용)"}
+{"k": "Options#option[OptionCollectEarly]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionDisableFloorTextureObjects]@DisplayText", "h": "08617148d9", "ko": "바닥 텍스처 오브젝트 생성 안 함"}
+{"k": "Options#option[OptionDisableFloorTextureObjects]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionThrottleAnimation]@DisplayText", "h": "4a6095ae67", "ko": "애니메이션 속도 제한 (저사양 CPU 환경용)"}
+{"k": "Options#option[OptionThrottleAnimation]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionDrawStepImmediately]@DisplayText", "h": "1cfde58f5a", "ko": "이동 직후 프레임 즉시 렌더링 (저사양 CPU 환경용)"}
+{"k": "Options#option[OptionDrawStepImmediately]@Category", "h": "63c9045599", "ko": "성능"}
+{"k": "Options#option[OptionShowAdvancedOptions]@DisplayText", "h": "6cb0115b3b", "ko": "고급 옵션 표시"}
+{"k": "Options#option[OptionShowAdvancedOptions]@Category", "h": "09439e4249", "ko": "프로그램 설정"}
+{"k": "Options#option[OptionMusicBackground]@DisplayText", "h": "dc16d48511", "ko": "백그라운드에서도 쿼드의 동굴 활성 상태 유지"}
+{"k": "Options#option[OptionMusicBackground]@Category", "h": "09439e4249", "ko": "프로그램 설정"}
+{"k": "Options#option[OptionSessionBackups]@DisplayText", "h": "5136e45a1a", "ko": "순환 백업 저장 파일 수"}
+{"k": "Options#option[OptionSessionBackups]@Category", "h": "09439e4249", "ko": "프로그램 설정"}
+{"k": "Options#option[OptionSessionBackups]/helptext@#", "h": "88cba923da", "ko": "\n      메인 메뉴에서 저장 파일을 불러오면, 불러온 저장 파일의 순환 백업이 이 개수만큼 데이터 폴더의 로컬 세션 폴더에 유지된다.\n      "}
+{"k": "Options#option[OptionAnalytics]@DisplayText", "h": "3cf78d88e5", "ko": "익명 게임플레이 통계 전송"}
+{"k": "Options#option[OptionAnalytics]@Category", "h": "09439e4249", "ko": "프로그램 설정"}
+{"k": "Options#option[OptionDisableSteamInputWarning]@DisplayText", "h": "319cb9c151", "ko": "입력 경고 비활성화"}
+{"k": "Options#option[OptionDisableSteamInputWarning]@Category", "h": "09439e4249", "ko": "프로그램 설정"}
+{"k": "Options#option[OptionTraceScopeTextBuilder]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionTraceScopeTextBuilder]/helptext@#", "h": "18bbeb81c6", "ko": "\n      대부분의 텍스트 빌더는 풀링된 자원을 올바르게 반환하기 위해 보통 자원 해제 문이나 선언으로 폐기해야 한다.\n텍스트 빌더를 폐기하지 않으면 오류가 출력되며, 이 옵션을 켜면 폐기가 누락된 위치의 스택 추적이 오류에 포함된다.\n      "}
+{"k": "Options#option[OptionTraceScopeGameObject]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionTraceScopeLevel]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisablePermadeath]@DisplayText", "h": "419f858da4", "ko": "고전 모드에서 사망해도 저장 파일 삭제 안 함"}
+{"k": "Options#option[OptionDisablePermadeath]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionAllowSaveLoad]@DisplayText", "h": "b2541339b4", "ko": "저장 및 불러오기 활성화"}
+{"k": "Options#option[OptionAllowSaveLoad]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionAllowReallydie]@DisplayText", "h": "1ad71f59e9", "ko": "사망 시 확인 창 표시"}
+{"k": "Options#option[OptionAllowReallydie]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionEnableSeed]@DisplayText", "h": "bfc5403add", "ko": "세계 시드 활성화 (실험 기능)"}
+{"k": "Options#option[OptionEnableSeed]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionEnablePrereleaseContent]@DisplayText", "h": "802179abc3", "ko": "미완성 및 미지원 콘텐츠 활성화"}
+{"k": "Options#option[OptionEnablePrereleaseContent]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableDefectLimit]@DisplayText", "h": "a2385d2aae", "ko": "생물이 여러 결함을 지니도록 허용"}
+{"k": "Options#option[OptionDisableDefectLimit]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionEnableColorTextInput]@DisplayText", "h": "9105c41069", "ko": "글자 입력용 색상 메뉴 활성화"}
+{"k": "Options#option[OptionEnableColorTextInput]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableAchievements]@DisplayText", "h": "42816b565f", "ko": "도전 과제 비활성화"}
+{"k": "Options#option[OptionDisableAchievements]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionShowQuickstart]@DisplayText", "h": "74562c91df", "ko": "캐릭터 만들기 중 빠른 시작 옵션 표시"}
+{"k": "Options#option[OptionShowQuickstart]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisablePlayerbrain]@DisplayText", "h": "7e19c4037e", "ko": "플레이어가 조종하는 캐릭터의 두뇌 탈취 비활성화"}
+{"k": "Options#option[OptionDisablePlayerbrain]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableZoneCaching2]@DisplayText", "h": "6d88780090", "ko": "구역 캐싱 비활성화"}
+{"k": "Options#option[OptionDisableZoneCaching2]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableZoneThawRestrict]@DisplayText", "h": "9f7c7105e1", "ko": "구역 해동 제한 비활성화"}
+{"k": "Options#option[OptionDisableZoneThawRestrict]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableZoneThawRestrict]/helptext@#", "h": "050ab86953", "ko": "\n      현재 게임에서의 상태와 상관없이 데이터베이스에서 구역 해동을 시도한다.\n      예를 들어 예지 환상을 되돌린 뒤 그 구역을 해동할 수 있다.\n      "}
+{"k": "Options#option[OptionDisableTryLimit]@DisplayText", "h": "2980d94935", "ko": "구역 생성 시도 제한 비활성화"}
+{"k": "Options#option[OptionDisableTryLimit]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionEnableWishRegionNames]@DisplayText", "h": "b1473f5200", "ko": "소원 지원용 구역 이름 미리 생성"}
+{"k": "Options#option[OptionEnableWishRegionNames]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionGivesRepShowsCurrentRep]@DisplayText", "h": "14bb09638b", "ko": "생물을 살펴볼 때 소속 세력 평판 표시"}
+{"k": "Options#option[OptionGivesRepShowsCurrentRep]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugShowConversationNode]@DisplayText", "h": "8620678d54", "ko": "대화 중 원본 대화 및 노드 이름 표시"}
+{"k": "Options#option[OptionDebugShowConversationNode]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugShowFullZoneDuringBuild]@DisplayText", "h": "b699c7d676", "ko": "구역 생성 중 전체 구역 ID 표시"}
+{"k": "Options#option[OptionDebugShowFullZoneDuringBuild]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugDamagePenetrations]@DisplayText", "h": "fed8b2b927", "ko": "피해 관통 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugDamagePenetrations]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugSavingThrows]@DisplayText", "h": "4cb5946ac4", "ko": "내성 굴림 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugSavingThrows]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugGetLostChance]@DisplayText", "h": "8265d03bd6", "ko": "길 잃음 확률 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugGetLostChance]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugStatShift]@DisplayText", "h": "1f52d0a289", "ko": "능력치 변동 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugStatShift]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugEncounterChance]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugTravelSpeed]@DisplayText", "h": "a56ea02569", "ko": "이동 속도 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugTravelSpeed]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugInternals]@DisplayText", "h": "8f5f2213a3", "ko": "객체에 디버그 정보 표시"}
+{"k": "Options#option[OptionDebugInternals]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugAttitude]@DisplayText", "h": "2f89873856", "ko": "객체에 태도 정보 표시"}
+{"k": "Options#option[OptionDebugAttitude]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionShowOverlandEncounters]@DisplayText", "h": "15cdd7fe82", "ko": "세계 지도에 특수 조우 표시"}
+{"k": "Options#option[OptionShowOverlandEncounters]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionShowOverlandRegions]@DisplayText", "h": "3e4f7d5df0", "ko": "세계 지도에 생태계 표시"}
+{"k": "Options#option[OptionShowOverlandRegions]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawPopulationHintMaps]@DisplayText", "h": "c64be22957", "ko": "구역 생성 시 개체 배치 힌트 지도 표시"}
+{"k": "Options#option[OptionDrawPopulationHintMaps]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawInfluenceMaps]@DisplayText", "h": "88295180e7", "ko": "구역 생성 시 개체 배치 지역 표시"}
+{"k": "Options#option[OptionDrawInfluenceMaps]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawPathfinder]@DisplayText", "h": "8a53f8bd58", "ko": "생물 경로 탐색 표시"}
+{"k": "Options#option[OptionDrawPathfinder]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawPathfinderHalt]@DisplayText", "h": "c1c9324232", "ko": "경로 탐색 표시 중 키 입력 대기"}
+{"k": "Options#option[OptionDrawPathfinderHalt]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawNavigationWeightMaps]@DisplayText", "h": "37f4c52cad", "ko": "단계마다 탐색 가중치 지도 표시"}
+{"k": "Options#option[OptionDrawNavigationWeightMaps]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawCASystems]@DisplayText", "h": "4097713e03", "ko": "지도 생성에 쓰이는 세포 자동자 표시"}
+{"k": "Options#option[OptionDrawCASystems]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionShowReachable]@DisplayText", "h": "f3e31d2cbc", "ko": "구역 생성 시 도달 가능성 지도 표시"}
+{"k": "Options#option[OptionShowReachable]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawZoneSemantics]@DisplayText", "h": "d92beac7b7", "ko": "구역 생성 시 의미 태그 정보 표시"}
+{"k": "Options#option[OptionDrawZoneSemantics]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawFloodVis]@DisplayText", "h": "096154b0fe", "ko": "시야 범람 채우기 표시"}
+{"k": "Options#option[OptionDrawFloodVis]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawFloodAud]@DisplayText", "h": "0796d846e4", "ko": "청각 범람 채우기 표시"}
+{"k": "Options#option[OptionDrawFloodAud]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawFloodOlf]@DisplayText", "h": "9f515538eb", "ko": "후각 범람 채우기 표시"}
+{"k": "Options#option[OptionDrawFloodOlf]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawFloodExplore]@DisplayText", "h": "3e84696a55", "ko": "자동 탐험 범람 채우기 표시"}
+{"k": "Options#option[OptionDrawFloodExplore]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDrawArcs]@DisplayText", "h": "2a06964236", "ko": "최근 몇 턴의 전기 아크 기록 표시"}
+{"k": "Options#option[OptionDrawArcs]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionWriteSoundsToLog]@DisplayText", "h": "d5de85b63f", "ko": "재생된 소리 파일 이름을 메시지 로그에 기록"}
+{"k": "Options#option[OptionWriteSoundsToLog]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableSoundPreload]@DisplayText", "h": "7f3ff7d6d5", "ko": "소리 미리 불러오기 비활성화"}
+{"k": "Options#option[OptionDisableSoundPreload]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionInventoryConsistencyCheck]@DisplayText", "h": "908282ef36", "ko": "소지품 일관성 검사 수행"}
+{"k": "Options#option[OptionInventoryConsistencyCheck]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionShowErrorPopups]@DisplayText", "h": "f9e7ffe018", "ko": "오류 팝업 표시"}
+{"k": "Options#option[OptionShowErrorPopups]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDisableBindConflictChecking]@DisplayText", "h": "e63c680ddd", "ko": "조작 재할당 시 충돌 검사 비활성화"}
+{"k": "Options#option[OptionDisableBindConflictChecking]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionBugDeckKeyboardShift]@DisplayText", "h": "3c3444bc68", "ko": "스팀 덱 시프트 키 버그 우회 기능 활성화"}
+{"k": "Options#option[OptionBugDeckKeyboardShift]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionDebugTranslations]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Options#option[OptionStripUIColorText]@DisplayText", "h": "fdfcb4b5eb", "ko": "인터페이스 글자에서 색상 서식 제거"}
+{"k": "Options#option[OptionDisplayFramerate]@Values", "h": "b2d1b025db", "ko": "10|10,20|20,30|30,40|40,50|50,60|60,120|120,Unlimited|무제한,VSync|수직 동기화"}
+{"k": "Options#option[OptionMainMenuBackground]@Values", "h": "ffc20bd533", "ko": "Modern|모던,Classic|클래식"}
+{"k": "Options#option[OptionImposterChars]@DisplayText", "h": "0676185f55", "ko": "임포스터 텍스트 타일"}
+{"k": "Options#option[OptionBrighterGreyWeights]@DisplayText", "h": "f614b88bf4", "ko": "무게를 더 밝은 회색으로 표시"}
+{"k": "Options#option[OptionPrereleaseStageScale]@Values", "h": "d4457ffb07", "ko": "auto|자동,auto x1.25|자동 x1.25,auto x1.5|자동 x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2"}
+{"k": "Options#option[OptionPlayScale]@Values", "h": "e24175ca7d", "ko": "Fit|맞춤,Cover|채움,Pixel Perfect|픽셀 퍼펙트"}
+{"k": "Options#option[OptionAbilityBarMode]@Values", "h": "1627b6a24d", "ko": "Full|전체,Compact|간략"}
+{"k": "Options#option[OptionDockMovable]@Values", "h": "395afcf62a", "ko": "Unset|미지정,Right|오른쪽,Left|왼쪽,Flip|반전"}
+{"k": "Options#option[OptionMouseCursor]@Values", "h": "3b06ed1705", "ko": "System|시스템,Default|기본,Alternate|대체"}
+{"k": "Options#option[OptionControllerFont]@Values", "h": "6a224e9d62", "ko": "Auto|자동,KBM|키보드/마우스,XBox|XBox,PS|PS,XBox Filled|XBox 채움,PS Filled|PS 채움,Switch|Switch"}
+{"k": "Options#option[OptionShiftShowsMoreAbilities]@DisplayText", "h": "de8e2f2014", "ko": "Shift 키를 누르고 있으면 두 번째 능력 묶음 표시"}
+{"k": "Options#option[OptionStatusScreenSize]@Values", "h": "747222bd25", "ko": "Standard|표준,Full Height|전체 높이,Full|전체"}
+{"k": "Options#option[OptionEnableEquipmentSets]@DisplayText", "h": "5761b8f56d", "ko": "장비 세트 활성화 (실험 기능)"}
+{"k": "Options#option[OptionEnableEquipmentSets]@SearchKeywords", "h": "2b320c33dc", "ko": "장착 장비 로드아웃 프리셋 세트 실험"}
+{"k": "Options#option[OptionEnableEquipmentSets]/helptext@#", "h": "e81db46a6d", "ko": "\n    이름을 붙인 장비 세트를 만들고 빠르게 교체할 수 있는 UI 기능이다.\n    {{C|이 기능은 실험 단계다.}}\n    "}
+{"k": "Options#option[OptionAutoexploreMode]@Values", "h": "71b36b78a1", "ko": "Standard|표준,Performance|성능"}
+{"k": "Options#option[OptionAutoSipLevel]@Values", "h": "7dd65307ee", "ko": "Dehydrated|탈수,Parched|목이 탐,Thirsty|목마름,Quenched|해갈됨,Tumescent|물로 부풂"}
+{"k": "Options#option[OptionAutoexploreIgnoreEasyEnemies]@Values", "h": "0b8e48459a", "ko": "None|없음,Easy|쉬움,Average|보통,Tough|어려움,Very Tough|매우 어려움,Impossible|불가능"}
+{"k": "Options#option[OptionAutoexploreIgnoreDistantEnemies]@Values", "h": "cf46e5df9e", "ko": "None|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
+{"k": "Options#option[OptionAutosaveInterval]@Values", "h": "3c8f74e963", "ko": "|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
+{"k": "Options#option[OptionAutomationAdvancedOptions]@DisplayText", "h": "18340bcc51", "ko": "메뉴에 고급 자동 줍기 옵션 표시"}
+{"k": "Options#option[OptionAutomationAdvancedOptions]@SearchKeywords", "h": "deedc1bd10", "ko": "자동 행동 자동 탐험 프레임레이트 옵션"}
+{"k": "Options#option[OptionPromptFavoriteRecipe]@DisplayText", "h": "db2b91830d", "ko": "새 요리법을 즐겨찾기에 추가할지 묻기"}
+{"k": "Options#option[OptionDisplayHPWarning]@Values", "h": "0d93f489bd", "ko": "20%|20%,40%|40%,60%|60%,80%|80%,100%|100%,No Warning|경고 없음"}
+{"k": "Options#option[OptionSessionBackups]@Values", "h": "cf46e5df9e", "ko": "None|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
+{"k": "Options#option[OptionTraceScopeTextBuilder]@DisplayText", "h": "3c9a062eb4", "ko": "Text Builder 범위 추적 활성화"}
+{"k": "Options#option[OptionTraceScopeGameObject]@DisplayText", "h": "e3500bbf43", "ko": "Game Object 범위 추적 활성화"}
+{"k": "Options#option[OptionTraceScopeLevel]@DisplayText", "h": "32412c1d0b", "ko": "범위 추적 수준"}
+{"k": "Options#option[OptionTraceScopeLevel]/helptext@#", "h": "b1ef38e5a2", "ko": "\n      추적 수준이 높을수록 오브젝트의 수명 주기 동안 더 많은 이벤트를 기록하지만, 메모리와 성능에도 더 큰 영향을 미친다.\n      "}
+{"k": "Options#option[OptionDebugEncounterChance]@DisplayText", "h": "994913040d", "ko": "조우 확률 디버그 텍스트 표시"}
+{"k": "Options#option[OptionDebugTranslations]@DisplayText", "h": "f13eb2959b", "ko": "디버그 (번역) 옵션 표시"}
+{"k": "Options#option[OptionDebugTranslations]/helptext@#", "h": "ea0197e7ea", "ko": "문자열과 번역을 위한 디버그 옵션 모음이다."}
+{"k": "Options#option[OptionStripUIColorText]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
+{"k": "Options#option[OptionStripUIColorText]/helptext@#", "h": "735acab665", "ko": "모든 UI 문자열에서 색상 서식을 제거한다."}
+{"k": "Options#option[OptionDebugStringTable]@DisplayText", "h": "420df19fec", "ko": "번역문 대신 문자열 테이블 ID 표시"}
+{"k": "Options#option[OptionDebugStringTable]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
+{"k": "Options#option[OptionDebugStringTable]/helptext@#", "h": "6a6ebac7c0", "ko": "번역문 대신 번역 문자열에 S: T: 힌트를 추가로 표시한다."}
+{"k": "Options#option[OptionDebugStringTableMisses]@DisplayText", "h": "366dff6532", "ko": "문자열 테이블 조회 누락을 Player.log에 오류로 기록"}
+{"k": "Options#option[OptionDebugStringTableMisses]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
+{"k": "Options#option[OptionDebugStringTableLoadingChecks]@DisplayText", "h": "e51c0f2d3a", "ko": "strings XML 추가 불러오기 검사 활성화"}
+{"k": "Options#option[OptionDebugStringTableLoadingChecks]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
+{"k": "Options#option[OptionDebugStringTableLoadingChecks]/helptext@#", "h": "aeb39632c5", "ko": "strings XML을 불러올 때 현재 Strings-example.xml에 없는 문자열이 있으면 경고를 기록한다."}
+{"k": "Options#option[OptionDebugExampleLanguage]@DisplayText", "h": "397c5b66d3", "ko": "예제 언어 선택 활성화"}
+{"k": "Options#option[OptionDebugExampleLanguage]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
+{"k": "Options#option[OptionDebugExampleLanguage]/helptext@#", "h": "cc318e378b", "ko": "언어 선택 창에서 Examples 언어 파일을 선택할 수 있게 한다."}

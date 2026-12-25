@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="Terrain" Load="Merge">
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="TerrainDesertCanyon" Load="Merge">
+    <part Name="Render" DisplayName="사막 협곡" />
+    <part Name="Description" Short="아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다." />
+  </object>
+  <object Name="TerrainDesertCanyon2" Load="Merge">
+    <part Name="Render" DisplayName="사막 협곡" />
+    <part Name="Description" Short="아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다." />
+  </object>
+  <object Name="TerrainDesertCanyon3" Load="Merge">
+    <part Name="Render" DisplayName="사막 협곡" />
+    <part Name="Description" Short="아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다." />
+  </object>
+  <object Name="TerrainDesertCanyon4" Load="Merge">
+    <part Name="Render" DisplayName="사막 협곡" />
+    <part Name="Description" Short="아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다." />
+  </object>
+  <object Name="TerrainSaltmarsh" Load="Merge">
+    <part Name="Render" DisplayName="염습지" />
+    <part Name="Description" Short="고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다." />
+  </object>
+  <object Name="TerrainSaltmarsh2" Load="Merge">
+    <part Name="Render" DisplayName="염습지" />
+    <part Name="Description" Short="고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다." />
+  </object>
+  <object Name="TerrainWatervine" Load="Merge">
+    <part Name="Render" DisplayName="염습지" />
+    <part Name="Description" Short="고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다." />
+  </object>
+  <object Name="TerrainSaltdunes" Load="Merge">
+    <part Name="Render" DisplayName="소금 사구" />
+    <part Name="Description" Short="상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다." />
+  </object>
+  <object Name="TerrainSaltdunes2" Load="Merge">
+    <part Name="Render" DisplayName="소금 사구" />
+    <part Name="Description" Short="상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다." />
+  </object>
+  <object Name="TerrainTremblezone" Load="Merge">
+    <part Name="Render" DisplayName="소금 사구" />
+    <part Name="Description" Short="상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다." />
+  </object>
+  <object Name="TerrainFlowerfields" Load="Merge">
+    <part Name="Render" DisplayName="꽃밭" />
+    <part Name="Description" Short="프리즘 실가닥이 소금에 절은 부패 사이의 틈새를 잠식한다. 이곳에 초원이 있다고 그녀는 말한다." />
+  </object>
+  <object Name="TerrainJungle" Load="Merge">
+    <part Name="Render" DisplayName="밀림" />
+    <part Name="Description" Short="땋인 뿌리와 띠 모양 엽상체가 평평한 부엽토에 입체감을 부여한다. 버려진 잎 하나가 무언가의 보금자리가 된다." />
+  </object>
+  <object Name="TerrainDeepJungle" Load="Merge">
+    <part Name="Render" DisplayName="깊은 밀림" />
+    <part Name="Description" Short="무성한 초목이 미로처럼 빽빽한 뿌리로 부엽토를 메우고, 높은 화관 같은 수관이 마지막 빛줄기마저 질식시킨다." />
+  </object>
+  <object Name="TerrainFungalBase" Load="Merge">
+    <part Name="Render" DisplayName="무지개 숲" />
+    <part Name="Description" Short="만화경 같은 균류 갓 위로 포자가 소용돌이치며 춤춘다. 용암빛이 드리운 원시 수프의 강물이 생기를 재촉하는 선율을 꿀렁이며 노래한다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainMoonStair" Load="Merge">
+    <part Name="Render" DisplayName="달의 계단" />
+    <part Name="Description" Short="육각 기둥이 검은 대리석 지층에서 터져 나오고, 그 모서리는 따뜻한 정전기 이슬이 되어 결맞음을 잃는다. 계단은 낮은 주파수로 가르랑거린다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainCraters" Load="Merge">
+    <part Name="Render" DisplayName="분화구 지대" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="RandomCrater" Load="Merge">
+    <part Name="Render" DisplayName="분화구 지대" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="TerrainHills" Load="Merge">
+    <part Name="Render" DisplayName="언덕" />
+    <part Name="Description" Short="시간에 따른 돌의 파형 그래프에 튀어 오른 작은 점이다." />
+  </object>
+  <object Name="TerrainMountains" Load="Merge">
+    <part Name="Render" DisplayName="산맥" />
+    <part Name="Description" Short="시간에 따른 돌의 파형 그래프에서, 한때 세계의 지각판들이 서로를 괴롭히며 전쟁을 벌이던 자리에 고요한 평화가 내려앉았다." />
+  </object>
+  <object Name="TerrainBananaGrove" Load="Merge">
+    <part Name="Render" DisplayName="바나나 숲" />
+    <part Name="Description" Short="숲의 백만 갈래로 얽힌 손가락이 부드러운 풍요 속에 일렁인다. 푸르른 엽상체가 산악의 아늑한 구석에서 스핀들의 기슭을 감싸 안는다." />
+    <xtagGrammar massNoun="false" />
+  </object>
+  <object Name="TerrainWater" Load="Merge">
+    <part Name="Render" DisplayName="물" />
+    <part Name="Description" Short="물" />
+  </object>
+  <object Name="TerrainRiverSvy" Load="Merge">
+    <part Name="Render" DisplayName="스비 강" />
+    <xtagGrammar Proper="true" massNoun="false" />
+    <part Name="Description" Short="스비 강은 소금 덮인 봉우리를 넘어 밀려오며 덩굴이 땋인 부엽토로 흘러넘친다. 강둑에는 거인들의 크롬 시체가 그늘을 드리운다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+  </object>
+  <object Name="TerrainRiverOpal" Load="Merge">
+    <part Name="Render" DisplayName="오팔 강" />
+    <xtagGrammar Proper="true" massNoun="false" />
+    <part Name="Description" Short="스핀들이 수면 위에 물의 초상처럼 반짝인다. 강물은 으스러진 화강암을 산길을 넘어 실어 나르며 잎이 무성한 하구로 흘러든다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+  </object>
+  <object Name="TerrainOpalDuskwaters" Load="Merge">
+    <part Name="Render" DisplayName="오팔의 어스름 물" />
+    <xtagGrammar Proper="true" />
+    <part Name="Description" Short="나뭇가지의 짙은 그늘이 오팔 강의 물에서 온기를 짜내어 그늘진 웅덩이만 남긴다." />
+  </object>
+  <object Name="TerrainRiverYonth" Load="Merge">
+    <part Name="Render" DisplayName="욘스 강" />
+    <xtagGrammar Proper="true" massNoun="false" />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <part Name="Description" Short="욘스 강은 기이한 동쪽의 산괴를 가르고 이름 없는 물을 쿼드로 이끌어 들인다. 물고기 닮은 것들이 강바닥의 현무암 조각을 뜯어 먹는다." />
+  </object>
+  <object Name="TerrainMountainStream" Load="Merge">
+    <part Name="Render" DisplayName="산골 시내" />
+    <part Name="Description" Short="아득한 과거에 갈라진 오래된 고산 골짜기가 서늘한 염수로 채워져 있다." />
+    <xtagGrammar massNoun="false" />
+  </object>
+  <object Name="TerrainLakeHinnom" Load="Merge">
+    <part Name="Render" DisplayName="힌놈 호수" />
+    <part Name="Description" Short="산호 손가락이 해면 바닥에서 돋아나 번성한 조류를 뚫고 솟아 있으며, 그곳에 흰 에시가 수백 마리씩 떼 지어 모인다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainPalladiumReef" Load="Merge">
+    <part Name="Render" DisplayName="팔라듐 산호초" />
+    <part Name="Description" Short="빛나는 폴립의 아콜로지가 오래된 납땜 격자 위로 아치를 이루며 뻗어 있고, 다채로운 생명이 그곳에 깃들어 산다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainRuins" Load="Merge">
+    <part Name="Render" DisplayName="폐허" />
+    <part Name="Description" Short="이곳에서는 아득한 과거 키클롭스의 선반에서 빚어져 덩굴에 휘감긴, 수수께끼 같은 먹는 자들의 작품이 무너져 내린다. 셰일의 손아귀 위로 솟아오른 크롬 첨탑과 흉벽이 그 아래에 숨은 미궁을 암시한다." />
+  </object>
+  <object Name="TerrainBaroqueRuins" Load="Merge">
+    <part Name="Render" DisplayName="바로크 폐허" />
+    <part Name="Description" Short="무성하게 번진 녹음이 먹는 자들의 가장 화려한 작품이 별처럼 퍼진 터 위로 수관을 드리운다. 밀림은 구석구석 찢겨 있고, 그 틈으로 크리스틸 난간과 별난초 첨두창이 모습을 내민다." />
+  </object>
+  <object Name="TerrainJoppa" Load="Merge">
+    <part Name="Render" DisplayName="조파" />
+    <part Name="Description" Short="청록빛 겨 속의 개미처럼, 농부들이 소금 반짝이는 대지에서 마지막 남은 맑은 수분 한 방울까지 짜낸다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainJoppaRuins" Load="Merge">
+    <part Name="Render" DisplayName="염습지" />
+    <part Name="Description" Short="고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 겨룬다. 하지만 소금 태양 아래에서는 염수초의 그늘 속으로 움츠러든다." />
+  </object>
+  <object Name="TerrainTheSpindle" Load="Merge">
+    <part Name="Render" DisplayName="스핀들" />
+    <part Name="Description" Short="이곳은 마야 청색의 끝없는 바늘인 스핀들이 무덤으로 치장된 대지를 찢고 솟아올라 창공을 꿰뚫는 성지다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+  </object>
+  <object Name="TerrainOmonporch" Load="Merge">
+    <part Name="Render" DisplayName="오몬포치" />
+    <part Name="Description" Short="숨 막히는 나무의 짙은 그늘 사이로 장례 기념물의 백 개 아치길과 부벽이 날아오르듯 솟아, 대지의 먹는 자들의 지하묘를 덮는 대리석 아케이드를 내려다본다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainKyakukya" Load="Merge">
+    <part Name="Render" DisplayName="캬쿠캬" />
+    <part Name="Description" Short="유인원 신을 숭배하는 이들과 그들의 거대 버섯 거처가 있는 밀림 마을이다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainRedRock" Load="Merge">
+    <part Name="Render" DisplayName="붉은 바위" />
+    <part Name="Description" Short="소금기 밴 바위 벼랑에서 자연스레 붉어진 돌 노두가 불쑥 솟아 있다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainJoppaRedrockChannel" Load="Merge">
+    <part Name="Render" DisplayName="염습지" />
+    <part Name="Description" Short="고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 겨룬다. 하지만 소금 태양 아래에서는 염수초의 그늘 속으로 움츠러든다." />
+  </object>
+  <object Name="TerrainSixDayStilt" Load="Merge">
+    <part Name="Render" DisplayName="엿새 장대" />
+    <part Name="Description" Short="엿새 장대가 사구 위로 석화된 크라켄 시체처럼 솟아올라 텅 빈 평원을 짓누른다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainEynRogel" Load="Merge">
+    <part Name="Render" DisplayName="에인 로겔" />
+    <part Name="Description" Short="에인 로겔" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainGritGate" Load="Merge">
+    <part Name="Render" DisplayName="그릿 게이트" />
+    <part Name="Description" Short="해독할 수 없는 백 가지 언어의 룬이 새겨진 거대한 대문의 상부가 여전히 우뚝 서 있다. 크롬 말뚝 아래로는 넓은 통로가 열려 밀림의 부엽토로 이어진다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainRustWell" Load="Merge">
+    <part Name="Render" DisplayName="녹슨 우물" />
+    <part Name="Description" Short="붉은 쿼드칡 덩굴이 땅에 뚫린 크롬 우물을 격자 지지대로 삼아 휘감고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="TerrainGolgotha" Load="Merge">
+    <part Name="Render" DisplayName="골고타" />
+    <part Name="Description" Short="썩어 가는 밀림 속에 크롬의 묘지인 골고타의 녹 동굴 입구들이 가려져 있다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainBethesdaSusa" Load="Merge">
+    <part Name="Render" DisplayName="베데스다 수사" />
+    <part Name="Description" Short="영겁 동안 뒤틀린 돌이 벳사이다의 소굴, 각 없는 건축물을 안장하듯 봉인하고 있다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainAsphaltMines" Load="Merge">
+    <part Name="Render" DisplayName="아스팔트 광산" />
+    <part Name="Description" Short="고대 부족들이 불가해한 목적으로 검은 피를 빨아 올리던 이 버려진 광산을 잔해가 에워싸고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="TerrainRustedArchway" Load="Merge">
+    <part Name="Render" DisplayName="녹슨 아치길" />
+    <part Name="Description" Short="녹의 호가 하늘을 물들이며, 한때 크롬을 두른 거인들이 걷던 길을 둥글게 감싼다." />
+    <xtagGrammar massNoun="false" />
+  </object>
+  <object Name="TerrainEynRoj" Load="Merge">
+    <part Name="Render" DisplayName="에인 로즈" />
+    <part Name="Description" Short="대리석 숲터 깊숙이 생명의 나무, 하바의 갈라진 줄기가 자리한다. 떨어진 잎사귀가 거울 융단처럼 깔려 있고, 꿈 굴뚝새가 심령의 송가를 지저귄다." />
+    <xtagGrammar Proper="true" massNoun="false" />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+  </object>
+  <object Name="TerrainPalladiumReef 3l" Load="Merge">
+    <part Name="Render" DisplayName="이드 자유령" />
+    <part Name="Description" Short="해면 바닥에 놓인 염색된 배관 위상 구조가 서정적인 공동체의 길잡이 별이 된다." />
+    <tag Name="IndefiniteArticle" Value="" />
+    <tag Name="DefiniteArticle" Value="" />
+    <xtagGrammar Proper="true" massNoun="false" />
+  </object>
+  <object Name="TerrainBrightsheol" Load="Merge">
+    <part Name="Render" DisplayName="브라이트셰올" />
+  </object>
+  <object Name="TerrainTzimtzlum" Load="Merge">
+    <part Name="Render" DisplayName="침츨룸" />
+  </object>
+</objects>

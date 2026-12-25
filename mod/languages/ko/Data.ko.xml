@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="BaseUnknown" Load="Merge">
+    <part Name="Render" DisplayName="기묘한 유물" />
+    <part Name="Description" Short="수수께끼 같은 장치에 먼지가 뽀얗게 앉아 있다." />
+  </object>
+  <object Name="UnknownGigantic" Load="Merge">
+    <part Name="Description" Short="거대한 장치에 먼지가 뽀얗게 앉아 있다." />
+    <part Name="SizeAdjective" Adjective="거대한" />
+  </object>
+  <object Name="UnknownOddTrinket" Load="Merge">
+    <part Name="Render" DisplayName="기이한 장신구" />
+    <part Name="Description" Short="작은 골동품의 테두리에서 빛이 반짝인다." />
+  </object>
+  <object Name="UnknownStrangeTubes" Load="Merge">
+    <part Name="Render" DisplayName="이상한 관들" />
+    <part Name="Description" Short="용도를 알 수 없는 관들이 용접된 이음새마다 사방으로 뻗어 있다." />
+  </object>
+  <object Name="UnknownStrangeFurniture" Load="Merge">
+    <part Name="Render" DisplayName="이상한 가구" />
+    <part Name="Description" Short="무슨 용도인지 알 수 없는 앉는 물건 위로 먼지와 빗긴 빛이 내려앉는다." />
+    <xtagGrammar adjunctNoun="예시" massNoun="true" />
+  </object>
+  <object Name="UnknownBizarreContraption" Load="Merge">
+    <part Name="Render" DisplayName="괴상한 장치" />
+    <part Name="Description" Short="정체를 알 수 없는 기계 위로 둥근 손잡이와 리벳이 어지럽게 박혀 있다." />
+  </object>
+  <object Name="UnknownMed" Load="Merge">
+    <part Name="Render" DisplayName="관" />
+    <part Name="Description" Short="유리관 속을 기이한 물질이 채우고 있다." />
+    <part Name="SizeAdjective" Adjective="작은" />
+  </object>
+  <object Name="UnknownStrangeMeat" Load="Merge">
+    <part Name="Render" DisplayName="이상한 고깃덩어리" />
+    <part Name="Description" Short="정체 모를 장기가 생의 절박함을 담아 가냘프게 운다." />
+  </object>
+  <object Name="UnknownStrangePlant" Load="Merge">
+    <part Name="Render" DisplayName="이상한 식물" />
+    <part Name="Description" Short="잎집에 싸인 낯선 푸른 덩굴손이 제 몸을 휘감고 있다." />
+  </object>
+  <object Name="UnknownPistol" Load="Merge">
+    <part Name="Render" DisplayName="권총" />
+    <part Name="Description" Short="정체 모를 총의 짧은 총열 위로 흠집이 가로질러 있다." />
+  </object>
+  <object Name="UnknownRifle" Load="Merge">
+    <part Name="Render" DisplayName="소총" />
+    <part Name="Description" Short="정체 모를 총의 긴 총열 위로 흠집이 가로질러 있다." />
+  </object>
+  <object Name="UnknownCannon" Load="Merge">
+    <part Name="Render" DisplayName="대포" />
+    <part Name="Description" Short="그을음 자국이 가늠쇠를 검게 물들이며 거대한 포신을 따라 길게 뻗어 있다." />
+  </object>
+  <object Name="UnknownBow" Load="Merge">
+    <part Name="Render" DisplayName="활" />
+    <part Name="Description" Short="팽팽한 철사가 정체 모를 활의 양쪽 활고자를 잇고 있다." />
+  </object>
+  <object Name="UnknownGrenade" Load="Merge">
+    <part Name="Render" DisplayName="수류탄" />
+    <part Name="Description" Short="폭발을 담은 통이 해독할 수 없는 금속에 싸여 있다." />
+  </object>
+  <object Name="UnknownClub" Load="Merge">
+    <part Name="Render" DisplayName="몽둥이" />
+    <part Name="Description" Short="녹아 붙은 덩어리가 때리기 좋은 막대를 이루고 있다." />
+  </object>
+  <object Name="UnknownKnife" Load="Merge">
+    <part Name="Render" DisplayName="칼" />
+    <part Name="Description" Short="이상한 자루 끝에 날카로운 날이 서 있다." />
+  </object>
+  <object Name="UnknownSword" Load="Merge">
+    <part Name="Render" DisplayName="검" />
+    <part Name="Description" Short="상당한 길이의 칼날이 이상한 자루를 꿰뚫고 있다." />
+  </object>
+  <object Name="UnknownAxe" Load="Merge">
+    <part Name="Render" DisplayName="도끼" />
+    <part Name="Description" Short="손때 묻은 자루 끝에 날이 걸려 있다." />
+  </object>
+  <object Name="UnknownShield" Load="Merge">
+    <part Name="Render" DisplayName="방패" />
+    <part Name="Description" Short="단단한 표면 재질로 된 굽은 방판에 용접된 손잡이가 달려 있다." />
+  </object>
+  <object Name="UnknownArmor" Load="Merge">
+    <part Name="Render" DisplayName="방어구" />
+    <part Name="Description" Short="출처를 알 수 없는 흉갑이 몸의 상당 부분을 감싸 보호한다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="UnknownHelmet" Load="Merge">
+    <part Name="Render" DisplayName="투구" />
+    <part Name="Description" Short="알 수 없는 용도로 만든 머리쓰개다." />
+  </object>
+  <object Name="UnknownMask" Load="Merge">
+    <part Name="Render" DisplayName="가면" />
+    <part Name="Description" Short="알 수 없는 의도로 모양을 잡고 꿰맨 거짓 얼굴이다." />
+  </object>
+  <object Name="UnknownGoggles" Load="Merge">
+    <part Name="Render" DisplayName="고글" />
+    <part Name="Description" Short="둥근 투시경이 끈에 매여 있다." />
+    <xtagGrammar adjunctNoun="쌍" />
+  </object>
+  <object Name="UnknownGloves" Load="Merge">
+    <part Name="Render" DisplayName="장갑" />
+    <part Name="Description" Short="기묘한 손싸개는 웬만한 손목과 손가락에 맞는다." />
+    <xtagGrammar adjunctNoun="켤레" />
+  </object>
+  <object Name="UnknownJewelry" Load="Merge">
+    <part Name="Render" DisplayName="장신구" />
+    <part Name="Description" Short="둥근 고리 목걸이가 의도치 않은 눈길 앞에서 번뜩인다." />
+    <xtagGrammar adjunctNoun="점" />
+  </object>
+  <object Name="UnknownCloak" Load="Merge">
+    <part Name="Render" DisplayName="망토" />
+    <part Name="Description" Short="어떤 천을 알 수 없는 용도로 기워 놓았다." />
+  </object>
+  <object Name="UnknownBackpack" Load="Merge">
+    <part Name="Render" DisplayName="배낭" />
+    <part Name="Description" Short="무언가를 메고 다니기 위해 끈을 달아 기운 자루다." />
+  </object>
+  <object Name="UnknownBoots" Load="Merge">
+    <part Name="Render" DisplayName="장화" />
+    <part Name="Description" Short="오랜 세월의 흠집이 신발 겉면을 가로지른다." />
+    <xtagGrammar adjunctNoun="켤레" />
+  </object>
+  <object Name="UnknownBottle" Load="Merge">
+    <part Name="Render" DisplayName="병" />
+    <part Name="Description" Short="정교하면서도 기이한 만듦새의 용기다." />
+  </object>
+  <object Name="UnknownDataDisk" Load="Merge">
+    <part Name="Render" DisplayName="데이터 디스크" />
+    <part Name="Description" Short="네모난 관 속에서 비트가 깨어날 때까지 잠들어 있다." />
+  </object>
+  <object Name="UnknownTool" Load="Merge">
+    <part Name="Render" DisplayName="도구" />
+    <part Name="Description" Short="기묘한 부품이 한데 모여 일종의 도구를 이룬다." />
+  </object>
+  <object Name="UnknownEmptyMed" Load="Merge">
+    <part Name="Render" DisplayName="튜브" />
+    <part Name="Description" Short="텅 빈 공기가 유리 통로에 압력을 가한다." />
+  </object>
+  <object Name="UnknownSmallMilkyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|우윳빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallSmokeyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{K|연기빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallRoseyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{R|장밋빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallTurquoiseTube" Load="Merge">
+    <part Name="Render" DisplayName="{{C|청록빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallCobaltTube" Load="Merge">
+    <part Name="Render" DisplayName="{{b|코발트}} 튜브" />
+  </object>
+  <object Name="UnknownSmallMossyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{g|이끼빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallGoldFleckedTube" Load="Merge">
+    <part Name="Render" DisplayName="{{W|금점 박힌}} 튜브" />
+  </object>
+  <object Name="UnknownSmallMuddyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{w|흙빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallVioletTube" Load="Merge">
+    <part Name="Render" DisplayName="{{m|보랏빛}} 튜브" />
+  </object>
+  <object Name="UnknownSmallPlatinumTube" Load="Merge">
+    <part Name="Render" DisplayName="{{y|백금}} 튜브" />
+  </object>
+  <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
+    <tag Name="Description" Value="유물 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_thirst" Load="Merge">
+    <tag Name="Description" Value="물과 갈증 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_secrets" Load="Merge">
+    <tag Name="Description" Value="비밀 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_darkness" Load="Merge">
+    <tag Name="Description" Value="어둠 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_armor" Load="Merge">
+    <tag Name="Description" Value="방어구 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_plantMinor" Load="Merge">
+    <tag Name="Description" Value="단순 식물 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_plantHighTier" Load="Merge">
+    <tag Name="Description" Value="강력한 식물 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_electric" Load="Merge">
+    <tag Name="Description" Value="전기 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_cold" Load="Merge">
+    <tag Name="Description" Value="냉기 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_heat" Load="Merge">
+    <tag Name="Description" Value="열과 화염 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_love" Load="Merge">
+    <tag Name="Description" Value="사랑과 충성 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_teleport" Load="Merge">
+    <tag Name="Description" Value="순간이동 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtier" Load="Merge">
+    <tag Name="Description" Value="재생과 치유 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenHightier" Load="Merge">
+    <tag Name="Description" Value="강력한 재생과 치유 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinal" Load="Merge">
+    <tag Name="Description" Value="질병 예방과 치료 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_acid" Load="Merge">
+    <tag Name="Description" Value="산성 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fungus" Load="Merge">
+    <tag Name="Description" Value="균류 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_phase" Load="Merge">
+    <tag Name="Description" Value="위상 전환 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_HP" Load="Merge">
+    <tag Name="Description" Value="HP 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_reflectHighTier" Load="Merge">
+    <tag Name="Description" Value="강력한 피해 반사 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_reflect" Load="Merge">
+    <tag Name="Description" Value="피해 반사 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_willpower" Load="Merge">
+    <tag Name="Description" Value="단순 의지 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_strength" Load="Merge">
+    <tag Name="Description" Value="힘 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_burrowing" Load="Merge">
+    <tag Name="Description" Value="굴착 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_agility" Load="Merge">
+    <tag Name="Description" Value="민첩 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fear" Load="Merge">
+    <tag Name="Description" Value="공포 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_fireBreath" Load="Merge">
+    <tag Name="Description" Value="화염 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderFireBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 화염 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_iceBreath" Load="Merge">
+    <tag Name="Description" Value="얼음 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderIceBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 얼음 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_corrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="부식성 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderCorrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 부식성 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_sleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="수면 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderSleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 수면 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_normalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="정상성 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderNormalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 정상성 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_poisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="독가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderPoisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 독가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_stunGasBreath" Load="Merge">
+    <tag Name="Description" Value="기절 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderStunGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 기절 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_confusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="혼란 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_elderConfusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="강력한 혼란 가스 숨결" />
+  </object>
+  <object Name="ProceduralCookingIngredient_starch" Load="Merge">
+    <tag Name="Description" Value="특수 신속 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_lignin" Load="Merge">
+    <tag Name="Description" Value="특수 재생 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_quicknessMinor" Load="Merge">
+    <tag Name="Description" Value="단순 신속 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_density" Load="Merge">
+    <tag Name="Description" Value="불안정한 밀도 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_attributes" Load="Merge">
+    <tag Name="Description" Value="불확실한 능력치 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_slimeSpitting" Load="Merge">
+    <tag Name="Description" Value="점액 뱉기" />
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtierMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 재생 및 치유 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_coldMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 냉기 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_heatMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 열 및 화염 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinalMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 질병 예방 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_acidMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 산성 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_tastyMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 맛 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_cloningMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 복제" />
+  </object>
+  <object Name="ProceduralCookingIngredient_stabilityMinor" Load="Merge">
+    <tag Name="Description" Value="간단한 안정 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_selfPoison" Load="Merge">
+    <tag Name="Description" Value="자가 중독" />
+  </object>
+  <object Name="ProceduralCookingIngredient_selfGlotrot" Load="Merge">
+    <tag Name="Description" Value="자가 감염" />
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberLowTier" Load="Merge">
+    <tag Name="Description" Value="고무 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberHighTier" Load="Merge">
+    <tag Name="Description" Value="강력한 고무 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_tongue" Load="Merge">
+    <tag Name="Description" Value="혀 계열" />
+  </object>
+  <object Name="ProceduralCookingIngredient_dissociation" Load="Merge">
+    <tag Name="Description" Value="해리성" />
+  </object>
+  <object Name="ProceduralCookingIngredient_random" Load="Merge">
+    <tag Name="Description" Value="무작위" />
+  </object>
+  <object Name="ProceduralCookingIngredient_randomHighTier" Load="Merge">
+    <tag Name="Description" Value="무작위, 대체로 강력한" />
+  </object>
+  <object Name="ProceduralCookingIngredient_ego" Load="Merge">
+    <tag Name="Description" Value="자아 계열" />
+  </object>
+  <object Name="BitType_0_R_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{R|폐동력 장치}}" />
+    <tag Name="DisplayCharacter" Value="A" />
+  </object>
+  <object Name="BitType_0_G_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{G|수정 조각}}" />
+    <tag Name="DisplayCharacter" Value="B" />
+  </object>
+  <object Name="BitType_0_B_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{B|고철}}" />
+    <tag Name="DisplayCharacter" Value="C" />
+  </object>
+  <object Name="BitType_0_C_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{C|폐전자 부품}}" />
+    <tag Name="DisplayCharacter" Value="D" />
+  </object>
+  <object Name="BitType_1_r_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{r|위상 동력 장치}}" />
+    <tag Name="DisplayCharacter" Value="1" />
+  </object>
+  <object Name="BitType_2_g_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{g|흠 없는 수정}}" />
+    <tag Name="DisplayCharacter" Value="2" />
+  </object>
+  <object Name="BitType_3_b_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{b|순수 합금}}" />
+    <tag Name="DisplayCharacter" Value="3" />
+  </object>
+  <object Name="BitType_4_c_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{c|온전한 전자 부품}}" />
+    <tag Name="DisplayCharacter" Value="4" />
+  </object>
+  <object Name="BitType_5_K_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{K|나노 소재}}" />
+    <tag Name="DisplayCharacter" Value="5" />
+  </object>
+  <object Name="BitType_6_W_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{W|광자 소자}}" />
+    <tag Name="DisplayCharacter" Value="6" />
+  </object>
+  <object Name="BitType_7_Y_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{Y|AI 마이크로컨트롤러}}" />
+    <tag Name="DisplayCharacter" Value="7" />
+  </object>
+  <object Name="BitType_8_M_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{M|메타수정}}" />
+    <tag Name="DisplayCharacter" Value="8" />
+  </object>
+  <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
+    <tag Name="Postfix" Value="=spice.entity:sacredThing:짝짓기|이름=에 바치는 도상이 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_Joppa" Load="Merge">
+    <tag Name="DisplayName" Value="조파" />
+    <tag Name="Postfix" Value="각 뾰족한 끝을 따라 기어오르는 물덩굴이 부조로 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_GritGate" Load="Merge">
+    <tag Name="DisplayName" Value="그릿 게이트" />
+    <tag Name="Postfix" Value="설계도와 회로를 연상시키는 각진 선이 양각되어 있다." />
+  </object>
+  <object Name="Data_Asterisk_BeyLah" Load="Merge">
+    <tag Name="DisplayName" Value="베이 라" />
+    <tag Name="Postfix" Value="각 살에서 중심으로 이어지는 사슴 발굽 자국이 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_Kyakukya" Load="Merge">
+    <tag Name="DisplayName" Value="캬쿠캬" />
+    <tag Name="Postfix" Value="온면에 작은 버섯이 가늘게 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_Ezra" Load="Merge">
+    <tag Name="DisplayName" Value="에즈라" />
+    <tag Name="Postfix" Value="여러 종류의 무사가 부조로 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_YdFreehold" Load="Merge">
+    <tag Name="DisplayName" Value="이드 자유령" />
+    <tag Name="Postfix" Value="각 살에서 중심을 향해 뛰어오르는 스바르딤의 형상이 부조로 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_SixDayStilt" Load="Merge">
+    <tag Name="DisplayName" Value="엿새 장대" />
+    <tag Name="Postfix" Value="각 살마다 손을 내민 설교자가 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_Mopango" Load="Merge">
+    <tag Name="DisplayName" Value="모팡고" />
+    <tag Name="Postfix" Value="각 살을 따라 별빛 무늬가, 중심 둘레에는 둥근 원환이 양각되어 있다." />
+  </object>
+  <object Name="Data_Asterisk_Pariahs" Load="Merge">
+    <tag Name="DisplayName" Value="외톨이" />
+    <tag Name="Postfix" Value="구불구불한 길과 그 위를 홀로 걷는 외로운 형상이 새겨져 있다." />
+  </object>
+  <object Name="Data_Asterisk_Chavvah" Load="Merge">
+    <tag Name="DisplayName" Value="하바" />
+    <tag Name="Postfix" Value="각 살을 휘감은 결정질 뿌리가 새겨져 있다." />
+  </object>
+</objects>

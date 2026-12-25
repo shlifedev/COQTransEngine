@@ -1,0 +1,215 @@
+{"en": " Message log", "ko": " 메시지 기록"}
+{"en": " Nearby objects", "ko": " 주변 사물"}
+{"en": "0 bytes", "ko": "0바이트"}
+{"en": "ABILITIES", "ko": "능력"}
+{"en": "Achievement unlocked!", "ko": "도전 과제 달성!"}
+{"en": "All", "ko": "전체"}
+{"en": "Autoexplore", "ko": "자동 탐험"}
+{"en": "Back", "ko": "뒤로"}
+{"en": "Back to Main Menu", "ko": "메인 메뉴로"}
+{"en": "Back to main menu", "ko": "메인 메뉴로"}
+{"en": "Books", "ko": "책"}
+{"en": "Brush:", "ko": "붓:"}
+{"en": "By submitting this item, you agree to the workshop terms of service", "ko": "이 항목을 올리면 창작마당 이용 약관에 동의하는 것으로 봅니다"}
+{"en": "CHRONOLOGY", "ko": "연대기"}
+{"en": "COSMOLOGIC", "ko": "우주 시대"}
+{"en": "Cancel", "ko": "취소"}
+{"en": "Changelist", "ko": "변경 내역"}
+{"en": "Character Sheet", "ko": "캐릭터 시트"}
+{"en": "Close", "ko": "닫기"}
+{"en": "Continue", "ko": "계속"}
+{"en": "Conversations", "ko": "대화"}
+{"en": "Create Workshop Id for Mod...", "ko": "모드의 창작마당 ID 만들기..."}
+{"en": "Ctrl+Click-Paint from palette    Alt+Click-Select to palette   Ctrl+Z-Undo  Ctrl+Y-Redo", "ko": "Ctrl+클릭 팔레트로 칠하기    Alt+클릭 팔레트로 집어 오기   Ctrl+Z 되돌리기  Ctrl+Y 다시 하기"}
+{"en": "Custom Character", "ko": "직접 만들기"}
+{"en": "DEEP HISTORIC", "ko": "상고 역사"}
+{"en": "December 9th\nWishlist Now!", "ko": "12월 9일\n지금 찜하기!"}
+{"en": "Decrease Stat", "ko": "능력치 내리기"}
+{"en": "Delete", "ko": "삭제"}
+{"en": "Description", "ko": "설명"}
+{"en": "Done", "ko": "완료"}
+{"en": "Enter filenames one per line...", "ko": "파일 이름을 한 줄에 하나씩 입력..."}
+{"en": "Enter search text", "ko": "검색어 입력"}
+{"en": "Enter text...", "ko": "글자 입력..."}
+{"en": "Enter urls one per line...", "ko": "URL을 한 줄에 하나씩 입력..."}
+{"en": "Equipped Item", "ko": "장착 중인 아이템"}
+{"en": "File Name:", "ko": "파일 이름:"}
+{"en": "Filter...", "ko": "걸러내기..."}
+{"en": "Friends Only", "ko": "친구 공개"}
+{"en": "GEOLOGIC", "ko": "지질 시대"}
+{"en": "Generate", "ko": "생성"}
+{"en": "Generate Fast", "ko": "빠르게 생성"}
+{"en": "Go Down", "ko": "내려가기"}
+{"en": "Go Up", "ko": "올라가기"}
+{"en": "INVENTORY && EQUIPMENT", "ko": "소지품과 장비"}
+{"en": "Include hidden files", "ko": "숨긴 파일 포함"}
+{"en": "Increase Stat", "ko": "능력치 올리기"}
+{"en": "Load", "ko": "불러오기"}
+{"en": "Location", "ko": "위치"}
+{"en": "Location:", "ko": "위치:"}
+{"en": "Look", "ko": "살펴보기"}
+{"en": "MAIN ATTRIBUTES", "ko": "주 능력치"}
+{"en": "MISSILE WEAPONS", "ko": "원거리 무기"}
+{"en": "MUTATIONS", "ko": "변이"}
+{"en": "Manual", "ko": "설명서"}
+{"en": "Map Editor", "ko": "맵 편집기"}
+{"en": "Minimap Toggle", "ko": "미니맵 켜기/끄기"}
+{"en": "Mod Manager", "ko": "모드 관리자"}
+{"en": "Mod Wiki Website", "ko": "모드 위키 웹사이트"}
+{"en": "Modding Toolkit", "ko": "모드 제작 도구"}
+{"en": "Mods", "ko": "모드"}
+{"en": "Mods Folder", "ko": "모드 폴더"}
+{"en": "Mouse Position: 0, 0", "ko": "마우스 위치: 0, 0"}
+{"en": "Move to Point of Interest", "ko": "아는 장소로 이동"}
+{"en": "Mutations", "ko": "변이"}
+{"en": "NEAR HISTORIC", "ko": "근세 역사"}
+{"en": "Nearby Items List Toggle", "ko": "주변 사물 목록 켜기/끄기"}
+{"en": "New Game", "ko": "새 게임"}
+{"en": "OK", "ko": "확인"}
+{"en": "Object Short Descriptions", "ko": "사물 짧은 설명"}
+{"en": "Ok", "ko": "확인"}
+{"en": "Open Save Folder", "ko": "세이브 폴더 열기"}
+{"en": "Output Filename", "ko": "출력 파일 이름"}
+{"en": "Owner:", "ko": "소유자:"}
+{"en": "Plaintext URL Contents", "ko": "일반 텍스트 URL 내용"}
+{"en": "Please Wait Very Patiently...", "ko": "느긋하게 기다려 주세요..."}
+{"en": "Preview", "ko": "미리 보기"}
+{"en": "Preview text...<color='#777777'>|</color>", "ko": "미리 보기...<color='#777777'>|</color>"}
+{"en": "Private", "ko": "비공개"}
+{"en": "Progress Status...", "ko": "진행 상태..."}
+{"en": "Public", "ko": "전체 공개"}
+{"en": "Quest Giver: ", "ko": "의뢰인: "}
+{"en": "Quests", "ko": "퀘스트"}
+{"en": "Quit Game", "ko": "게임 종료"}
+{"en": "RESISTANCES", "ko": "저항"}
+{"en": "Reload", "ko": "다시 불러오기"}
+{"en": "Rename", "ko": "이름 바꾸기"}
+{"en": "Return", "ko": "돌아가기"}
+{"en": "SECONDARY ATTRIBUTES", "ko": "보조 능력치"}
+{"en": "Select a mod to manage it", "ko": "관리할 모드를 고르세요"}
+{"en": "Selected Cell: 0, 0", "ko": "고른 칸: 0, 0"}
+{"en": "Size", "ko": "크기"}
+{"en": "Size:", "ko": "크기:"}
+{"en": "Skills", "ko": "기술"}
+{"en": "Sultan Gospels", "ko": "술탄 복음"}
+{"en": "System Menu", "ko": "시스템 메뉴"}
+{"en": "TUTORIAL GUIDE", "ko": "튜토리얼 안내"}
+{"en": "Tags", "ko": "태그"}
+{"en": "Tags (comma delimited)", "ko": "태그(쉼표로 구분)"}
+{"en": "Text file contents", "ko": "텍스트 파일 내용"}
+{"en": "This Item", "ko": "이 아이템"}
+{"en": "This mod does not yet have a workshop ID associated with it.", "ko": "이 모드에는 아직 연결된 창작마당 ID가 없습니다."}
+{"en": "Tinkering Data", "ko": "땜질 자료"}
+{"en": "Title", "ko": "제목"}
+{"en": "Unknown type", "ko": "알 수 없는 종류"}
+{"en": "Unlisted", "ko": "목록에 숨김"}
+{"en": "Upload Content", "ko": "콘텐츠 올리기"}
+{"en": "Version", "ko": "버전"}
+{"en": "Visibility", "ko": "공개 범위"}
+{"en": "Wait Menu", "ko": "대기 메뉴"}
+{"en": "Warning!\n\nSteam input seems to be enabled. In some cases, this conflicts with Unity's gamepad handling.\n\nIf you have issues like doubled button presses, try disabling Steam Input for Caves of Qud and restarting the game.", "ko": "주의!\n\n스팀 입력이 켜져 있는 듯합니다. 유니티의 게임패드 처리와 충돌하는 때가 있습니다.\n\n버튼이 두 번씩 눌리는 문제가 생기면 Caves of Qud의 스팀 입력을 끄고 게임을 다시 시작해 보십시오."}
+{"en": "Waveform Collapse Map Generator", "ko": "파동 함수 붕괴 맵 생성기"}
+{"en": "Window Lock Toggle", "ko": "창 고정 켜기/끄기"}
+{"en": "Working....", "ko": "작업 중...."}
+{"en": "Workshop Uploader", "ko": "창작마당 업로더"}
+{"en": "[-] DECODING THE SIGNAL", "ko": "[-] 신호 해독"}
+{"en": "[REQUIRED SKILLS]", "ko": "[필요 기술]"}
+{"en": "[f] fire", "ko": "[f] 발사"}
+{"en": "[r] reload", "ko": "[r] 재장전"}
+{"en": "\\Mods folder mods", "ko": "\\Mods 폴더의 모드"}
+{"en": "browse mods folder", "ko": "모드 폴더 열기"}
+{"en": "console initialized...", "ko": "콘솔 준비 완료..."}
+{"en": "laptop defaults", "ko": "노트북용 기본값"}
+{"en": "navigate", "ko": "이동"}
+{"en": "owner faction ID...", "ko": "소유 세력 ID..."}
+{"en": "press space", "ko": "스페이스 키를 누르세요"}
+{"en": "refresh", "ko": "새로 고침"}
+{"en": "remove keybind", "ko": "단축키 제거"}
+{"en": "restore defaults", "ko": "기본값으로 되돌리기"}
+{"en": "select", "ko": "선택"}
+{"en": "select workshop image", "ko": "창작마당 이미지 고르기"}
+{"en": "{folder path}", "ko": "{폴더 경로}"}
+{"en": "{workshop id}", "ko": "{창작마당 ID}"}
+{"en": "{{C|Input Type:}} {{c|Legacy}}", "ko": "{{C|입력 방식:}} {{c|구형}}"}
+{"en": "{{C|Item Description}}", "ko": "{{C|아이템 설명}}"}
+{"en": "{{C|STATUS}}", "ko": "{{C|상태}}"}
+{"en": "{{C|score}}", "ko": "{{C|점수}}"}
+{"en": "{{W|<}} Back", "ko": "{{W|<}} 뒤로"}
+{"en": "{{W|ACHIEVEMENTS}}", "ko": "{{W|도전 과제}}"}
+{"en": "{{W|CONTROL MAPPING}}", "ko": "{{W|조작 설정}}"}
+{"en": "{{W|Creating World}}", "ko": "{{W|세계 창조}}"}
+{"en": "{{W|HELP}}", "ko": "{{W|도움말}}"}
+{"en": "{{W|HIGH SCORES}}", "ko": "{{W|최고 기록}}"}
+{"en": "{{W|LOAD GAME}}", "ko": "{{W|불러오기}}"}
+{"en": "{{W|OPTIONS}}", "ko": "{{W|옵션}}"}
+{"en": "{{W|SELECTED ABILITY}}", "ko": "{{W|고른 능력}}"}
+{"en": "{{W|SELECTED CYBERNAME}}", "ko": "{{W|고른 임플란트}}"}
+{"en": "{{W|TRADE}}", "ko": "{{W|거래}}"}
+{"en": "{{W|[End]}} Next", "ko": "{{W|[End]}} 다음"}
+{"en": "{{W|[Esc]}} Back", "ko": "{{W|[Esc]}} 뒤로"}
+{"en": "{{W|[]}} Back", "ko": "{{W|[]}} 뒤로"}
+{"en": "{{W|[arrows]}} nav", "ko": "{{W|[방향키]}} 이동"}
+{"en": "{{W|[r]}} {{y|Save and Reload}}", "ko": "{{W|[r]}} {{y|저장하고 다시 불러오기}}"}
+{"en": "{{W|[space]}} {{y|press button}}", "ko": "{{W|[space]}} {{y|버튼 누르기}}"}
+{"en": "{{W|[u]}} {{y|Undo}}", "ko": "{{W|[u]}} {{y|되돌리기}}"}
+{"en": "{{W|[v]}} {{y|Disable all}}", "ko": "{{W|[v]}} {{y|모두 끄기}}"}
+{"en": "{{W|character creation}}", "ko": "{{W|캐릭터 만들기}}"}
+{"en": "{{W|press space}}", "ko": "{{W|스페이스 키를 누르세요}}"}
+{"en": "{{c|: select mode :}}", "ko": "{{c|: 게임 방식 고르기 :}}"}
+{"en": "{{c|Actions}}", "ko": "{{c|행동}}"}
+{"en": "{{c|None}}", "ko": "{{c|없음}}"}
+{"en": "{{g|AFTER MOD}}", "ko": "{{g|개조 후}}"}
+{"en": "{{hotkey|~Toggle}} show cybernetics", "ko": "{{hotkey|~Toggle}} 사이버네틱스 보기"}
+{"en": "{{hotkey|~Toggle}} switch to modifications", "ko": "{{hotkey|~Toggle}} 개조로 전환"}
+{"en": "{{r|Mods Differ}}", "ko": "{{r|모드 구성 다름}}"}
+{"en": "{{y|delete}}", "ko": "{{y|삭제}}"}
+{"en": "{{y|revisit epilogue}}", "ko": "{{y|후일담 다시 보기}}"}
+{"en": "{{y|{{W|[Esc]}} Back}}", "ko": "{{y|{{W|[Esc]}} 뒤로}}"}
+{"en": "{{y|{{W|[v]}} Disable All}}", "ko": "{{y|{{W|[v]}} 모두 끄기}}"}
+{"en": "Message log", "ko": "메시지 기록"}
+{"en": "Nearby objects", "ko": "주변 사물"}
+{"en": "ALL", "ko": "전체"}
+{"en": "*All", "ko": "*전체"}
+{"en": "<search>", "ko": "<검색>"}
+{"en": "HELP", "ko": "도움말"}
+{"en": "Control Mapping", "ko": "조작 설정"}
+{"en": "Game Info", "ko": "게임 정보"}
+{"en": "Save and Quit", "ko": "저장하고 종료"}
+{"en": "Abandon Character", "ko": "캐릭터 포기"}
+{"en": "Humanoid", "ko": "인간형"}
+{"en": "Locations", "ko": "장소"}
+{"en": "Gossip and Lore", "ko": "소문과 전승"}
+{"en": "Sultan Histories", "ko": "술탄 역사"}
+{"en": "Village Histories", "ko": "마을 역사"}
+{"en": "Chronology", "ko": "연대기"}
+{"en": "General Notes", "ko": "일반 기록"}
+{"en": "Recipes", "ko": "조리법"}
+{"en": "Open Source Licenses", "ko": "오픈 소스 라이선스"}
+{"en": "OPEN SOURCE LICENSES", "ko": "오픈 소스 라이선스"}
+{"en": "How many do you want to drop?", "ko": "몇 개를 떨어뜨리겠습니까?"}
+{"en": "carry capacity", "ko": "운반 한도"}
+{"en": "to hit in melee", "ko": "근접 명중"}
+{"en": "Heat Resistance", "ko": "열 저항"}
+{"en": "Cold Resistance", "ko": "냉기 저항"}
+{"en": "Electrical Resistance", "ko": "전기 저항"}
+{"en": "Acid Resistance", "ko": "산 저항"}
+{"en": "Item Description", "ko": "아이템 설명"}
+{"en": "STATUS", "ko": "상태"}
+{"en": "score", "ko": "점수"}
+{"en": "ACHIEVEMENTS", "ko": "도전 과제"}
+{"en": "CONTROL MAPPING", "ko": "조작 설정"}
+{"en": "Creating World", "ko": "세계 창조"}
+{"en": "HIGH SCORES", "ko": "최고 기록"}
+{"en": "LOAD GAME", "ko": "불러오기"}
+{"en": "OPTIONS", "ko": "옵션"}
+{"en": "SELECTED ABILITY", "ko": "고른 능력"}
+{"en": "SELECTED CYBERNAME", "ko": "고른 임플란트"}
+{"en": "TRADE", "ko": "거래"}
+{"en": "character creation", "ko": "캐릭터 만들기"}
+{"en": ": select mode :", "ko": ": 게임 방식 고르기 :"}
+{"en": "Actions", "ko": "행동"}
+{"en": "None", "ko": "없음"}
+{"en": "AFTER MOD", "ko": "개조 후"}
+{"en": "Mods Differ", "ko": "모드 구성 다름"}
+{"en": "delete", "ko": "삭제"}
+{"en": "revisit epilogue", "ko": "후일담 다시 보기"}

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<embarkmodules Lang="ko" Encoding="utf-8">
+  <module Class="XRL.CharacterBuilds.Qud.QudGamemodeModule">
+    <window ID="Chargen/Modes">
+      <title>:게임 모드 선택:</title>
+      <name>게임 모드</name>
+    </window>
+    <modes>
+      <mode ID="Tutorial" Title="튜토리얼">
+        <description>
+          쿼드의 동굴의 기초를 배운다.
+              </description>
+      </mode>
+      <mode ID="Classic" Title="고전">
+        <description>
+          영구 사망: 죽으면 캐릭터를 잃는다.
+              </description>
+      </mode>
+      <mode ID="Roleplay" Title="역할극">
+        <description>
+          정착지에서 진행이 저장된다.
+              </description>
+      </mode>
+      <mode ID="Wander" Title="방랑">
+        <description>
+          {{c|∙}} 대부분의 생물이 처음에 중립적이다.
+          {{c|∙}} 처치로는 XP를 얻지 못한다.
+          {{c|∙}} 새로운 발견과 물의 의식으로 더 많은 XP를 얻는다.
+          {{c|∙}} 정착지에서 체크포인트가 저장된다.
+              </description>
+      </mode>
+      <mode ID="Daily" Title="오늘의 도전">
+        <description>
+          {{c|∙}} 고정된 캐릭터와 세계 시드로 단 한 번만 도전한다.
+          {{c|∙}} 현재 {{W|=now.year=}}년 {{W|=now.dayOfYear=}}일째다.
+              </description>
+      </mode>
+    </modes>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChartypeModule">
+    <window ID="Chargen/CharType">
+      <name>캐릭터 유형</name>
+      <title>:캐릭터 유형 선택:</title>
+    </window>
+    <types>
+      <type ID="Pregen" Title="기본 제공">
+        <description>
+          미리 만든 여러 캐릭터 가운데 하나를 고른다. 익숙해지면 고쳐 쓸 수도 있다.
+               </description>
+      </type>
+      <type ID="New" Title="새로 만들기">
+        <description>
+          새 캐릭터를 만든다.
+              </description>
+      </type>
+      <type ID="Random" Title="무작위">
+        <description>
+          주사위를 굴려 캐릭터를 만든다.
+              </description>
+      </type>
+      <type ID="Library" Title="보관함">
+        <description>
+          빌드 보관함에서 캐릭터를 고른다.
+              </description>
+      </type>
+      <type ID="Last" Title="지난 캐릭터">
+        <description>
+          마지막으로 플레이한 캐릭터로 다시 시작한다.
+              </description>
+      </type>
+    </types>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildLibraryModule">
+    <window ID="Chargen/BuildLibrary">
+      <name>빌드 보관함</name>
+      <title>:빌드 보관함:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudGenotypeModule">
+    <window ID="Chargen/ChooseGenotypes">
+      <name>유전형</name>
+      <title>:유전형 선택:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
+    <window ID="Chargen/Pregens">
+      <name>기본 제공 캐릭터</name>
+      <title>:기본 제공 캐릭터 선택:</title>
+    </window>
+    <pregens>
+      <pregen ID="Praetorian Prime" Name="으뜸 근위병">
+        <description>
+{{c|∙}} 돌진 기반 근접 전사
+{{c|∙}} 시작 시 밤눈 보유
+{{c|∙}} {{W|생존력이 가장 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="First Gardener" Name="첫 정원사">
+        <description>
+{{c|∙}} 근접·원거리 복합 전사
+{{c|∙}} 시작 시 요리와 채집 습득
+{{c|∙}} {{W|생존력이 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="First Child of the Hearth" Name="화로의 첫아이">
+        <description>
+{{c|∙}} 근접 전사이자 막강한 투사
+{{c|∙}} 시작 시 카바이드 손뼈 장착
+{{c|∙}} {{W|생존력이 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="Marsh Taur" Name="늪 타우르">
+        <description>
+{{c|∙}} 돌진 기반 근접 전사
+{{c|∙}} 적을 얼리는 능력
+{{c|∙}} 뛰어난 기동성
+{{c|∙}} {{W|생존력이 가장 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="Dream Tortoise" Name="꿈 거북">
+        <description>
+{{c|∙}} 근접 전사
+{{c|∙}} 견고한 장갑
+{{c|∙}} 수면 가스를 내뿜어 적 무력화
+{{c|∙}} {{W|생존력이 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="Gunwing" Name="총날개">
+        <description>
+{{c|∙}} 원거리 중심 전사
+{{c|∙}} 빠른 속도와 뛰어난 기동성
+{{c|∙}} 비행 가능
+{{c|∙}} {{W|생존력이 높은}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="Star-Eye Esper" Name="별눈 에스퍼">
+        <description>
+{{c|∙}} 정신력 기반 원거리 전사
+{{c|∙}} 효과적인 군중 제어와 지도 시야
+{{c|∙}} {{W|생존력이 보통인}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="Firefrond" Name="불잎">
+        <description>
+{{c|∙}} 근접·정신 시전 복합 전사
+{{c|∙}} 적에게 불을 붙이는 능력
+{{c|∙}} 주변에 수확 가능한 식물을 자라게 함
+{{c|∙}} {{W|도전적인}} 시작 빌드
+              </description>
+      </pregen>
+      <pregen ID="bzzzt" Name="파지직">
+        <description>
+{{c|∙}} 근접·전기 공격 복합 전사
+{{c|∙}} 굴착 및 함정 설치 특화
+{{c|∙}} 시작 시 밤눈 보유
+{{c|∙}} {{W|도전적인}} 시작 빌드
+              </description>
+      </pregen>
+    </pregens>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudSubtypeModule">
+    <window ID="Chargen/ChooseSubtypes">
+      <name>세부 유형</name>
+      <title>:세부 유형 선택:</title>
+    </window>
+    <window ID="Chargen/ChooseSubtypesCategory">
+      <name>갈래별 세부 유형</name>
+      <title>:세부 유형 선택:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudMutationsModule">
+    <window ID="Chargen/Mutations">
+      <name>변이</name>
+      <title>:변이 선택:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudAttributesModule">
+    <window ID="Chargen/PickAttributes">
+      <title>:능력치 선택:</title>
+      <name>능력치</name>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCyberneticsModule">
+    <window ID="Chargen/Cybernetic">
+      <name>사이버네틱스</name>
+      <title>:사이버네틱 임플란트 선택:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildSummaryModule">
+    <window ID="Chargen/BuildSummary">
+      <name>요약</name>
+      <title>:빌드 요약:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule">
+    <window ID="Chargen/Customize">
+      <name>꾸미기</name>
+      <title>:캐릭터 꾸미기:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChooseStartingLocationModule">
+    <window ID="Chargen/ChooseStartingLocation">
+      <name>시작 위치</name>
+      <title>:시작 위치 선택:</title>
+    </window>
+    <locations>
+      <location ID="Joppa" Name="{{Y|조파}}">
+        <description>
+          처음 하는 플레이어에게 권한다.
+              </description>
+      </location>
+      <location ID="SaltMarshVillage" Name="{{G|염습지}}&#10;마을">
+        <description>
+          {{c|∙}} 소금 늪지의 무작위 마을.
+          {{c|∙}} 마을에서 수확술을 가르친다.
+          {{c|∙}} 곤충과 물고기 평판 +50.
+          {{c|∙}} {{g|악어 모{{G|카}}신}} 한 켤레를 지니고 시작한다.
+              </description>
+      </location>
+      <location ID="SaltDuneVillage" Name="{{Y|소금 사구}}&#10;마을">
+        <description>
+          {{c|∙}} 소금 사구의 무작위 마을.
+          {{c|∙}} 마을에서 단식의 길을 가르친다.
+          {{c|∙}} 파충류 평판 +100.
+          {{c|∙}} {{Y|이사{{r|카}}리}} 깃발을 지니고 시작한다.
+              </description>
+      </location>
+      <location ID="DesertCanyonsVillage" Name="{{W|사막 협곡}}&#10;마을">
+        <description>
+          {{c|∙}} 사막 협곡의 무작위 마을.
+          {{c|∙}} 마을에서 야외 생존을 가르친다.
+          {{c|∙}} 말, 거북, 덩굴 평판 +50.
+              </description>
+      </location>
+      <location ID="HillsVillage" Name="{{Y|언덕}}&#10;마을">
+        <description>
+          {{c|∙}} 언덕의 무작위 마을.
+          {{c|∙}} 마을에서 도축술을 가르친다.
+          {{c|∙}} 은둔자 평판 +100.
+          {{c|∙}} {{r|피 묻은}} 목고리를 지니고 시작한다.
+              </description>
+      </location>
+      <location ID="JoppaTutorial" Name="가라앉은 대상 숙소">
+        <description>
+          쿼드의 변두리에 다다른다.
+              </description>
+      </location>
+    </locations>
+  </module>
+</embarkmodules>

@@ -1,0 +1,59 @@
+{"context": "MentalScreen RulesPostfix PercentageReduction Inclusive", "id": "Provides =min.range#max=% of resistance to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageReduction All", "id": "Provides =min.range#max=% of resistance to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageReduction Exclusive", "id": "Provides =min.range#max=% of resistance to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageIncrease Inclusive", "id": "Causes =min.range: to #max=%  of vulnerability to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageIncrease All", "id": "Causes =min.range: to #max=%  of vulnerability to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageIncrease Exclusive", "id": "Causes =min.range: to #max=%  of vulnerability to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageRandom Inclusive", "id": "Confers =min.range: to #max=%  of resistance/vulnerability to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageRandom All", "id": "Confers =min.range: to #max=%  of resistance/vulnerability to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix PercentageRandom Exclusive", "id": "Confers =min.range: to #max=%  of resistance/vulnerability to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearReduction Inclusive", "id": "Provides =min.range#max= =number.isplural:points:point= of resistance to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearReduction All", "id": "Provides =min.range#max= =number.isplural:points:point= of resistance to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearReduction Exclusive", "id": "Provides =min.range#max= =number.isplural:points:point= of resistance to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearIncrease Inclusive", "id": "Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearIncrease All", "id": "Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearIncrease Exclusive", "id": "Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearRandom Inclusive", "id": "Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to some forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearRandom All", "id": "Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "MentalScreen RulesPostfix LinearRandom Exclusive", "id": "Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to most forms of mental intrusion.", "src": "MentalScreen.cs"}
+{"context": "ModTimereaver Description", "id": "Timereaver: This weapon has =chance.a.number=% chance to stop time for two turns when =subject.they= =subject.verb:hit=.", "src": "ModTimereaver.cs"}
+{"context": "SkillOnEquip Short Description Rules Text", "id": "Grants you =skillName=.", "src": "SkillOnEquip.cs"}
+{"context": "ModImprovedHobble Description", "id": "Your Hobble cooldown is reduced by 5 rounds.", "src": "ModImprovedHobble.cs"}
+{"context": "InventoryItemConvertor VerbedAnObject WithList", "id": "=subject.Does#verb= =object.a.name= =preposition= =all.andList=.", "src": "InventoryItemConvertor.cs"}
+{"context": "InventoryItemConvertor VerbedAnObject", "id": "=subject.Does#verb= =object.a.name= =preposition= =something.a.name=.", "src": "InventoryItemConvertor.cs"}
+{"context": "ModImprovedBludgeon Description", "id": "Your chance to Bludgeon is doubled.", "src": "ModImprovedBludgeon.cs"}
+{"context": "ModImprovedBerserk Description", "id": "Your blood frenzies last twice as long.", "src": "ModImprovedBerserk.cs"}
+{"context": "ModSirocco Description", "id": "Sirocco: Drains 1 Toughness from any organic target this weapon damages for 3-4 turns.", "src": "ModSirocco.cs"}
+{"context": "UrbanCamouflage Description", "id": "Urban camouflage: This item grants the wearer +=level= DV near trash and furniture.", "src": "UrbanCamouflage.cs"}
+{"context": "ModWeightless Display Adjective", "id": "{{y-K sequence|weightless}}", "src": "ModWeightless.cs"}
+{"context": "ModWeightless Description", "id": "Weightless: This item weighs nothing.", "src": "ModWeightless.cs"}
+{"context": "TrembleEarthquakes", "id": "The ground shakes violently!", "src": "TrembleEarthquakes.cs"}
+{"context": "TrembleEarthquakes", "id": "The ground shakes violently and loose rock falls from the ceiling!", "src": "TrembleEarthquakes.cs"}
+{"context": "DefensiveStasisGenerator Default AppearVerb", "id": "appear", "src": "DefensiveStasisGenerator.cs"}
+{"context": "DefensiveStasisGenerator Appear Message", "id": "=subject.A.name= =subject.verb#appearVerb= =appearExtra==endmark=", "src": "DefensiveStasisGenerator.cs"}
+{"context": "ModCamo Display Adjective", "id": "{{camouflage|camo}}", "src": "ModCamo.cs"}
+{"context": "ModCamo Physical Description", "id": "=subject.It.does:are= covered in mottled green, brown, gray, and black markings.", "src": "ModCamo.cs"}
+{"context": "ModCamo Description", "id": "Camo: This item provides camouflage in foliage.", "src": "ModCamo.cs"}
+{"context": "ModUrbanCamo Display Adjective", "id": "{{urban camouflage|urban camo}}", "src": "ModUrbanCamo.cs"}
+{"context": "ModUrbanCamo Physical Description", "id": "=subject.It.does:are= covered in mottled gray, white and black markings.", "src": "ModUrbanCamo.cs"}
+{"context": "ModUrbanCamo Description", "id": "Urban camo: This item provides camouflage in urban environments.", "src": "ModUrbanCamo.cs"}
+{"context": "FoilageCamouflage Description", "id": "Foliage camouflage: This item grants the wearer +=level= DV in foliage.", "src": "FoliageCamouflage.cs"}
+{"context": "ShadingPart ShortDescription", "id": "Severity of heating effects reduced by =amount=%. Heat damage reduced by =amount=%.", "src": "Shading.cs"}
+{"context": "", "id": "=subject.displayNameOnlyDirect=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.displayNameOnlyDirect|strip=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:noConfusion=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:long:single=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:single:withTitles=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:withTitles=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:withTitles|strip=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name:single:withTitles|strip=", "src": "GameObject.cs"}
+{"context": "", "id": "=subject.name|strip=", "src": "GameObject.cs"}
+{"context": "Core Popup World Seed Copy Message", "id": "World seed copied to your clipboard.", "src": "XRLCore.cs"}
+{"context": "ModTimereaver Techscanning NameForStatus", "id": "TimelikeManifoldResonator", "src": "ModTimereaver.cs"}
+{"context": "ModImprovedHobble Techscanning NameForStatus", "id": "ImprovedHobble", "src": "ModImprovedHobble.cs"}
+{"context": "InventoryItemConvertor NameForStatus Techscanning", "id": "ConversionSystems", "src": "InventoryItemConvertor.cs"}
+{"context": "ModImprovedBludgeon Techscanning NameForStatus", "id": "ImprovedBludgeon", "src": "ModImprovedBludgeon.cs"}
+{"context": "ModImprovedBerserk Techscanning NameForStatus", "id": "ImprovedBerserk", "src": "ModImprovedBerserk.cs"}
+{"context": "ModSirocco Techscanning NameForStatus", "id": "Sirocco", "src": "ModSirocco.cs"}
+{"context": "ModWeightless Techscanning NameForStatus", "id": "Weightless", "src": "ModWeightless.cs"}
+{"context": "Waldopack Techscanning NameForStatus", "id": "ServoSystems", "src": "Waldopack.cs"}

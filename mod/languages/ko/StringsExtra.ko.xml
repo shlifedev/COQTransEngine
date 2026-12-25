@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<strings Lang="ko">
+ <string Context="MentalScreen RulesPostfix PercentageReduction Inclusive" ID="Provides =min.range#max=% of resistance to some forms of mental intrusion.">일부 정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageReduction All" ID="Provides =min.range#max=% of resistance to mental intrusion.">정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageReduction Exclusive" ID="Provides =min.range#max=% of resistance to most forms of mental intrusion.">대부분의 정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageIncrease Inclusive" ID="Causes =min.range: to #max=%  of vulnerability to some forms of mental intrusion.">일부 정신 침투에 =min.range:에서 #max=% 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageIncrease All" ID="Causes =min.range: to #max=%  of vulnerability to mental intrusion.">정신 침투에 =min.range:에서 #max=% 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageIncrease Exclusive" ID="Causes =min.range: to #max=%  of vulnerability to most forms of mental intrusion.">대부분의 정신 침투에 =min.range:에서 #max=% 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageRandom Inclusive" ID="Confers =min.range: to #max=%  of resistance/vulnerability to some forms of mental intrusion.">일부 정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageRandom All" ID="Confers =min.range: to #max=%  of resistance/vulnerability to mental intrusion.">정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix PercentageRandom Exclusive" ID="Confers =min.range: to #max=%  of resistance/vulnerability to most forms of mental intrusion.">대부분의 정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearReduction Inclusive" ID="Provides =min.range#max= =number.isplural:points:point= of resistance to some forms of mental intrusion.">일부 정신 침투에 =min.range#max=포인트의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearReduction All" ID="Provides =min.range#max= =number.isplural:points:point= of resistance to mental intrusion.">정신 침투에 =min.range#max=포인트의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearReduction Exclusive" ID="Provides =min.range#max= =number.isplural:points:point= of resistance to most forms of mental intrusion.">대부분의 정신 침투에 =min.range#max=포인트의 저항이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearIncrease Inclusive" ID="Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to some forms of mental intrusion.">일부 정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix LinearIncrease All" ID="Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to mental intrusion.">정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix LinearIncrease Exclusive" ID="Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to most forms of mental intrusion.">대부분의 정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다.</string>
+ <string Context="MentalScreen RulesPostfix LinearRandom Inclusive" ID="Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to some forms of mental intrusion.">일부 정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearRandom All" ID="Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to mental intrusion.">정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다.</string>
+ <string Context="MentalScreen RulesPostfix LinearRandom Exclusive" ID="Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to most forms of mental intrusion.">대부분의 정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다.</string>
+ <string Context="ModTimereaver Description" ID="Timereaver: This weapon has =chance.a.number=% chance to stop time for two turns when =subject.they= =subject.verb:hit=.">시간 약탈: 이 무기는 명중 시 =chance.number=% 확률로 2턴 동안 시간을 멈춘다.</string>
+ <string Context="SkillOnEquip Short Description Rules Text" ID="Grants you =skillName=.">=skillName|을= 얻는다.</string>
+ <string Context="ModImprovedHobble Description" ID="Your Hobble cooldown is reduced by 5 rounds.">발목 베기의 재사용 대기시간이 5라운드 줄어든다.</string>
+ <string Context="InventoryItemConvertor VerbedAnObject WithList" ID="=subject.Does#verb= =object.a.name= =preposition= =all.andList=.">=subject.name|이= =object.name|을= =all.andList|로= 변환했다.</string>
+ <string Context="InventoryItemConvertor VerbedAnObject" ID="=subject.Does#verb= =object.a.name= =preposition= =something.a.name=.">=subject.name|이= =object.name|을= =something.name|로= 변환했다.</string>
+ <string Context="ModImprovedBludgeon Description" ID="Your chance to Bludgeon is doubled.">후려치기 확률이 두 배가 된다.</string>
+ <string Context="ModImprovedBerserk Description" ID="Your blood frenzies last twice as long.">피의 광란이 두 배 오래 지속된다.</string>
+ <string Context="ModSirocco Description" ID="Sirocco: Drains 1 Toughness from any organic target this weapon damages for 3-4 turns.">시로코: 이 무기로 피해를 입힌 유기체 대상의 건강을 3-4턴 동안 1 빼앗는다.</string>
+ <string Context="UrbanCamouflage Description" ID="Urban camouflage: This item grants the wearer +=level= DV near trash and furniture.">도시 위장: 착용하면 쓰레기와 가구 근처에서 +=level= DV를 얻는다.</string>
+ <string Context="ModWeightless Display Adjective" ID="{{y-K sequence|weightless}}">{{y-K sequence|무중력}}</string>
+ <string Context="ModWeightless Description" ID="Weightless: This item weighs nothing.">무중력: 이 물건은 무게가 전혀 나가지 않는다.</string>
+ <string Context="TrembleEarthquakes" ID="The ground shakes violently!">땅이 격렬하게 흔들렸다!</string>
+ <string Context="TrembleEarthquakes" ID="The ground shakes violently and loose rock falls from the ceiling!">땅이 격렬하게 흔들리며 천장에서 헐거운 바위가 떨어졌다!</string>
+ <string Context="DefensiveStasisGenerator Default AppearVerb" ID="appear">나타났다</string>
+ <string Context="DefensiveStasisGenerator Appear Message" ID="=subject.A.name= =subject.verb#appearVerb= =appearExtra==endmark=">=subject.name|이= =appearExtra= 나타났다=endmark=</string>
+ <string Context="ModCamo Display Adjective" ID="{{camouflage|camo}}">{{camouflage|위장}}</string>
+ <string Context="ModCamo Physical Description" ID="=subject.It.does:are= covered in mottled green, brown, gray, and black markings.">녹색, 갈색, 회색, 검은색 얼룩무늬로 덮여 있다.</string>
+ <string Context="ModCamo Description" ID="Camo: This item provides camouflage in foliage.">위장: 착용하면 수풀 속에서 위장 효과를 얻는다.</string>
+ <string Context="ModUrbanCamo Display Adjective" ID="{{urban camouflage|urban camo}}">{{urban camouflage|도시 위장}}</string>
+ <string Context="ModUrbanCamo Physical Description" ID="=subject.It.does:are= covered in mottled gray, white and black markings.">회색, 흰색, 검은색 얼룩무늬로 덮여 있다.</string>
+ <string Context="ModUrbanCamo Description" ID="Urban camo: This item provides camouflage in urban environments.">도시 위장: 착용하면 도시 환경에서 위장 효과를 얻는다.</string>
+ <string Context="FoilageCamouflage Description" ID="Foliage camouflage: This item grants the wearer +=level= DV in foliage.">수풀 위장: 착용하면 수풀 속에서 +=level= DV를 얻는다.</string>
+ <string Context="ShadingPart ShortDescription" ID="Severity of heating effects reduced by =amount=%. Heat damage reduced by =amount=%.">가열 효과가 =amount=% 약해진다. 열 피해가 =amount=% 감소한다.</string>
+ <string Context="Core Popup World Seed Copy Message" ID="World seed copied to your clipboard.">세계 시드가 클립보드에 복사되었다.</string>
+ <string Context="ModTimereaver Techscanning NameForStatus" ID="TimelikeManifoldResonator">시간꼴 다양체 공명기</string>
+ <string Context="ModImprovedHobble Techscanning NameForStatus" ID="ImprovedHobble">향상된 다리 베기</string>
+ <string Context="InventoryItemConvertor NameForStatus Techscanning" ID="ConversionSystems">변환 시스템</string>
+ <string Context="ModImprovedBludgeon Techscanning NameForStatus" ID="ImprovedBludgeon">향상된 후려치기</string>
+ <string Context="ModImprovedBerserk Techscanning NameForStatus" ID="ImprovedBerserk">향상된 광폭화</string>
+ <string Context="ModSirocco Techscanning NameForStatus" ID="Sirocco">시로코</string>
+ <string Context="ModWeightless Techscanning NameForStatus" ID="Weightless">무중력</string>
+ <string Context="Waldopack Techscanning NameForStatus" ID="ServoSystems">서보 시스템</string>
+</strings>

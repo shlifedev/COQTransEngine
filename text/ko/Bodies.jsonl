@@ -1,0 +1,177 @@
+{"k": "Bodies#bodyparttypes/bodyparttype[Body]@Description", "h": "718a7e8a58", "ko": "몸"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Head]@Description", "h": "e5ffd15be7", "ko": "머리"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Face]@Description", "h": "203bc66d70", "ko": "얼굴"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Back]@DescriptionPrefix", "h": "7a5a20a58c", "ko": ""}
+{"k": "Bodies#bodyparttypes/bodyparttype[Back]@Description", "h": "b52b36b726", "ko": "등"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Arm]@Description", "h": "e5748f5738", "ko": "팔"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Hand]@Description", "h": "c65d489c9e", "ko": "손"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Foot]@Description", "h": "d88c8ea10f", "ko": "발"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Hands]@DescriptionPrefix", "h": "7a5a20a58c", "ko": ""}
+{"k": "Bodies#bodyparttypes/bodyparttype[Hands]@Description", "h": "1f8e3c7cd3", "ko": "양손"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Feet]@Description", "h": "7037c84e31", "ko": "양발"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Floating Nearby]@Description", "h": "06b3cd4e75", "ko": "주변 허공"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Thrown Weapon]@Description", "h": "68f6832ae7", "ko": "투척 무기"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Missile Weapon]@Description", "h": "adfa95bafe", "ko": "원거리 무기"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Fungal Outcrop]@Description", "h": "9643a2492b", "ko": "균류 돌출부"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Icy Outcrop]@Description", "h": "905b376e83", "ko": "얼음 돌출부"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Fin]@Description", "h": "4251065f15", "ko": "지느러미"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Roots]@Description", "h": "7e8f073241", "ko": "뿌리 다발"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Tail]@Description", "h": "b0bf12d8d3", "ko": "꼬리"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Tread]@Description", "h": "83ffa648ae", "ko": "무한궤도"}
+{"k": "Bodies#bodyparttypes/bodyparttype[Ammo]@Description", "h": "407c60401b", "ko": "탄약"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Blossom]@Description", "h": "53a69c53a3", "ko": "꽃송이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Cap]@Description", "h": "b38fd978df", "ko": "갓"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Centerpiece]@Description", "h": "bd5f294531", "ko": "중앙 장식"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Central Lobe]@Description", "h": "e727089a76", "ko": "중앙엽"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Central Mass]@Description", "h": "0fc1a4f226", "ko": "중심 덩어리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Central Node]@Description", "h": "6e8bb41e46", "ko": "중심 마디"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Control Unit]@Description", "h": "34078c606c", "ko": "제어 장치"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Ear]@Description", "h": "27b9380205", "ko": "귀"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Easel]@Description", "h": "ca42468617", "ko": "이젤"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Head Section]@Description", "h": "f3da833aa9", "ko": "머리 부분"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Header]@Description", "h": "31341c6f0c", "ko": "상인방"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Neck]@Description", "h": "35a237daa1", "ko": "목"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Nuclear Protrusion]@Description", "h": "692c294591", "ko": "핵 돌기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pillow]@Description", "h": "24af4ecffc", "ko": "베개"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Skull]@Description", "h": "bdb525090e", "ko": "두개골"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Top Rail]@Description", "h": "a88292baea", "ko": "윗가로대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Top]@Description", "h": "cae0435c41", "ko": "윗부분"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Dome]@Description", "h": "afda4861e6", "ko": "돔"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Access Panel]@Description", "h": "eb108f3c7a", "ko": "점검판"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Antennae]@Description", "h": "1ff6d302e8", "ko": "더듬이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Decoration]@Description", "h": "2db87a01c4", "ko": "장식"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Extra Face]@Description", "h": "d3b62c28ef", "ko": "덤 얼굴"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Faceplate]@Description", "h": "19c3c9a7d6", "ko": "안면판"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Feelers]@Description", "h": "cadd15408f", "ko": "촉각"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Knocker]@Description", "h": "d2d42c45c7", "ko": "문고리쇠"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Lip]@Description", "h": "cc31e3a367", "ko": "아가리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pillowcase]@Description", "h": "7c0a60622d", "ko": "베갯잇"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensor Array]@Description", "h": "aeafc7a7b2", "ko": "감지기 배열"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensory Bud]@Description", "h": "60bd8dfdd4", "ko": "감각 눈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensory Bulb]@Description", "h": "547e369310", "ko": "감각 망울"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensory Nodule]@Description", "h": "020e8d97ff", "ko": "감각 결절"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensory Frill]@Description", "h": "3fef0d1d2c", "ko": "감각 주름"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Sensory Ganglion]@Description", "h": "a61141c1f7", "ko": "감각 신경절"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Skull Face]@Description", "h": "8406a9a22f", "ko": "해골 얼굴"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Splat]@Description", "h": "5cfef64782", "ko": "등널"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Mouth]@Description", "h": "8b89346ec1", "ko": "입"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Eye]@Description", "h": "dd17a6fae9", "ko": "눈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Reflective Surface]@Description", "h": "0999688ac9", "ko": "반사면"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Smooth Face]@Description", "h": "c8f1024a93", "ko": "매끈한 면"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Writing Surface]@Description", "h": "a13270124d", "ko": "글 쓰는 면"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hands-Face]@Description", "h": "8625f9638e", "ko": "손얼굴"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Blanket]@Description", "h": "99cea61e39", "ko": "담요"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Breadth]@DescriptionPrefix", "h": "ba8f18b9f7", "ko": ""}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Breadth]@Description", "h": "61d82de455", "ko": "너비"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Case]@DescriptionPrefix", "h": "e0cd31c20b", "ko": ""}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Case]@Description", "h": "9254c4bba0", "ko": "겉싸개"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Chassis]@DescriptionPrefix", "h": "0c23a03161", "ko": ""}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Chassis]@Description", "h": "d1f347e5f9", "ko": "차대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Equipment Rack]@Description", "h": "f93caaff27", "ko": "장비 걸이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Frame]@Description", "h": "91b0658329", "ko": "틀"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Membrane]@Description", "h": "183ec66e4a", "ko": "막"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Molding]@Description", "h": "995879ab71", "ko": "쇠시리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tablecloth]@Description", "h": "175965a870", "ko": "식탁보"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Arm Section]@Description", "h": "88f92430db", "ko": "팔 부분"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Armature]@Description", "h": "521ad937aa", "ko": "전기자"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Armbone]@Description", "h": "e02f6a38e8", "ko": "팔뼈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bine]@Description", "h": "45c8baec65", "ko": "덩굴줄기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Branch]@Description", "h": "1627510b24", "ko": "가지"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Cheliped]@Description", "h": "49419a26df", "ko": "집게다리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Fibrous Node]@Description", "h": "4bd35aaa99", "ko": "섬유질 마디"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Frond]@Description", "h": "dd1ddff9c8", "ko": "엽상체"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hinge]@Description", "h": "e58bb795a1", "ko": "경첩"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Knot]@Description", "h": "7ec3788793", "ko": "옹이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Leg]@Description", "h": "eda9a0f7ff", "ko": "다리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Lobe]@Description", "h": "51bf7818da", "ko": "엽"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pipe]@Description", "h": "00dae071c0", "ko": "관"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Reinforcement]@Description", "h": "6fe5262c87", "ko": "보강재"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Robo-Arm]@Description", "h": "21306b2c63", "ko": "로봇 팔"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Side Rail]@Description", "h": "3f3bf110aa", "ko": "옆가로대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Stalk]@Description", "h": "3fa9eaaf47", "ko": "자루"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Stem]@Description", "h": "48a36d6f28", "ko": "줄기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Stud]@Description", "h": "7004ca2e71", "ko": "샛기둥"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Support Pole]@Description", "h": "6884a259d1", "ko": "받침대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Support Strut]@Description", "h": "858ad7b1ac", "ko": "버팀대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Taproot]@Description", "h": "7e8fd5940a", "ko": "곧은뿌리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Oral Arm]@Description", "h": "cbaea08fd6", "ko": "구완"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Crystal Prism]@Description", "h": "0e168a35e6", "ko": "수정 프리즘"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Arm Stump]@Description", "h": "31781b91c5", "ko": "팔 그루터기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bifurcation]@Description", "h": "f35ac1bf82", "ko": "갈래"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bottom Drawer]@Description", "h": "23a8a50951", "ko": "아래 서랍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Divider]@Description", "h": "912fc14508", "ko": "칸막이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tray]@Description", "h": "633356038e", "ko": "받침 선반"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Drawer]@Description", "h": "3bc984e58b", "ko": "서랍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Fine Root]@Description", "h": "ceb3f14857", "ko": "잔뿌리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hand Section]@Description", "h": "ebe17e4b09", "ko": "손 부분"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Handbone]@Description", "h": "fb941ca297", "ko": "손뼈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Handle]@Description", "h": "c0392b2b1c", "ko": "손잡이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hypha]@Description", "h": "1b68b977c9", "ko": "균사"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Knob]@Description", "h": "f696cf7568", "ko": "둥근 손잡이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Leaf]@Description", "h": "00fe42c277", "ko": "잎"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Manipulator]@Description", "h": "263bf34d4b", "ko": "조작기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Opening]@Description", "h": "56e44065a5", "ko": "구멍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pincer]@Description", "h": "116ec397dc", "ko": "집게발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pinnule]@Description", "h": "baa648b7e1", "ko": "작은깃조각"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pseudopod]@Description", "h": "c452a750a0", "ko": "위족"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Rail]@Description", "h": "0ed8670d39", "ko": "가로대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Robo-Hand]@Description", "h": "0f6fa0225a", "ko": "로봇 손"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Shelf]@Description", "h": "1bf5eaa62f", "ko": "선반"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Side Hypha]@Description", "h": "3c55943e6a", "ko": "곁균사"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Side]@Description", "h": "26528381ea", "ko": "옆면"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Small Crack]@Description", "h": "dae8efbc64", "ko": "작은 틈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tendril]@Description", "h": "a839f547d4", "ko": "덩굴손"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tentacle]@Description", "h": "67473cdd86", "ko": "촉수"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tie Point]@Description", "h": "151aa3d031", "ko": "매듭점"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Top Drawer]@Description", "h": "e000a00938", "ko": "위 서랍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Twig]@Description", "h": "adfe01d64b", "ko": "잔가지"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Vane]@Description", "h": "c83dc98b4c", "ko": "날개판"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Quincunx]@Description", "h": "c8d85aa394", "ko": "퀸컹크스"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Arm Stumps]@Description", "h": "bd5be4b8d4", "ko": "양 팔 그루터기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bifurcations]@Description", "h": "c891af2b2b", "ko": "양 갈래"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hand Sections]@Description", "h": "334726ab32", "ko": "양손 부분"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Handbones]@Description", "h": "bcb379fc78", "ko": "양손 뼈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Knobs]@Description", "h": "4213b083f9", "ko": "둥근 손잡이 한 쌍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Lateral Hyphae]@Description", "h": "b2218276d9", "ko": "곁균사 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Leaves]@Description", "h": "84c102209b", "ko": "잎사귀"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Manipulators]@Description", "h": "e42c0bcf36", "ko": "양 조작기"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pincers]@Description", "h": "3dafb8d67f", "ko": "양 집게발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pinnules]@Description", "h": "fa214fc192", "ko": "작은깃조각 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Rails]@Description", "h": "eba3c971a2", "ko": "양 가로대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Robo-Hands]@Description", "h": "66452ce278", "ko": "로봇 양손"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tendrils]@Description", "h": "cc1ad148a0", "ko": "덩굴손 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tentacles]@Description", "h": "90911f65f4", "ko": "촉수 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Pseudopods]@Description", "h": "6752c0a570", "ko": "위족 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Twigs]@Description", "h": "74278f2d8e", "ko": "잔가지 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Vanes]@Description", "h": "2920be2de2", "ko": "날개판 한 쌍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Quincunces]@Description", "h": "752e50728e", "ko": "퀸컹크스 한 쌍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Small Cracks]@Description", "h": "3e610ed4d5", "ko": "작은 틈새들"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Shelves]@Description", "h": "9c4cd273c8", "ko": "선반 여러 단"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tie Points]@Description", "h": "7067f43e1a", "ko": "양 매듭점"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Fine Roots]@Description", "h": "991c125947", "ko": "잔뿌리 다발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Drawers]@Description", "h": "29a2935096", "ko": "서랍 여러 칸"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Openings]@Description", "h": "bc696ded34", "ko": "양 구멍"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Handles]@Description", "h": "6d0ef62109", "ko": "양 손잡이"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Trays]@Description", "h": "adb4cf5b69", "ko": "양 받침 선반"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Base]@Description", "h": "077fe9c54e", "ko": "받침"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bottom Rail]@Description", "h": "f2ab32fb50", "ko": "아랫가로대"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Bottom]@Description", "h": "cce7f2f2f0", "ko": "밑면"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Footbones]@Description", "h": "5d488f0689", "ko": "발뼈"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Foundation]@Description", "h": "fdde6afa94", "ko": "기초"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Front Legs]@Description", "h": "39efe79965", "ko": "앞다리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Legs]@Description", "h": "29518d0452", "ko": "양다리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Rear Legs]@Description", "h": "a3b55aa120", "ko": "뒷다리"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Rockers]@Description", "h": "f42b2e71f4", "ko": "흔들 받침"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Support Struts]@Description", "h": "eac446bfe3", "ko": "버팀대 여러 개"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Undercarriage]@Description", "h": "caaaf39728", "ko": "하부 구조"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Support Hyphae]@Description", "h": "e63045a0b2", "ko": "받침 균사"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Mulch]@Description", "h": "bbdf30e36b", "ko": "뿌리 덮개"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Stakes]@Description", "h": "3810906e66", "ko": "말뚝"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Muscular Foot]@Description", "h": "ea673c4246", "ko": "근육질 발"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Wheels]@Description", "h": "45e561a630", "ko": "바퀴 여러 개"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Wheel]@Description", "h": "0d972afce8", "ko": "바퀴"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Dorsal Fin]@Description", "h": "4eaedeb84b", "ko": "등지느러미"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Tail Fin]@Description", "h": "13f165d668", "ko": "꼬리지느러미"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Hardpoint]@Description", "h": "49c9df0c3e", "ko": "무장 거치부"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Middle Hardpoint]@Description", "h": "e5dd2606bd", "ko": "중앙 무장 거치부"}
+{"k": "Bodies#bodyparttypevariants/bodyparttypevariant[Grafted Mirror Arm]@Description", "h": "9b4d603fda", "ko": "접붙인 거울 팔"}

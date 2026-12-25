@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="TutorialClockworkBeetlePariah" Load="Merge">
+    <part Name="Render" DisplayName="태엽 딱정벌레이자 동족의 외톨이" />
+  </object>
+</objects>

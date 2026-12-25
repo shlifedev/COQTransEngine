@@ -1,0 +1,434 @@
+{"k": "Mutations#category[Morphotypes]@DisplayName", "h": "fdd874f3ad", "ko": "{{W|형태 유형}}"}
+{"k": "Mutations#category[Morphotypes]/mutation[Chimera]@DisplayName", "h": "6c116124c3", "ko": "키메라"}
+{"k": "Mutations#category[Morphotypes]/mutation[Esper]@DisplayName", "h": "ab000169b2", "ko": "에스퍼"}
+{"k": "Mutations#category[Morphotypes]/mutation[Unstable Genome]@DisplayName", "h": "afc28056ab", "ko": "불안정한 유전체"}
+{"k": "Mutations#category[Physical]@DisplayName", "h": "3b90751ae1", "ko": "{{G|육체 변이}}"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]@DisplayName", "h": "4c427471cc", "ko": "부신 제어"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]@BearerDescription", "h": "5200e52521", "ko": "부신을 다스리는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Beak]@DisplayName", "h": "3488e6ea7e", "ko": "부리"}
+{"k": "Mutations#category[Physical]/mutation[Beak]@BearerDescription", "h": "465b7649e4", "ko": "부리를 지닌 자들"}
+{"k": "Mutations#category[Physical]/mutation[Burrowing Claws]@DisplayName", "h": "21af75961b", "ko": "굴착 발톱"}
+{"k": "Mutations#category[Physical]/mutation[Burrowing Claws]@BearerDescription", "h": "4b07a6af42", "ko": "굴을 파는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Carapace]@DisplayName", "h": "508e8053ec", "ko": "갑각"}
+{"k": "Mutations#category[Physical]/mutation[Carapace]@BearerDescription", "h": "16371cc0a5", "ko": "갑각을 두른 자들"}
+{"k": "Mutations#category[Physical]/mutation[Corrosive Gas Generation]@DisplayName", "h": "94629bee38", "ko": "부식 가스 생성"}
+{"k": "Mutations#category[Physical]/mutation[Corrosive Gas Generation]@BearerDescription", "h": "2e150bea51", "ko": "부식 가스를 내뿜는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Corrosive Gas Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Double-muscled]@DisplayName", "h": "05d000ca93", "ko": "이중 근육"}
+{"k": "Mutations#category[Physical]/mutation[Double-muscled]@BearerDescription", "h": "5af0603eb5", "ko": "근육이 두 겹인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Electrical Generation]@DisplayName", "h": "6c9a9872fa", "ko": "발전"}
+{"k": "Mutations#category[Physical]/mutation[Electrical Generation]@BearerDescription", "h": "8802b5fcae", "ko": "전기를 일으키는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]@DisplayName", "h": "f5a47ade62", "ko": "전자기 펄스"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]@BearerDescription", "h": "04ffde1c9f", "ko": "전자기 펄스를 내뿜는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]@DisplayName", "h": "d5e47713df", "ko": "화염 광선"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]@BearerDescription", "h": "76cfb690aa", "ko": "손이 불타는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]/leveltext/p/stat[HeatOnHit]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]@DisplayName", "h": "bd307319de", "ko": "빙결 광선"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]@BearerDescription", "h": "b016bce0c6", "ko": "손이 얼어붙은 자들"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]/leveltext/p/stat[CoolOnHit]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Hearing]@DisplayName", "h": "1818992fc7", "ko": "예민한 청각"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Hearing]@BearerDescription", "h": "b614b30587", "ko": "청각이 예민한 자들"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Quickness]@DisplayName", "h": "414bb04036", "ko": "비상한 신속"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Quickness]@BearerDescription", "h": "2ec54179b4", "ko": "날쌘 자들"}
+{"k": "Mutations#category[Physical]/mutation[Horns]@DisplayName", "h": "8dfe293ddc", "ko": "뿔"}
+{"k": "Mutations#category[Physical]/mutation[Horns]@BearerDescription", "h": "4f9b11035a", "ko": "뿔 돋은 자들"}
+{"k": "Mutations#category[Physical]/mutation[Horns]/leveltext/statline[Damage]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "Mutations#category[Physical]/mutation[Metamorphosis]@DisplayName", "h": "618d156647", "ko": "변신"}
+{"k": "Mutations#category[Physical]/mutation[Metamorphosis]@BearerDescription", "h": "57aa8d39b4", "ko": "모습을 바꾸는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Metamorphosis]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Arms]@DisplayName", "h": "af58868714", "ko": "여러 개의 팔"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Arms]@BearerDescription", "h": "23523c2a0d", "ko": "팔이 여럿인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Legs]@DisplayName", "h": "7649231a47", "ko": "여러 개의 다리"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Legs]@BearerDescription", "h": "bd804b68e1", "ko": "다리가 여럿인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Night Vision]@DisplayName", "h": "1c9da55978", "ko": "밤눈"}
+{"k": "Mutations#category[Physical]/mutation[Night Vision]@BearerDescription", "h": "edd6054756", "ko": "어둠을 꿰뚫어 보는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]@DisplayName", "h": "e30decba0a", "ko": "위상 이동"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]@BearerDescription", "h": "d4651330cb", "ko": "위상을 넘나드는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]@DisplayName", "h": "8bf917a7e6", "ko": "광합성 피부"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]@BearerDescription", "h": "7ad03dcf44", "ko": "살갗이 푸른 자들"}
+{"k": "Mutations#category[Physical]/mutation[Quills]@DisplayName", "h": "100fef47d8", "ko": "가시털"}
+{"k": "Mutations#category[Physical]/mutation[Quills]@BearerDescription", "h": "b049942bcd", "ko": "가시털을 두른 자들"}
+{"k": "Mutations#category[Physical]/mutation[Regeneration]@DisplayName", "h": "506eb98f49", "ko": "재생"}
+{"k": "Mutations#category[Physical]/mutation[Regeneration]@BearerDescription", "h": "194bea17f6", "ko": "몸이 되살아나는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Sleep Gas Generation]@DisplayName", "h": "a9797f1d66", "ko": "수면 가스 생성"}
+{"k": "Mutations#category[Physical]/mutation[Sleep Gas Generation]@BearerDescription", "h": "965aff009e", "ko": "수면 가스를 내뿜는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Sleep Gas Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]@DisplayName", "h": "28a0652945", "ko": "점액샘"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]@BearerDescription", "h": "7d85099ef4", "ko": "점액을 뱉는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]@DisplayName", "h": "10b5e97fdf", "ko": "방적돌기"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]@BearerDescription", "h": "6ed3dfb12c", "ko": "거미줄을 잣는 자들"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]/leveltext/statline[SpinDuration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]/leveltext/statline[SpinDuration]@Unit", "h": "5677c3d8c2", "ko": "이동 행동"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Confusing Venom)]@DisplayName", "h": "9e7bb80805", "ko": "독침 (혼란 독액)"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Confusing Venom)]@BearerDescription", "h": "4a7afa9844", "ko": "독침에 혼란 독이 맺힌 자들"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Paralyzing Venom)]@DisplayName", "h": "8b81e05fe9", "ko": "독침 (마비 독액)"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Paralyzing Venom)]@BearerDescription", "h": "995c84c85b", "ko": "독침에 마비 독이 맺힌 자들"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Poisoning Venom)]@DisplayName", "h": "b4b305bed2", "ko": "독침 (맹독)"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Poisoning Venom)]@BearerDescription", "h": "2f627e3108", "ko": "독침에 맹독이 맺힌 자들"}
+{"k": "Mutations#category[Physical]/mutation[Thick Fur]@DisplayName", "h": "9e524dd192", "ko": "두꺼운 털"}
+{"k": "Mutations#category[Physical]/mutation[Thick Fur]@BearerDescription", "h": "24247dc298", "ko": "털이 두꺼운 자들"}
+{"k": "Mutations#category[Physical]/mutation[Triple-jointed]@DisplayName", "h": "33a695fe84", "ko": "삼중 관절"}
+{"k": "Mutations#category[Physical]/mutation[Triple-jointed]@BearerDescription", "h": "38bcee0c1e", "ko": "관절이 세 겹인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Two-headed]@DisplayName", "h": "a6287ebd0d", "ko": "두 개의 머리"}
+{"k": "Mutations#category[Physical]/mutation[Two-headed]@BearerDescription", "h": "34de73123d", "ko": "머리가 둘인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Two-hearted]@DisplayName", "h": "a0d194886b", "ko": "두 개의 심장"}
+{"k": "Mutations#category[Physical]/mutation[Two-hearted]@BearerDescription", "h": "29a43e5fa9", "ko": "심장이 둘인 자들"}
+{"k": "Mutations#category[Physical]/mutation[Wings]@DisplayName", "h": "daaf17ba04", "ko": "날개"}
+{"k": "Mutations#category[Physical]/mutation[Wings]@BearerDescription", "h": "496e30e4cd", "ko": "날개 달린 자들"}
+{"k": "Mutations#category[PhysicalDefects]@DisplayName", "h": "a2face492c", "ko": "{{R|신체 결함}}"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Albino]@DisplayName", "h": "8496e9936d", "ko": "백색증"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Albino]@BearerDescription", "h": "945b939111", "ko": "몸이 새하얀 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Amphibious]@DisplayName", "h": "f51017aefc", "ko": "양서성"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Amphibious]@BearerDescription", "h": "0af63f49cf", "ko": "물과 뭍에 함께 사는 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Brittle Bones]@DisplayName", "h": "1cd49d1088", "ko": "부서지기 쉬운 뼈"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Brittle Bones]@BearerDescription", "h": "eddb41e592", "ko": "뼈가 무른 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Nerve Poppy]@DisplayName", "h": "5811f6c07c", "ko": "신경 양귀비"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Nerve Poppy]@BearerDescription", "h": "d4fa2dc0f1", "ko": "아픔을 모르는 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Carnivorous]@DisplayName", "h": "c6a86b0f08", "ko": "육식성"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Carnivorous]@BearerDescription", "h": "5f8d4e47ec", "ko": "고기만 먹는 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Cold-Blooded]@DisplayName", "h": "530e8ed94d", "ko": "냉혈"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Cold-Blooded]@BearerDescription", "h": "39808dd9f6", "ko": "피가 차가운 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Electromagnetic Impulse]@DisplayName", "h": "daaccb1668", "ko": "전자기 충동"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Electromagnetic Impulse]@BearerDescription", "h": "3a751e2150", "ko": "전자기 펄스를 다스리지 못하는 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Hooks for Feet]@DisplayName", "h": "09336cd448", "ko": "갈고리 발"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Hooks for Feet]@BearerDescription", "h": "697c42ce6a", "ko": "발이 갈고리인 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Irritable Genome]@DisplayName", "h": "56e91555aa", "ko": "과민한 유전체"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Irritable Genome]@BearerDescription", "h": "599aa3d43e", "ko": "유전체가 과민한 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Myopic]@DisplayName", "h": "330b894fb9", "ko": "근시"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Myopic]@BearerDescription", "h": "02ae37efdb", "ko": "눈이 어두운 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Spontaneous Combustion]@DisplayName", "h": "774991c7fa", "ko": "자연 발화"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Spontaneous Combustion]@BearerDescription", "h": "4e68fdba68", "ko": "저절로 불타는 자들"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Tonic Allergy]@DisplayName", "h": "8ee7b06956", "ko": "강장제 알레르기"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Tonic Allergy]@BearerDescription", "h": "17832e611d", "ko": "강장제가 몸에 받지 않는 자들"}
+{"k": "Mutations#category[Mental]@DisplayName", "h": "5c0d03a787", "ko": "{{G|정신 변이}}"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]@DisplayName", "h": "8aa6b49cfc", "ko": "홀리기"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]@BearerDescription", "h": "7212a3c80b", "ko": "홀리는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]@BiomeEpithet", "h": "676d88530c", "ko": "찬가"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]@DisplayName", "h": "af1edb1377", "ko": "무성한 발아"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]@BearerDescription", "h": "edf58c6ee9", "ko": "심령 정원사들"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]@BiomeAdjective", "h": "767c2d644d", "ko": "움트는"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]@DisplayName", "h": "a82edfb0bf", "ko": "투시"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]@BearerDescription", "h": "fe23a94d4a", "ko": "멀리 꿰뚫어 보는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]@BiomeEpithet", "h": "de4e3f10a0", "ko": "판옵티콘"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/description@#", "h": "67aac5bac0", "ko": "가까운 지역을 잠시 꿰뚫어 본다."}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext/statline[VisionRadius]@DisplayName", "h": "ed39719d18", "ko": "시야 반경"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext/statline[VisionDuration]@DisplayName", "h": "41a5ab68fd", "ko": "시야 지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext/statline[VisionDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext/statline[Cooldown]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]@DisplayName", "h": "68b8d436c0", "ko": "혼란"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]@BearerDescription", "h": "b6675ebab2", "ko": "수수께끼를 내는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]@BiomeEpithet", "h": "e43ca0b716", "ko": "심령의 미로"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/description@#", "h": "4de081bdac", "ko": "주변의 적을 혼란시킨다."}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]@DisplayName", "h": "cb3fe2d960", "ko": "냉기 조작"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]@BearerDescription", "h": "a55c2ffce8", "ko": "냉기술사들"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]@BiomeEpithet", "h": "5e36eed8aa", "ko": "서리 초원"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[DamageRound1]@DisplayName", "h": "0ff89a7c99", "ko": "1턴 피해"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[DamageRound2]@DisplayName", "h": "0e7c518256", "ko": "2턴 피해"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[DamageRound3]@DisplayName", "h": "68fda0a87a", "ko": "3턴 피해"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]@DisplayName", "h": "1a61eb40ec", "ko": "붕괴"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]@BearerDescription", "h": "c32a7f67c4", "ko": "몸을 흩뜨리는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]@BiomeAdjective", "h": "95d2f86ffe", "ko": "빠르게 공명하는"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/description@#", "h": "12bbc789f4", "ko": "주변의 물질을 분해한다."}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/leveltext/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/leveltext/statline[DamageNonStructural]@DisplayName", "h": "7aa862d909", "ko": "비구조물 피해"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/leveltext/statline[DamageStructural]@DisplayName", "h": "19e35e6f9b", "ko": "구조물 피해"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Domination]@DisplayName", "h": "0a5607b199", "ko": "지배"}
+{"k": "Mutations#category[Mental]/mutation[Domination]@BearerDescription", "h": "1f247f5843", "ko": "남의 의지를 지배하는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Domination]@BiomeEpithet", "h": "bd9ae4dbd1", "ko": "의지의 극장"}
+{"k": "Mutations#category[Mental]/mutation[Domination]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Domination]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]@DisplayName", "h": "05362cc0f3", "ko": "자아 투사"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]@BearerDescription", "h": "2f1478b64c", "ko": "물질계에 자아를 투사하는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]@BiomeAdjective", "h": "1db062dd0f", "ko": "심령이 굴절하는"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]/description@#", "h": "1ad9a3d09c", "ko": "순수한 의지의 힘만으로 기이한 육체적 기량을 발휘한다."}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]@DisplayName", "h": "b025fc71ae", "ko": "역장 방울"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]@BearerDescription", "h": "d4f1b8db25", "ko": "방울 속에 사는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]@BiomeAdjective", "h": "73ecf9898b", "ko": "방울이 이는"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]/description@#", "h": "740056af4a", "ko": "주변에 역장을 생성한다."}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]@DisplayName", "h": "ca85c4cd4d", "ko": "역장 벽"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]@BearerDescription", "h": "eab8d6f8d9", "ko": "역장 벽을 쌓는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]@BiomeEpithet", "h": "bc5ccb85b1", "ko": "역장의 보루"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]/description@#", "h": "3114a73d2b", "ko": "적으로부터 몸을 지키는 역장 벽을 생성한다."}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]@DisplayName", "h": "27fdab07df", "ko": "점화"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]@BearerDescription", "h": "2430a700e7", "ko": "불을 붙이는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]@BiomeAdjective", "h": "775a9ecb6c", "ko": "불씨가 이는"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]@DisplayName", "h": "65d3759931", "ko": "빛 조작"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]@BearerDescription", "h": "4546091d87", "ko": "빛을 다루는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]@BiomeAdjective", "h": "fddf244089", "ko": "빛이 밝힌"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]/leveltext/statline[LaserDamageInc]@DisplayName", "h": "b10c5cf870", "ko": "레이저 피해 증가분"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]/leveltext/statline[LaserPen]@DisplayName", "h": "e443753e46", "ko": "레이저 관통"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]/leveltext/p/stat[AmbientRegrowthDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]@DisplayName", "h": "20ac0d9a39", "ko": "집단 정신"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]@BearerDescription", "h": "b2998fe59c", "ko": "집단 정신에 닿은 자들"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]@BiomeEpithet", "h": "9aaaa2a025", "ko": "정신의 집회"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]/leveltext/statline[CooldownNoWillpower]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]/leveltext/statline[CooldownNoWillpower]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]@DisplayName", "h": "c2ff54db72", "ko": "정신 거울"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]@BearerDescription", "h": "20a4b69125", "ko": "정신으로 되비추는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]@BiomeEpithet", "h": "cd58eb426d", "ko": "거울 초원"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]@DisplayName", "h": "d1cda711a4", "ko": "예지"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]@BearerDescription", "h": "3c5e637738", "ko": "앞날을 아는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]@BiomeEpithet", "h": "4c1c031036", "ko": "미래의 터"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Psychometry]@DisplayName", "h": "e882aad766", "ko": "사이코메트리"}
+{"k": "Mutations#category[Mental]/mutation[Psychometry]@BearerDescription", "h": "aa396d0b10", "ko": "물건의 기억을 읽는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Psychometry]@BiomeAdjective", "h": "9924aa5413", "ko": "지난날이 비치는"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]@DisplayName", "h": "4c685b4ac0", "ko": "화염 조작"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]@BearerDescription", "h": "8abb229d9c", "ko": "화염술사들"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]@BiomeEpithet", "h": "09d2fa856f", "ko": "불꽃 초원"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[DamageRound1]@DisplayName", "h": "0ff89a7c99", "ko": "1턴째 피해"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[DamageRound2]@DisplayName", "h": "0e7c518256", "ko": "2턴째 피해"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[DamageRound3]@DisplayName", "h": "68fda0a87a", "ko": "3턴째 피해"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Sense Psychic]@DisplayName", "h": "90312ba5b4", "ko": "심령 감지"}
+{"k": "Mutations#category[Mental]/mutation[Sense Psychic]@BearerDescription", "h": "0e097eb0eb", "ko": "심령을 느끼는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Sense Psychic]@BiomeAdjective", "h": "842df0e20f", "ko": "벌거벗은"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]@DisplayName", "h": "fe7f2c7cb3", "ko": "시공간 와류"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]@BearerDescription", "h": "a3a2f9592e", "ko": "공간을 접는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]@BiomeAdjective", "h": "08fcd3a362", "ko": "뒤틀린"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]/leveltext/statline[BonusDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]@DisplayName", "h": "c79652b8cb", "ko": "기절 역장"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]@BearerDescription", "h": "6b503fba38", "ko": "염력을 쓰는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]@BiomeAdjective", "h": "967527f0cf", "ko": "염력이 감도는"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/leveltext/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/leveltext/statline[DamageIncrement]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]@DisplayName", "h": "164f8a57cf", "ko": "정신 파열"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]@BearerDescription", "h": "b787027467", "ko": "정신을 찢는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]@BiomeEpithet", "h": "a5751ecc40", "ko": "심령의 묘지"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]/leveltext/statline[DamageIncrement]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]@DisplayName", "h": "b4641216eb", "ko": "생기 흡수"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]@BearerDescription", "h": "d0c7ddf5fe", "ko": "생명을 빠는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]@BiomeEpithet", "h": "02929d0d00", "ko": "도살의 들판"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Telepathy]@DisplayName", "h": "61560bda67", "ko": "텔레파시"}
+{"k": "Mutations#category[Mental]/mutation[Telepathy]@BearerDescription", "h": "c08e956d98", "ko": "생각을 나누는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Telepathy]@BiomeAdjective", "h": "f2d8bd52bf", "ko": "생각이 오가는"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]@DisplayName", "h": "f5ca38d9f2", "ko": "순간이동"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]@BearerDescription", "h": "3fc053e015", "ko": "순간이동하는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]@BiomeEpithet", "h": "4267806878", "ko": "시공간 카르스트"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]/leveltext/statline[UncertaintyRadius]@DisplayName", "h": "60cd7d5d2b", "ko": "불확실성 반경"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]@DisplayName", "h": "8e201b441c", "ko": "타인 순간이동"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]@BearerDescription", "h": "3d6d3958fd", "ko": "남을 순간이동시키는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]@BiomeEpithet", "h": "397919fab0", "ko": "은둔처"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]@DisplayName", "h": "6c9912e2f9", "ko": "시간 팽창"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]@BearerDescription", "h": "68d2e33fa5", "ko": "시간을 늘이는 자들"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]@BiomeEpithet", "h": "0aa7f9ae09", "ko": "시간의 프리즘"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]@DisplayName", "h": "19fc232d0a", "ko": "시간 둔주"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]@BearerDescription", "h": "34024eba57", "ko": "시간의 도망자들"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]@BiomeEpithet", "h": "c650369c60", "ko": "시공간의 중추"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]/leveltext/statline[Copies]@DisplayName", "h": "58d744ee4c", "ko": "분신 수"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "Mutations#category[MentalDefects]@DisplayName", "h": "8c9a31528e", "ko": "{{R|정신 결함}}"}
+{"k": "Mutations#category[MentalDefects]/mutation[Amnesia]@DisplayName", "h": "9a44de3b89", "ko": "기억상실"}
+{"k": "Mutations#category[MentalDefects]/mutation[Amnesia]@BearerDescription", "h": "3d3d7253c7", "ko": "기억하지 못하는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Amnesia]@BiomeAdjective", "h": "001f72ff8f", "ko": "과거 없는"}
+{"k": "Mutations#category[MentalDefects]/mutation[Blinking Tic]@DisplayName", "h": "00f7a330b1", "ko": "점멸 틱"}
+{"k": "Mutations#category[MentalDefects]/mutation[Blinking Tic]@BearerDescription", "h": "fe2cd5d0d1", "ko": "순간이동을 참지 못하는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Blinking Tic]@BiomeAdjective", "h": "a746c58d52", "ko": "점멸하는"}
+{"k": "Mutations#category[MentalDefects]/mutation[Dystechnia]@DisplayName", "h": "b3a0356c3b", "ko": "기술 난독증"}
+{"k": "Mutations#category[MentalDefects]/mutation[Dystechnia]@BearerDescription", "h": "dc33db0fba", "ko": "복잡한 기술 앞에서 얼이 빠지는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Dystechnia]@BiomeAdjective", "h": "44f008941c", "ko": "퇴행하는"}
+{"k": "Mutations#category[MentalDefects]/mutation[Evil Twin]@DisplayName", "h": "dff036e1c9", "ko": "사악한 쌍둥이"}
+{"k": "Mutations#category[MentalDefects]/mutation[Evil Twin]@BiomeEpithet", "h": "713ca1c9d4", "ko": "자아의 집회"}
+{"k": "Mutations#category[MentalDefects]/mutation[Narcolepsy]@DisplayName", "h": "4d0d0d8d31", "ko": "기면증"}
+{"k": "Mutations#category[MentalDefects]/mutation[Narcolepsy]@BearerDescription", "h": "c1e4970f7d", "ko": "시도 때도 없이 잠드는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Narcolepsy]@BiomeAdjective", "h": "3bf35c1bdf", "ko": "졸음에 겨운"}
+{"k": "Mutations#category[MentalDefects]/mutation[Psionic Migraines]@DisplayName", "h": "2b765bab57", "ko": "사이오닉 편두통"}
+{"k": "Mutations#category[MentalDefects]/mutation[Psionic Migraines]@BearerDescription", "h": "5860c821e2", "ko": "사이오닉 편두통을 앓는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Psionic Migraines]@BiomeAdjective", "h": "62b49d8045", "ko": "귀청을 찢는"}
+{"k": "Mutations#category[MentalDefects]/mutation[Quantum Jitters]@DisplayName", "h": "e980fe97de", "ko": "양자 떨림"}
+{"k": "Mutations#category[MentalDefects]/mutation[Quantum Jitters]@BearerDescription", "h": "292a5b7cc4", "ko": "양자적으로 불확실한 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Quantum Jitters]@BiomeAdjective", "h": "e150f0ff63", "ko": "파르르 떨리는"}
+{"k": "Mutations#category[MentalDefects]/mutation[Socially Repugnant]@DisplayName", "h": "3519df9702", "ko": "사회적 혐오"}
+{"k": "Mutations#category[MentalDefects]/mutation[Socially Repugnant]@BearerDescription", "h": "2d80430094", "ko": "누구에게나 미움받는 자들"}
+{"k": "Mutations#category[MentalDefects]/mutation[Socially Repugnant]@BiomeEpithet", "h": "07891d70ce", "ko": "비참한 자들의 집회"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]/leveltext/p/stat[MutationBonus]@Unit", "h": "9f0d66272a", "ko": "등급"}
+{"k": "Mutations#category[Physical]/mutation[Burrowing Claws]/leveltext/p/stat[WallHits]@Unit", "h": "2fa5b140bb", "ko": "회 관통 타격"}
+{"k": "Mutations#category[Physical]/mutation[Horns]/leveltext/statline[ToHitBonus]@DisplayName", "h": "396c343c5d", "ko": "명중 보너스"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]/leveltext/p/stat[DurationDay]@Unit", "h": "a2620cbc10", "ko": "일"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]/leveltext/p/stat[StarchServings]@Unit", "h": "f036766682", "ko": "회분"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Confusing Venom)]/leveltext/statline[Cooldown]@DisplayName", "h": "5af5cef638", "ko": "독침 찌르기 재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Paralyzing Venom)]/leveltext/statline[Cooldown]@DisplayName", "h": "5af5cef638", "ko": "독침 찌르기 재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Poisoning Venom)]/leveltext/statline[Cooldown]@DisplayName", "h": "5af5cef638", "ko": "독침 찌르기 재사용 대기시간"}
+{"k": "Mutations#category[Physical]/mutation[Wings]/leveltext/p/stat[JumpDistanceBonus]@Unit", "h": "bfed89e80e", "ko": "칸"}
+{"k": "Mutations#category[Physical]/mutation[Wings]/leveltext/p/stat[ChargeDistanceBonus]@Unit", "h": "bfed89e80e", "ko": "칸"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/description@#", "h": "ac443e811f", "ko": "정신력으로 주변 구역을 차갑게 식힌다."}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]/leveltext/statline[BonusDuration]@DisplayName", "h": "2ea4b70af7", "ko": "추가 지속 시간"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]/leveltext/p/stat[HP]@Unit", "h": "7d9888eeac", "ko": "HP"}
+{"k": "Mutations#category[MentalDefects]/mutation[Evil Twin]@BearerDescription", "h": "5a211d4019", "ko": "도플갱어가 있는 자들"}
+{"k": "Mutations#category[Morphotypes]/mutation[Chimera]/description@*", "h": "578f74cd19", "ko": "<p>신체 변이만 발현하며, 새 변이를 발현할 때 주어지는 선택지도 모두 신체 변이다.</p>\n<br />\n<p>새 변이를 발현할 때마다 선택지 하나에는 무작위로 새 사지가 자라는 효과가 함께 붙는다.</p>"}
+{"k": "Mutations#category[Morphotypes]/mutation[Esper]/description@*", "h": "c88cb38a4d", "ko": "<p>정신 변이만 발현하며, 새 변이를 발현할 때 주어지는 선택지도 모두 정신 변이다.</p>"}
+{"k": "Mutations#category[Morphotypes]/mutation[Unstable Genome]/description@*", "h": "2f768cfee5", "ko": "<p>이 변이를 구매할 때마다 변이를 하나 더 얻지만, 바로 발현하지는 않는다.</p>\n<p>레벨이 오를 때마다 33% 확률로 유전체가 불안정해져 무작위 변이 3가지 중 하나를 고를 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]/description@*", "h": "518a269990", "ko": "<p>체내 아드레날린 분비를 조절한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Adrenal Control]/leveltext@*", "h": "02a0e090c6", "ko": "<p><stat Name=\"Duration\" /> 동안 체내 아드레날린 분비를 늘릴 수 있다.</p>\n<p>아드레날린이 흐르는 동안 신속이 <stat Name=\"QuicknessBonus\" /> 증가하고, 다른 신체 변이가 <stat Name=\"MutationBonus\" Unit=\"rank\" /> 오른다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]/leveltext@*", "h": "c0040a47c0", "ko": "<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 서리 광선을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>근접 공격 시 상대 온도 <stat Name=\"CoolOnHit\" Unit=\"degree\" /></p>"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Hearing]/description@*", "h": "a4a492d8c6", "ko": "<p>기이할 만큼 예민한 청각을 지니고 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Hearing]/leveltext@*", "h": "db72128927", "ko": "<p>반경 <stat Name=\"Radius\" /> 이내에서 생물의 기척을 감지한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>근처에서 감지한 생물을 일정 확률로 감정한다.</p></case>\n<default><p>{{rules|근처에서 감지한 생물을 감정할 확률 증가}}</p></default>\n</switch>"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Quickness]/description@*", "h": "3cf64d21af", "ko": "<p>엄청난 속도를 타고났다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Heightened Quickness]/leveltext@*", "h": "2f716ebcc4", "ko": "<p>신속 +<stat Name=\"SpeedBonus\" /></p>"}
+{"k": "Mutations#category[Physical]/mutation[Horns]/description@*", "h": "05e1966369", "ko": "<p><gametext>머리에서 =horns.name|이= 솟아 나와 있다.</gametext></p>"}
+{"k": "Mutations#category[Physical]/mutation[Horns]/leveltext@*", "h": "597d938486", "ko": "<p>근접 공격 시 20% 확률로 상대를 들이받는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage increment\" />\n<statline Name=\"ToHitBonus\" DisplayName=\"To-hit bonus\" />\n<switch Name=\"LevelMode\">\n<case Value=\"BleedBonus\"><p>{{rules|출혈 내성 굴림 난이도와 출혈 강도 증가}}</p></case>\n<case Value=\"LevelUp\"><p>{{rules|출혈 내성 굴림 난이도 증가}}</p></case>\n<default><p>들이받기 공격은 출혈을 일으킬 수 있다.</p></default>\n</switch>\n<p><gametext>=horns.name|은= 단검 계열 자연 무기다.</gametext></p>\n<p>AV +<stat Name=\"AV\" /></p>\n<p>투구를 착용할 수 없다.</p>\n<p><gametext>{{w|=faction:Antelopes|과=}} {{w|=faction:Goatfolk=}} 평판 +100</gametext></p>"}
+{"k": "Mutations#category[Physical]/mutation[Metamorphosis]/description@*", "h": "bd4f0a5da8", "ko": "<p>손이 닿은 어떤 생물의 모습으로든 변한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Metamorphosis]/leveltext@*", "h": "1b06f89add", "ko": "<p>레벨 <stat Name=\"MaxLevel\" /> 이하인 생물의 모습으로만 변할 수 있다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Arms]/description@*", "h": "c062dd0893", "ko": "<p>팔이 한 쌍 더 달려 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Arms]/leveltext@*", "h": "80c79b6c8d", "ko": "<p>근접 공격을 할 때마다 여분의 팔이 각각 <stat Name=\"AttackChance\" />% 확률로 추가 근접 공격을 가한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Legs]/description@*", "h": "9278833379", "ko": "<p>다리가 한 쌍 더 달려 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Multiple Legs]/leveltext@*", "h": "2591240fed", "ko": "<p>이동 속도 +<stat Name=\"MoveSpeed\" /></p>\n<p>운반 한도 +<stat Name=\"CarryCapacity\" />%</p>"}
+{"k": "Mutations#category[Physical]/mutation[Night Vision]/description@*", "h": "5791139fd5", "ko": "<p>어둠 속에서도 앞이 보인다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]/description@*", "h": "2b670fa0c2", "ko": "<p>잠시 동안 위상을 바꿔 단단한 물체를 통과할 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Phasing]/leveltext@*", "h": "06969ea20d", "ko": "<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Poisoning Venom)]/leveltext@*", "h": "3706d5ac43", "ko": "<p>근접 공격 시 20% 확률로 상대를 독침<gametext>(=pv=<stat Name=\"StingerPen\" /> =damage=<stat Name=\"StingerDamage\" /></gametext>)으로 찌른다.</p>\n<p>독침은 장검이며 한 번만 관통한다.</p>\n<p>돌진이나 찌르기 시에는 항상 독침으로 공격한다.</p>\n<p>독침으로 피해를 입히면 독을 주입한다(독침이 주 무기일 때는 20% 확률).</p>\n<p>'독침 찌르기' 사용 능력을 쓰면 독침으로 공격해 자동으로 명중하고 관통한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Sting cooldown\" />\n<p>독은 상대를 <stat Name=\"Duration\" /> 동안 중독시킨다(피해 증가량 <stat Name=\"PoisonDamage\" />).</p>\n<p>{{w|거미류}} 평판 +200</p>"}
+{"k": "Mutations#category[Physical]/mutation[Thick Fur]/description@*", "h": "d603487ace", "ko": "<p>두꺼운 털이 온몸을 덮어 혹독한 날씨를 막아 준다.</p>\n<p />\n<p>열 저항 +5</p>\n<p>냉기 저항 +5</p>\n<p>{{w|유인원}}, {{w|개코원숭이}}, {{w|곰}}, {{w|풀 뜯는 쾌락주의자}} 평판 +100</p>"}
+{"k": "Mutations#category[Physical]/mutation[Triple-jointed]/description@*", "h": "55b4fc6e44", "ko": "<p>관절이 보통보다 훨씬 멀리까지 늘어난다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Triple-jointed]/leveltext@*", "h": "2027f092d9", "ko": "<p>민첩 +<stat Name=\"Agility\" /></p>\n<p>전력 질주와 민첩을 요구하는 기술을 사용한 뒤 <stat Name=\"Chance\" />% 확률로 재사용 대기시간이 적용되지 않는다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Two-headed]/description@*", "h": "4ce85763ba", "ko": "<p>머리가 둘이다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Two-headed]/leveltext@*", "h": "8c306868d2", "ko": "<p>정신 행동의 행동 비용이 <stat Name=\"MentalActionDiscount\" />% 줄어든다.</p>\n<p>처음 걸렸을 때와 매 턴 <stat Name=\"ShakeOff\" />% 확률로 해로운 정신 상태 이상을 떨쳐 낸다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Two-hearted]/description@*", "h": "2cd1fc2821", "ko": "<p>심장이 둘이다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Two-hearted]/leveltext@*", "h": "12327987f5", "ko": "<p>건강 +<stat Name=\"Toughness\" /></p>\n<p><stat Name=\"SprintBonus\" />% 더 오래 전력 질주할 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Wings]/description@*", "h": "e44a9b4b6b", "ko": "<p>하늘을 난다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Wings]/leveltext@*", "h": "03f7a7d95c", "ko": "<p>세계 지도에서 <stat Name=\"WorldMapTravelSpeed\" />배 속도로 이동한다.</p>\n<p>길을 잃을 확률이 <stat Name=\"LostSaveBonus\" />% 줄어든다.</p>\n<p>야외에서는 날 수 있다. 비행 중에는 지상 생물의 근접 공격에 맞지 않는다.</p>\n<p><stat Name=\"CrashChance\" />% 확률로 어설프게 땅에 떨어진다.</p>\n<p>전력 질주 시 이동 속도 <stat Name=\"SprintingMoveSpeedBonus\" Filters=\"signed\" />%</p>\n<p><stat Name=\"JumpDistanceBonus\" Unit=\"square\" /> 더 멀리 도약할 수 있다.</p>\n<p><stat Name=\"ChargeDistanceBonus\" Unit=\"square\" /> 더 멀리 돌진할 수 있다.</p>\n<p>{{w|새}}와 {{w|날개 달린 포유류}} 평판 +300</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Albino]/description@*", "h": "e986bf4425", "ko": "<p>피부와 머리카락, 눈에 색소가 없다.</p>\n<br />\n<p>햇빛 아래에서는 체력을 평소의 5분의 1 속도로 재생한다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Amphibious]/description@*", "h": "6fea7780a6", "ko": "<p>맑은 물로 피부를 촉촉하게 유지해야 한다.</p>\n<br />\n<p>물을 마시는 대신 몸에 부어 갈증을 푼다.</p>\n<p>평소보다 물이 약 3분의 2 더 필요하다.</p>\n<p>{{w|개구리}} 평판 +100</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Brittle Bones]/description@*", "h": "22f5f67883", "ko": "<p>뼈가 쉽게 부서진다.</p>\n<br />\n<p>타격 공격이나 추락을 비롯한 충격 피해를 50% 더 입는다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Nerve Poppy]/description@*", "h": "46643865cb", "ko": "<p>통각이 발달하지 않았다.</p>\n<br />\n<p>정확한 체력 수치 대신 대략적인 몸 상태만 알 수 있다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Carnivorous]/description@*", "h": "68dc54dc5f", "ko": "<p>오직 고기만 먹는다.</p>\n<br />\n<p>고기가 아닌 음식으로는 배가 차지 않는다.</p>\n<p>고기가 아닌 날음식을 먹으면 50% 확률로 2시간 동안 앓음 상태가 된다.</p>\n<p>식물이나 균류 재료로는 요리할 수 없다.</p>\n<p>날고기를 먹어도 앓음 상태가 되지 않는다.</p>\n<p>굶주림 상태가 아니어도 날고기를 먹을 수 있다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Cold-Blooded]/description@*", "h": "3b8214bbd8", "ko": "<p>활력이 온도에 따라 달라진다. 온도가 높을수록 생기가 돌고, 낮을수록 무기력해진다.</p>\n<br />\n<p>기본 신속이 10 감소한다.</p>\n<p>온도가 올라갈수록 신속이 증가하고, 내려갈수록 감소한다.</p>\n<p>{{w|껍데기 없는 파충류}} 평판 +100</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Electromagnetic Impulse]/description@*", "h": "c387510374", "ko": "<p>의지와 상관없이 전자기 펄스를 방출해 주변의 로봇과 유물을 비활성화한다.</p>\n<br />\n<p>전투 중 매 턴 낮은 확률로 반경 3의 전자기 펄스를 방출해 로봇과 유물(소지한 것 포함)을 11-20턴 동안 비활성화한다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Hooks for Feet]/description@*", "h": "4f2adcf358", "ko": "<p>발 대신 <stat Name=\"BlueprintName\" Filters=\"이\" /> 달려 있다.</p>\n<br />\n<p>신발을 신을 수 없다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Irritable Genome]/description@*", "h": "4671c18f5a", "ko": "<p>유전체가 과민하고 예측할 수 없다.</p>\n<br />\n<p>변이 점수를 쓸 때마다 다음에 얻는 변이 점수가 무작위로 쓰인다.</p>\n<p>새 변이를 구매할 때마다 셋 중 하나를 고르는 대신 무작위 변이를 얻는다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Myopic]/description@*", "h": "6f9902f7fe", "ko": "<p>근시가 있다.</p>\n<br />\n<p>반경 10까지만 볼 수 있다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Spontaneous Combustion]/description@*", "h": "618fc60f1e", "ko": "<p>저절로 불길에 휩싸인다.</p>\n<br />\n<p>전투 중 매 턴 낮은 확률로 저절로 불길에 휩싸인다.</p>"}
+{"k": "Mutations#category[PhysicalDefects]/mutation[Tonic Allergy]/description@*", "h": "f7d5ed28b9", "ko": "<p>강장제 알레르기가 있다.</p>\n<br />\n<p>돌연변이 체질이 강장제에 이상 반응을 일으킬 확률이 33%로 높아진다.</p>\n<p>연고나 우버노스트럼 강장제에 이런 이상 반응이 일어나면 다른 강장제 효과 중 하나가 무작위로 적용된다. 치유 효과는 그대로 받는다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]/description@*", "h": "6d73417dff", "ko": "<p>가까운 생물을 홀려 충실히 따르게 한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Beguiling]/leveltext@*", "h": "c4f61b4bc2", "ko": "<p>의식이 있는 생물 대상 정신 공격</p>\n<p>성공 판정: {{rules|변이 등급}} 또는 자아 보정치(더 높은 값) + 캐릭터 레벨 + 1d8 vs. 방어자 MA + 캐릭터 레벨</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<p>홀린 생물: 추가 체력 +<stat Name=\"BonusHP\" /></p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]/description@*", "h": "bb624efa80", "ko": "<p>가까운 구역에 식물이 저절로 자라나게 해 적을 방해한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Burgeoning]/leveltext@*", "h": "6cc3ef5340", "ko": "<statline Name=\"Range\" DisplayName=\"Range\" />\n<p>범위: <stat Name=\"Area\" /> + 인접한 칸으로 자라남</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\" />\n<default><p>{{rules|더 강력한 식물 소환}}</p></default>\n</switch>\n<p>{{w|초목 연합}} 평판 +200</p>"}
+{"k": "Mutations#category[Mental]/mutation[Clairvoyance]/leveltext@*", "h": "8a1d50303e", "ko": "<statline Name=\"VisionRadius\" DisplayName=\"Vision radius\" />\n<statline Name=\"VisionDuration\" DisplayName=\"Vision duration\" Unit=\"round\" />\n<statline Name=\"Cooldown\" Unit=\"round\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Confusion]/leveltext@*", "h": "0636fa2503", "ko": "<p>영향을 받은 생물은 반쯤 무작위로 행동하며 정신 능력에 -<stat Name=\"Penalty\" /> 페널티를 받는다.</p>\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Cryokinesis]/leveltext@*", "h": "86c4e6286c", "ko": "<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p><stat Name=\"Duration\" /> 동안 해당 구역을 차갑게 식혀 피해를 주고 얼어붙게 한다.</p></case>\n<case Value=\"raise\"><p>{{rules|온도 냉각 강도 증가}}</p></case>\n<default><p>{{rules|온도 냉각 강도 감소}}</p></default>\n</switch>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageRound1\" DisplayName=\"Round 1 damage\" />\n<statline Name=\"DamageRound2\" DisplayName=\"Round 2 damage\" />\n<statline Name=\"DamageRound3\" DisplayName=\"Round 3 damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Disintegration]/leveltext@*", "h": "c67ea7a1c9", "ko": "<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageNonStructural\" DisplayName=\"Damage to non-structural objects\" />\n<statline Name=\"DamageStructural\" DisplayName=\"Damage to structural objects\" />\n<p>이 능력을 사용한 뒤 3턴 동안 탈진 상태가 된다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Domination]/description@*", "h": "aff51240f1", "ko": "<p>자신의 몸이 휴면 상태에 놓인 동안 인접한 생물의 정신을 옥죄어 행동을 조종한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Domination]/leveltext@*", "h": "623235b831", "ko": "<p>의식이 있는 생물 대상 정신 공격</p>\n<p>성공 판정: {{rules|변이 등급}} 또는 자아 보정치(더 높은 값) + 캐릭터 레벨 + 1d8 vs. 방어자 MA + 캐릭터 레벨</p>\n<p>사거리: 1</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]/description@*", "h": "9375d2ccbe", "ko": "<p>건강한 초록빛 피부로 햇빛을 흡수해 기력을 채운다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Photosynthetic Skin]/leveltext@*", "h": "cd129f1071", "ko": "<p>식사 대신 햇빛을 쬐어 <stat Name=\"DurationDay\" Unit=\"day\" /> 동안 특별한 소화 효과를 얻을 수 있다: 자연 치유 속도 +<stat Name=\"BonusRegen\" />, 신속 +<stat Name=\"BonusQuickness\" /></p>\n<p>햇빛 아래에 있으면 요리 재료로 쓸 수 있는 녹말과 리그닌이 쌓인다 (각각 최대 <stat Name=\"StarchServings\" Unit=\"serving\" />).</p>\n<p>초목과 같은 칸에 있을 때 DV +<stat Name=\"BonusCamoflage\" /></p>\n<p>{{w|뿌리}}, {{w|나무}}, {{w|덩굴}}, {{w|초목 연합}} 평판 +200</p>"}
+{"k": "Mutations#category[Physical]/mutation[Quills]/description@*", "h": "b6ef8266f8", "ko": "<p>바늘처럼 뾰족한 가시털 수백 개가 온몸을 뒤덮고 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Quills]/leveltext@*", "h": "82fbcf133f", "ko": "<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p><stat Name=\"Quills\" /> <stat Name=\"MaxQuills\" />개</p></case>\n<default><p><stat Name=\"Quills\" /> +{{rules|80-120}}개</p></default>\n</switch>\n<p><stat Name=\"Quills\" />의 10%를 주위로 일제히 쏘아낼 수 있다 (<gametext>=pv=<stat Name=\"QuillPen\" /> =damage=<stat Name=\"QuillDamage\" /></gametext>).</p>\n<p>턴당 약 <stat Name=\"RegenRate\" />개씩 <stat Name=\"Quills\" Filters=\"을\" /> 재생한다.</p>\n<p><stat Name=\"Quills\" Filters=\"이\" /> 절반 이상 남아 있으면 AV +<stat Name=\"AV\" /> (그렇지 않으면 AV +<stat Name=\"AVWithPenalty\" />)</p>\n<p>근접 공격하는 생물이 <stat Name=\"Quills\" />에 찔릴 수 있다. 이때 약 1%가 부러지며, 부러진 <stat Name=\"Quill\" /> 하나당 피해의 3%를 반사한다.</p>\n<p>몸 방어구 착용 불가</p>\n<p>다른 생물의 <stat Name=\"Quills\" />에 면역</p>"}
+{"k": "Mutations#category[Physical]/mutation[Regeneration]/description@*", "h": "acbe225604", "ko": "<p>상처가 매우 빠르게 아문다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Regeneration]/leveltext@*", "h": "3edcd0ab45", "ko": "<p>전투 중에도 자연 치유 속도가 온전히 적용된다.</p>\n<p>자연 치유 속도 +<stat Name=\"RegenBonus\" />%</p>\n<p>매 턴 <stat Name=\"RegenChance\" />% 확률로 잃은 사지가 다시 자란다.</p>\n<switch Name=\"NoDecapitate\">\n<case Value=\"false\" />\n<default><p>{{rules|머리가 잘리지 않는다.}}</p></default>\n</switch>\n<switch Name=\"LevelBelow5\">\n<case Value=\"true\"><p>매 턴 <stat Name=\"DebuffChance\" />% 확률로 {{rules|경미한 신체 약화 효과}} 하나를 무작위로 제거한다.</p></case>\n<default><p>매 턴 <stat Name=\"DebuffChance\" />% 확률로 {{rules|신체 약화 효과}} 하나를 무작위로 제거한다.</p></default>\n</switch>"}
+{"k": "Mutations#category[Physical]/mutation[Sleep Gas Generation]/description@*", "h": "05b301ecde", "ko": "<p>주위로 <stat Name=\"GasName\" Filters=\"을\" /> 한꺼번에 내뿜는다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Sleep Gas Generation]/leveltext@*", "h": "c675db4fc4", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 내뿜는다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n<default />\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Slime Glands]/description@*", "h": "cc749a0ce1", "ko": "<p>끈적한 점액을 만들어 내어 대상을 향해 뱉을 수 있다.</p>\n<br />\n<p>일정 범위를 점액으로 뒤덮는다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>점액 위를 미끄러지지 않고 걸을 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]/description@*", "h": "8c17b10fd1", "ko": "<p>끈적한 비단 거미줄을 자아낼 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Spinnerets]/leveltext@*", "h": "09309da514", "ko": "<p>실을 자아내는 동안 움직이면 지나간 자리에 거미줄을 남긴다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"true\" />\n<default><p>{{rules|거미줄 강도 증가}}</p></default>\n</switch>\n<statline Name=\"SpinDuration\" DisplayName=\"Duration\" Unit=\"move action\" />\n<saveline Name=\"MoveSave\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>발이 묶이지 않는다.</p>\n<p>{{w|거미류}} 평판 +300</p>"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Confusing Venom)]/description@*", "h": "0601e030fb", "ko": "<p>독침이 달린 꼬리가 있어 적에게 <stat Name=\"VenomType\" /> 독을 주입한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Confusing Venom)]/leveltext@*", "h": "750969ad59", "ko": "<p>근접 공격 시 20% 확률로 상대를 독침으로 찌른다 (<gametext>=pv=<stat Name=\"StingerPen\" /> =damage=<stat Name=\"StingerDamage\" /></gametext>).</p>\n<p>독침은 장검으로 취급되며 한 번만 관통한다.</p>\n<p>돌진이나 찌르기 시 항상 독침으로 공격한다.</p>\n<p>독침으로 피해를 주면 독을 주입한다 (독침이 주 무기이면 20% 확률로만 주입).</p>\n<p>'독침 찌르기' 사용 능력으로 상대를 독침으로 공격할 수 있으며, 자동으로 명중하고 관통한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Sting cooldown\" />\n<p>독이 <stat Name=\"Duration\" /> 동안 상대를 혼란에 빠뜨린다.</p>\n<p>{{w|거미류}} 평판 +200</p>"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Paralyzing Venom)]/description@*", "h": "0601e030fb", "ko": "<p>독침이 달린 꼬리가 있어 적에게 <stat Name=\"VenomType\" /> 독을 주입한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Paralyzing Venom)]/leveltext@*", "h": "472e50f950", "ko": "<p>근접 공격 시 20% 확률로 상대를 독침으로 찌른다 (<gametext>=pv=<stat Name=\"StingerPen\" /> =damage=<stat Name=\"StingerDamage\" /></gametext>).</p>\n<p>독침은 장검으로 취급되며 한 번만 관통한다.</p>\n<p>돌진이나 찌르기 시 항상 독침으로 공격한다.</p>\n<p>독침으로 피해를 주면 독을 주입한다 (독침이 주 무기이면 20% 확률로만 주입).</p>\n<p>'독침 찌르기' 사용 능력으로 상대를 독침으로 공격할 수 있으며, 자동으로 명중하고 관통한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Sting cooldown\" />\n<p>독이 <stat Name=\"Duration\" /> 동안 상대를 마비시킨다.</p>\n<p>{{w|거미류}} 평판 +200</p>"}
+{"k": "Mutations#category[Physical]/mutation[Stinger (Poisoning Venom)]/description@*", "h": "0601e030fb", "ko": "<p>독침이 달린 꼬리가 있어 적에게 <stat Name=\"VenomType\" /> 독을 주입한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]/description@*", "h": "405aebd098", "ko": "<p>시간을 빠르게 오가며 자신의 분신을 여럿 만들어 낸다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Temporal Fugue]/leveltext@*", "h": "f4f8a99558", "ko": "<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Copies\" DisplayName=\"Copies\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[MentalDefects]/mutation[Amnesia]/description@*", "h": "8cec39b4e8", "ko": "<p>알던 일과 장소를 잊어버린다.</p>\n<br />\n<p>새 비밀을 알게 될 때마다 낮은 확률로 비밀 하나를 잊어버린다.</p>\n<p>이전에 방문한 구역으로 돌아갈 때마다 낮은 확률로 지형 구조를 잊어버린다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Blinking Tic]/description@*", "h": "cbc0b35f22", "ko": "<p>제어할 수 없이 여기저기 순간이동한다.</p>\n<br />\n<p>전투 중 매 턴 낮은 확률로 가까운 무작위 위치로 순간이동한다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Dystechnia]/description@*", "h": "b74ce4c5e4", "ko": "<p>복잡한 기술 앞에서 갈피를 잡지 못한다.</p>\n<br />\n<p>유물 조사에 훨씬 서투르다.</p>\n<p>설명을 이해하지 못해 다른 이에게 유물 감정을 맡길 수 없다.</p>\n<p>유물을 조사하다 크게 실패하면 유물이 폭발한다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Evil Twin]/description@*", "h": "7b4188122f", "ko": "<p>헤아릴 수 없는 충동에 이끌려 평행 세계의 또 다른 당신이 시간과 공간을 넘어 당신을 파멸시키러 찾아온다.</p>\n<br />\n<p>새로운 곳에 발을 디딜 때마다 낮은 확률로 사악한 쌍둥이가 그곳까지 뒤쫓아 와 당신을 죽이려 든다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Narcolepsy]/description@*", "h": "98ed6b43cf", "ko": "<p>때때로 의지와 상관없이 잠든다.</p>\n<br />\n<p>전투 중 매 턴 낮은 확률로 20-29턴 동안 잠든다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Psionic Migraines]/description@*", "h": "1d026b5042", "ko": "<p>강렬한 사이오닉 편두통에 시달려 머리가 극도로 예민하다.</p>\n<br />\n<p>모자나 투구를 쓸 수 없다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Quantum Jitters]/description@*", "h": "f74c447330", "ko": "<p>의지가 담긴 행동이 때때로 시공간을 찌그러뜨린다.</p>\n<br />\n<p>사용 능력을 쓸 때마다 낮은 확률로 집중이 흐트러져 주변 지역의 시공간이 찌그러지면서 시공간 소용돌이 1-2개가 나타난다. 사용 능력을 쓰지 않고 오래 지낼수록 이 확률이 높아진다.</p>"}
+{"k": "Mutations#category[MentalDefects]/mutation[Socially Repugnant]/description@*", "h": "0ec56c0078", "ko": "<p>다른 이들은 사교의 자리에서 당신을 견디기 힘들어한다.</p>\n<br />\n<p>모든 세력 평판 -50</p>"}
+{"k": "Mutations#category[Mental]/mutation[Sense Psychic]/description@*", "h": "fc818c3f44", "ko": "<p>심령 에테르로 다른 정신 변이자를 느낄 수 있다.</p>\n<br />\n<p>반경 <stat Name=\"Radius\" />칸 이내에서 심령 능력을 지닌 적의 기척을 감지한다.</p>\n<p>일정 확률로 감지한 적을 식별한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]/description@*", "h": "eb9282e00a", "ko": "<p>시공간을 갈라 우주의 직물에 난 틈 너머로 주변의 모든 것을 거칠게 내던진다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Spacetime Vortex]/leveltext@*", "h": "5c1a8d787f", "ko": "<p>지나가는 길의 모든 것을 삼키는 와류를 소환한다.</p>\n<statline Name=\"BonusDuration\" DisplayName=\"Bonus duration\" Unit=\"round\" HideValue=\"0\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>와류 안으로 들어가 쿼드의 무작위 위치로 순간이동할 수 있다.</p>\n<p>{{w|엔트로피가 극도로 높은 존재}} 평판 +200</p>"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/description@*", "h": "6aa5a012d5", "ko": "<p>가까운 영역에 충격 역장을 불러내 적을 뒤로 날려 보내고 기절시킨다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Stunning Force]/leveltext@*", "h": "2330cc8cae", "ko": "<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>생물은 폭발 중심에서 밀려나고 기절하며, 최대 3회분의 분쇄 피해를 입는다.</p></case>\n<default><p>{{rules|기절 내성 굴림 난이도 증가}}</p></default>\n</switch>\n<statline Name=\"DamageIncrement\" DisplayName=\"Damage increment\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]/description@*", "h": "5d4ca1d4f9", "ko": "<p>적의 정신을 파열시켜 고통에 휘청이게 한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Sunder Mind]/leveltext@*", "h": "16dd307db7", "ko": "<p>최대 10턴 동안 상대와 심령 전투를 벌이며 매 턴 피해를 입힌다.</p>\n<p>턴 넘기기 외의 행동을 하면 연결이 끊긴다.</p>\n<p>매 턴 정신 방어도(MA)를 상대로 정신 공격을 가한다.</p>\n<statline Name=\"DamageIncrement\" DisplayName=\"Damage increment\" />\n<p>10턴이 끝나면 지금까지 입힌 총 피해만큼 추가 피해를 준다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]/description@*", "h": "485f4771ff", "ko": "<p>가까운 유기 생물과 결속해 생명력을 빨아들인다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Syphon Vim]/leveltext@*", "h": "59f4fca058", "ko": "<p>유기 생물 대상 정신 공격</p>\n<p>매 턴 <stat Name=\"HP\" Unit=\"hit point\" Filters=\"을\" /> 흡수한다.</p>\n<p>대상은 매 턴 정신 내성 굴림으로 피해에 저항할 수 있다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Telepathy]/description@*", "h": "6e07ee4e96", "ko": "<p>심령 에테르로 타인과 교신할 수 있다.</p>\n<br />\n<p>시야 안의 누구와도 대화할 수 있다.</p>\n<p>동료에게 명령을 내릴 때 시간이 훨씬 적게 든다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]/description@*", "h": "03489907e8", "ko": "<p>가까운 곳으로 순간이동한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Teleportation]/leveltext@*", "h": "bfdbd8ff55", "ko": "<p>지정한 영역 안의 무작위 위치로 순간이동한다.</p>\n<statline Name=\"UncertaintyRadius\" DisplayName=\"Uncertainty radius\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]/description@*", "h": "8d6a3aa92c", "ko": "<p>인접한 생물을 가까운 무작위 위치로 순간이동시킨다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Teleport Other]/leveltext@*", "h": "be28575b6e", "ko": "<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]/description@*", "h": "ec70fd9494", "ko": "<p>자신 주변의 시간을 왜곡해 적을 느리게 만든다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Time Dilation]/leveltext@*", "h": "c631338525", "ko": "<p><stat Name=\"Range\" />칸 이내의 생물은 거리가 가까울수록 더 느려진다.</p>\n<p>거리 1: 생물의 신속 <stat Name=\"QuicknessPenalty1\" />% 감소</p>\n<p>거리 4: 생물의 신속 <stat Name=\"QuicknessPenalty4\" />% 감소</p>\n<p>거리 7: 생물의 신속 <stat Name=\"QuicknessPenalty7\" />% 감소</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Ego Projection]/leveltext@*", "h": "8595bdfc87", "ko": "<p>신체 능력치 하나를 자아 보너스의 두 배만큼 높인다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Force Bubble]/leveltext@*", "h": "52a2c5868d", "ko": "<p>자신을 중심으로 3x3 크기의 역장을 생성한다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>역장 너머로 원거리 무기를 쏠 수 있다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Force Wall]/leveltext@*", "h": "69c0c62401", "ko": "<p>이어진 9칸에 고정된 역장을 생성한다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>역장 너머로 원거리 무기를 쏠 수 있다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Kindle]/description@*", "h": "51c44c7157", "ko": "<p>정신력으로 작은 불을 지핀다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]/description@*", "h": "9068607971", "ko": "<p>빛을 유리하게 다룬다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Light Manipulation]/leveltext@*", "h": "c5323864d9", "ko": "<p>반경 <stat Name=\"Radius\" />칸 이내에 주변광을 발산한다.</p>\n<p>빛을 레이저 광선으로 모아 쏠 수 있으며, 이때 주변광의 반경이 일시적으로 1칸 줄어든다.</p>\n<statline Name=\"LaserDamageInc\" DisplayName=\"Laser damage increment\" />\n<statline Name=\"LaserPen\" DisplayName=\"Laser penetration\" />\n<p>주변광은 최대치에 이를 때까지 <stat Name=\"AmbientRegrowthDuration\" Unit=\"round\" />마다 1씩 충전된다.</p>\n<p><stat Name=\"ReflectChance\" />% 확률로 빛 계열 피해를 반사한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]/description@*", "h": "2fe22884ed", "ko": "<p>집합 정신에 접속해 다른 에스퍼의 힘을 훔친다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Mass Mind]/leveltext@*", "h": "4140430593", "ko": "<p>모든 정신 변이의 재사용 대기시간을 초기화한다.</p>\n<statline Name=\"CooldownNoWillpower\" DisplayName=\"Cooldown\" Unit=\"round\" />\n<p>재사용 대기시간은 의지의 영향을 받지 않는다.</p>\n<p>사용할 때마다 심령 침입자의 주의를 조금씩 더 끈다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>매 턴 낮은 확률로 다른 에스퍼에게 능력을 빼앗긴다.</p></case>\n<default><p>{{rules|다른 에스퍼에게 능력을 빼앗길 확률 감소}}</p></default>\n</switch>\n<p>{{w|눈먼 길의 구도자}} 평판 -200</p>"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]/description@*", "h": "b97b63caaf", "ko": "<p>정신 공격을 공격자에게 반사한다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Mental Mirror]/leveltext@*", "h": "13a8c9b7f0", "ko": "<p>정신 거울의 재사용 대기시간이 아닐 때 정신 공격을 받으면 정신 방어도(MA)를 +<stat Name=\"BonusMA\" /> 얻는다.</p>\n<p>이때 공격이 MA를 관통하지 못하면 공격자에게 반사된다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]/description@*", "h": "a254850b54", "ko": "<p>가까운 미래를 들여다본다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Precognition]/leveltext@*", "h": "27b803f009", "ko": "<p>이 능력을 발동한 뒤 나중에 발동 시점으로 되돌아갈 수 있다.</p>\n<p>발동부터 되돌아가기까지의 지속 시간: <stat Name=\"Duration\" /></p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Mental]/mutation[Psychometry]/description@*", "h": "f61135e5dd", "ko": "<p>유물에 손을 대어 내력을 읽고, 쓰임새와 제작법을 알아낸다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Psychometry]/leveltext@*", "h": "371729cf15", "ko": "<p>복잡도 <stat Name=\"IdentifyComplexity\" />등급 이하의 유물을 실수 없이 감정한다.</p>\n<p>복잡도 <stat Name=\"ConstructComplexity\" />등급 이하의 감정된 유물 제작법을 익힌다. (알맞은 땜장이 기술 필요)</p>\n<p>손을 대어 보안문을 열거나 일부 보안 장치를 사용할 수 있다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/description@*", "h": "9f0008c185", "ko": "<p>정신력으로 가까운 구역을 달군다.</p>"}
+{"k": "Mutations#category[Mental]/mutation[Pyrokinesis]/leveltext@*", "h": "65a8a6a41e", "ko": "<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>3턴에 걸쳐 대상 구역을 뜨겁게 달군다.</p></case>\n<case Value=\"raise\"><p>{{rules|가열 온도 세기 증가}}</p></case>\n<default><p>{{rules|가열 온도 세기 감소}}</p></default>\n</switch>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageRound1\" DisplayName=\"Round 1 damage\" />\n<statline Name=\"DamageRound2\" DisplayName=\"Round 2 damage\" />\n<statline Name=\"DamageRound3\" DisplayName=\"Round 3 damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Beak]/description@*", "h": "958f35a4c9", "ko": "<p>얼굴에 보기 좋은 <stat Name=\"BeakName\" Filters=\"이\" /> 돋아 있다.</p>\n<br />\n<p>자아 +1</p>\n<p>가끔 상대를 쫀다.</p>\n<p><gametext>{{w|=faction:Birds=}} 평판 +200</gametext></p>"}
+{"k": "Mutations#category[Physical]/mutation[Burrowing Claws]/description@*", "h": "ee46e9ebee", "ko": "<p>땅을 파고들 수 있는 삽 모양 발톱이 돋아 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Burrowing Claws]/leveltext@*", "h": "6295faca3b", "ko": "<p><gametext>=weapon.name=</gametext>의 벽 관통: <stat Name=\"WallPenetration\" /></p>\n<p><gametext>=weapon.name|은=</gametext> <stat Name=\"WallHits\" Unit=\"penetrating hit\" /> 후에 벽을 부순다.</p>\n<switch Name=\"PrereleaseContent\"><case Value=\"true\"><p>전투 중이 아닐 때 위나 아래로 통로를 팔 수 있다.</p></case></switch>\n<p><gametext>=weapon.name|은= =weaponClass.name= 계열 자연 무기이기도 하며, 벽이 아닌 대상에게 기본 <stat Name=\"Damage\" /> 피해를 입힌다.</gametext></p>"}
+{"k": "Mutations#category[Physical]/mutation[Carapace]/description@*", "h": "7e2f6b6842", "ko": "<p>견고한 등딱지가 몸을 보호한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Carapace]/leveltext@*", "h": "f9b825d7de", "ko": "<p>AV <stat Name=\"AV\" Filters=\"signed\" /></p>\n<p>DV <stat Name=\"DV\" Filters=\"signed\" /></p>\n<p>열 저항 <stat Name=\"HeatResist\" Filters=\"signed\" /></p>\n<p>냉기 저항 <stat Name=\"ColdResist\" Filters=\"signed\" /></p>\n<switch Name=\"AddsRep\"><case Value=\"\" /><default><p><stat Name=\"AddsRep\" /></p></default></switch>\n<p><stat Name=\"CarapaceName\" Filters=\"을\" /> 단단히 조여, 움직이지 않는 동안 DV -2 불이익을 감수하고 AV 보너스를 두 배로 받을 수 있다.</p>\n<p>몸통 방어구를 착용할 수 없다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Corrosive Gas Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 분출한다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Corrosive Gas Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 방출한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Double-muscled]/description@*", "h": "2a56fd5068", "ko": "<p>거대한 완력을 지닌다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Double-muscled]/leveltext@*", "h": "71fd5fcabf", "ko": "<p>힘 +<stat Name=\"Strength\" /></p>\n<p>근접 공격에 성공하면 <stat Name=\"DazeChance\" />% 확률로 상대를 2-3라운드 동안 혼미 상태로 만든다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Electrical Generation]/description@*", "h": "e41f1aab15", "ko": "<p>전하를 축적해 사용하거나, 방전해 피해를 입힐 수 있다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]/description@*", "h": "2ac62ff4f6", "ko": "<p>주변의 유물과 기계를 무력화하는 전자기 펄스를 발생시킨다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Electromagnetic Pulse]/leveltext@*", "h": "7b6fbf7fa0", "ko": "<p>범위: 자신 중심 <stat Name=\"Area\" /></p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]/description@*", "h": "57783b5474", "ko": "<p><switch Name=\"BodyPartName\"><case Value=\"\" /><default><stat Name=\"BodyPartName\" />에서 </default></switch>화염 광선을 내뿜는다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Flaming Ray]/leveltext@*", "h": "f2365ec64c", "ko": "<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 화염 광선을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>근접 공격 시 상대 온도 <stat Name=\"HeatOnHit\" Unit=\"degree\" /></p>"}
+{"k": "Mutations#category[Physical]/mutation[Freezing Ray]/description@*", "h": "3779fb31fe", "ko": "<p><switch Name=\"BodyPartName\"><case Value=\"\" /><default><stat Name=\"BodyPartName\" />에서 </default></switch>서리 광선을 내뿜는다.</p>"}
+{"k": "Mutations#category[Physical]/mutation[Electrical Generation]/leveltext@*", "h": "54b9dec963", "ko": "<p>최대 전하: <stat Name=\"MaxCharge\" /></p>\n<p>매 턴 기본 전하 <stat Name=\"BaseChargePerTurn\" Filters=\"을\" /> 축적한다.</p>\n<p>보유한 전하를 모두 방전해 전하 <stat Name=\"DischargeChunk\" />마다 1d4 피해를 입힐 수 있다.</p>\n<p>방전은 인접한 대상으로 튀어 줄어든 피해를 입힐 수 있으며, 전하 <stat Name=\"DischargeChunk\" />마다 최대 1개 대상까지 번진다.</p>\n<p>전자기 펄스에 노출되면 비자발적으로 방전된다(난이도 18 의지 내성 굴림).</p>\n<switch Name=\"CanDrinkTransient\">\n<case Value=\"true\"><p>전기 동력원에서 전하를 마실 수 있다.</p></case>\n<default><p>에너지 전지와 축전기에서 전하를 마실 수 있다.</p></default>\n</switch>\n<p>전기 피해를 1점 입을 때마다 전하 <stat Name=\"DamageAbsorbFactor\" Filters=\"을\" /> 얻는다.</p>\n<p>통합 전력을 갖춘 장착 장치에 전하를 공급할 수 있다.</p>"}

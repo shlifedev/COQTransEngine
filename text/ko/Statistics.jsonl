@@ -1,0 +1,182 @@
+{"k": "Statistics#statistic[DV]/displayName@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/displayNameSingular@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/displayTitle@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/displayTitleSingular@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/shortName@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/shortTitle@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[DV]/narrationName@#", "h": "6e5bc096c4", "ko": "DV"}
+{"k": "Statistics#statistic[MA]/narrationName@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/helpText@#", "h": "f8711f899d", "ko": "{{W|정신 방어도(MA)}}는 정신 공격을 얼마나 잘 막아내는지 나타낸다. 수치가 높을수록 적의 정신 공격이 방어를 관통해 해를 입힐 가능성이 낮아진다. MA에는 의지 수정치가 반영된다."}
+{"k": "Statistics#statistic[Speed]/displayName@#", "h": "42cafe7ad9", "ko": "신속"}
+{"k": "Statistics#statistic[Speed]/displayNameSingular@#", "h": "42cafe7ad9", "ko": "신속"}
+{"k": "Statistics#statistic[Speed]/displayTitle@#", "h": "983c8e6706", "ko": "신속"}
+{"k": "Statistics#statistic[Speed]/displayTitleSingular@#", "h": "983c8e6706", "ko": "신속"}
+{"k": "Statistics#statistic[Speed]/shortName@#", "h": "b6b1b77b3d", "ko": "QN"}
+{"k": "Statistics#statistic[Speed]/shortTitle@#", "h": "b6b1b77b3d", "ko": "QN"}
+{"k": "Statistics#statistic[Speed]/narrationName@#", "h": "42cafe7ad9", "ko": "신속"}
+{"k": "Statistics#statistic[Speed]/helpText@#", "h": "0a7d863ddc", "ko": "{{W|신속}}은 모든 행동을 수행하는 속도를 나타낸다."}
+{"k": "Statistics#statistic[MoveSpeed]/displayName@#", "h": "3633001946", "ko": "이동 속도"}
+{"k": "Statistics#statistic[MoveSpeed]/displayNameSingular@#", "h": "3633001946", "ko": "이동 속도"}
+{"k": "Statistics#statistic[MoveSpeed]/displayTitle@#", "h": "923959ef96", "ko": "이동 속도"}
+{"k": "Statistics#statistic[MoveSpeed]/displayTitleSingular@#", "h": "923959ef96", "ko": "이동 속도"}
+{"k": "Statistics#statistic[MoveSpeed]/shortName@#", "h": "0f249e4e5a", "ko": "MS"}
+{"k": "Statistics#statistic[MoveSpeed]/shortTitle@#", "h": "0f249e4e5a", "ko": "MS"}
+{"k": "Statistics#statistic[MoveSpeed]/narrationName@#", "h": "3633001946", "ko": "이동 속도"}
+{"k": "Statistics#statistic[MoveSpeed]/helpText@#", "h": "1a28c27dbc", "ko": "{{W|이동 속도}}는 걷거나 날 때의 속도를 나타낸다."}
+{"k": "Statistics#statistic[Temperature]/displayName@#", "h": "7033e90fcd", "ko": "온도"}
+{"k": "Statistics#statistic[Temperature]/displayNameSingular@#", "h": "7033e90fcd", "ko": "온도"}
+{"k": "Statistics#statistic[Temperature]/displayTitle@#", "h": "0a9062a9cb", "ko": "온도"}
+{"k": "Statistics#statistic[Temperature]/displayTitleSingular@#", "h": "0a9062a9cb", "ko": "온도"}
+{"k": "Statistics#statistic[Temperature]/narrationName@#", "h": "7033e90fcd", "ko": "온도"}
+{"k": "Statistics#statistic[Temperature]/helpText@#", "h": "af2f6a6b15", "ko": "{{W|온도}}는 얼마나 뜨겁거나 차가운지 나타낸다. 너무 차가워지면 신속이 감소하고 물리적 행동을 하지 못할 수 있다. 너무 뜨거워지면 불이 붙어 매 턴 피해를 입을 수 있다."}
+{"k": "Statistics#statistic[AcidResistance]/displayName@#", "h": "d041d07d75", "ko": "산성 저항"}
+{"k": "Statistics#statistic[AcidResistance]/displayNameSingular@#", "h": "d041d07d75", "ko": "산성 저항"}
+{"k": "Statistics#statistic[AcidResistance]/displayTitle@#", "h": "2d9396c32b", "ko": "산성 저항"}
+{"k": "Statistics#statistic[AcidResistance]/displayTitleSingular@#", "h": "2d9396c32b", "ko": "산성 저항"}
+{"k": "Statistics#statistic[AcidResistance]/shortName@#", "h": "62a3ad0fef", "ko": "AR"}
+{"k": "Statistics#statistic[AcidResistance]/shortTitle@#", "h": "62a3ad0fef", "ko": "AR"}
+{"k": "Statistics#statistic[AcidResistance]/narrationName@#", "h": "d041d07d75", "ko": "산성 저항"}
+{"k": "Statistics#statistic[AcidResistance]/helpText@#", "h": "613834fc92", "ko": "{{W|산성 저항}}은 산성 피해를 얼마나 경감하는지 결정한다. 수치가 100이 되면 산성 피해에 면역이 된다."}
+{"k": "Statistics#statistic[ColdResistance]/displayName@#", "h": "0d45d461bc", "ko": "냉기 저항"}
+{"k": "Statistics#statistic[ColdResistance]/displayNameSingular@#", "h": "0d45d461bc", "ko": "냉기 저항"}
+{"k": "Statistics#statistic[ColdResistance]/displayTitle@#", "h": "bdf1a002d0", "ko": "냉기 저항"}
+{"k": "Statistics#statistic[ColdResistance]/displayTitleSingular@#", "h": "bdf1a002d0", "ko": "냉기 저항"}
+{"k": "Statistics#statistic[ColdResistance]/shortName@#", "h": "762cf7076b", "ko": "CR"}
+{"k": "Statistics#statistic[ColdResistance]/shortTitle@#", "h": "762cf7076b", "ko": "CR"}
+{"k": "Statistics#statistic[ColdResistance]/narrationName@#", "h": "0d45d461bc", "ko": "냉기 저항"}
+{"k": "Statistics#statistic[ColdResistance]/helpText@#", "h": "f56443e902", "ko": "{{W|냉기 저항}}은 냉기 피해를 얼마나 경감하고 온도를 낮추는 효과를 얼마나 막아내는지 결정한다. 수치가 100이 되면 냉기 피해에 면역이 되며 온도가 낮아지지 않는다."}
+{"k": "Statistics#statistic[ElectricResistance]/displayName@#", "h": "e5576f52b2", "ko": "전기 저항"}
+{"k": "Statistics#statistic[ElectricResistance]/displayNameSingular@#", "h": "e5576f52b2", "ko": "전기 저항"}
+{"k": "Statistics#statistic[ElectricResistance]/displayTitle@#", "h": "e3e1a3b294", "ko": "전기 저항"}
+{"k": "Statistics#statistic[ElectricResistance]/displayTitleSingular@#", "h": "e3e1a3b294", "ko": "전기 저항"}
+{"k": "Statistics#statistic[ElectricResistance]/shortName@#", "h": "d893d9742a", "ko": "ER"}
+{"k": "Statistics#statistic[ElectricResistance]/shortTitle@#", "h": "d893d9742a", "ko": "ER"}
+{"k": "Statistics#statistic[ElectricResistance]/narrationName@#", "h": "e5576f52b2", "ko": "전기 저항"}
+{"k": "Statistics#statistic[ElectricResistance]/helpText@#", "h": "ba99285aaf", "ko": "{{W|전기 저항}}은 전기 피해를 얼마나 경감하고 전류에 얼마나 저항하는지 결정한다. 수치가 100이 되면 전기 피해에 면역이 되며 전기가 통하지 않는다."}
+{"k": "Statistics#statistic[HeatResistance]/displayName@#", "h": "0c71b10158", "ko": "열 저항"}
+{"k": "Statistics#statistic[HeatResistance]/displayNameSingular@#", "h": "0c71b10158", "ko": "열 저항"}
+{"k": "Statistics#statistic[HeatResistance]/displayTitle@#", "h": "ccd0ce6896", "ko": "열 저항"}
+{"k": "Statistics#statistic[HeatResistance]/displayTitleSingular@#", "h": "ccd0ce6896", "ko": "열 저항"}
+{"k": "Statistics#statistic[HeatResistance]/shortName@#", "h": "f187928fdb", "ko": "HR"}
+{"k": "Statistics#statistic[HeatResistance]/shortTitle@#", "h": "f187928fdb", "ko": "HR"}
+{"k": "Statistics#statistic[HeatResistance]/narrationName@#", "h": "0c71b10158", "ko": "열 저항"}
+{"k": "Statistics#statistic[HeatResistance]/helpText@#", "h": "cec888932c", "ko": "{{W|열 저항}}은 열 피해를 얼마나 경감하고 온도를 높이는 효과를 얼마나 막아내는지 결정한다. 수치가 100이 되면 열 피해에 면역이 되며 온도가 높아지지 않는다."}
+{"k": "Statistics#statistic[Hitpoints]/displayName@#", "h": "bfc56c6dc6", "ko": "체력"}
+{"k": "Statistics#statistic[Hitpoints]/displayNameSingular@#", "h": "7d9888eeac", "ko": "체력"}
+{"k": "Statistics#statistic[Hitpoints]/displayTitle@#", "h": "125dcf82b2", "ko": "체력"}
+{"k": "Statistics#statistic[Hitpoints]/displayTitleSingular@#", "h": "ad9fece6ce", "ko": "체력"}
+{"k": "Statistics#statistic[Hitpoints]/shortName@#", "h": "5200bdfc01", "ko": "HP"}
+{"k": "Statistics#statistic[Hitpoints]/shortTitle@#", "h": "5200bdfc01", "ko": "HP"}
+{"k": "Statistics#statistic[Hitpoints]/narrationName@#", "h": "2b5d05d359", "ko": "생명력"}
+{"k": "Statistics#statistic[AP]/displayName@#", "h": "eec259d3c4", "ko": "능력치 점수"}
+{"k": "Statistics#statistic[AP]/displayNameSingular@#", "h": "8c4c85bb8c", "ko": "능력치 점수"}
+{"k": "Statistics#statistic[AP]/displayTitle@#", "h": "2e3160ab62", "ko": "능력치 점수"}
+{"k": "Statistics#statistic[AP]/displayTitleSingular@#", "h": "5863224e22", "ko": "능력치 점수"}
+{"k": "Statistics#statistic[AP]/shortName@#", "h": "bc5af774c8", "ko": "AP"}
+{"k": "Statistics#statistic[AP]/shortTitle@#", "h": "bc5af774c8", "ko": "AP"}
+{"k": "Statistics#statistic[AP]/narrationName@#", "h": "eec259d3c4", "ko": "능력치 점수"}
+{"k": "Statistics#statistic[MP]/displayName@#", "h": "c5b17ca5f5", "ko": "변이 점수"}
+{"k": "Statistics#statistic[MP]/displayNameSingular@#", "h": "94bfa04f48", "ko": "변이 점수"}
+{"k": "Statistics#statistic[MP]/displayTitle@#", "h": "8839799654", "ko": "변이 점수"}
+{"k": "Statistics#statistic[MP]/displayTitleSingular@#", "h": "e45e2856f2", "ko": "변이 점수"}
+{"k": "Statistics#statistic[MP]/shortName@#", "h": "3704f1f9da", "ko": "MP"}
+{"k": "Statistics#statistic[MP]/shortTitle@#", "h": "3704f1f9da", "ko": "MP"}
+{"k": "Statistics#statistic[MP]/narrationName@#", "h": "c5b17ca5f5", "ko": "변이 점수"}
+{"k": "Statistics#statistic[SP]/displayName@#", "h": "940539fe79", "ko": "기술 점수"}
+{"k": "Statistics#statistic[SP]/displayNameSingular@#", "h": "a2b8d8eab4", "ko": "기술 점수"}
+{"k": "Statistics#statistic[SP]/displayTitle@#", "h": "b8a3e90026", "ko": "기술 점수"}
+{"k": "Statistics#statistic[Strength]/displayName@#", "h": "57a4e7ca7f", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/displayNameSingular@#", "h": "57a4e7ca7f", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/displayTitle@#", "h": "24d3e4fdd9", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/displayTitleSingular@#", "h": "24d3e4fdd9", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/shortName@#", "h": "5c0138f240", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/shortTitle@#", "h": "5dfe08d5f0", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/narrationName@#", "h": "57a4e7ca7f", "ko": "힘"}
+{"k": "Statistics#statistic[Strength]/helpText@#", "h": "f84fe98f8a", "ko": "{{W|힘}}은 근접 피해량(방어구 관통을 높임), 강제 이동에 저항하는 능력, 운반 한도를 결정한다."}
+{"k": "Statistics#statistic[Agility]/displayName@#", "h": "d44177ddb6", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/displayNameSingular@#", "h": "d44177ddb6", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/displayTitle@#", "h": "0fc9a6edb3", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/displayTitleSingular@#", "h": "0fc9a6edb3", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/shortName@#", "h": "721481d291", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/shortTitle@#", "h": "5a78da834e", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/narrationName@#", "h": "d44177ddb6", "ko": "민첩"}
+{"k": "Statistics#statistic[Agility]/helpText@#", "h": "33c547faee", "ko": "{{W|민첩}}은 근접·원거리 무기의 명중률과 공격 회피 확률을 결정한다."}
+{"k": "Statistics#statistic[Toughness]/displayName@#", "h": "ef532ea6ec", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/displayNameSingular@#", "h": "ef532ea6ec", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/displayTitle@#", "h": "95e6dab2c8", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/displayTitleSingular@#", "h": "95e6dab2c8", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/shortName@#", "h": "e4b4b8987f", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/shortTitle@#", "h": "70dc28af69", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/narrationName@#", "h": "ef532ea6ec", "ko": "건강"}
+{"k": "Statistics#statistic[Toughness]/helpText@#", "h": "994f9a87a8", "ko": "{{W|건강}}은 체력과 체력 재생 속도, 독과 질병에 저항하는 능력을 결정한다."}
+{"k": "Statistics#statistic[Intelligence]/displayName@#", "h": "482e7bdd5b", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/displayNameSingular@#", "h": "482e7bdd5b", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/displayTitle@#", "h": "c698f940a0", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/displayTitleSingular@#", "h": "c698f940a0", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/shortName@#", "h": "793985cddb", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/shortTitle@#", "h": "5c89edcac2", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/narrationName@#", "h": "482e7bdd5b", "ko": "지능"}
+{"k": "Statistics#statistic[Intelligence]/helpText@#", "h": "e9c45fbe64", "ko": "{{W|지능}}은 스킬 포인트 수와 유물을 조사하는 능력을 결정한다."}
+{"k": "Statistics#statistic[Willpower]/displayName@#", "h": "60ea29740e", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/displayNameSingular@#", "h": "60ea29740e", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/displayTitle@#", "h": "dcd5abfb0d", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/displayTitleSingular@#", "h": "dcd5abfb0d", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/shortName@#", "h": "8954d00e86", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/shortTitle@#", "h": "1bf5fa29ff", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/narrationName@#", "h": "60ea29740e", "ko": "의지"}
+{"k": "Statistics#statistic[Willpower]/helpText@#", "h": "8841b6dcd7", "ko": "{{W|의지}}는 사용 능력의 재사용 대기시간과 체력 재생 속도를 조정하며, 정신 공격에 저항하는 능력을 결정한다."}
+{"k": "Statistics#statistic[Ego]/displayName@#", "h": "c13571dbff", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/displayNameSingular@#", "h": "c13571dbff", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/displayTitle@#", "h": "25530625cb", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/displayTitleSingular@#", "h": "25530625cb", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/shortName@#", "h": "4a2f054aa3", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/shortTitle@#", "h": "25530625cb", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/narrationName@#", "h": "c13571dbff", "ko": "자아"}
+{"k": "Statistics#statistic[Ego]/helpText@#", "h": "3deaaadc0a", "ko": "{{W|자아}}는 정신 변이의 위력, 상인과 흥정하는 능력, 다른 살아 있는 생물의 의지를 지배하는 능력을 결정한다."}
+{"k": "Statistics#statistic[AV]/displayName@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/displayNameSingular@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/displayTitle@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/displayTitleSingular@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/shortName@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/shortTitle@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/narrationName@#", "h": "20ab2d9088", "ko": "AV"}
+{"k": "Statistics#statistic[AV]/helpText@#", "h": "9d18fc90c5", "ko": "{{W|방어도(AV)}}는 물리 공격에 맞았을 때 얼마나 잘 막아 내는지 나타낸다. 이 수치가 높을수록 상대의 공격이 방어구를 관통해 피해를 주는 횟수가 줄어든다."}
+{"k": "Statistics#statistic[DV]/helpText@#", "h": "b8aa960012", "ko": "{{W|회피도(DV)}}는 물리 공격에 맞을 확률을 나타낸다. 이 수치가 높을수록 상대의 공격에 맞을 가능성이 낮아진다. DV에는 민첩 수정치가 반영된다."}
+{"k": "Statistics#statistic[MA]/displayName@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/displayNameSingular@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/displayTitle@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/displayTitleSingular@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/shortName@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[MA]/shortTitle@#", "h": "83125cc87a", "ko": "MA"}
+{"k": "Statistics#statistic[SP]/displayTitleSingular@#", "h": "506a086ea7", "ko": "기술 점수"}
+{"k": "Statistics#statistic[SP]/shortName@#", "h": "7707f68128", "ko": "SP"}
+{"k": "Statistics#statistic[SP]/shortTitle@#", "h": "7707f68128", "ko": "SP"}
+{"k": "Statistics#statistic[SP]/narrationName@#", "h": "940539fe79", "ko": "기술 점수"}
+{"k": "Statistics#statistic[XP]/displayName@#", "h": "3b703d66a3", "ko": "경험치"}
+{"k": "Statistics#statistic[XP]/displayNameSingular@#", "h": "2abcd24b27", "ko": "경험치"}
+{"k": "Statistics#statistic[XP]/displayTitle@#", "h": "9e9a428cbe", "ko": "경험치"}
+{"k": "Statistics#statistic[XP]/displayTitleSingular@#", "h": "2eb8c3afa5", "ko": "경험치"}
+{"k": "Statistics#statistic[XP]/shortName@#", "h": "53af638931", "ko": "XP"}
+{"k": "Statistics#statistic[XP]/shortTitle@#", "h": "53af638931", "ko": "XP"}
+{"k": "Statistics#statistic[XP]/narrationName@#", "h": "3b703d66a3", "ko": "경험치"}
+{"k": "Statistics#statistic[XPValue]/displayName@#", "h": "c994cbf7c0", "ko": "경험치 값"}
+{"k": "Statistics#statistic[XPValue]/displayNameSingular@#", "h": "c994cbf7c0", "ko": "경험치 값"}
+{"k": "Statistics#statistic[XPValue]/displayTitle@#", "h": "a42d164ccc", "ko": "경험치 값"}
+{"k": "Statistics#statistic[XPValue]/displayTitleSingular@#", "h": "a42d164ccc", "ko": "경험치 값"}
+{"k": "Statistics#statistic[XPValue]/shortName@#", "h": "a6bc350c07", "ko": "XV"}
+{"k": "Statistics#statistic[XPValue]/shortTitle@#", "h": "a6bc350c07", "ko": "XV"}
+{"k": "Statistics#statistic[XPValue]/narrationName@#", "h": "c994cbf7c0", "ko": "경험치 값"}
+{"k": "Statistics#statistic[Level]/displayName@#", "h": "ad60c535ff", "ko": "레벨"}
+{"k": "Statistics#statistic[Level]/displayNameSingular@#", "h": "ad60c535ff", "ko": "레벨"}
+{"k": "Statistics#statistic[Level]/displayTitle@#", "h": "7c7f5d049f", "ko": "레벨"}
+{"k": "Statistics#statistic[Level]/displayTitleSingular@#", "h": "7c7f5d049f", "ko": "레벨"}
+{"k": "Statistics#statistic[Level]/shortName@#", "h": "a09b13dff9", "ko": "LV"}
+{"k": "Statistics#statistic[Level]/shortTitle@#", "h": "1aa6e8ca66", "ko": "Lv"}
+{"k": "Statistics#statistic[Level]/narrationName@#", "h": "ad60c535ff", "ko": "레벨"}
+{"k": "Statistics#statistic[Energy]/displayName@#", "h": "173d916846", "ko": "에너지"}
+{"k": "Statistics#statistic[Energy]/displayNameSingular@#", "h": "173d916846", "ko": "에너지"}
+{"k": "Statistics#statistic[Energy]/displayTitle@#", "h": "437bcb1511", "ko": "에너지"}
+{"k": "Statistics#statistic[Energy]/displayTitleSingular@#", "h": "437bcb1511", "ko": "에너지"}
+{"k": "Statistics#statistic[Energy]/shortName@#", "h": "734a78cd06", "ko": "EN"}
+{"k": "Statistics#statistic[Energy]/shortTitle@#", "h": "734a78cd06", "ko": "EN"}
+{"k": "Statistics#statistic[Energy]/narrationName@#", "h": "173d916846", "ko": "에너지"}

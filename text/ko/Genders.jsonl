@@ -1,0 +1,125 @@
+{"k": "Genders#gender[neuter]@Subjective", "h": "6c5522ca8a", "ko": "그것"}
+{"k": "Genders#gender[neuter]@Objective", "h": "6c5522ca8a", "ko": "그것"}
+{"k": "Genders#gender[neuter]@PossessiveAdjective", "h": "f803b26388", "ko": "그것의"}
+{"k": "Genders#gender[neuter]@SubstantivePossessive", "h": "f803b26388", "ko": "그것의 것"}
+{"k": "Genders#gender[neuter]@Reflexive", "h": "818533aa87", "ko": "자신"}
+{"k": "Genders#gender[nonspecific]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[nonspecific]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[nonspecific]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[nonspecific]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[nonspecific]@Reflexive", "h": "b0df1144f6", "ko": "자신"}
+{"k": "Genders#gender[neuterperson]@Subjective", "h": "6c5522ca8a", "ko": "그것"}
+{"k": "Genders#gender[neuterperson]@Objective", "h": "6c5522ca8a", "ko": "그것"}
+{"k": "Genders#gender[neuterperson]@PossessiveAdjective", "h": "f803b26388", "ko": "그것의"}
+{"k": "Genders#gender[neuterperson]@SubstantivePossessive", "h": "f803b26388", "ko": "그것의 것"}
+{"k": "Genders#gender[neuterperson]@Reflexive", "h": "818533aa87", "ko": "자신"}
+{"k": "Genders#gender[male]@Subjective", "h": "30f088ea66", "ko": "그"}
+{"k": "Genders#gender[male]@Objective", "h": "330317bbc5", "ko": "그"}
+{"k": "Genders#gender[male]@PossessiveAdjective", "h": "b187a9ed47", "ko": "그의"}
+{"k": "Genders#gender[male]@SubstantivePossessive", "h": "b187a9ed47", "ko": "그의 것"}
+{"k": "Genders#gender[male]@Reflexive", "h": "fbd4798165", "ko": "자신"}
+{"k": "Genders#gender[male]@PersonTerm", "h": "8175e3c875", "ko": "남자"}
+{"k": "Genders#gender[male]@ImmaturePersonTerm", "h": "ceac9b04ac", "ko": "소년"}
+{"k": "Genders#gender[male]@FormalAddressTerm", "h": "e69867ca7d", "ko": "벗"}
+{"k": "Genders#gender[male]@OffspringTerm", "h": "f0cbc0ee7d", "ko": "아들"}
+{"k": "Genders#gender[male]@SiblingTerm", "h": "d67cca5aae", "ko": "형제"}
+{"k": "Genders#gender[male]@ParentTerm", "h": "32c8bbff09", "ko": "아버지"}
+{"k": "Genders#gender[female]@Subjective", "h": "4a240ec058", "ko": "그녀"}
+{"k": "Genders#gender[female]@Objective", "h": "9994006592", "ko": "그녀"}
+{"k": "Genders#gender[female]@PossessiveAdjective", "h": "9994006592", "ko": "그녀의"}
+{"k": "Genders#gender[female]@SubstantivePossessive", "h": "26b9998981", "ko": "그녀의 것"}
+{"k": "Genders#gender[female]@Reflexive", "h": "03558a3d33", "ko": "자신"}
+{"k": "Genders#gender[female]@PersonTerm", "h": "edb1f42a0b", "ko": "여자"}
+{"k": "Genders#gender[female]@ImmaturePersonTerm", "h": "25b732b342", "ko": "소녀"}
+{"k": "Genders#gender[female]@FormalAddressTerm", "h": "e69867ca7d", "ko": "벗"}
+{"k": "Genders#gender[female]@OffspringTerm", "h": "6490e67e82", "ko": "딸"}
+{"k": "Genders#gender[female]@SiblingTerm", "h": "1dd09baa19", "ko": "자매"}
+{"k": "Genders#gender[female]@ParentTerm", "h": "5116e40694", "ko": "어머니"}
+{"k": "Genders#gender[plural]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[plural]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[plural]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[plural]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[plural]@Reflexive", "h": "44dd75ed06", "ko": "자신"}
+{"k": "Genders#gender[plural]@PersonTerm", "h": "ab3ccc8dba", "ko": "사람들"}
+{"k": "Genders#gender[plural]@ImmaturePersonTerm", "h": "42685f11da", "ko": "아이들"}
+{"k": "Genders#gender[plural]@FormalAddressTerm", "h": "3d9209c459", "ko": "벗들"}
+{"k": "Genders#gender[plural]@OffspringTerm", "h": "42685f11da", "ko": "자식들"}
+{"k": "Genders#gender[plural]@SiblingTerm", "h": "35b43be727", "ko": "동기들"}
+{"k": "Genders#gender[plural]@ParentTerm", "h": "2fc26ee483", "ko": "어버이들"}
+{"k": "Genders#gender[collective]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[collective]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[collective]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[collective]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[collective]@Reflexive", "h": "44dd75ed06", "ko": "자신"}
+{"k": "Genders#gender[collective]@PersonTerm", "h": "3109328f5e", "ko": "인간들"}
+{"k": "Genders#gender[collective]@ImmaturePersonTerm", "h": "42685f11da", "ko": "아이들"}
+{"k": "Genders#gender[collective]@FormalAddressTerm", "h": "3d9209c459", "ko": "벗들"}
+{"k": "Genders#gender[collective]@OffspringTerm", "h": "42685f11da", "ko": "자식들"}
+{"k": "Genders#gender[collective]@SiblingTerm", "h": "35b43be727", "ko": "동기들"}
+{"k": "Genders#gender[collective]@ParentTerm", "h": "2fc26ee483", "ko": "어버이들"}
+{"k": "Genders#gender[males]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[males]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[males]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[males]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[males]@Reflexive", "h": "44dd75ed06", "ko": "자신"}
+{"k": "Genders#gender[males]@PersonTerm", "h": "6711b9ebf5", "ko": "남자들"}
+{"k": "Genders#gender[males]@ImmaturePersonTerm", "h": "79b684fb13", "ko": "소년들"}
+{"k": "Genders#gender[males]@FormalAddressTerm", "h": "3d9209c459", "ko": "벗들"}
+{"k": "Genders#gender[males]@OffspringTerm", "h": "a3c554cc38", "ko": "아들들"}
+{"k": "Genders#gender[males]@SiblingTerm", "h": "d419beaaa7", "ko": "형제들"}
+{"k": "Genders#gender[males]@ParentTerm", "h": "399c699d60", "ko": "아버지들"}
+{"k": "Genders#gender[females]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[females]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[females]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[females]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[females]@Reflexive", "h": "44dd75ed06", "ko": "자신"}
+{"k": "Genders#gender[females]@PersonTerm", "h": "b3ae4f722a", "ko": "여자들"}
+{"k": "Genders#gender[females]@ImmaturePersonTerm", "h": "60348814b4", "ko": "소녀들"}
+{"k": "Genders#gender[females]@FormalAddressTerm", "h": "3d9209c459", "ko": "벗들"}
+{"k": "Genders#gender[females]@OffspringTerm", "h": "95eb91b73c", "ko": "딸들"}
+{"k": "Genders#gender[females]@SiblingTerm", "h": "dad69ad580", "ko": "자매들"}
+{"k": "Genders#gender[females]@ParentTerm", "h": "4dff8e293d", "ko": "어머니들"}
+{"k": "Genders#gender[hindren male]@Subjective", "h": "30f088ea66", "ko": "그"}
+{"k": "Genders#gender[hindren male]@Objective", "h": "330317bbc5", "ko": "그"}
+{"k": "Genders#gender[hindren male]@PossessiveAdjective", "h": "b187a9ed47", "ko": "그의"}
+{"k": "Genders#gender[hindren male]@SubstantivePossessive", "h": "b187a9ed47", "ko": "그의 것"}
+{"k": "Genders#gender[hindren male]@Reflexive", "h": "fbd4798165", "ko": "자신"}
+{"k": "Genders#gender[hindren male]@PersonTerm", "h": "8175e3c875", "ko": "남자"}
+{"k": "Genders#gender[hindren male]@ImmaturePersonTerm", "h": "1d252a79ef", "ko": "새끼 사슴"}
+{"k": "Genders#gender[hindren male]@FormalAddressTerm", "h": "070d4f9752", "ko": "수사슴"}
+{"k": "Genders#gender[hindren male]@OffspringTerm", "h": "f0cbc0ee7d", "ko": "아들"}
+{"k": "Genders#gender[hindren male]@SiblingTerm", "h": "d67cca5aae", "ko": "형제"}
+{"k": "Genders#gender[hindren male]@ParentTerm", "h": "32c8bbff09", "ko": "아버지"}
+{"k": "Genders#gender[hindren female]@Subjective", "h": "4a240ec058", "ko": "그녀"}
+{"k": "Genders#gender[hindren female]@Objective", "h": "9994006592", "ko": "그녀"}
+{"k": "Genders#gender[hindren female]@PossessiveAdjective", "h": "9994006592", "ko": "그녀의"}
+{"k": "Genders#gender[hindren female]@SubstantivePossessive", "h": "26b9998981", "ko": "그녀의 것"}
+{"k": "Genders#gender[hindren female]@Reflexive", "h": "03558a3d33", "ko": "자신"}
+{"k": "Genders#gender[hindren female]@PersonTerm", "h": "edb1f42a0b", "ko": "여자"}
+{"k": "Genders#gender[hindren female]@ImmaturePersonTerm", "h": "1d252a79ef", "ko": "새끼 사슴"}
+{"k": "Genders#gender[hindren female]@FormalAddressTerm", "h": "31bce99b9f", "ko": "암사슴"}
+{"k": "Genders#gender[hindren female]@OffspringTerm", "h": "6490e67e82", "ko": "딸"}
+{"k": "Genders#gender[hindren female]@SiblingTerm", "h": "1dd09baa19", "ko": "자매"}
+{"k": "Genders#gender[hindren female]@ParentTerm", "h": "5116e40694", "ko": "어머니"}
+{"k": "Genders#gender[hartind]@Subjective", "h": "f1fdd46d8d", "ko": "그들"}
+{"k": "Genders#gender[hartind]@Objective", "h": "98910a6e9a", "ko": "그들"}
+{"k": "Genders#gender[hartind]@PossessiveAdjective", "h": "df055c6694", "ko": "그들의"}
+{"k": "Genders#gender[hartind]@SubstantivePossessive", "h": "d16d743032", "ko": "그들의 것"}
+{"k": "Genders#gender[hartind]@Reflexive", "h": "b0df1144f6", "ko": "자신"}
+{"k": "Genders#gender[hartind]@PersonTerm", "h": "548d596c4c", "ko": "하틴드"}
+{"k": "Genders#gender[hartind]@ImmaturePersonTerm", "h": "1d252a79ef", "ko": "새끼 사슴"}
+{"k": "Genders#gender[hartind]@FormalAddressTerm", "h": "548d596c4c", "ko": "하틴드"}
+{"k": "Genders#gender[hartind]@OffspringTerm", "h": "0e93069c40", "ko": "자식"}
+{"k": "Genders#gender[hartind]@SiblingTerm", "h": "f95b5fe233", "ko": "동기"}
+{"k": "Genders#gender[hartind]@ParentTerm", "h": "d8fd39d0bb", "ko": "어버이"}
+{"k": "Genders#gender[elverson]@Subjective", "h": "44b3bce647", "ko": "그"}
+{"k": "Genders#gender[elverson]@Objective", "h": "93470662f6", "ko": "그"}
+{"k": "Genders#gender[elverson]@PossessiveAdjective", "h": "cd4786f13e", "ko": "그의"}
+{"k": "Genders#gender[elverson]@SubstantivePossessive", "h": "22b1705492", "ko": "그의 것"}
+{"k": "Genders#gender[elverson]@Reflexive", "h": "ffe50db1f7", "ko": "자신"}
+{"k": "Genders#gender[elverson]@PersonTerm", "h": "d39a47507b", "ko": "사람"}
+{"k": "Genders#gender[elverson]@ImmaturePersonTerm", "h": "0e93069c40", "ko": "아이"}
+{"k": "Genders#gender[elverson]@FormalAddressTerm", "h": "e69867ca7d", "ko": "벗"}
+{"k": "Genders#gender[elverson]@OffspringTerm", "h": "0e93069c40", "ko": "자식"}
+{"k": "Genders#gender[elverson]@SiblingTerm", "h": "f95b5fe233", "ko": "동기"}
+{"k": "Genders#gender[elverson]@ParentTerm", "h": "d8fd39d0bb", "ko": "어버이"}

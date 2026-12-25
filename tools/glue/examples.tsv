@@ -1,0 +1,40 @@
+PsychicGlimmer	popup	You are being watched
+PsychicGlimmer	label	You had the feeling of being watched
+Flight	log	You begin flying!
+Flight	name	Swoop
+Flight	log	additional flight capability
+Combat	float	*critical hit*
+Combat	log	your bare hands!
+Bleeding	name	{{r|bleeding}}
+Bleeding	desc	damage per turn. Internal. Has been bandaged.
+CyberneticsScreenInstall	label	You are becoming, aristocrat.
+CyberneticsScreenInstall	label	Return to main menu
+CyberneticsScreenInstall	label	Insufficent license points to install:
+GritGateTerminalScreenRoot	label	Sensor access granted.
+GritGateTerminalScreenRoot	label	Activate Rodanis Y.
+AppleMatz	desc	+10-15% to natural healing rate
+AppleMatz	name	{{W|Apple Matz}}
+BaseMutation	desc	You do not possess this
+ColdAbsorption	desc	You regenerate by absorbing cold.
+ColdAbsorption	desc	Immune to heat damage
+LongBladesCore	name	Aggressive Stance
+StatusScreen	label	Character Sheet
+GameSummaryUI	label	requesting leaderboard results
+Laterality	name	Mid-Fore
+BurrowingClaws	log	=v:dig= a passage down.
+BurrowingClaws	log	=v:dig= a passage up.
+ElectricalGeneration	log	=v:drink= the juice from
+SwapOnHit	log	=v:swap= positions with
+RocketSkates	log	=v:emit= a {{fiery|plume of flame}}!
+HolographicBleeding	log	=v:realize= one of your wounds is an illusion
+GiveATreatToPartyLeader	log	=v:give= =b= a treat.
+Hidden	log	=v:are= revealed!
+FusionReactor	log	=v:explode=!
+Tinkering_Mine	log	=v:arm= =b=.
+Prone	log	=v:are= knocked prone!
+MissileWeapon	log	=v:attempt= to flinch away, but =b= is too wide!
+Telekinesis	popup	=v:do= not budge.
+LiquidFueledPowerPlant	popup	=v:have= consumed all of
+NightSightInterpolators	log	=v:have= stopped working
+ItemNaming	popup	=v:seem= to have taken on new qualities.
+DropOffStolenGoods	log	=v:drop= =b= down =c=.

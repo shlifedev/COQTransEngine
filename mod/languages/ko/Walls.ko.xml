@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="Wall" Load="Merge">
+    <part Name="Description" Short="[벽]" />
+    <tag Name="HeroNameTitleDescriptor" Value="금 간,금 없는,한 번 금 간,채화로 꾸민,여전히 서 있는,징 박힌,튼튼한,두 번 금 간,채화 없는,징 없는" />
+    <tag Name="HeroNameTitleClientele" Value="건축가,겁쟁이,수호자,지붕,습격받는 자,굳건한 자" />
+    <xtagTextFragments Skin="결" PoeticFeatures="우뚝한 천성,온화한 고요,아늑한 에워쌈" />
+  </object>
+  <object Name="BaseMushroomWall" Load="Merge">
+    <part Name="Render" DisplayName="버섯 살점" />
+    <part Name="Description" Short="포자가 가득한 점액이 새장 같은 자실체 위에서 번들거리며, 안온한 거처의 질서 정연한 모서리에 맞춰 산울타리처럼 다듬어져 있다." />
+  </object>
+  <object Name="Shale" Load="Merge">
+    <part Name="Render" DisplayName="셰일" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져 붉은 바위가 되었다. 산사람들은 수천 년에 수천 년을 거듭하며 이 바위를 캐내 왔다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Sandstone" Load="Merge">
+    <part Name="Render" DisplayName="사암" />
+    <part Name="Description" Short="바위는 깎여 모래가 되고, 모래는 바람에 날려 호수에 쌓이고, 호수는 진흙에 묻히며, 진흙은 모래를 짓눌러 다시 바위로 빚는다. 대지는 그렇게 재배열된다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Limestone" Load="Merge">
+    <part Name="Render" DisplayName="석회암" />
+    <part Name="Description" Short="무척추 생명은 수백만 년에 걸쳐 살점이 빨려 나가고 피를 다 흘린 채 굳어 버렸다. 회청빛 바위는 거대한 망자의 도시다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Marl" Load="Merge">
+    <part Name="Render" DisplayName="이회토" />
+    <part Name="Description" Short="석회가 풍부한 진흙에 주조된 호수 생태계가 분필빛 윤기 속에서 수백만 년 묵은 사연을 내보인다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Halite" Load="Merge">
+    <part Name="Render" DisplayName="암염" />
+    <part Name="Description" Short="진홍빛 구름이 결정의 습성을 띠어 안팎으로 포개진 정육면체를 이룬다. 모그라이는 왜 이 모습을 태양으로부터 숨기는 것일까?" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Gypsum" Load="Merge">
+    <part Name="Render" DisplayName="석고" />
+    <part Name="Description" Short="그을린 수정빛 황금이 물기 어린 백만 석굴의 바닥 위로 기하학적 그림자를 던진다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Black Shale" Load="Merge">
+    <part Name="Render" DisplayName="검은 셰일" />
+    <part Name="Description" Short="검은 돌이 점토 아래에서 스러져 썩어 황철석이 된 달팽이 도시들을 기리는 기념비로 서 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Coral Rag" Load="Merge">
+    <part Name="Render" DisplayName="산호석" />
+    <part Name="Description" Short="암초는 어린 바다의 아콜로지였다. 이제는 청록빛 묘실이 되어, 산성 물에 갉아먹힌 표면마다 거친 상처가 남아 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Oolite" Load="Merge">
+    <part Name="Render" DisplayName="어란석" />
+    <part Name="Description" Short="돌처럼 굳은 알들이 진주빛 평면 층에 품어져 있다. 어떤 유충도 끝내 깨어나지 못하고 깎여 먼지가 된다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Serpentinite" Load="Merge">
+    <part Name="Render" DisplayName="사문암" />
+    <part Name="Description" Short="지상의 존재들에게는 이름조차 알려지지 않은 지하의 탄생 전실에서, 초염기성 암석이 양수에 젖어 세계뱀으로 태어난다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Slate" Load="Merge">
+    <part Name="Render" DisplayName="점판암" />
+    <part Name="Description" Short="화산재가 깊은 땅속 고치에서 번데기가 되었다가 회색 돌로 껍질을 깨고 나왔다. 궤변론자들은 이것이 순수한 에테르의 빛깔이라 주장한다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Quartzite" Load="Merge">
+    <part Name="Render" DisplayName="규암" />
+    <part Name="Description" Short="붉은빛과 청록빛이 어우러진 수정 모자이크는 무너져 내리는 지각판의 변성 잔해다. 새 대지가 태어나려 몸부림친다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Marble" Load="Merge">
+    <part Name="Render" DisplayName="대리석 벽" />
+    <part Name="Description" Short="달팽이와 산호가 지질 시대의 압착기에 짓눌려 불순물의 띠로 물들고, 이상적인 평면을 따라 매끄럽게 연마되었다." />
+  </object>
+  <object Name="Star Orchid Marble" Load="Merge">
+    <part Name="Render" DisplayName="별난초 대리석 벽" />
+    <part Name="Description" Short="바깥세계의 단단한 껍질 존재들이 미행성에서 수확되어, 고철 수집선의 자홍빛 배기 불꽃 속에서 환히 타오른 뒤 대기권 재진입을 향한 성계 새총 궤도에서 한데 으깨졌다." />
+  </object>
+  <object Name="Black Marble" Load="Merge">
+    <part Name="Render" DisplayName="검은 대리석" />
+    <part Name="Description" Short="행성 가장 깊은 곳의 세계 공허들은 신령스러운 석조 벽으로 구획되어 있다. 희미한 흰 세공 무늬에는 뜻이 담겨 있으나, 이를 알아보는 이는 아무도 없다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Polished Black Marble" Load="Merge">
+    <part Name="Render" DisplayName="윤이 난 검은 대리석" />
+    <part Name="Description" Short="행성 가장 깊은 곳의 세계 공허들은 신령스러운 석조 벽으로 구획되어 있다. 희미한 흰 세공 무늬에는 뜻이 담겨 있으나, 이를 알아보는 이는 아무도 없다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Granite" Load="Merge">
+    <part Name="Render" DisplayName="화강암" />
+    <part Name="Description" Short="장석과 사촌 암석들이 한데 뒤섞여 정전기 무늬 같은 결로 점점이 패여 있다. 갈라진 금은 훗날의 자갈을 예고한다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Mudroot" Load="Merge">
+    <part Name="Render" DisplayName="뒤엉킨 진흙뿌리" />
+    <part Name="Description" Short="땋아 올린 섬유질 식물 맥이 다져진 진흙을 촘촘히 휘감고 찝찔한 피를 흘린다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Basalt" Load="Merge">
+    <part Name="Render" DisplayName="현무암" />
+    <part Name="Description" Short="용암이 흘러간 흉터가 넓은 돌 위로 작은 턱을 이루며 또렷이 남아 있다. 어둑한 작은 구멍들은 한때 녹아 있던 가스가 태어나던 분화구였다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="GodshroomWall" Load="Merge">
+    <part Name="Render" DisplayName="버섯 살점" />
+  </object>
+  <object Name="MushroomWall-Red" Load="Merge">
+    <part Name="Render" DisplayName="버섯 살점" />
+  </object>
+  <object Name="MushroomWall-White" Load="Merge">
+    <part Name="Render" DisplayName="버섯 살점" />
+  </object>
+  <object Name="PlantWall" Load="Merge">
+    <part Name="Render" DisplayName="식물질" />
+    <part Name="Description" Short="자연의 양손인 시간과 우연이 뿌리와 줄기와 잎사귀를 엮어 섬유질 둑을 짜 놓았다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="AgateWall" Load="Merge">
+    <part Name="Render" DisplayName="{{K|마노}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져 붉은 바위가 되었다. 산사람들은 수천 년에 수천 년을 거듭하며 이 바위를 캐내 왔다. 돌 전체를 가로지르며 빛나는 검은 띠가 뻗어 있다." />
+  </object>
+  <object Name="TopazWall" Load="Merge">
+    <part Name="Render" DisplayName="{{W|황옥}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 황금 띠가 뻗어 있다." />
+  </object>
+  <object Name="JasperWall" Load="Merge">
+    <part Name="Render" DisplayName="{{R|벽옥}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 붉은 띠가 뻗어 있다." />
+  </object>
+  <object Name="AmethystWall" Load="Merge">
+    <part Name="Render" DisplayName="{{M|자수정}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 보랏빛 띠가 뻗어 있다." />
+  </object>
+  <object Name="SapphireWall" Load="Merge">
+    <part Name="Render" DisplayName="{{B|사파이어}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 푸른 띠가 뻗어 있다." />
+  </object>
+  <object Name="EmeraldWall" Load="Merge">
+    <part Name="Render" DisplayName="{{G|에메랄드}} 광맥이 박힌 셰일 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 초록 띠가 뻗어 있다." />
+  </object>
+  <object Name="PeridotWall" Load="Merge">
+    <part Name="Render" DisplayName="{{peridot|감람석}} 광맥이 박힌 운석 벽" />
+    <part Name="Description" Short="점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 초록과 황금 띠가 뻗어 있다." />
+  </object>
+  <object Name="Fulcrete" Load="Merge">
+    <part Name="Render" DisplayName="풀크리트" />
+    <part Name="Description" Short="탄소 자갈의 섬이 역청의 바다를 메우고, 수평면에서 솟아올라 바람줄의 공허를 향해 뻗어 있다. 시간과 압력이 분지를 따라 머리카락처럼 가는 도랑을 새겨 두었다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="EbonFulcrete" Load="Merge">
+    <part Name="Description" Short="검은 탄소 자갈의 섬이 역청의 바다를 메우고, 수평면에서 솟아올라 바람줄의 공허를 향해 뻗어 있다. 시간과 압력이 분지를 따라 머리카락처럼 가는 도랑을 새겨 두었다." />
+    <part Name="Render" DisplayName="흑단 풀크리트" />
+  </object>
+  <object Name="MetalWall" Load="Merge">
+    <part Name="Render" DisplayName="금속 벽" />
+    <part Name="Description" Short="판금이 마름모 무늬로 맞물려 용접되어 안쪽을 둘러막고 있다. 표면은 군데군데 그을리고 긁혀 있다." />
+  </object>
+  <object Name="RustedMetalWall" Load="Merge">
+    <part Name="Render" DisplayName="녹슨 금속 벽" />
+    <part Name="Description" Short="판금이 마름모 무늬로 맞물려 용접되어 안쪽을 둘러막고 있다. 표면은 군데군데 그을리고 긁혀 있다." />
+  </object>
+  <object Name="CrysteelPlatedWall" Load="Merge">
+    <part Name="Render" DisplayName="크리스틸 판 전단벽" />
+    <part Name="Description" Short="길이 방향으로 끼운 윤기 나는 크리스틸 충전 판을 풀크리트 들보가 받치고 있다. 그 빈 공간 사이로 생명의 소리가 메아리친다." />
+  </object>
+  <object Name="Foamcrete" Load="Merge">
+    <part Name="Render" DisplayName="폼크리트" />
+    <part Name="Description" Short="벽의 균열은 압축된 폼크리트가 육각형으로 팽창하던 무늬가 화석처럼 남은 흔적이다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Verdigris" Load="Merge">
+    <part Name="Render" DisplayName="빛바랜 크롬" />
+    <part Name="Description" Short="독빛 청록 이끼가 금속의 형태를 환히 물들이고, 황동에 취한 벌레를 끌어모은다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Concrete" Load="Merge">
+    <part Name="Render" DisplayName="콘크리트 벽" />
+    <part Name="Description" Short="매끈한 회색 돌이 자갈이 엉긴 속살과 시멘트의 피 같은 반죽을 감추고 있다. 흙먼지가 줄지어 얼룩져 있다." />
+  </object>
+  <object Name="PigskinWall" Load="Merge">
+    <part Name="Render" DisplayName="돼지가죽 벽" />
+    <part Name="Description" Short="분홍빛의 보송한 살점 한 조각을 늘여 무두질해, 안쪽을 덮는 지붕처럼 드리워 두었다." />
+  </object>
+  <object Name="WoodWall" Load="Merge">
+    <part Name="Render" DisplayName="소금대 벽" />
+    <part Name="Description" Short="껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다." />
+  </object>
+  <object Name="BrinestalkWall" Load="Merge">
+    <part Name="Render" DisplayName="소금대 벽" />
+    <part Name="Description" Short="껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다." />
+  </object>
+  <object Name="BurntWood" Load="Merge">
+    <part Name="Render" DisplayName="그을린 목재" />
+    <part Name="Description" Short="나무껍질이 하늘불의 습격에 새까맣게 탔고, 이제 잔광 속에서 번들거린다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CanvasWall" Load="Merge">
+    <part Name="Render" DisplayName="캔버스" />
+    <part Name="Description" Short="땅의 활기를 머금은 아마를 단순한 정사각 무늬로 평직해 말뚝 울타리에 걸어 두었다." />
+  </object>
+  <object Name="ThatchedWall" Load="Merge">
+    <part Name="Render" DisplayName="이엉 벽" />
+    <part Name="Description" Short="물덩굴과 소금대 짚을 줄무늬로 묶어 비스듬히 얹어, 소금 찌꺼기가 흘러내리도록 했다." />
+  </object>
+  <object Name="WornWoodWall" Load="Merge">
+    <part Name="Render" DisplayName="풍화된 목재" />
+    <part Name="Description" Short="껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="WornWoodWall with Mask" Load="Merge">
+    <part Name="Render" DisplayName="가면이 걸린 풍화된 목재" />
+    <part Name="Description" Short="껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다. 그 앞에 못 네 개로 매단 해진 나방날개 가면이 걸려 있다. 섬세한 녹빛 석고 잎사귀를 나노위브로 코바늘질해 뻣뻣한 철사 뼈대 위로 팽팽히 당겨 놓았다. 한때 눈이 내다보고 입이 숨 쉬던 자리에는 이제 수지가 틈을 메우고 있다." />
+  </object>
+  <object Name="BrickWall" Load="Merge">
+    <part Name="Render" DisplayName="벽돌" />
+    <part Name="Description" Short="구운 점토 주괴를 엇갈려 쌓아 장벽을 이루었다. 각 벽돌에는 세월이 남긴 얼룩진 흠집, 구워진 가마의 열 균형이 빚어낸 결함, 그리고 빚어질 때 진흙에 섞인 균류의 자국이 남아 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CyberWall" Load="Merge">
+    <part Name="Render" DisplayName="테트라제논 유리 벽" />
+    <part Name="Description" Short="홈이 파인 프리즘 유리 기둥이 거듭남의 광경을 천 갈래로 갈라진 풍경 속으로 흩뿌린다." />
+  </object>
+  <object Name="MachineWallHotTubing" Load="Merge">
+    <part Name="Render" DisplayName="기계 벽" />
+    <part Name="Description" Short="진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다. 뜨거운 가스가 요동치며 흘러, 황동과 실리콘의 너른 면면을 붉은빛으로 물들인다." />
+  </object>
+  <object Name="MachineWallColdTubing" Load="Merge">
+    <part Name="Render" DisplayName="기계 벽" />
+    <part Name="Description" Short="진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다. 차가운 가스가 요동치며 흘러, 황동과 실리콘의 너른 면면을 청록빛으로 물들인다." />
+  </object>
+  <object Name="MachineWallEmptyTubing" Load="Merge">
+    <part Name="Render" DisplayName="기계 벽" />
+    <part Name="Description" Short="진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다." />
+  </object>
+  <object Name="GlassWall" Load="Merge">
+    <part Name="Render" DisplayName="유리 벽" />
+    <part Name="Description" Short="모래를 으깨 불에 구워 투명한 판으로 빚어냈다." />
+  </object>
+  <object Name="TintedGlassWall" Load="Merge">
+    <part Name="Render" DisplayName="색유리 벽" />
+    <part Name="Description" Short="모래를 으깨 불에 굽고 안료를 더해 그을음 낀 판으로 빚어냈다." />
+  </object>
+  <object Name="SpindleGlassWall" Load="Merge">
+    <part Name="Render" DisplayName="번쩍이는 유리 벽" />
+    <part Name="Description" Short="스핀들 수로 안쪽에서 비추는 감청빛이 은하 원반의 별처럼, 혹은 회로기판의 다이오드처럼 유리판 위로 반짝인다. 그 빛이 유리에 신성을 불어넣는다." />
+  </object>
+  <object Name="Burnished Azzurum" Load="Merge">
+    <part Name="Render" DisplayName="윤을 낸 아주룸" />
+    <part Name="Description" Short="청록빛이 유리 같은 외피를 뚫고 터져 나와, 하늘이 육각 기둥의 덤불로 결정화된 듯 보인다. 먹는 자들이 용암의 탄생지에서 이를 파내어, 스핀들을 모시기 위해 둔덕처럼 쌓아 올렸다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Petal-Strewn WoodWall" Load="Merge">
+    <part Name="Render" DisplayName="꽃잎이 흩뿌려진 소금대 벽" />
+    <part Name="Description" Short="껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있고, 그 위로 꽃잎이 흩뿌려져 있다." />
+  </object>
+  <object Name="BrinestalkStakes" Load="Merge">
+    <part Name="Render" DisplayName="소금대 말뚝" />
+    <part Name="Description" Short="날카롭게 다듬은 누르스름한 소금대 줄기 여러 개가 이곳 땅에 박혀 있다." />
+  </object>
+  <object Name="BrinestalkArrowslit" Load="Merge">
+    <part Name="Render" DisplayName="화살구멍" />
+    <part Name="Description" Short="날카롭게 다듬은 누르스름한 소금대 줄기 여러 개가 이곳 땅에 박혀 있다. 틈이 좁아 비집고 지나갈 수 없다." />
+  </object>
+  <object Name="WoodFence" Load="Merge">
+    <part Name="Render" DisplayName="목재 울타리" />
+    <part Name="Description" Short="땅에 박힌 개가시나무 말뚝의 나뭇결 위로 소용돌이 무늬가 가로지르고 있다." />
+  </object>
+  <object Name="IronFence" Load="Merge">
+    <part Name="Render" DisplayName="단철 울타리" />
+    <part Name="Description" Short="세월에 긁힌 철제 말뚝이 두 수평 가로대 사이에 줄지어 서 있다." />
+  </object>
+  <object Name="BrinestalkFence" Load="Merge">
+    <part Name="Render" DisplayName="소금대 울타리" />
+    <part Name="Description" Short="땅에 박힌 소금대 말뚝의 나뭇결 위로 소금 자국 같은 물결 무늬가 가로지르고 있다." />
+  </object>
+  <object Name="HolographicShaleWall" Load="Merge">
+    <part Name="Render" DisplayName="홀로그래픽 셰일" />
+    <part Name="Description" Short="반짝이는 빛이 시차를 따라 조각되어 셰일 벽의 환영을 빚어내고 있다. 점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="HoloMarble" Load="Merge">
+    <part Name="Render" DisplayName="대리석 벽" />
+    <part Name="Description" Short="반짝이는 빛이 시차를 따라 조각되어 대리석 벽의 환영을 빚어내고 있다. 달팽이와 산호가 지질의 압착기에 짓눌려 불순물의 띠로 물들었고, 이상적인 평면을 따라 윤이 나게 연마되었다." />
+  </object>
+  <object Name="HolographicLowSandstoneWall" Load="Merge">
+    <part Name="Render" DisplayName="홀로그래픽 사암" />
+    <part Name="Description" Short="반짝이는 빛이 시차를 따라 조각되어 사암 벽의 환영을 빚어내고 있다. 바위는 마모되어 모래가 되고, 모래는 바람에 실려 호수로 날아들고, 호수는 진흙에 묻히며, 진흙은 모래를 짓눌러 다시 바위로 만든다. 대지는 그렇게 재배열된다." />
+  </object>
+  <object Name="HolographicThatchedWall" Load="Merge">
+    <part Name="Render" DisplayName="홀로그래픽 이엉 벽" />
+    <part Name="Description" Short="반짝이는 빛이 시차를 따라 조각되어 이엉 벽의 환영을 빚어내고 있다. 물덩굴과 소금대 짚을 줄무늬로 묶어 비스듬히 얹어, 소금 찌꺼기가 흘러내리도록 했다." />
+  </object>
+  <object Name="HalfWall" Load="Merge">
+    <part Name="Render" DisplayName="낮은 벽" />
+    <part Name="Description" Short="오래된 돌을 허리 높이로 다듬어, 넘치는 것은 막되 시야는 가리지 않도록 했다." />
+  </object>
+  <object Name="LowSandstoneWall" Load="Merge">
+    <part Name="Description" Short="단단한 사암으로 만든 낮은 벽이다." />
+  </object>
+  <object Name="HalfWall_Aquamarine" Load="Merge">
+    <part Name="Render" DisplayName="낮은 아쿠아마린 벽" />
+  </object>
+  <object Name="WalltrapFire" Load="Merge">
+    <part Name="Render" DisplayName="김이 피어오르는 통풍구" />
+    <part Name="Description" Short="빛바랜 크롬 기둥에 파낸 수직 통풍구에서 가느다란 증기가 소용돌이치며 피어오른다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapAcid" Load="Merge">
+    <part Name="Render" DisplayName="독기가 피어오르는 통풍구" />
+    <part Name="Description" Short="빛바랜 크롬 기둥에 파낸 수직 통풍구에서 유독한 연무가 가느다랗게 소용돌이치며 피어오른다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapShock" Load="Merge">
+    <part Name="Render" DisplayName="불꽃이 튀는 통풍구" />
+    <part Name="Description" Short="빛바랜 크롬 기둥에 파낸 수직 통풍구에서 불꽃이 튄다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapCrabs" Load="Merge">
+    <part Name="Render" DisplayName="긁힌 통풍구" />
+    <part Name="Description" Short="빛바랜 크롬에 줄지어 파낸 수평 통풍구에 아주 작은 긁힌 자국이 남아 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapClockworkBeetles" Load="Merge">
+    <part Name="Render" DisplayName="째깍거리는 통풍구" />
+    <part Name="Description" Short="빛바랜 크롬에 줄지어 파낸 수평 통풍구에 아주 작은 긁힌 자국이 남아 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapNormalityGas" Load="Merge">
+    <part Name="Render" DisplayName="육각 잔여물이 묻은 통풍구" />
+    <part Name="Description" Short="정상성 응축물이 빛바랜 크롬 기둥에 파낸 수직 통풍구를 따라 쪽매맞춤 무늬를 이루고 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapDefoliant" Load="Merge">
+    <part Name="Render" DisplayName="이끼 가루가 묻은 통풍구" />
+    <part Name="Description" Short="황금 여명의 거센 구름에 오래전 말라 죽어 미세한 가루가 된 이끼가 빛바랜 크롬 통풍구에 들러붙어 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapFungicide" Load="Merge">
+    <part Name="Render" DisplayName="곰팡이 가루가 묻은 통풍구" />
+    <part Name="Description" Short="자홍빛 소나기에 오래전 죽어 침식되어 가루가 된 곰팡이 찌꺼기가 빛바랜 크롬 통풍구에 들러붙어 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="WalltrapFireCrematory" Load="Merge">
+    <part Name="Render" DisplayName="김이 피어오르는 통풍구" />
+    <part Name="Description" Short="그을음이 밴 크롬 기둥에 파낸 수직 통풍구에서 가느다란 증기가 소용돌이치며 피어오른다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CryochamberWall" Load="Merge">
+    <part Name="Render" DisplayName="서리 낀 기둥" />
+    <part Name="Description" Short="대리석 기둥의 크롬 허리받이에 파낸 수평 통풍구에서 얼어붙는 안개가 소용돌이치며 새어 나온다." />
+  </object>
+  <object Name="CryochamberWallBroken" Load="Merge">
+    <part Name="Render" DisplayName="서리 낀 기둥" />
+    <part Name="Description" Short="대리석 기둥의 크롬 허리받이에 파낸 수평 통풍구에 차가운 이슬이 내려앉아 있다." />
+  </object>
+  <object Name="BaseForcefield" Load="Merge">
+    <part Name="Description" Short="전위가 청록빛 육각 격자망으로 편광되어 조율자에 맞춰 잠겨 있다. 충분한 질량을 지닌 물체는 차단되지만, 바람을 등지고 쏜 작은 물체는 통과할 수 있다." />
+  </object>
+  <object Name="Forcefield" Load="Merge">
+    <part Name="Render" DisplayName="역장" />
+  </object>
+  <object Name="ForceBarrier" Load="Merge">
+    <part Name="Render" DisplayName="역장 장벽" />
+    <part Name="Description" Short="전위가 선홍빛 육각 격자망으로 편광되어 조율자에 맞춰 잠겨 있다. 분자 수준에서 허가 목록에 오른 물체가 아니면 모두 차단된다." />
+  </object>
+  <object Name="Stasisfield" Load="Merge">
+    <part Name="Render" DisplayName="정지장" />
+    <part Name="Description" Short="흐릿한 막이 극심한 양자 마찰로 시공간의 한 조각을 봉쇄해, 그 안에 머무는 존재를 꼼짝없이 멈춰 세운다." />
+  </object>
+  <object Name="SixDayStiltWall1" Load="Merge">
+    <part Name="Render" DisplayName="콘크리트 벽" />
+  </object>
+  <object Name="SixDayStiltWall2" Load="Merge">
+    <part Name="Render" DisplayName="대리석 벽" />
+  </object>
+  <object Name="SixDayStiltPillarWall1" Load="Merge">
+    <part Name="Render" DisplayName="홈이 파인 대리석 기둥" />
+  </object>
+  <object Name="SixDayStiltPillarWall2" Load="Merge">
+    <part Name="Render" DisplayName="홈이 파인 대리석 기둥" />
+  </object>
+  <object Name="Relief1" Load="Merge">
+    <part Name="Description" Short="귀한 감청색 대리석에서 정교하게 깎아낸 고부조다. 아버지 셰키나가 신전의 대사제들에게 전해 준 성스러운 합일을 묘사하고 있다. 우리 우주의 이른 여명, 은빛 아버지들은 무감한 심장을 품고 시간 없는 에테르를 떠돌았다. 그곳, 우주의 가장 차가운 아득한 곳에서 그들은 아름다움과 크롬의 화신인 카사페센스를 발견했다. 그들은 함께 그녀의 벌거벗은 자궁에서 기계를 빚어내어 백 개의 대지에 거처를 마련했다. 이 장면에서는 아버지들이 처음으로 그녀의 광휘에 다가서고 있다. 선두에는 셰키나가 서서 두드러진 자리를 차지하고 있다." />
+  </object>
+  <object Name="Relief2" Load="Merge">
+    <part Name="Description" Short="희귀한 감청색 대리석에서 정교하게 깎아낸 고부조다. 크롬 찬송가에서 읊는 교화를 묘사하고 있다. 성스러운 합일 이후, 은빛 아버지들은 카사페센스의 혈장 같은 금속을 빚어 필멸의 민중이 거처할 만한 건조물로 세웠다. 그들은 산맥 위에 첨탑을 올리고 강 위에 아치를 놓았다. 여기서는 셰키나가 새로이 번들거리는 자신의 세계를 향해 동쪽을 바라보며 건설을 감독하고 있다." />
+  </object>
+  <object Name="Relief11" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief12" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief13" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief14" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief15" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief16" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief17" Load="Merge">
+    <part Name="Render" DisplayName="성스러운 합일의 대리석 부조" />
+  </object>
+  <object Name="Relief21" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief22" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief23" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief24" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief25" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief26" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="Relief27" Load="Merge">
+    <part Name="Render" DisplayName="교화의 대리석 부조" />
+  </object>
+  <object Name="FulcreteWithSquareWave" Load="Merge">
+    <part Name="Render" DisplayName="사각파 무늬가 새겨진 풀크리트" />
+    <part Name="Description" Short="일체형 안료로 물들인 풀크리트가 얼룩진 색채로 터져 나온다. 규칙적인 기하 무늬가 새겨져 시선을 수평면을 따라 끌어당긴다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="CatacombWall" Load="Merge">
+    <part Name="Render" DisplayName="다져진 뼈" />
+    <part Name="Description" Short="인간 형상의 뼈가 빈틈없이 쪽매맞춤을 이루도록 어긋나게 배치되어 있다. 둥근 두개골 배열 사이의 틈은 척골 옹이로 메워야 한다. 이 세계의 경계는 쌀처럼 희고 존재감으로 가득 차 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="ColumbariumWall" Load="Merge">
+    <part Name="Render" DisplayName="화려하게 조각된 대리석" />
+    <part Name="Description" Short="온 세상이 저부조로 새겨져, 재를 꿈꾸는 먹는 자들의 다채로운 삶을 본뜬 모상을 이룬다. 종려나무 잎이 별의 띠를 두른 하늘로 피라미드를 들어 올리고, 생명의 물이 오이노코에의 주둥이를 넘어 쏟아진다." />
+  </object>
+  <object Name="CryptWall" Load="Merge">
+    <part Name="Render" DisplayName="화려한 세공 무늬의 대리석" />
+    <part Name="Description" Short="온 세상이 삼차원 세공 무늬로 엮여, 재를 꿈꾸는 먹는 자들의 다채로운 삶을 본뜬 모상을 이룬다. 종려나무 잎이 별의 띠를 두른 하늘로 피라미드를 들어 올리고, 생명의 물이 오이노코에의 주둥이를 넘어 쏟아진다." />
+  </object>
+  <object Name="BaseSultanWall" Load="Merge">
+    <part Name="Description" Short="술탄 벽" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="BaseInnerSultanWall" Load="Merge">
+    <part Name="Description" Short="술탄 벽" />
+  </object>
+  <object Name="SultanWall_Period1" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:1= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:1=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="SultanWall_Period2" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:2= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:2=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="SultanWall_Period3" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:3= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:3=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="SultanWall_Period4" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:4= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:4=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="SultanWall_Period5" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:5= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:5=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="SultanWall_Period6" Load="Merge">
+    <part Name="Render" DisplayName="레셰프 술탄국의 조각된 돌" />
+    <part Name="Description" Short="거대하고 오래된 돌을 쌓고 쪼아 다듬어, 레셰프의 시대에 유행하던 양식대로 긴 호를 그리며 새겼다. 그 뒤로 이 작업에는 협업자가 늘어났고, 그 서명이 곳곳에 새겨져 있다. 여기에는 훼손자가 고쳐 남긴 공백이, 저기에는 세월의 붓이 스친 부드러운 필치가 남아 있다." />
+  </object>
+  <object Name="SultanWall_Ornate_Period5" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:5= 술탄국의 조각된 석재" />
+    <part Name="Description" Short="=sultan:5=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다." />
+  </object>
+  <object Name="InnerSultanWall_Period1" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:1= 술탄국의 금박 대리석" />
+    <part Name="Description" Short="귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다." />
+  </object>
+  <object Name="InnerSultanWall_Period2" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:2= 술탄국의 금박 대리석" />
+    <part Name="Description" Short="귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다." />
+  </object>
+  <object Name="InnerSultanWall_Period3" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:3= 술탄국의 금박 대리석" />
+    <part Name="Description" Short="귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다." />
+  </object>
+  <object Name="InnerSultanWall_Period4" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:4= 술탄국의 금박 대리석" />
+    <part Name="Description" Short="귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다." />
+  </object>
+  <object Name="InnerSultanWall_Period5" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:5= 술탄국의 금박 대리석" />
+    <part Name="Description" Short="귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다." />
+  </object>
+  <object Name="InnerSultanWall_Period6" Load="Merge">
+    <part Name="Render" DisplayName="레셰프 술탄국의 금박 대리석" />
+    <part Name="Description" Short="옷자락의 흐름이 원형을 감싸며 고부조로 대리석에 얼어붙어 있다. 제국의 금박 벽은 바로크풍으로 화려하지만, 앞선 술탄들의 금박에 비하면 여전히 절제되어 있다." />
+  </object>
+  <object Name="BaseMuralWall" Load="Merge">
+    <part Name="Description" Short="술탄 벽" />
+    <tag Name="HeroNameTitleDescriptor" Value="튼튼한,징 박힌,징 없는,금 하나 없는,금 간,한 번 금 간,두 번 금 간,여전히 서 있는,채색된,채색되지 않은" />
+  </object>
+  <object Name="BaseMuralLeftend" Load="Merge">
+    <part Name="Render" DisplayName="벽화 끝마감" />
+    <part Name="Description" Short="이른 대지에서 채석한 돌이 한 생애의 예술을 묶어 둔다." />
+  </object>
+  <object Name="BaseMuralCenter" Load="Merge">
+    <part Name="Render" DisplayName="벽화 중앙부" />
+    <part Name="Description" Short="이른 대지에서 채석한 돌이 한 생애의 예술을 가른다." />
+  </object>
+  <object Name="BaseMuralRightend" Load="Merge">
+    <part Name="Render" DisplayName="벽화 끝마감" />
+    <part Name="Description" Short="이른 대지에서 채석한 돌이 한 생애의 예술을 묶어 둔다." />
+  </object>
+  <object Name="Mural Leftend Period 6" Load="Merge">
+    <part Name="Description" Short="이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 묶어 둔다." />
+  </object>
+  <object Name="Mural Center Period 6" Load="Merge">
+    <part Name="Description" Short="이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 가른다." />
+  </object>
+  <object Name="Mural Rightend Period 6" Load="Merge">
+    <part Name="Description" Short="이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 묶어 둔다." />
+  </object>
+  <object Name="SultanMuralWall" Load="Merge">
+    <part Name="Description" Short="검은 대리석을 거칠게 갈아 공허한 궁륭의 캔버스로 만든 뒤 그대로 내버려 두었다. 있었을지도 모를 무언가를 떠올리게 하며 경이를 자아낸다." />
+  </object>
+  <object Name="GolemInteriorWall" Load="Merge">
+    <part Name="Render" DisplayName="전기로 구운 점토, 금속 장갑판, 조직" />
+    <part Name="Description" Short="축축한 조직 내피가 전기로 구운 점토와 납땜한 금속판 위로 팽팽히 펼쳐져 있다. 반투명한 막 아래로 하부 회로망의 격자가 황금빛을 깜빡인다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="GolemInteriorWall Endcap" Load="Merge">
+    <part Name="Render" DisplayName="내부" />
+  </object>
+  <object Name="InteriorContainer" Load="Merge">
+    <part Name="Description" Short="지질학적 흉곽 안쪽에 넉넉한 수납장이 짜여 있다. 자력으로 떠 있는 선반이 내부 공간을 나눈다." />
+    <part Name="Render" DisplayName="수납 해치" />
+  </object>
+  <object Name="MechInteriorContainer" Load="Merge">
+    <part Name="Description" Short="금속 흉곽 안쪽에 넉넉한 수납장이 짜여 있다. 자력으로 떠 있는 선반이 내부 공간을 나눈다." />
+    <part Name="Render" DisplayName="수납 해치" />
+  </object>
+  <object Name="BaseNephilimWall" Load="Merge">
+    <part Name="Render" DisplayName="네필림 벽" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="BaseNephilimWall_Agolgot" Load="Merge">
+    <part Name="Render" DisplayName="아골고트가 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 말린 죽음의 곤죽으로 유약처럼 덮여 있다." />
+  </object>
+  <object Name="BaseNephilimWall_Bethsaida" Load="Merge">
+    <part Name="Render" DisplayName="벳사이다가 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 두 갈래로 갈라진 신경다발로 유약처럼 덮여 있다." />
+  </object>
+  <object Name="BaseNephilimWall_Rermadon" Load="Merge">
+    <part Name="Render" DisplayName="레르마돈이 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 응고된 별 가스로 유약처럼 덮여 있다." />
+  </object>
+  <object Name="BaseNephilimWall_QasQon" Load="Merge">
+    <part Name="Render" DisplayName="카스와 콘이 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 응고된 꿈 가스가 직각을 이루며 구역 전체를 유약처럼 덮고 있다." />
+  </object>
+  <object Name="BaseNephilimWall_Shug'rith" Load="Merge">
+    <part Name="Render" DisplayName="슈그루이스가 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 셰일 조각과 먼지로 유약처럼 덮여 있다." />
+  </object>
+  <object Name="BaseNephilimWall_Shug'rithSpawn" Load="Merge">
+    <part Name="Render" DisplayName="슈그루이스 새끼가 분출한 수지층" />
+    <part Name="Description" Short="기름 묻은 셸락의 비탈진 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 셰일 조각과 먼지로 유약처럼 덮여 있다." />
+  </object>
+  <object Name="Rubble" Load="Merge">
+    <part Name="Render" DisplayName="잔해" />
+    <part Name="Description" Short="불규칙한 크기의 돌덩이가 한데 수북이 쌓여 있다. 그 표면 위로 엔트로피의 더미를 뚫고 질서의 흔적이 드문드문 삐져나와 있다. 조각상의 손가락, 해시계의 영침, 회로기판 조각 따위다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Rubble Grey" Load="Merge">
+    <part Name="Render" DisplayName="잔해" />
+  </object>
+  <object Name="Wax Block" Load="Merge">
+    <part Name="Render" DisplayName="밀랍 덩어리" />
+    <part Name="Description" Short="끈적한 야자즙 분비물이 식어 커다란 덩어리로 굳은 것이다." />
+  </object>
+  <object Name="CrystalWall" Load="Merge">
+    <part Name="Render" DisplayName="거대한 육각 수정" />
+    <part Name="Description" Short="양자적 혼돈이 식으며 스스로 정렬해 우뚝 솟은 육각 기둥이 되었다. 대지 가스의 기포와 시간의 기묘한 흔적이 석영 호박 속에 얼어붙어 있고, 달빛이 무의 선반에서 존재를 깎아낸다." />
+  </object>
+  <object Name="SmallHexCrystal" Load="Merge">
+    <part Name="Render" DisplayName="육각 수정" />
+    <part Name="Description" Short="이끼가 빠르게 자란 석영의 작은 달빛 면을 두르고 있다. 엔트로피가 질서를 지워 버리면, 질서는 더 작은 규모로 다시 엮인다." />
+  </object>
+  <object Name="ChavvahTrunk" Load="Merge">
+    <part Name="Render" DisplayName="결정질 줄기" />
+    <part Name="Description" Short="방사상으로 자란 석영질이 연석층 위에 껍질처럼 굳어 있고, 그 아래에는 정전기 수지를 뚝뚝 흘리며 심령의 약속을 노래하는 죽은 수정층이 놓여 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Chavvah Taproot" Load="Merge">
+    <part Name="Render" DisplayName="결정질 곧은뿌리" />
+    <part Name="Description" Short="자잘한 수정 싹이 순수한 자아의 무게에 짓눌려, 찰나의 사념소프트를 전하는 굵직하고 단단한 등축형 변환기가 되었다. 결이 어긋난 감정과 기억이 뿌리를 타고 치솟으며 결정화된다." />
+  </object>
+  <object Name="CryochamberPlaque" Load="Merge">
+    <part Name="Render" DisplayName="크롬 명판" />
+    <part Name="Chat" Says="수용실 비어 있음: 표본 대기 중" />
+    <part Name="Description" Short="번쩍이는 퀵크롬 표면이 시시각각 바뀌는 굴절 무늬 속에서 일렁인다. 빛이 초점을 맺자 문양이 서서히 드러난다." />
+  </object>
+  <object Name="CryochamberPlaqueSpider" Load="Merge">
+    <part Name="Chat" Says="표본: 위상 거미" />
+  </object>
+  <object Name="CryochamberPlaqueRhinox" Load="Merge">
+    <part Name="Chat" Says="표본: 라이녹스" />
+  </object>
+  <object Name="CryochamberPlaqueSkybear" Load="Merge">
+    <part Name="Chat" Says="표본: 사아드 아무스, 하늘곰, 살룸의 용사" />
+  </object>
+  <object Name="CryochamberPlaqueYempris" Load="Merge">
+    <part Name="Chat" Says="표본: 옘푸리스 파이" />
+  </object>
+  <object Name="GritGate Mainframe Tape Drive" Load="Merge">
+    <part Name="Render" DisplayName="진공 컬럼 테이프 드라이브" />
+    <part Name="Description" Short="자기 테이프가 바퀴 둘레에 감겨 기록하고 투시하는 드라이브 헤드로 공급된다. 헤드는 데이터를 삼차원 밖으로 찍어냈다가 다시 그 안에 생기를 불어넣는다." />
+    <part Name="ChargeSink" NameForStatus="저장 장치" />
+  </object>
+  <object Name="GritGate Mainframe Status Panel" Load="Merge">
+    <part Name="Render" DisplayName="메인프레임 상태 패널" />
+    <part Name="Description" Short="황동과 크롬으로 된 바탕 위로 다이오드가 소용돌이치듯 깜빡인다." />
+    <part Name="ChargeSink" NameForStatus="화면" />
+  </object>
+  <object Name="GritGate Mainframe Monitor 1" Load="Merge">
+    <part Name="Render" DisplayName="메인프레임 모니터" />
+    <part Name="Description" Short="주사선이 음극의 호박빛으로 달빛 원반을 물들인다." />
+    <part Name="ChargeSink" NameForStatus="화면" />
+  </object>
+  <object Name="GritGate Mainframe Monitor 2" Load="Merge">
+    <part Name="Render" DisplayName="메인프레임 제어 패널" />
+    <part Name="Description" Short="기계와 민중이 은근히 맞물리는 동안 스프링폼 글쇠가 손가락을 밀어낸다." />
+    <part Name="ChargeSink" NameForStatus="화면" />
+  </object>
+  <object Name="Crematory Mainframe Monitor 1" Load="Merge">
+    <part Name="Render" DisplayName="메인프레임 모니터" />
+    <part Name="Description" Short="주사선이 음극의 호박빛으로 달빛 원반을 물들인다." />
+    <part Name="ChargeSink" NameForStatus="화면" />
+  </object>
+  <object Name="Crematory Mainframe Status Panel" Load="Merge">
+    <part Name="Render" DisplayName="메인프레임 상태 패널" />
+    <part Name="Description" Short="황동과 크롬으로 된 바탕 위로 다이오드가 소용돌이치듯 깜빡인다." />
+    <part Name="ChargeSink" NameForStatus="화면" />
+  </object>
+</objects>

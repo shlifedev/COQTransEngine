@@ -1,0 +1,333 @@
+{"k": "Walls#object[Wall]/part[Description]@Short", "h": "fa3260997b", "ko": "[벽]"}
+{"k": "Walls#object[Wall]/tag[HeroNameTitleDescriptor]@Value", "h": "9b48a5ec48", "ko": "금 간,금 없는,한 번 금 간,채화로 꾸민,여전히 서 있는,징 박힌,튼튼한,두 번 금 간,채화 없는,징 없는"}
+{"k": "Walls#object[Wall]/tag[HeroNameTitleClientele]@Value", "h": "92dfa759ae", "ko": "건축가,겁쟁이,수호자,지붕,습격받는 자,굳건한 자"}
+{"k": "Walls#object[Wall]/xtagTextFragments@Skin", "h": "8ab5cbe29f", "ko": "결"}
+{"k": "Walls#object[Wall]/xtagTextFragments@PoeticFeatures", "h": "ad5febcf01", "ko": "우뚝한 천성,온화한 고요,아늑한 에워쌈"}
+{"k": "Walls#object[BaseMushroomWall]/part[Render]@DisplayName", "h": "1f7ec0ccd1", "ko": "버섯 살점"}
+{"k": "Walls#object[BaseMushroomWall]/part[Description]@Short", "h": "953169717c", "ko": "포자가 가득한 점액이 새장 같은 자실체 위에서 번들거리며, 안온한 거처의 질서 정연한 모서리에 맞춰 산울타리처럼 다듬어져 있다."}
+{"k": "Walls#object[Shale]/part[Render]@DisplayName", "h": "b3637ec1a9", "ko": "셰일"}
+{"k": "Walls#object[Shale]/part[Description]@Short", "h": "3a1546188b", "ko": "점토와 석영이 말라 으깨져 붉은 바위가 되었다. 산사람들은 수천 년에 수천 년을 거듭하며 이 바위를 캐내 왔다."}
+{"k": "Walls#object[Sandstone]/part[Render]@DisplayName", "h": "01127f554b", "ko": "사암"}
+{"k": "Walls#object[Sandstone]/part[Description]@Short", "h": "1b5b7c269d", "ko": "바위는 깎여 모래가 되고, 모래는 바람에 날려 호수에 쌓이고, 호수는 진흙에 묻히며, 진흙은 모래를 짓눌러 다시 바위로 빚는다. 대지는 그렇게 재배열된다."}
+{"k": "Walls#object[Limestone]/part[Render]@DisplayName", "h": "3604bb12c3", "ko": "석회암"}
+{"k": "Walls#object[Limestone]/part[Description]@Short", "h": "d66072e709", "ko": "무척추 생명은 수백만 년에 걸쳐 살점이 빨려 나가고 피를 다 흘린 채 굳어 버렸다. 회청빛 바위는 거대한 망자의 도시다."}
+{"k": "Walls#object[Marl]/part[Render]@DisplayName", "h": "dbdeef993d", "ko": "이회토"}
+{"k": "Walls#object[Marl]/part[Description]@Short", "h": "585f521965", "ko": "석회가 풍부한 진흙에 주조된 호수 생태계가 분필빛 윤기 속에서 수백만 년 묵은 사연을 내보인다."}
+{"k": "Walls#object[Halite]/part[Render]@DisplayName", "h": "088a9eb9d4", "ko": "암염"}
+{"k": "Walls#object[Halite]/part[Description]@Short", "h": "4aac4a24bd", "ko": "진홍빛 구름이 결정의 습성을 띠어 안팎으로 포개진 정육면체를 이룬다. 모그라이는 왜 이 모습을 태양으로부터 숨기는 것일까?"}
+{"k": "Walls#object[Gypsum]/part[Render]@DisplayName", "h": "911c55e9b0", "ko": "석고"}
+{"k": "Walls#object[Gypsum]/part[Description]@Short", "h": "5b960b978d", "ko": "그을린 수정빛 황금이 물기 어린 백만 석굴의 바닥 위로 기하학적 그림자를 던진다."}
+{"k": "Walls#object[Black Shale]/part[Render]@DisplayName", "h": "b13a6d0b94", "ko": "검은 셰일"}
+{"k": "Walls#object[Black Shale]/part[Description]@Short", "h": "a97ff413b6", "ko": "검은 돌이 점토 아래에서 스러져 썩어 황철석이 된 달팽이 도시들을 기리는 기념비로 서 있다."}
+{"k": "Walls#object[Coral Rag]/part[Render]@DisplayName", "h": "11e69a81c1", "ko": "산호석"}
+{"k": "Walls#object[Coral Rag]/part[Description]@Short", "h": "3384a6da1e", "ko": "암초는 어린 바다의 아콜로지였다. 이제는 청록빛 묘실이 되어, 산성 물에 갉아먹힌 표면마다 거친 상처가 남아 있다."}
+{"k": "Walls#object[Oolite]/part[Render]@DisplayName", "h": "c2be8708af", "ko": "어란석"}
+{"k": "Walls#object[Oolite]/part[Description]@Short", "h": "ad5d45587a", "ko": "돌처럼 굳은 알들이 진주빛 평면 층에 품어져 있다. 어떤 유충도 끝내 깨어나지 못하고 깎여 먼지가 된다."}
+{"k": "Walls#object[Serpentinite]/part[Render]@DisplayName", "h": "ce7e8bcbfb", "ko": "사문암"}
+{"k": "Walls#object[Serpentinite]/part[Description]@Short", "h": "16dbee06c6", "ko": "지상의 존재들에게는 이름조차 알려지지 않은 지하의 탄생 전실에서, 초염기성 암석이 양수에 젖어 세계뱀으로 태어난다."}
+{"k": "Walls#object[Slate]/part[Render]@DisplayName", "h": "4ad75af70d", "ko": "점판암"}
+{"k": "Walls#object[Slate]/part[Description]@Short", "h": "d50b9ba820", "ko": "화산재가 깊은 땅속 고치에서 번데기가 되었다가 회색 돌로 껍질을 깨고 나왔다. 궤변론자들은 이것이 순수한 에테르의 빛깔이라 주장한다."}
+{"k": "Walls#object[Quartzite]/part[Render]@DisplayName", "h": "9d00a10ccf", "ko": "규암"}
+{"k": "Walls#object[Quartzite]/part[Description]@Short", "h": "4f0ac54722", "ko": "붉은빛과 청록빛이 어우러진 수정 모자이크는 무너져 내리는 지각판의 변성 잔해다. 새 대지가 태어나려 몸부림친다."}
+{"k": "Walls#object[Marble]/part[Render]@DisplayName", "h": "65fd20e76b", "ko": "대리석 벽"}
+{"k": "Walls#object[Marble]/part[Description]@Short", "h": "2f39025190", "ko": "달팽이와 산호가 지질 시대의 압착기에 짓눌려 불순물의 띠로 물들고, 이상적인 평면을 따라 매끄럽게 연마되었다."}
+{"k": "Walls#object[Star Orchid Marble]/part[Render]@DisplayName", "h": "5dede6ddda", "ko": "별난초 대리석 벽"}
+{"k": "Walls#object[Star Orchid Marble]/part[Description]@Short", "h": "9bab4bcbca", "ko": "바깥세계의 단단한 껍질 존재들이 미행성에서 수확되어, 고철 수집선의 자홍빛 배기 불꽃 속에서 환히 타오른 뒤 대기권 재진입을 향한 성계 새총 궤도에서 한데 으깨졌다."}
+{"k": "Walls#object[Black Marble]/part[Render]@DisplayName", "h": "e99976c8d2", "ko": "검은 대리석"}
+{"k": "Walls#object[Black Marble]/part[Description]@Short", "h": "a78186a6e7", "ko": "행성 가장 깊은 곳의 세계 공허들은 신령스러운 석조 벽으로 구획되어 있다. 희미한 흰 세공 무늬에는 뜻이 담겨 있으나, 이를 알아보는 이는 아무도 없다."}
+{"k": "Walls#object[Polished Black Marble]/part[Render]@DisplayName", "h": "601f8cfd45", "ko": "윤이 난 검은 대리석"}
+{"k": "Walls#object[Polished Black Marble]/part[Description]@Short", "h": "a78186a6e7", "ko": "행성 가장 깊은 곳의 세계 공허들은 신령스러운 석조 벽으로 구획되어 있다. 희미한 흰 세공 무늬에는 뜻이 담겨 있으나, 이를 알아보는 이는 아무도 없다."}
+{"k": "Walls#object[Granite]/part[Render]@DisplayName", "h": "c85d83c5e2", "ko": "화강암"}
+{"k": "Walls#object[Granite]/part[Description]@Short", "h": "c051b9e362", "ko": "장석과 사촌 암석들이 한데 뒤섞여 정전기 무늬 같은 결로 점점이 패여 있다. 갈라진 금은 훗날의 자갈을 예고한다."}
+{"k": "Walls#object[Mudroot]/part[Render]@DisplayName", "h": "0892fc8f93", "ko": "뒤엉킨 진흙뿌리"}
+{"k": "Walls#object[Mudroot]/part[Description]@Short", "h": "536551a49b", "ko": "땋아 올린 섬유질 식물 맥이 다져진 진흙을 촘촘히 휘감고 찝찔한 피를 흘린다."}
+{"k": "Walls#object[Basalt]/part[Render]@DisplayName", "h": "faadde15d0", "ko": "현무암"}
+{"k": "Walls#object[Basalt]/part[Description]@Short", "h": "611bd16474", "ko": "용암이 흘러간 흉터가 넓은 돌 위로 작은 턱을 이루며 또렷이 남아 있다. 어둑한 작은 구멍들은 한때 녹아 있던 가스가 태어나던 분화구였다."}
+{"k": "Walls#object[GodshroomWall]/part[Render]@DisplayName", "h": "1f7ec0ccd1", "ko": "버섯 살점"}
+{"k": "Walls#object[MushroomWall-Red]/part[Render]@DisplayName", "h": "1f7ec0ccd1", "ko": "버섯 살점"}
+{"k": "Walls#object[MushroomWall-White]/part[Render]@DisplayName", "h": "1f7ec0ccd1", "ko": "버섯 살점"}
+{"k": "Walls#object[PlantWall]/part[Render]@DisplayName", "h": "4b3422c1ba", "ko": "식물질"}
+{"k": "Walls#object[PlantWall]/part[Description]@Short", "h": "9b71644f55", "ko": "자연의 양손인 시간과 우연이 뿌리와 줄기와 잎사귀를 엮어 섬유질 둑을 짜 놓았다."}
+{"k": "Walls#object[AgateWall]/part[Render]@DisplayName", "h": "c9c4526fcc", "ko": "{{K|마노}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[AgateWall]/part[Description]@Short", "h": "bd87d2e100", "ko": "점토와 석영이 말라 으깨져 붉은 바위가 되었다. 산사람들은 수천 년에 수천 년을 거듭하며 이 바위를 캐내 왔다. 돌 전체를 가로지르며 빛나는 검은 띠가 뻗어 있다."}
+{"k": "Walls#object[TopazWall]/part[Render]@DisplayName", "h": "a15dfbc5c9", "ko": "{{W|황옥}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[TopazWall]/part[Description]@Short", "h": "c364bcd9d5", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 황금 띠가 뻗어 있다."}
+{"k": "Walls#object[JasperWall]/part[Render]@DisplayName", "h": "d3443e3b26", "ko": "{{R|벽옥}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[JasperWall]/part[Description]@Short", "h": "4c6b4d1519", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 붉은 띠가 뻗어 있다."}
+{"k": "Walls#object[AmethystWall]/part[Render]@DisplayName", "h": "853dd3afc9", "ko": "{{M|자수정}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[AmethystWall]/part[Description]@Short", "h": "12c2cd9d1e", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 보랏빛 띠가 뻗어 있다."}
+{"k": "Walls#object[SapphireWall]/part[Render]@DisplayName", "h": "4b20e17e8e", "ko": "{{B|사파이어}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[SapphireWall]/part[Description]@Short", "h": "500df1817c", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 푸른 띠가 뻗어 있다."}
+{"k": "Walls#object[EmeraldWall]/part[Render]@DisplayName", "h": "5be08c59f8", "ko": "{{G|에메랄드}} 광맥이 박힌 셰일 벽"}
+{"k": "Walls#object[EmeraldWall]/part[Description]@Short", "h": "d0325673a3", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 초록 띠가 뻗어 있다."}
+{"k": "Walls#object[PeridotWall]/part[Render]@DisplayName", "h": "f37a5f0ba9", "ko": "{{peridot|감람석}} 광맥이 박힌 운석 벽"}
+{"k": "Walls#object[PeridotWall]/part[Description]@Short", "h": "26190948e6", "ko": "점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다. 바위 전체를 가로지르며 빛나는 초록과 황금 띠가 뻗어 있다."}
+{"k": "Walls#object[Fulcrete]/part[Render]@DisplayName", "h": "e7a5d7b449", "ko": "풀크리트"}
+{"k": "Walls#object[Fulcrete]/part[Description]@Short", "h": "18611a96f0", "ko": "탄소 자갈의 섬이 역청의 바다를 메우고, 수평면에서 솟아올라 바람줄의 공허를 향해 뻗어 있다. 시간과 압력이 분지를 따라 머리카락처럼 가는 도랑을 새겨 두었다."}
+{"k": "Walls#object[EbonFulcrete]/part[Description]@Short", "h": "3a7d83886a", "ko": "검은 탄소 자갈의 섬이 역청의 바다를 메우고, 수평면에서 솟아올라 바람줄의 공허를 향해 뻗어 있다. 시간과 압력이 분지를 따라 머리카락처럼 가는 도랑을 새겨 두었다."}
+{"k": "Walls#object[EbonFulcrete]/part[Render]@DisplayName", "h": "04c2b745e1", "ko": "흑단 풀크리트"}
+{"k": "Walls#object[MetalWall]/part[Render]@DisplayName", "h": "dc9fd3fbff", "ko": "금속 벽"}
+{"k": "Walls#object[MetalWall]/part[Description]@Short", "h": "6b72d9d16b", "ko": "판금이 마름모 무늬로 맞물려 용접되어 안쪽을 둘러막고 있다. 표면은 군데군데 그을리고 긁혀 있다."}
+{"k": "Walls#object[RustedMetalWall]/part[Render]@DisplayName", "h": "64d3d3f219", "ko": "녹슨 금속 벽"}
+{"k": "Walls#object[RustedMetalWall]/part[Description]@Short", "h": "6b72d9d16b", "ko": "판금이 마름모 무늬로 맞물려 용접되어 안쪽을 둘러막고 있다. 표면은 군데군데 그을리고 긁혀 있다."}
+{"k": "Walls#object[CrysteelPlatedWall]/part[Render]@DisplayName", "h": "89ed574310", "ko": "크리스틸 판 전단벽"}
+{"k": "Walls#object[CrysteelPlatedWall]/part[Description]@Short", "h": "0f750d701b", "ko": "길이 방향으로 끼운 윤기 나는 크리스틸 충전 판을 풀크리트 들보가 받치고 있다. 그 빈 공간 사이로 생명의 소리가 메아리친다."}
+{"k": "Walls#object[Foamcrete]/part[Render]@DisplayName", "h": "0a7dc35339", "ko": "폼크리트"}
+{"k": "Walls#object[Foamcrete]/part[Description]@Short", "h": "321633d74f", "ko": "벽의 균열은 압축된 폼크리트가 육각형으로 팽창하던 무늬가 화석처럼 남은 흔적이다."}
+{"k": "Walls#object[Verdigris]/part[Render]@DisplayName", "h": "69f443c657", "ko": "빛바랜 크롬"}
+{"k": "Walls#object[Verdigris]/part[Description]@Short", "h": "937fc2dc69", "ko": "독빛 청록 이끼가 금속의 형태를 환히 물들이고, 황동에 취한 벌레를 끌어모은다."}
+{"k": "Walls#object[Concrete]/part[Render]@DisplayName", "h": "c098018417", "ko": "콘크리트 벽"}
+{"k": "Walls#object[Concrete]/part[Description]@Short", "h": "e3d9c3b076", "ko": "매끈한 회색 돌이 자갈이 엉긴 속살과 시멘트의 피 같은 반죽을 감추고 있다. 흙먼지가 줄지어 얼룩져 있다."}
+{"k": "Walls#object[PigskinWall]/part[Render]@DisplayName", "h": "69a76c7a06", "ko": "돼지가죽 벽"}
+{"k": "Walls#object[PigskinWall]/part[Description]@Short", "h": "7239af750a", "ko": "분홍빛의 보송한 살점 한 조각을 늘여 무두질해, 안쪽을 덮는 지붕처럼 드리워 두었다."}
+{"k": "Walls#object[WoodWall]/part[Render]@DisplayName", "h": "24fdb7d236", "ko": "소금대 벽"}
+{"k": "Walls#object[WoodWall]/part[Description]@Short", "h": "fbff20a2d3", "ko": "껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다."}
+{"k": "Walls#object[BrinestalkWall]/part[Render]@DisplayName", "h": "24fdb7d236", "ko": "소금대 벽"}
+{"k": "Walls#object[BrinestalkWall]/part[Description]@Short", "h": "fbff20a2d3", "ko": "껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다."}
+{"k": "Walls#object[BurntWood]/part[Render]@DisplayName", "h": "99d975dbf8", "ko": "그을린 목재"}
+{"k": "Walls#object[BurntWood]/part[Description]@Short", "h": "831acf73b6", "ko": "나무껍질이 하늘불의 습격에 새까맣게 탔고, 이제 잔광 속에서 번들거린다."}
+{"k": "Walls#object[CanvasWall]/part[Render]@DisplayName", "h": "7aa15835f0", "ko": "캔버스"}
+{"k": "Walls#object[CanvasWall]/part[Description]@Short", "h": "a82ccd2617", "ko": "땅의 활기를 머금은 아마를 단순한 정사각 무늬로 평직해 말뚝 울타리에 걸어 두었다."}
+{"k": "Walls#object[ThatchedWall]/part[Render]@DisplayName", "h": "3310b5bf11", "ko": "이엉 벽"}
+{"k": "Walls#object[ThatchedWall]/part[Description]@Short", "h": "1b1eca84ba", "ko": "물덩굴과 소금대 짚을 줄무늬로 묶어 비스듬히 얹어, 소금 찌꺼기가 흘러내리도록 했다."}
+{"k": "Walls#object[WornWoodWall]/part[Render]@DisplayName", "h": "54a76b10e4", "ko": "풍화된 목재"}
+{"k": "Walls#object[WornWoodWall]/part[Description]@Short", "h": "fbff20a2d3", "ko": "껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다."}
+{"k": "Walls#object[WornWoodWall]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "Walls#object[WornWoodWall with Mask]/part[Render]@DisplayName", "h": "4571e1a5dc", "ko": "가면이 걸린 풍화된 목재"}
+{"k": "Walls#object[WornWoodWall with Mask]/part[Description]@Short", "h": "555ce52bfb", "ko": "껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있다. 그 앞에 못 네 개로 매단 해진 나방날개 가면이 걸려 있다. 섬세한 녹빛 석고 잎사귀를 나노위브로 코바늘질해 뻣뻣한 철사 뼈대 위로 팽팽히 당겨 놓았다. 한때 눈이 내다보고 입이 숨 쉬던 자리에는 이제 수지가 틈을 메우고 있다."}
+{"k": "Walls#object[BrickWall]/part[Render]@DisplayName", "h": "e56bb5acc7", "ko": "벽돌"}
+{"k": "Walls#object[BrickWall]/part[Description]@Short", "h": "6a4ac0be45", "ko": "구운 점토 주괴를 엇갈려 쌓아 장벽을 이루었다. 각 벽돌에는 세월이 남긴 얼룩진 흠집, 구워진 가마의 열 균형이 빚어낸 결함, 그리고 빚어질 때 진흙에 섞인 균류의 자국이 남아 있다."}
+{"k": "Walls#object[CyberWall]/part[Render]@DisplayName", "h": "12855d9a1d", "ko": "테트라제논 유리 벽"}
+{"k": "Walls#object[CyberWall]/part[Description]@Short", "h": "d2f83df94d", "ko": "홈이 파인 프리즘 유리 기둥이 거듭남의 광경을 천 갈래로 갈라진 풍경 속으로 흩뿌린다."}
+{"k": "Walls#object[MachineWallHotTubing]/part[Render]@DisplayName", "h": "80b2070406", "ko": "기계 벽"}
+{"k": "Walls#object[MachineWallHotTubing]/part[Description]@Short", "h": "4a5a566294", "ko": "진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다. 뜨거운 가스가 요동치며 흘러, 황동과 실리콘의 너른 면면을 붉은빛으로 물들인다."}
+{"k": "Walls#object[MachineWallColdTubing]/part[Render]@DisplayName", "h": "80b2070406", "ko": "기계 벽"}
+{"k": "Walls#object[MachineWallColdTubing]/part[Description]@Short", "h": "1e563c35d1", "ko": "진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다. 차가운 가스가 요동치며 흘러, 황동과 실리콘의 너른 면면을 청록빛으로 물들인다."}
+{"k": "Walls#object[MachineWallEmptyTubing]/part[Render]@DisplayName", "h": "80b2070406", "ko": "기계 벽"}
+{"k": "Walls#object[MachineWallEmptyTubing]/part[Description]@Short", "h": "75d2e97059", "ko": "진공관이 습곡 산맥의 강줄기처럼 회로 지형을 가로지른다."}
+{"k": "Walls#object[GlassWall]/part[Render]@DisplayName", "h": "0e50b75679", "ko": "유리 벽"}
+{"k": "Walls#object[GlassWall]/part[Description]@Short", "h": "8c30ce10c9", "ko": "모래를 으깨 불에 구워 투명한 판으로 빚어냈다."}
+{"k": "Walls#object[TintedGlassWall]/part[Render]@DisplayName", "h": "743ff7f3a0", "ko": "색유리 벽"}
+{"k": "Walls#object[TintedGlassWall]/part[Description]@Short", "h": "7384be1dfc", "ko": "모래를 으깨 불에 굽고 안료를 더해 그을음 낀 판으로 빚어냈다."}
+{"k": "Walls#object[SpindleGlassWall]/part[Render]@DisplayName", "h": "faec3efecb", "ko": "번쩍이는 유리 벽"}
+{"k": "Walls#object[SpindleGlassWall]/part[Description]@Short", "h": "b69c3bce70", "ko": "스핀들 수로 안쪽에서 비추는 감청빛이 은하 원반의 별처럼, 혹은 회로기판의 다이오드처럼 유리판 위로 반짝인다. 그 빛이 유리에 신성을 불어넣는다."}
+{"k": "Walls#object[Burnished Azzurum]/part[Render]@DisplayName", "h": "2896f2110a", "ko": "윤을 낸 아주룸"}
+{"k": "Walls#object[Burnished Azzurum]/part[Description]@Short", "h": "b2568334fd", "ko": "청록빛이 유리 같은 외피를 뚫고 터져 나와, 하늘이 육각 기둥의 덤불로 결정화된 듯 보인다. 먹는 자들이 용암의 탄생지에서 이를 파내어, 스핀들을 모시기 위해 둔덕처럼 쌓아 올렸다."}
+{"k": "Walls#object[Petal-Strewn WoodWall]/part[Render]@DisplayName", "h": "6a7d942379", "ko": "꽃잎이 흩뿌려진 소금대 벽"}
+{"k": "Walls#object[Petal-Strewn WoodWall]/part[Description]@Short", "h": "584ce9589f", "ko": "껍질을 벗긴 누르스름한 소금대 줄기 여러 개가 진흙으로 붙어 있고, 그 위로 꽃잎이 흩뿌려져 있다."}
+{"k": "Walls#object[BrinestalkStakes]/part[Render]@DisplayName", "h": "4817eee504", "ko": "소금대 말뚝"}
+{"k": "Walls#object[BrinestalkStakes]/part[Description]@Short", "h": "e1031a70a1", "ko": "날카롭게 다듬은 누르스름한 소금대 줄기 여러 개가 이곳 땅에 박혀 있다."}
+{"k": "Walls#object[BrinestalkArrowslit]/part[Render]@DisplayName", "h": "d11e38bd6b", "ko": "화살구멍"}
+{"k": "Walls#object[BrinestalkArrowslit]/part[Description]@Short", "h": "e9fce54d00", "ko": "날카롭게 다듬은 누르스름한 소금대 줄기 여러 개가 이곳 땅에 박혀 있다. 틈이 좁아 비집고 지나갈 수 없다."}
+{"k": "Walls#object[WoodFence]/part[Render]@DisplayName", "h": "6fc233a825", "ko": "목재 울타리"}
+{"k": "Walls#object[WoodFence]/part[Description]@Short", "h": "b41a3caf08", "ko": "땅에 박힌 개가시나무 말뚝의 나뭇결 위로 소용돌이 무늬가 가로지르고 있다."}
+{"k": "Walls#object[IronFence]/part[Render]@DisplayName", "h": "fa72c1a0af", "ko": "단철 울타리"}
+{"k": "Walls#object[IronFence]/part[Description]@Short", "h": "f445c51caf", "ko": "세월에 긁힌 철제 말뚝이 두 수평 가로대 사이에 줄지어 서 있다."}
+{"k": "Walls#object[BrinestalkFence]/part[Render]@DisplayName", "h": "6ff406c16c", "ko": "소금대 울타리"}
+{"k": "Walls#object[BrinestalkFence]/part[Description]@Short", "h": "4f5b9af66f", "ko": "땅에 박힌 소금대 말뚝의 나뭇결 위로 소금 자국 같은 물결 무늬가 가로지르고 있다."}
+{"k": "Walls#object[HolographicShaleWall]/part[Render]@DisplayName", "h": "0aae99e772", "ko": "홀로그래픽 셰일"}
+{"k": "Walls#object[HolographicShaleWall]/part[Description]@Short", "h": "d80312f3ba", "ko": "반짝이는 빛이 시차를 따라 조각되어 셰일 벽의 환영을 빚어내고 있다. 점토와 석영이 말라 으깨져, 산사람들이 수천 년에 수천 년을 거듭하며 캐내 온 붉은 바위가 되었다."}
+{"k": "Walls#object[HoloMarble]/part[Render]@DisplayName", "h": "65fd20e76b", "ko": "대리석 벽"}
+{"k": "Walls#object[HoloMarble]/part[Description]@Short", "h": "a23d5cf193", "ko": "반짝이는 빛이 시차를 따라 조각되어 대리석 벽의 환영을 빚어내고 있다. 달팽이와 산호가 지질의 압착기에 짓눌려 불순물의 띠로 물들었고, 이상적인 평면을 따라 윤이 나게 연마되었다."}
+{"k": "Walls#object[HolographicLowSandstoneWall]/part[Render]@DisplayName", "h": "b1b30677f9", "ko": "홀로그래픽 사암"}
+{"k": "Walls#object[HolographicLowSandstoneWall]/part[Description]@Short", "h": "5d777e469c", "ko": "반짝이는 빛이 시차를 따라 조각되어 사암 벽의 환영을 빚어내고 있다. 바위는 마모되어 모래가 되고, 모래는 바람에 실려 호수로 날아들고, 호수는 진흙에 묻히며, 진흙은 모래를 짓눌러 다시 바위로 만든다. 대지는 그렇게 재배열된다."}
+{"k": "Walls#object[HolographicThatchedWall]/part[Render]@DisplayName", "h": "a68e649df6", "ko": "홀로그래픽 이엉 벽"}
+{"k": "Walls#object[HolographicThatchedWall]/part[Description]@Short", "h": "8832c2bf5a", "ko": "반짝이는 빛이 시차를 따라 조각되어 이엉 벽의 환영을 빚어내고 있다. 물덩굴과 소금대 짚을 줄무늬로 묶어 비스듬히 얹어, 소금 찌꺼기가 흘러내리도록 했다."}
+{"k": "Walls#object[HalfWall]/part[Render]@DisplayName", "h": "85f62a8de4", "ko": "낮은 벽"}
+{"k": "Walls#object[HalfWall]/part[Description]@Short", "h": "df6a9fed77", "ko": "오래된 돌을 허리 높이로 다듬어, 넘치는 것은 막되 시야는 가리지 않도록 했다."}
+{"k": "Walls#object[LowSandstoneWall]/part[Description]@Short", "h": "78e64c6f3b", "ko": "단단한 사암으로 만든 낮은 벽이다."}
+{"k": "Walls#object[HalfWall_Aquamarine]/part[Render]@DisplayName", "h": "159a47dab9", "ko": "낮은 아쿠아마린 벽"}
+{"k": "Walls#object[WalltrapFire]/part[Render]@DisplayName", "h": "424326594f", "ko": "김이 피어오르는 통풍구"}
+{"k": "Walls#object[WalltrapFire]/part[Description]@Short", "h": "95ed96d5f9", "ko": "빛바랜 크롬 기둥에 파낸 수직 통풍구에서 가느다란 증기가 소용돌이치며 피어오른다."}
+{"k": "Walls#object[WalltrapAcid]/part[Render]@DisplayName", "h": "59412ef6e9", "ko": "독기가 피어오르는 통풍구"}
+{"k": "Walls#object[WalltrapAcid]/part[Description]@Short", "h": "52b3ff6d73", "ko": "빛바랜 크롬 기둥에 파낸 수직 통풍구에서 유독한 연무가 가느다랗게 소용돌이치며 피어오른다."}
+{"k": "Walls#object[WalltrapShock]/part[Render]@DisplayName", "h": "0e52e4395d", "ko": "불꽃이 튀는 통풍구"}
+{"k": "Walls#object[WalltrapShock]/part[Description]@Short", "h": "996c6ead15", "ko": "빛바랜 크롬 기둥에 파낸 수직 통풍구에서 불꽃이 튄다."}
+{"k": "Walls#object[WalltrapCrabs]/part[Render]@DisplayName", "h": "604c19eaf0", "ko": "긁힌 통풍구"}
+{"k": "Walls#object[WalltrapCrabs]/part[Description]@Short", "h": "675e68be50", "ko": "빛바랜 크롬에 줄지어 파낸 수평 통풍구에 아주 작은 긁힌 자국이 남아 있다."}
+{"k": "Walls#object[WalltrapClockworkBeetles]/part[Render]@DisplayName", "h": "f8ee6c776b", "ko": "째깍거리는 통풍구"}
+{"k": "Walls#object[WalltrapClockworkBeetles]/part[Description]@Short", "h": "675e68be50", "ko": "빛바랜 크롬에 줄지어 파낸 수평 통풍구에 아주 작은 긁힌 자국이 남아 있다."}
+{"k": "Walls#object[WalltrapNormalityGas]/part[Render]@DisplayName", "h": "4de524439f", "ko": "육각 잔여물이 묻은 통풍구"}
+{"k": "Walls#object[WalltrapNormalityGas]/part[Description]@Short", "h": "2e9b472146", "ko": "정상성 응축물이 빛바랜 크롬 기둥에 파낸 수직 통풍구를 따라 쪽매맞춤 무늬를 이루고 있다."}
+{"k": "Walls#object[WalltrapDefoliant]/part[Render]@DisplayName", "h": "e661dafd49", "ko": "이끼 가루가 묻은 통풍구"}
+{"k": "Walls#object[WalltrapDefoliant]/part[Description]@Short", "h": "cc6f9ca23b", "ko": "황금 여명의 거센 구름에 오래전 말라 죽어 미세한 가루가 된 이끼가 빛바랜 크롬 통풍구에 들러붙어 있다."}
+{"k": "Walls#object[WalltrapFungicide]/part[Render]@DisplayName", "h": "17af9b8ff8", "ko": "곰팡이 가루가 묻은 통풍구"}
+{"k": "Walls#object[WalltrapFungicide]/part[Description]@Short", "h": "7e926073af", "ko": "자홍빛 소나기에 오래전 죽어 침식되어 가루가 된 곰팡이 찌꺼기가 빛바랜 크롬 통풍구에 들러붙어 있다."}
+{"k": "Walls#object[WalltrapFireCrematory]/part[Render]@DisplayName", "h": "424326594f", "ko": "김이 피어오르는 통풍구"}
+{"k": "Walls#object[WalltrapFireCrematory]/part[Description]@Short", "h": "14add48a74", "ko": "그을음이 밴 크롬 기둥에 파낸 수직 통풍구에서 가느다란 증기가 소용돌이치며 피어오른다."}
+{"k": "Walls#object[CryochamberWall]/part[Render]@DisplayName", "h": "dcc7e57e7b", "ko": "서리 낀 기둥"}
+{"k": "Walls#object[CryochamberWall]/part[Description]@Short", "h": "4f92351fd3", "ko": "대리석 기둥의 크롬 허리받이에 파낸 수평 통풍구에서 얼어붙는 안개가 소용돌이치며 새어 나온다."}
+{"k": "Walls#object[CryochamberWallBroken]/part[Render]@DisplayName", "h": "dcc7e57e7b", "ko": "서리 낀 기둥"}
+{"k": "Walls#object[CryochamberWallBroken]/part[Description]@Short", "h": "3cf6545d2a", "ko": "대리석 기둥의 크롬 허리받이에 파낸 수평 통풍구에 차가운 이슬이 내려앉아 있다."}
+{"k": "Walls#object[BaseForcefield]/part[Description]@Short", "h": "c62f65cb15", "ko": "전위가 청록빛 육각 격자망으로 편광되어 조율자에 맞춰 잠겨 있다. 충분한 질량을 지닌 물체는 차단되지만, 바람을 등지고 쏜 작은 물체는 통과할 수 있다."}
+{"k": "Walls#object[Forcefield]/part[Render]@DisplayName", "h": "8958b46c9b", "ko": "역장"}
+{"k": "Walls#object[ForceBarrier]/part[Render]@DisplayName", "h": "1693e7dae6", "ko": "역장 장벽"}
+{"k": "Walls#object[ForceBarrier]/part[Description]@Short", "h": "47945e56b0", "ko": "전위가 선홍빛 육각 격자망으로 편광되어 조율자에 맞춰 잠겨 있다. 분자 수준에서 허가 목록에 오른 물체가 아니면 모두 차단된다."}
+{"k": "Walls#object[Stasisfield]/part[Render]@DisplayName", "h": "3d0818540d", "ko": "정지장"}
+{"k": "Walls#object[SixDayStiltWall1]/part[Render]@DisplayName", "h": "c098018417", "ko": "콘크리트 벽"}
+{"k": "Walls#object[SixDayStiltWall2]/part[Render]@DisplayName", "h": "65fd20e76b", "ko": "대리석 벽"}
+{"k": "Walls#object[SixDayStiltPillarWall1]/part[Render]@DisplayName", "h": "e820aab01f", "ko": "홈이 파인 대리석 기둥"}
+{"k": "Walls#object[SixDayStiltPillarWall2]/part[Render]@DisplayName", "h": "e820aab01f", "ko": "홈이 파인 대리석 기둥"}
+{"k": "Walls#object[Relief1]/part[Description]@Short", "h": "dc2be6416a", "ko": "귀한 감청색 대리석에서 정교하게 깎아낸 고부조다. 아버지 셰키나가 신전의 대사제들에게 전해 준 성스러운 합일을 묘사하고 있다. 우리 우주의 이른 여명, 은빛 아버지들은 무감한 심장을 품고 시간 없는 에테르를 떠돌았다. 그곳, 우주의 가장 차가운 아득한 곳에서 그들은 아름다움과 크롬의 화신인 카사페센스를 발견했다. 그들은 함께 그녀의 벌거벗은 자궁에서 기계를 빚어내어 백 개의 대지에 거처를 마련했다. 이 장면에서는 아버지들이 처음으로 그녀의 광휘에 다가서고 있다. 선두에는 셰키나가 서서 두드러진 자리를 차지하고 있다."}
+{"k": "Walls#object[Relief2]/part[Description]@Short", "h": "404703a9a1", "ko": "희귀한 감청색 대리석에서 정교하게 깎아낸 고부조다. 크롬 찬송가에서 읊는 교화를 묘사하고 있다. 성스러운 합일 이후, 은빛 아버지들은 카사페센스의 혈장 같은 금속을 빚어 필멸의 민중이 거처할 만한 건조물로 세웠다. 그들은 산맥 위에 첨탑을 올리고 강 위에 아치를 놓았다. 여기서는 셰키나가 새로이 번들거리는 자신의 세계를 향해 동쪽을 바라보며 건설을 감독하고 있다."}
+{"k": "Walls#object[Relief11]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief12]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief13]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief14]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief15]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief16]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief17]/part[Render]@DisplayName", "h": "6250a86f2a", "ko": "성스러운 합일의 대리석 부조"}
+{"k": "Walls#object[Relief21]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief22]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief23]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief24]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief25]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief26]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[Relief27]/part[Render]@DisplayName", "h": "c5d604aa34", "ko": "교화의 대리석 부조"}
+{"k": "Walls#object[FulcreteWithSquareWave]/part[Render]@DisplayName", "h": "34853e1a24", "ko": "사각파 무늬가 새겨진 풀크리트"}
+{"k": "Walls#object[FulcreteWithSquareWave]/part[Description]@Short", "h": "78ad90bbb6", "ko": "일체형 안료로 물들인 풀크리트가 얼룩진 색채로 터져 나온다. 규칙적인 기하 무늬가 새겨져 시선을 수평면을 따라 끌어당긴다."}
+{"k": "Walls#object[CatacombWall]/part[Render]@DisplayName", "h": "91c91ac715", "ko": "다져진 뼈"}
+{"k": "Walls#object[CatacombWall]/part[Description]@Short", "h": "2380d8fe9f", "ko": "인간 형상의 뼈가 빈틈없이 쪽매맞춤을 이루도록 어긋나게 배치되어 있다. 둥근 두개골 배열 사이의 틈은 척골 옹이로 메워야 한다. 이 세계의 경계는 쌀처럼 희고 존재감으로 가득 차 있다."}
+{"k": "Walls#object[ColumbariumWall]/part[Render]@DisplayName", "h": "68c715c735", "ko": "화려하게 조각된 대리석"}
+{"k": "Walls#object[ColumbariumWall]/part[Description]@Short", "h": "a5147598c3", "ko": "온 세상이 저부조로 새겨져, 재를 꿈꾸는 먹는 자들의 다채로운 삶을 본뜬 모상을 이룬다. 종려나무 잎이 별의 띠를 두른 하늘로 피라미드를 들어 올리고, 생명의 물이 오이노코에의 주둥이를 넘어 쏟아진다."}
+{"k": "Walls#object[CryptWall]/part[Render]@DisplayName", "h": "d8f839cc4f", "ko": "화려한 세공 무늬의 대리석"}
+{"k": "Walls#object[CryptWall]/part[Description]@Short", "h": "2c8e9685a8", "ko": "온 세상이 삼차원 세공 무늬로 엮여, 재를 꿈꾸는 먹는 자들의 다채로운 삶을 본뜬 모상을 이룬다. 종려나무 잎이 별의 띠를 두른 하늘로 피라미드를 들어 올리고, 생명의 물이 오이노코에의 주둥이를 넘어 쏟아진다."}
+{"k": "Walls#object[BaseSultanWall]/part[Description]@Short", "h": "4b1764872f", "ko": "술탄 벽"}
+{"k": "Walls#object[BaseInnerSultanWall]/part[Description]@Short", "h": "4b1764872f", "ko": "술탄 벽"}
+{"k": "Walls#object[SultanWall_Period6]/part[Render]@DisplayName", "h": "870085fb53", "ko": "레셰프 술탄국의 조각된 돌"}
+{"k": "Walls#object[SultanWall_Period6]/part[Description]@Short", "h": "8855652ac5", "ko": "거대하고 오래된 돌을 쌓고 쪼아 다듬어, 레셰프의 시대에 유행하던 양식대로 긴 호를 그리며 새겼다. 그 뒤로 이 작업에는 협업자가 늘어났고, 그 서명이 곳곳에 새겨져 있다. 여기에는 훼손자가 고쳐 남긴 공백이, 저기에는 세월의 붓이 스친 부드러운 필치가 남아 있다."}
+{"k": "Walls#object[InnerSultanWall_Period1]/part[Description]@Short", "h": "eb81fb3f10", "ko": "귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다."}
+{"k": "Walls#object[InnerSultanWall_Period2]/part[Description]@Short", "h": "eb81fb3f10", "ko": "귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다."}
+{"k": "Walls#object[InnerSultanWall_Period3]/part[Description]@Short", "h": "eb81fb3f10", "ko": "귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다."}
+{"k": "Walls#object[InnerSultanWall_Period4]/part[Description]@Short", "h": "eb81fb3f10", "ko": "귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다."}
+{"k": "Walls#object[InnerSultanWall_Period5]/part[Description]@Short", "h": "eb81fb3f10", "ko": "귀한 돌을 꿈꾸는 대지의 먼 끝자락에서 끌어내어, 거석 양식으로 쌓고 천 송이 꽃이 만개한 듯 장엄하게 새겼다. 습기 없는 공기가 금박을 보존하지만, 세월이 그 모서리를 무디게 깎아냈다."}
+{"k": "Walls#object[InnerSultanWall_Period6]/part[Render]@DisplayName", "h": "69b8bddeb4", "ko": "레셰프 술탄국의 금박 대리석"}
+{"k": "Walls#object[InnerSultanWall_Period6]/part[Description]@Short", "h": "31c9a46061", "ko": "옷자락의 흐름이 원형을 감싸며 고부조로 대리석에 얼어붙어 있다. 제국의 금박 벽은 바로크풍으로 화려하지만, 앞선 술탄들의 금박에 비하면 여전히 절제되어 있다."}
+{"k": "Walls#object[BaseMuralWall]/part[Description]@Short", "h": "4b1764872f", "ko": "술탄 벽"}
+{"k": "Walls#object[BaseMuralWall]/tag[HeroNameTitleDescriptor]@Value", "h": "bc64279632", "ko": "튼튼한,징 박힌,징 없는,금 하나 없는,금 간,한 번 금 간,두 번 금 간,여전히 서 있는,채색된,채색되지 않은"}
+{"k": "Walls#object[BaseMuralLeftend]/part[Render]@DisplayName", "h": "d1e51534b4", "ko": "벽화 끝마감"}
+{"k": "Walls#object[BaseMuralLeftend]/part[Description]@Short", "h": "75b3a07f48", "ko": "이른 대지에서 채석한 돌이 한 생애의 예술을 묶어 둔다."}
+{"k": "Walls#object[BaseMuralCenter]/part[Render]@DisplayName", "h": "c06f4ec46f", "ko": "벽화 중앙부"}
+{"k": "Walls#object[BaseMuralCenter]/part[Description]@Short", "h": "a2835935f4", "ko": "이른 대지에서 채석한 돌이 한 생애의 예술을 가른다."}
+{"k": "Walls#object[BaseMuralRightend]/part[Render]@DisplayName", "h": "d1e51534b4", "ko": "벽화 끝마감"}
+{"k": "Walls#object[BaseMuralRightend]/part[Description]@Short", "h": "75b3a07f48", "ko": "이른 대지에서 채석한 돌이 한 생애의 예술을 묶어 둔다."}
+{"k": "Walls#object[Mural Leftend Period 6]/part[Description]@Short", "h": "ef751c1c67", "ko": "이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 묶어 둔다."}
+{"k": "Walls#object[Mural Center Period 6]/part[Description]@Short", "h": "0ef1101f60", "ko": "이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 가른다."}
+{"k": "Walls#object[Mural Rightend Period 6]/part[Description]@Short", "h": "ef751c1c67", "ko": "이른 대지에서 채석한 검은 대리석이 한 생애의 예술을 묶어 둔다."}
+{"k": "Walls#object[SultanMuralWall]/part[Description]@Short", "h": "d73ceca252", "ko": "검은 대리석을 거칠게 갈아 공허한 궁륭의 캔버스로 만든 뒤 그대로 내버려 두었다. 있었을지도 모를 무언가를 떠올리게 하며 경이를 자아낸다."}
+{"k": "Walls#object[GolemInteriorWall]/part[Render]@DisplayName", "h": "c93385c3e8", "ko": "전기로 구운 점토, 금속 장갑판, 조직"}
+{"k": "Walls#object[GolemInteriorWall]/part[Description]@Short", "h": "110ad8563f", "ko": "축축한 조직 내피가 전기로 구운 점토와 납땜한 금속판 위로 팽팽히 펼쳐져 있다. 반투명한 막 아래로 하부 회로망의 격자가 황금빛을 깜빡인다."}
+{"k": "Walls#object[GolemInteriorWall Endcap]/part[Render]@DisplayName", "h": "cfa582c080", "ko": "내부"}
+{"k": "Walls#object[InteriorContainer]/part[Description]@Short", "h": "853afb7e3e", "ko": "지질학적 흉곽 안쪽에 넉넉한 수납장이 짜여 있다. 자력으로 떠 있는 선반이 내부 공간을 나눈다."}
+{"k": "Walls#object[InteriorContainer]/part[Render]@DisplayName", "h": "b955d6aeb4", "ko": "수납 해치"}
+{"k": "Walls#object[MechInteriorContainer]/part[Description]@Short", "h": "e4602e664e", "ko": "금속 흉곽 안쪽에 넉넉한 수납장이 짜여 있다. 자력으로 떠 있는 선반이 내부 공간을 나눈다."}
+{"k": "Walls#object[MechInteriorContainer]/part[Render]@DisplayName", "h": "b955d6aeb4", "ko": "수납 해치"}
+{"k": "Walls#object[BaseNephilimWall]/part[Render]@DisplayName", "h": "326e4b9ff4", "ko": "네필림 벽"}
+{"k": "Walls#object[BaseNephilimWall_Agolgot]/part[Render]@DisplayName", "h": "99f5b916d7", "ko": "아골고트가 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_Agolgot]/part[Description]@Short", "h": "8c73c02e4d", "ko": "기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 말린 죽음의 곤죽으로 유약처럼 덮여 있다."}
+{"k": "Walls#object[BaseNephilimWall_Bethsaida]/part[Render]@DisplayName", "h": "1f4214b34b", "ko": "벳사이다가 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_Bethsaida]/part[Description]@Short", "h": "f35d77effc", "ko": "기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 두 갈래로 갈라진 신경다발로 유약처럼 덮여 있다."}
+{"k": "Walls#object[BaseNephilimWall_Rermadon]/part[Render]@DisplayName", "h": "79d21b9433", "ko": "레르마돈이 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_Rermadon]/part[Description]@Short", "h": "d1f240951a", "ko": "기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 응고된 별 가스로 유약처럼 덮여 있다."}
+{"k": "Walls#object[BaseNephilimWall_QasQon]/part[Render]@DisplayName", "h": "1006c6ecbd", "ko": "카스와 콘이 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_QasQon]/part[Description]@Short", "h": "c7b7d52b10", "ko": "기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 응고된 꿈 가스가 직각을 이루며 구역 전체를 유약처럼 덮고 있다."}
+{"k": "Walls#object[BaseNephilimWall_Shug'rith]/part[Render]@DisplayName", "h": "e899f56227", "ko": "슈그루이스가 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_Shug'rith]/part[Description]@Short", "h": "9ac09b38e0", "ko": "기름 묻은 셸락의 산등성이 같은 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 셰일 조각과 먼지로 유약처럼 덮여 있다."}
+{"k": "Walls#object[BaseNephilimWall_Shug'rithSpawn]/part[Render]@DisplayName", "h": "d53e0fa1c1", "ko": "슈그루이스 새끼가 분출한 수지층"}
+{"k": "Walls#object[BaseNephilimWall_Shug'rithSpawn]/part[Description]@Short", "h": "caa8dae5fd", "ko": "기름 묻은 셸락의 비탈진 줄기가 바닥의 윤곽에 맞춰 빚어져 별난초 길을 따라 이어진다. 구역 전체가 셰일 조각과 먼지로 유약처럼 덮여 있다."}
+{"k": "Walls#object[Rubble]/part[Render]@DisplayName", "h": "5ce94cfcdc", "ko": "잔해"}
+{"k": "Walls#object[Rubble]/part[Description]@Short", "h": "b3c2b30174", "ko": "불규칙한 크기의 돌덩이가 한데 수북이 쌓여 있다. 그 표면 위로 엔트로피의 더미를 뚫고 질서의 흔적이 드문드문 삐져나와 있다. 조각상의 손가락, 해시계의 영침, 회로기판 조각 따위다."}
+{"k": "Walls#object[Rubble Grey]/part[Render]@DisplayName", "h": "5ce94cfcdc", "ko": "잔해"}
+{"k": "Walls#object[Wax Block]/part[Render]@DisplayName", "h": "072f893407", "ko": "밀랍 덩어리"}
+{"k": "Walls#object[Wax Block]/part[Description]@Short", "h": "7cefb6532a", "ko": "끈적한 야자즙 분비물이 식어 커다란 덩어리로 굳은 것이다."}
+{"k": "Walls#object[CrystalWall]/part[Render]@DisplayName", "h": "d2517efb86", "ko": "거대한 육각 수정"}
+{"k": "Walls#object[CrystalWall]/part[Description]@Short", "h": "5e4bdef8a7", "ko": "양자적 혼돈이 식으며 스스로 정렬해 우뚝 솟은 육각 기둥이 되었다. 대지 가스의 기포와 시간의 기묘한 흔적이 석영 호박 속에 얼어붙어 있고, 달빛이 무의 선반에서 존재를 깎아낸다."}
+{"k": "Walls#object[SmallHexCrystal]/part[Render]@DisplayName", "h": "9022f6ffbb", "ko": "육각 수정"}
+{"k": "Walls#object[SmallHexCrystal]/part[Description]@Short", "h": "ce1b72c0db", "ko": "이끼가 빠르게 자란 석영의 작은 달빛 면을 두르고 있다. 엔트로피가 질서를 지워 버리면, 질서는 더 작은 규모로 다시 엮인다."}
+{"k": "Walls#object[ChavvahTrunk]/part[Render]@DisplayName", "h": "b4dcd72cf6", "ko": "결정질 줄기"}
+{"k": "Walls#object[ChavvahTrunk]/part[Description]@Short", "h": "38d7fe9d76", "ko": "방사상으로 자란 석영질이 연석층 위에 껍질처럼 굳어 있고, 그 아래에는 정전기 수지를 뚝뚝 흘리며 심령의 약속을 노래하는 죽은 수정층이 놓여 있다."}
+{"k": "Walls#object[Chavvah Taproot]/part[Render]@DisplayName", "h": "d3922bccef", "ko": "결정질 곧은뿌리"}
+{"k": "Walls#object[CryochamberPlaque]/part[Render]@DisplayName", "h": "a615a44382", "ko": "크롬 명판"}
+{"k": "Walls#object[CryochamberPlaque]/part[Chat]@Says", "h": "394ab48418", "ko": "수용실 비어 있음: 표본 대기 중"}
+{"k": "Walls#object[CryochamberPlaque]/part[Description]@Short", "h": "12bab833d3", "ko": "번쩍이는 퀵크롬 표면이 시시각각 바뀌는 굴절 무늬 속에서 일렁인다. 빛이 초점을 맺자 문양이 서서히 드러난다."}
+{"k": "Walls#object[CryochamberPlaqueSpider]/part[Chat]@Says", "h": "79a3649046", "ko": "표본: 위상 거미"}
+{"k": "Walls#object[CryochamberPlaqueRhinox]/part[Chat]@Says", "h": "cc7c7f7174", "ko": "표본: 라이녹스"}
+{"k": "Walls#object[CryochamberPlaqueSkybear]/part[Chat]@Says", "h": "ed831c9c25", "ko": "표본: 사아드 아무스, 하늘곰, 살룸의 용사"}
+{"k": "Walls#object[CryochamberPlaqueYempris]/part[Chat]@Says", "h": "2e7feb503e", "ko": "표본: 옘푸리스 파이"}
+{"k": "Walls#object[GritGate Mainframe Tape Drive]/part[Render]@DisplayName", "h": "f82db1f0fc", "ko": "진공 컬럼 테이프 드라이브"}
+{"k": "Walls#object[GritGate Mainframe Tape Drive]/part[Description]@Short", "h": "e45d859e74", "ko": "자기 테이프가 바퀴 둘레에 감겨 기록하고 투시하는 드라이브 헤드로 공급된다. 헤드는 데이터를 삼차원 밖으로 찍어냈다가 다시 그 안에 생기를 불어넣는다."}
+{"k": "Walls#object[GritGate Mainframe Tape Drive]/part[ChargeSink]@NameForStatus", "h": "13b32b35f2", "ko": "저장 장치"}
+{"k": "Walls#object[GritGate Mainframe Status Panel]/part[Render]@DisplayName", "h": "cd5ff29704", "ko": "메인프레임 상태 패널"}
+{"k": "Walls#object[GritGate Mainframe Status Panel]/part[Description]@Short", "h": "ef654e1637", "ko": "황동과 크롬으로 된 바탕 위로 다이오드가 소용돌이치듯 깜빡인다."}
+{"k": "Walls#object[GritGate Mainframe Status Panel]/part[ChargeSink]@NameForStatus", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Walls#object[GritGate Mainframe Monitor 1]/part[Render]@DisplayName", "h": "21e4e5ae1e", "ko": "메인프레임 모니터"}
+{"k": "Walls#object[GritGate Mainframe Monitor 1]/part[Description]@Short", "h": "ee43704df0", "ko": "주사선이 음극의 호박빛으로 달빛 원반을 물들인다."}
+{"k": "Walls#object[GritGate Mainframe Monitor 1]/part[ChargeSink]@NameForStatus", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Walls#object[GritGate Mainframe Monitor 2]/part[Render]@DisplayName", "h": "dfc402edf7", "ko": "메인프레임 제어 패널"}
+{"k": "Walls#object[GritGate Mainframe Monitor 2]/part[Description]@Short", "h": "a0202595b4", "ko": "기계와 민중이 은근히 맞물리는 동안 스프링폼 글쇠가 손가락을 밀어낸다."}
+{"k": "Walls#object[GritGate Mainframe Monitor 2]/part[ChargeSink]@NameForStatus", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Walls#object[Crematory Mainframe Monitor 1]/part[Render]@DisplayName", "h": "21e4e5ae1e", "ko": "메인프레임 모니터"}
+{"k": "Walls#object[Crematory Mainframe Monitor 1]/part[Description]@Short", "h": "ee43704df0", "ko": "주사선이 음극의 호박빛으로 달빛 원반을 물들인다."}
+{"k": "Walls#object[Crematory Mainframe Monitor 1]/part[ChargeSink]@NameForStatus", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Walls#object[Crematory Mainframe Status Panel]/part[Render]@DisplayName", "h": "cd5ff29704", "ko": "메인프레임 상태 패널"}
+{"k": "Walls#object[Crematory Mainframe Status Panel]/part[Description]@Short", "h": "ef654e1637", "ko": "황동과 크롬으로 된 바탕 위로 다이오드가 소용돌이치듯 깜빡인다."}
+{"k": "Walls#object[Crematory Mainframe Status Panel]/part[ChargeSink]@NameForStatus", "h": "574ff9b0c4", "ko": "화면"}
+{"k": "Walls#object[Shale]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Sandstone]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Limestone]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Marl]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Halite]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Gypsum]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Black Shale]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Coral Rag]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Oolite]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Serpentinite]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Slate]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Quartzite]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Black Marble]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Polished Black Marble]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Granite]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Mudroot]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Basalt]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[PlantWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Fulcrete]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Foamcrete]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Verdigris]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[BurntWood]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[BrickWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Burnished Azzurum]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[HolographicShaleWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapFire]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapAcid]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapShock]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapCrabs]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapClockworkBeetles]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapNormalityGas]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapDefoliant]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapFungicide]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[WalltrapFireCrematory]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Stasisfield]/part[Description]@Short", "h": "ae36614138", "ko": "흐릿한 막이 극심한 양자 마찰로 시공간의 한 조각을 봉쇄해, 그 안에 머무는 존재를 꼼짝없이 멈춰 세운다."}
+{"k": "Walls#object[FulcreteWithSquareWave]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[CatacombWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[BaseSultanWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[SultanWall_Period1]/part[Render]@DisplayName", "h": "1074903efc", "ko": "=sultan:1= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Period1]/part[Description]@Short", "h": "19da9c663c", "ko": "=sultan:1=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[SultanWall_Period2]/part[Render]@DisplayName", "h": "55d1139272", "ko": "=sultan:2= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Period2]/part[Description]@Short", "h": "4579334f5f", "ko": "=sultan:2=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[SultanWall_Period3]/part[Render]@DisplayName", "h": "afba2cb908", "ko": "=sultan:3= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Period3]/part[Description]@Short", "h": "11918d33cb", "ko": "=sultan:3=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[SultanWall_Period4]/part[Render]@DisplayName", "h": "e86f412e43", "ko": "=sultan:4= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Period4]/part[Description]@Short", "h": "250857875b", "ko": "=sultan:4=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[SultanWall_Period5]/part[Render]@DisplayName", "h": "6a52e2035b", "ko": "=sultan:5= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Period5]/part[Description]@Short", "h": "a3d7fb8ee8", "ko": "=sultan:5=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[SultanWall_Ornate_Period5]/part[Render]@DisplayName", "h": "6a52e2035b", "ko": "=sultan:5= 술탄국의 조각된 석재"}
+{"k": "Walls#object[SultanWall_Ornate_Period5]/part[Description]@Short", "h": "a3d7fb8ee8", "ko": "=sultan:5=의 시대에 거대하고 오래된 돌을 당대 양식에 따라 쌓고 쪼아 다듬어 긴 호를 그리며 조각했다. 그 뒤로 이 작업에는 협력자가 하나둘 더해져 곳곳에 서명이 적혀 있다. 여기에는 파괴자의 첨삭으로 생긴 결락이, 저기에는 시간의 붓이 그은 부드러운 획이 남아 있다."}
+{"k": "Walls#object[InnerSultanWall_Period1]/part[Render]@DisplayName", "h": "cd82905286", "ko": "=sultan:1= 술탄국의 금박 대리석"}
+{"k": "Walls#object[InnerSultanWall_Period2]/part[Render]@DisplayName", "h": "56c4f11969", "ko": "=sultan:2= 술탄국의 금박 대리석"}
+{"k": "Walls#object[InnerSultanWall_Period3]/part[Render]@DisplayName", "h": "9a2334c007", "ko": "=sultan:3= 술탄국의 금박 대리석"}
+{"k": "Walls#object[InnerSultanWall_Period4]/part[Render]@DisplayName", "h": "0a08312b32", "ko": "=sultan:4= 술탄국의 금박 대리석"}
+{"k": "Walls#object[InnerSultanWall_Period5]/part[Render]@DisplayName", "h": "676e93c8b2", "ko": "=sultan:5= 술탄국의 금박 대리석"}
+{"k": "Walls#object[GolemInteriorWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Rubble]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[ChavvahTrunk]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Walls#object[Chavvah Taproot]/part[Description]@Short", "h": "9a0ac93290", "ko": "자잘한 수정 싹이 순수한 자아의 무게에 짓눌려, 찰나의 사념소프트를 전하는 굵직하고 단단한 등축형 변환기가 되었다. 결이 어긋난 감정과 기억이 뿌리를 타고 치솟으며 결정화된다."}

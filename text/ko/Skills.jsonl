@@ -1,0 +1,432 @@
+{"k": "Skills#skill[Acrobatics]@DisplayName", "h": "bb1a33f428", "ko": "곡예"}
+{"k": "Skills#skill[Acrobatics]@Description", "h": "19f90a63ed", "ko": "곡예에 능숙하다."}
+{"k": "Skills#skill[Acrobatics]@Snippet", "h": "42217140fa", "ko": "곡예"}
+{"k": "Skills#skill[Acrobatics]/power[Swift Reflexes]@DisplayName", "h": "46572a792f", "ko": "재빠른 반사"}
+{"k": "Skills#skill[Acrobatics]/power[Swift Reflexes]@Description", "h": "6b03b43d76", "ko": "원거리 공격을 피해 몸을 움츠릴 때 회피도에 +5 보너스를 얻는다."}
+{"k": "Skills#skill[Acrobatics]/power[Swift Reflexes]@Snippet", "h": "c292edc7f0", "ko": "재빠른 반응"}
+{"k": "Skills#skill[Acrobatics]/power[Spry]@DisplayName", "h": "775552e91f", "ko": "날렵함"}
+{"k": "Skills#skill[Acrobatics]/power[Spry]@Description", "h": "2a0531230e", "ko": "회피도에 +2 보너스를 얻는다."}
+{"k": "Skills#skill[Acrobatics]/power[Spry]@Snippet", "h": "e40f8b7df9", "ko": "날렵함"}
+{"k": "Skills#skill[Acrobatics]/power[Jump]@DisplayName", "h": "1eba140fdd", "ko": "도약"}
+{"k": "Skills#skill[Acrobatics]/power[Jump]@Description", "h": "0b4237e912", "ko": "사거리 2 이내의 빈 칸으로 도약한다. 비행처럼 도약을 강화하는 능력이 없다면 생물이 있는 칸을 뛰어넘을 수 없다."}
+{"k": "Skills#skill[Acrobatics]/power[Jump]@Snippet", "h": "d0f9310437", "ko": "도약"}
+{"k": "Skills#skill[Acrobatics]/power[Tumble]@DisplayName", "h": "3a37436f08", "ko": "구르기"}
+{"k": "Skills#skill[Acrobatics]/power[Tumble]@Description", "h": "8d1238ce54", "ko": "회피도에 +1 보너스를 얻는다. 또한 제치기의 재사용 대기시간이 20으로 줄어든다."}
+{"k": "Skills#skill[Acrobatics]/power[Tumble]@Snippet", "h": "7ea9f97401", "ko": "구르기"}
+{"k": "Skills#skill[Axe]@DisplayName", "h": "7ed611de7d", "ko": "도끼"}
+{"k": "Skills#skill[Axe]@Description", "h": "627a4d4e34", "ko": "도끼에 능숙하다."}
+{"k": "Skills#skill[Axe]@Snippet", "h": "1128839046", "ko": "도끼"}
+{"k": "Skills#skill[Axe]/power[Axe Proficiency]@DisplayName", "h": "2b984f596a", "ko": "도끼 숙련"}
+{"k": "Skills#skill[Axe]/power[Axe Proficiency]@Description", "h": "da58acd5c8", "ko": "도끼로 공격할 때 명중 +2를 얻는다."}
+{"k": "Skills#skill[Axe]/power[Axe Proficiency]@Snippet", "h": "1128839046", "ko": "도끼"}
+{"k": "Skills#skill[Axe]/power[Cleave]@DisplayName", "h": "fcd2b4a84b", "ko": "쪼개기"}
+{"k": "Skills#skill[Axe]/power[Cleave]@Description", "h": "e453aafd36", "ko": "도끼로 적을 맞힐 때마다 75% 확률로 적의 방어구를 쪼개 방어도에 -1 페널티를 준다. 이 페널티는 힘 수정치의 절반(올림)까지 중첩되며, 치명타 시 +1 추가된다."}
+{"k": "Skills#skill[Axe]/power[Cleave]@Snippet", "h": "89a96478ab", "ko": "쪼개기"}
+{"k": "Skills#skill[Axe]/power[Charging Strike]@DisplayName", "h": "bd200ea9a3", "ko": "돌진 타격"}
+{"k": "Skills#skill[Axe]/power[Charging Strike]@Description", "h": "3c49a4a74e", "ko": "도끼로 돌진해 적을 맞혔을 때 방어구를 쪼개면 방어도에 추가로 -1 페널티를 준다. 사지 절단을 익혔다면 도끼 돌진 시 사지 절단 확률이 두 배가 된다. 곤봉으로 돌진해 적을 맞히면 자동으로 적을 멍하게 만든다."}
+{"k": "Skills#skill[Axe]/power[Charging Strike]@Snippet", "h": "e59a8f5f38", "ko": "돌진 타격"}
+{"k": "Skills#skill[Axe]/power[Dismember]@DisplayName", "h": "58d4e80de5", "ko": "사지 절단"}
+{"k": "Skills#skill[Axe]/power[Dismember]@Description", "h": "241ad58a41", "ko": "발동형 · 재사용 대기시간 30턴. 도끼 공격. 적중해 관통하면 적의 사지 하나를 무작위로 절단하고 출혈을 일으킨다(턴당 1-2 피해. 건강 내성 굴림; 난이도 35). 또한 관통한 도끼 공격은 일정 확률로 사지를 절단한다: 한손 도끼 3%, 양손 도끼 6%."}
+{"k": "Skills#skill[Axe]/power[Dismember]@Snippet", "h": "aa054f87ce", "ko": "사지 절단"}
+{"k": "Skills#skill[Axe]/power[Hook and Drag]@DisplayName", "h": "ce95fd7e98", "ko": "걸어 끌기"}
+{"k": "Skills#skill[Axe]/power[Hook and Drag]@Description", "h": "a5d8ab3e91", "ko": "발동형 · 재사용 대기시간 50턴. 도끼날 아래쪽 턱으로 적의 사지를 건다. 성공하면 이동할 때 적을 함께 끌고 가며 도끼로 덤 공격을 가한다. 적은 강제 이동에 저항할 기회(힘 내성 굴림; 난이도 20 + 힘 수정치)와 자신의 턴 시작 시 풀려날 기회(같은 내성 굴림)를 얻는다. 9턴 동안, 또는 적의 사지를 절단할 때까지 지속된다."}
+{"k": "Skills#skill[Axe]/power[Hook and Drag]@Snippet", "h": "1647952685", "ko": "걸어 끌기"}
+{"k": "Skills#skill[Axe]/power[Decapitate]@DisplayName", "h": "ff258d2ea3", "ko": "참수"}
+{"k": "Skills#skill[Axe]/power[Decapitate]@Description", "h": "5e22dc17a3", "ko": "절단할 수 있는 사지 목록에 머리가 추가된다. 머리가 하나뿐인 생물의 머리를 베어내면 즉시 처치한다. 머리가 여러 개인 생물은 심한 출혈을 일으킨다(턴당 2-3 피해. 건강 내성 굴림; 난이도 35)."}
+{"k": "Skills#skill[Axe]/power[Decapitate]@Snippet", "h": "1e09be6cab", "ko": "참수"}
+{"k": "Skills#skill[Axe]/power[Berserk!]@DisplayName", "h": "f73b9b1667", "ko": "광분!"}
+{"k": "Skills#skill[Axe]/power[Berserk!]@Description", "h": "05ec02572b", "ko": "발동형 · 재사용 대기시간 100턴.\n피의 광란에 빠져 5턴 동안 도끼 공격의 사지 절단 확률이 100%가 된다. 광분을 쓰려면 사지 절단이 재사용 대기시간 중이 아니어야 하며, 광분을 쓰면 사지 절단이 재사용 대기시간에 들어간다."}
+{"k": "Skills#skill[Axe]/power[Berserk!]@Snippet", "h": "e341d3a50c", "ko": "광분"}
+{"k": "Skills#skill[Bow and Rifle]@DisplayName", "h": "46f8fccc65", "ko": "활과 소총"}
+{"k": "Skills#skill[Bow and Rifle]@Description", "h": "e93a410bd8", "ko": "활과 소총에 능숙하다."}
+{"k": "Skills#skill[Bow and Rifle]@Snippet", "h": "754deb6e83", "ko": "활과 소총"}
+{"k": "Skills#skill[Bow and Rifle]/power[Steady Hands]@DisplayName", "h": "bae82190ac", "ko": "흔들림 없는 손"}
+{"k": "Skills#skill[Bow and Rifle]/power[Steady Hands]@Description", "h": "f4e8369622", "ko": "활과 소총의 명중률을 계산할 때 민첩이 4 더 높은 것으로 취급한다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Steady Hands]@Snippet", "h": "754deb6e83", "ko": "활과 소총"}
+{"k": "Skills#skill[Bow and Rifle]/power[Draw a Bead]@DisplayName", "h": "b384fe94c8", "ko": "겨누기"}
+{"k": "Skills#skill[Bow and Rifle]/power[Draw a Bead]@Description", "h": "55fc82ff7e", "ko": "1턴을 써서 대상을 겨누어 표적으로 삼는다. 표적이 된 대상을 활이나 소총으로 쏠 때마다 명중률을 계산할 때 민첩이 2 더 높은 것으로 취급한다. 한 번에 한 대상만 표적으로 삼을 수 있다. 시야에서 놓친 대상은 표적이 해제된다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Draw a Bead]@Snippet", "h": "feca6ff82d", "ko": "겨누기"}
+{"k": "Skills#skill[Bow and Rifle]/power[Suppressive Fire]@DisplayName", "h": "fd4d83f4bf", "ko": "제압 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Suppressive Fire]@Description", "h": "25c7f8d02e", "ko": "표적이 된 대상에게 사격한다. 사격이 관통하면 대상은 제압됨 상태가 되어 3-5턴 동안 이동할 수 없다. 그 뒤 대상의 표적이 해제된다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Suppressive Fire]@Snippet", "h": "96580e5896", "ko": "제압 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Flattening Fire]@DisplayName", "h": "17f379e7d5", "ko": "눕히기 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Flattening Fire]@Description", "h": "3f369a6268", "ko": "대상이 단단한 장애물 6개 이상에 둘러싸여 있으면 제압 사격이 눕히기 사격으로 강화된다. 눕히기 사격은 추가로 대상을 넘어짐 상태로 만들고 무장을 해제한다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Flattening Fire]@Snippet", "h": "a6bbd6c423", "ko": "눕히기 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Wounding Fire]@DisplayName", "h": "173ddfb099", "ko": "부상 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Wounding Fire]@Description", "h": "d0b1215e57", "ko": "표적이 된 대상에게 사격한다. 적중한 사격의 관통 1회마다 대상은 턴당 1 피해를 주는 출혈에 걸린다(내성 굴림: 20 + 무기의 최대 피해). 그 뒤 대상의 표적이 해제된다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Wounding Fire]@Snippet", "h": "6498a69492", "ko": "부상 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Disorienting Fire]@DisplayName", "h": "77f9fc5ff8", "ko": "교란 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Disorienting Fire]@Description", "h": "817f0eacc0", "ko": "대상이 같은 세력 동료를 보거나 들을 수 없는 동안 부상 사격이 교란 사격으로 강화된다. 교란 사격은 추가로 대상의 회피도와 정신 방어도를 4 감소시킨다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Disorienting Fire]@Snippet", "h": "2c8f29a323", "ko": "교란 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Sure Fire]@DisplayName", "h": "8c243c5175", "ko": "정확 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Sure Fire]@Description", "h": "511d3aa0e1", "ko": "표적이 된 대상을 명중률 페널티 없이 사격한다(무기 자체의 명중률은 여전히 적용된다). 이후 대상의 표적 상태가 해제된다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Sure Fire]@Snippet", "h": "1d88d83ad8", "ko": "정확 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Beacon Fire]@DisplayName", "h": "69e3b4d931", "ko": "봉화 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Beacon Fire]@Description", "h": "a031357d92", "ko": "대상이 불타거나 빛나거나 인광을 띠는 동안 정확 사격이 봉화 사격으로 강화된다. 봉화 사격은 추가로 치명타로 판정된다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Beacon Fire]@Snippet", "h": "78e36a0b69", "ko": "봉화 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Ultra Fire]@DisplayName", "h": "8f6b582659", "ko": "극한 사격"}
+{"k": "Skills#skill[Bow and Rifle]/power[Ultra Fire]@Description", "h": "55534da37f", "ko": "발동형 · 재사용 대기시간 100턴. 표적이 된 대상을 사격한다. 보유한 다른 모든 사격 기술의 효과가 이 사격에 합쳐진다."}
+{"k": "Skills#skill[Bow and Rifle]/power[Ultra Fire]@Snippet", "h": "7a113393f3", "ko": "극한 사격"}
+{"k": "Skills#skill[Cooking and Gathering]@DisplayName", "h": "fc21b51baa", "ko": "요리와 채집"}
+{"k": "Skills#skill[Cooking and Gathering]@Description", "h": "46b16b3efd", "ko": "요리와 식사 재료 채집에 능숙하다."}
+{"k": "Skills#skill[Cooking and Gathering]@Snippet", "h": "9e35dd32bb", "ko": "요리와 채집"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Meal Preparation]@DisplayName", "h": "07607f644c", "ko": "식사 준비"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Meal Preparation]@Description", "h": "598d558ac0", "ko": "모닥불 앞에서 요리법대로 요리하거나, 재료를 최대 두 가지 골라 요리하고, 신선한 음식을 저장식으로 만들 수 있다.\n요리법대로 만든 식사는 특별한 상태 효과를 부여한다. 재료를 골라 만든 식사는 동적으로 생성되는 상태 효과를 부여한다.\n저장 처리한 음식은 식사 재료로 쓰인다."}
+{"k": "Skills#skill[Cooking and Gathering]/power[Meal Preparation]@Snippet", "h": "e67555cf57", "ko": "식사 준비"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Harvestry]@DisplayName", "h": "a5d3537f7c", "ko": "수확술"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Harvestry]@Description", "h": "100b7dd7a8", "ko": "식물에서 신선한 재료와 그 밖의 쓸모 있는 부위를 수확할 수 있다."}
+{"k": "Skills#skill[Cooking and Gathering]/power[Harvestry]@Snippet", "h": "4f113597f6", "ko": "수확술"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Butchery]@DisplayName", "h": "cf024a60fb", "ko": "도축"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Butchery]@Description", "h": "a366f35450", "ko": "동물 시체에서 신선한 재료와 그 밖의 쓸모 있는 부위를 도축해 얻을 수 있다."}
+{"k": "Skills#skill[Cooking and Gathering]/power[Butchery]@Snippet", "h": "6b8d6945c6", "ko": "도축"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Spicer]@DisplayName", "h": "a2502e0dff", "ko": "향신료 장인"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Spicer]@Description", "h": "f905eb192b", "ko": "요리에 쓸 재료를 고를 때 두 가지 대신 최대 세 가지까지 고를 수 있다. 세 가지 재료로 만든 식사는 더 강력한 상태 효과를 부여한다."}
+{"k": "Skills#skill[Cooking and Gathering]/power[Spicer]@Snippet", "h": "ee58643c92", "ko": "향신료 다루기"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Carbide Chef]@DisplayName", "h": "7ca4d25cfc", "ko": "카바이드 셰프"}
+{"k": "Skills#skill[Cooking and Gathering]/power[Carbide Chef]@Description", "h": "28921dd02f", "ko": "레벨이 오를 때마다, 그리고 새 지도를 탐험할 때 5% 확률로 이틀 동안 영감에 찬다. 영감에 찬 상태에서 다음에 재료를 골라 식사를 요리할 때 동적으로 생성되는 효과 세 가지 중 하나를 고를 수 있으며, 고른 효과의 요리법을 새로 만든다."}
+{"k": "Skills#skill[Cooking and Gathering]/power[Carbide Chef]@Snippet", "h": "0213176d34", "ko": "카바이드 셰프"}
+{"k": "Skills#skill[Cudgel]@DisplayName", "h": "65989cffd5", "ko": "곤봉"}
+{"k": "Skills#skill[Cudgel]@Description", "h": "05549bc09b", "ko": "분쇄 및 타격 무기에 능숙하다."}
+{"k": "Skills#skill[Cudgel]@Snippet", "h": "cf935f9773", "ko": "곤봉"}
+{"k": "Skills#skill[Cudgel]/power[Cudgel Proficiency]@DisplayName", "h": "6e57a7112c", "ko": "곤봉 숙련"}
+{"k": "Skills#skill[Cudgel]/power[Cudgel Proficiency]@Description", "h": "94140ad47e", "ko": "곤봉으로 공격할 때 명중 +2를 얻는다."}
+{"k": "Skills#skill[Cudgel]/power[Cudgel Proficiency]@Snippet", "h": "cf935f9773", "ko": "곤봉"}
+{"k": "Skills#skill[Cudgel]/power[Bludgeon]@DisplayName", "h": "29a5080e0f", "ko": "후려치기"}
+{"k": "Skills#skill[Cudgel]/power[Bludgeon]@Description", "h": "c548b20370", "ko": "곤봉으로 공격을 맞힐 때마다 50% 확률로 상대가 3~4턴 동안 멍함 상태가 된다(지능 -4, 민첩 -4, 이동 속도 -10). 이미 멍함 상태인 상대를 다시 멍하게 만들면 대신 1턴 동안 기절한다(행동 불가, DV 0)."}
+{"k": "Skills#skill[Cudgel]/power[Bludgeon]@Snippet", "h": "62b657b241", "ko": "후려치기"}
+{"k": "Skills#skill[Cudgel]/power[Charging Strike]@DisplayName", "h": "bd200ea9a3", "ko": "돌진 타격"}
+{"k": "Skills#skill[Cudgel]/power[Charging Strike]@Description", "h": "057022b627", "ko": "곤봉으로 돌진해 맞히면 상대를 자동으로 멍하게 만든다. 도끼로 돌진해 맞혀 방어구를 쪼개면 상대의 방어도가 추가로 -1 감소한다. 사지 절단 기술이 있으면 도끼로 돌진할 때 사지 절단 확률이 두 배가 된다."}
+{"k": "Skills#skill[Cudgel]/power[Charging Strike]@Snippet", "h": "e59a8f5f38", "ko": "돌진 타격"}
+{"k": "Skills#skill[Cudgel]/power[Conk]@DisplayName", "h": "ea64f699b7", "ko": "머리 치기"}
+{"k": "Skills#skill[Cudgel]/power[Conk]@Description", "h": "66af13d81b", "ko": "발동형 · 재사용 대기시간 10턴.\n인접한 상대를 곤봉으로 공격한다. 맞히면 3~4턴 동안 자동으로 멍하게 만든다. 이미 멍함 상태인 상대를 멍하게 만들면 기절한다. 기절한 상대를 이 기술로 맞히면 대신 30~40턴 동안 의식을 잃는다(의식을 잃은 상대는 피해를 받으면 멍함 상태로 깨어난다)."}
+{"k": "Skills#skill[Cudgel]/power[Conk]@Snippet", "h": "ad08d9a941", "ko": "머리 치기"}
+{"k": "Skills#skill[Cudgel]/power[Backswing]@DisplayName", "h": "d8b29963c4", "ko": "되돌려치기"}
+{"k": "Skills#skill[Cudgel]/power[Backswing]@Description", "h": "98fea2041b", "ko": "주 손으로 곤봉 공격을 할 때마다 25% 확률로 같은 손으로 덤 공격을 1회 더 가한다."}
+{"k": "Skills#skill[Cudgel]/power[Backswing]@Snippet", "h": "469228984e", "ko": "되돌려치기"}
+{"k": "Skills#skill[Cudgel]/power[Slam]@DisplayName", "h": "1edb76c021", "ko": "밀어치기"}
+{"k": "Skills#skill[Cudgel]/power[Slam]@Description", "h": "34c97eef27", "ko": "발동형 · 재사용 대기시간 50턴. 인접한 상대를 관통 굴림 +1로 곤봉 공격한다. 맞히면 상대를 뒤로 최대 3칸 밀쳐내며, 경로의 다른 생물도 밀어내고 벽의 방어도가 힘 수정치의 5배 미만이면 벽을 부수고 지나간다. 밀려난 상대는 기본 1턴에 밀려난 칸 수만큼 턴을 더해 기절한다. 벽을 뚫거나 벽에 부딪혀 밀려난 상대는 벽 하나당 추가 무기 피해를 받는다. 거대한 상대는 밀려나지 않지만 1턴 동안 기절한다. 방어도가 힘 수정치의 5배 미만인 벽이나 문은 파괴한다."}
+{"k": "Skills#skill[Cudgel]/power[Slam]@Snippet", "h": "0ad8cf2b9b", "ko": "밀어치기"}
+{"k": "Skills#skill[Cudgel]/power[Demolish]@DisplayName", "h": "907e5563d7", "ko": "때려 부수기"}
+{"k": "Skills#skill[Cudgel]/power[Demolish]@Description", "h": "b0c644a73f", "ko": "발동형 · 재사용 대기시간 100턴.\n다음 5턴 동안 곤봉 공격으로 상대를 멍하게 만들 확률이 100%가 되며, 밀어치기의 재사용 대기시간이 사라진다. 때려 부수기를 쓰려면 밀어치기가 재사용 대기 중이 아니어야 하며, 때려 부수기를 쓰면 밀어치기가 재사용 대기 상태가 된다."}
+{"k": "Skills#skill[Cudgel]/power[Demolish]@Snippet", "h": "3a3d02a527", "ko": "때려 부수기"}
+{"k": "Skills#skill[Customs and Folklore]@DisplayName", "h": "1b87c2d842", "ko": "관습과 민속"}
+{"k": "Skills#skill[Customs and Folklore]@Description", "h": "ec2fab3cae", "ko": "쿼드의 관습과 민속에 밝다."}
+{"k": "Skills#skill[Customs and Folklore]@Snippet", "h": "434730ed38", "ko": "관습과 민속"}
+{"k": "Skills#skill[Customs and Folklore]/power[Tactful]@DisplayName", "h": "99409ec675", "ko": "처세술"}
+{"k": "Skills#skill[Customs and Folklore]/power[Tactful]@Description", "h": "fde99750ee", "ko": "새로운 생물과 물의 의식을 시작할 때마다 평판 25를 추가로 얻는다. 이미 물의 의식을 치른 생물이라면, 이 기술을 익힌 뒤 다음에 다시 의식을 치를 때 평판 25를 추가로 얻는다."}
+{"k": "Skills#skill[Customs and Folklore]/power[Tactful]@Snippet", "h": "c3af851c35", "ko": "처세술"}
+{"k": "Skills#skill[Customs and Folklore]/power[Trash Divining]@DisplayName", "h": "54b04bf6d8", "ko": "쓰레기 점술"}
+{"k": "Skills#skill[Customs and Folklore]/power[Trash Divining]@Description", "h": "d3a715aebe", "ko": "쓰레기를 뒤질 때마다 5% 확률로 단서를 맞춰 무작위 비밀 하나를 알아낸다."}
+{"k": "Skills#skill[Customs and Folklore]/power[Trash Divining]@Snippet", "h": "106532d817", "ko": "쓰레기 점술"}
+{"k": "Skills#skill[Single Weapon Fighting]@DisplayName", "h": "81d00da2f0", "ko": "단일 무기술"}
+{"k": "Skills#skill[Single Weapon Fighting]@Description", "h": "0e08c42a48", "ko": "단일 무기의 숙련을 얻는 대신 보조 손 공격을 하지 않기로 선택할 수 있다."}
+{"k": "Skills#skill[Single Weapon Fighting]@Snippet", "h": "29d3c12448", "ko": "단일 무기술"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Opportune Attacks]@DisplayName", "h": "4b18b400b0", "ko": "기회 공격"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Opportune Attacks]@Description", "h": "6440ee330b", "ko": "단일 무기술 상태에서 근접 무기로 치명타를 낼 때마다 무작위 무기나 방패 기술 최대 2개의 재사용 대기시간이 즉시 초기화된다."}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Opportune Attacks]@Snippet", "h": "633c27ef53", "ko": "기회 공격"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Expertise]@DisplayName", "h": "840f7735a0", "ko": "무기 정통"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Expertise]@Description", "h": "3bb6e1ab7e", "ko": "단일 무기술 상태에서 근접 공격을 할 때마다 50% 확률로 즉시 덤 공격을 1회 더 가한다."}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Expertise]@Snippet", "h": "e6fc758874", "ko": "단일 무기 정통"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Penetrating Strikes]@DisplayName", "h": "9b107fc21c", "ko": "관통 타격"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Penetrating Strikes]@Description", "h": "c63269a91f", "ko": "단일 무기술 상태에서는 근접 공격이 항상 1회 더 관통한다."}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Penetrating Strikes]@Snippet", "h": "200f1fc7b2", "ko": "관통 타격"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Mastery]@DisplayName", "h": "29862fb407", "ko": "무기 통달"}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Mastery]@Description", "h": "37c78ebc6d", "ko": "단일 무기술 상태에서 근접 공격을 할 때마다 즉시 덤 공격을 1회 더 가한다."}
+{"k": "Skills#skill[Single Weapon Fighting]/power[Weapon Mastery]@Snippet", "h": "df9971ec8b", "ko": "단일 무기 통달"}
+{"k": "Skills#skill[Multiweapon Fighting]@DisplayName", "h": "ef36fea947", "ko": "다중 무기술"}
+{"k": "Skills#skill[Multiweapon Fighting]@Description", "h": "7ef557941a", "ko": "다중 무기술에 능숙하다. 보조 손 무기로 공격할 확률이 높아진다."}
+{"k": "Skills#skill[Multiweapon Fighting]@Snippet", "h": "1ee164cd9d", "ko": "다중 무기술"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Flurry]@DisplayName", "h": "40510fb606", "ko": "난격"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Flurry]@Description", "h": "40ac0b0447", "ko": "발동형 · 재사용 대기시간 60턴. 변이나 기술로 얻은 추가 사지를 포함해, 무기를 든 모든 사지로 공격한다."}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Flurry]@Snippet", "h": "ba0e45874f", "ko": "난격"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Proficiency]@DisplayName", "h": "debe456919", "ko": "다중 무기 숙련"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Proficiency]@Description", "h": "bda2a723af", "ko": "각 보조 손 무기로 공격할 확률이 20% 증가한다."}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Proficiency]@Snippet", "h": "67af3d26da", "ko": "다중 무기 숙련"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Expertise]@DisplayName", "h": "d5d8efa599", "ko": "다중 무기 정통"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Expertise]@Description", "h": "3a8f970cec", "ko": "각 보조 손 무기로 공격할 확률이 35% 증가한다."}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Expertise]@Snippet", "h": "cf47d2cd49", "ko": "다중 무기 정통"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Mastery]@DisplayName", "h": "04b27e7ed0", "ko": "다중 무기 통달"}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Mastery]@Description", "h": "7c3c091ab5", "ko": "각 보조 손 무기로 공격할 확률이 50% 증가한다."}
+{"k": "Skills#skill[Multiweapon Fighting]/power[Multiweapon Mastery]@Snippet", "h": "a4c056fce3", "ko": "다중 무기 통달"}
+{"k": "Skills#skill[Endurance]@DisplayName", "h": "cf64271426", "ko": "지구력"}
+{"k": "Skills#skill[Endurance]@Description", "h": "e665d4720a", "ko": "가혹한 환경과 상황을 견뎌 내는 데 능숙하다."}
+{"k": "Skills#skill[Endurance]@Snippet", "h": "7ec5bb87ee", "ko": "지구력"}
+{"k": "Skills#skill[Endurance]/power[Shake It Off]@DisplayName", "h": "39affcbfd4", "ko": "훌훌 털어내기"}
+{"k": "Skills#skill[Endurance]/power[Shake It Off]@Description", "h": "87c58e96bc", "ko": "멍함이나 기절 상태일 때 매 턴 (건강-10)% 확률로 효과를 털어 낸다. 또한 독으로 받는 피해가 25% 감소한다."}
+{"k": "Skills#skill[Endurance]/power[Shake It Off]@Snippet", "h": "3380a0e68c", "ko": "털어 내기"}
+{"k": "Skills#skill[Endurance]/power[Swimming]@DisplayName", "h": "1ea2992a2e", "ko": "수영"}
+{"k": "Skills#skill[Endurance]/power[Swimming]@Description", "h": "4686302187", "ko": "수영할 때의 이동 속도 페널티(기본 50)를 25 줄인다."}
+{"k": "Skills#skill[Endurance]/power[Swimming]@Snippet", "h": "bb500fcedf", "ko": "수영"}
+{"k": "Skills#skill[Endurance]/power[Poison Tolerance]@DisplayName", "h": "07b829890c", "ko": "독 내성"}
+{"k": "Skills#skill[Endurance]/power[Poison Tolerance]@Description", "h": "e62c417501", "ko": "독으로 받는 피해가 25% 감소한다."}
+{"k": "Skills#skill[Endurance]/power[Poison Tolerance]@Snippet", "h": "6fa60cb4d5", "ko": "독 내성"}
+{"k": "Skills#skill[Endurance]/power[Weathered]@DisplayName", "h": "40a5385209", "ko": "풍파를 견딘 몸"}
+{"k": "Skills#skill[Endurance]/power[Weathered]@Description", "h": "7476433e93", "ko": "가열 및 냉각 효과로 받는 피해가 15% 감소한다. 또한 온도를 바꾸는 효과의 강도가 15% 줄어든다."}
+{"k": "Skills#skill[Endurance]/power[Weathered]@Snippet", "h": "7d9603ec72", "ko": "악천후 견디기"}
+{"k": "Skills#skill[Endurance]/power[Juicer]@DisplayName", "h": "ca67a32934", "ko": "약쟁이"}
+{"k": "Skills#skill[Endurance]/power[Juicer]@Description", "h": "6f1875201f", "ko": "이미 맞은 강장제와 부작용을 일으키지 않고 강장제를 하나 더 투여할 수 있다."}
+{"k": "Skills#skill[Endurance]/power[Juicer]@Snippet", "h": "3f6c5d8522", "ko": "강장제 투여"}
+{"k": "Skills#skill[Endurance]/power[Calloused]@DisplayName", "h": "5022b80d92", "ko": "굳은살"}
+{"k": "Skills#skill[Endurance]/power[Calloused]@Description", "h": "f6c5dced12", "ko": "자연 방어도가 1로 오른다."}
+{"k": "Skills#skill[Endurance]/power[Calloused]@Snippet", "h": "3b09dab446", "ko": "굳은살"}
+{"k": "Skills#skill[Endurance]/power[Longstrider]@DisplayName", "h": "aad55dc2df", "ko": "먼길 걷기"}
+{"k": "Skills#skill[Endurance]/power[Longstrider]@Description", "h": "2b9a2cb2b0", "ko": "전력 질주를 10턴 더 지속할 수 있다."}
+{"k": "Skills#skill[Endurance]/power[Longstrider]@Snippet", "h": "279ec6d080", "ko": "먼길 걷기"}
+{"k": "Skills#skill[Physic]@DisplayName", "h": "7664033978", "ko": "의술"}
+{"k": "Skills#skill[Physic]@Description", "h": "18e1dac3f8", "ko": "의술에 능숙하다."}
+{"k": "Skills#skill[Physic]@Snippet", "h": "08d892c783", "ko": "의술"}
+{"k": "Skills#skill[Physic]/power[Staunch Wounds]@DisplayName", "h": "6e5fb89cbb", "ko": "지혈"}
+{"k": "Skills#skill[Physic]/power[Staunch Wounds]@Description", "h": "c0dba94034", "ko": "감은 붕대가 출혈을 훨씬 더 잘 멎게 한다."}
+{"k": "Skills#skill[Physic]/power[Staunch Wounds]@Snippet", "h": "866efc610e", "ko": "지혈"}
+{"k": "Skills#skill[Physic]/power[Nostrums]@DisplayName", "h": "ecb26ef2a7", "ko": "비약"}
+{"k": "Skills#skill[Physic]/power[Nostrums]@Description", "h": "f703628bb1", "ko": "모닥불에서 자신과 동료의 출혈, 중독, 몸살, 그리고 질병 발병을 치료할 수 있다."}
+{"k": "Skills#skill[Physic]/power[Nostrums]@Snippet", "h": "bad5b0fb69", "ko": "비약 조제"}
+{"k": "Skills#skill[Physic]/power[Amputate Limb]@DisplayName", "h": "64d879c1cb", "ko": "사지 절제"}
+{"k": "Skills#skill[Physic]/power[Amputate Limb]@Description", "h": "c9094cf63e", "ko": "자신의 사지와 감염된 동료의 사지를 스스로 절단할 수 있다."}
+{"k": "Skills#skill[Physic]/power[Amputate Limb]@Snippet", "h": "3756191505", "ko": "사지 절제"}
+{"k": "Skills#skill[Physic]/power[Apothecary]@DisplayName", "h": "3edecdc8ee", "ko": "약제사"}
+{"k": "Skills#skill[Physic]/power[Apothecary]@Description", "h": "68f376d7aa", "ko": "사용한 치유 강장제의 지속 시간이 1턴 늘어난다."}
+{"k": "Skills#skill[Physic]/power[Apothecary]@Snippet", "h": "fc617dc69e", "ko": "치유술"}
+{"k": "Skills#skill[Heavy Weapon]@DisplayName", "h": "595361b3a6", "ko": "중화기"}
+{"k": "Skills#skill[Heavy Weapon]@Description", "h": "7450df8a28", "ko": "중화기에 능숙하다."}
+{"k": "Skills#skill[Heavy Weapon]@Snippet", "h": "ea3cddc5b9", "ko": "중화기"}
+{"k": "Skills#skill[Heavy Weapon]/power[Strapping Shoulders]@DisplayName", "h": "242c2a203d", "ko": "다부진 어깨"}
+{"k": "Skills#skill[Heavy Weapon]/power[Strapping Shoulders]@Description", "h": "410ee15f17", "ko": "무기를 어깨에 더 능숙하게 멘다. 중화기는 하중에 무게의 절반만 반영된다."}
+{"k": "Skills#skill[Heavy Weapon]/power[Strapping Shoulders]@Snippet", "h": "4c5025b469", "ko": "억센 어깨"}
+{"k": "Skills#skill[Heavy Weapon]/power[Tank]@DisplayName", "h": "0ba4d1aee6", "ko": "탱크"}
+{"k": "Skills#skill[Heavy Weapon]/power[Tank]@Description", "h": "2b0eeb28b6", "ko": "중화기를 들고 있어도 이동 페널티를 받지 않는다."}
+{"k": "Skills#skill[Heavy Weapon]/power[Tank]@Snippet", "h": "02944a2dcf", "ko": "전차처럼 버티기"}
+{"k": "Skills#skill[Heavy Weapon]/power[Sweep]@DisplayName", "h": "dfdd7fcf67", "ko": "휩쓸어 쏘기"}
+{"k": "Skills#skill[Heavy Weapon]/power[Sweep]@Description", "h": "3161f3443e", "ko": "중화기로 90도 부채꼴 범위를 휩쓸며 5발을 발사한다. 매 발사 전에 중화기가 재장전된다."}
+{"k": "Skills#skill[Heavy Weapon]/power[Sweep]@Snippet", "h": "fe31cb9550", "ko": "총을 좌우로 휩쓸기"}
+{"k": "Skills#skill[Long Blade]@DisplayName", "h": "3dead62a0a", "ko": "장검"}
+{"k": "Skills#skill[Long Blade]@Description", "h": "055f668a1a", "ko": "찌르고 베는 긴 칼날 무기에 능숙하다."}
+{"k": "Skills#skill[Long Blade]@Snippet", "h": "decb5ddb21", "ko": "장검"}
+{"k": "Skills#skill[Long Blade]/power[Long Blade Proficiency]@DisplayName", "h": "27d1e0aec5", "ko": "장검 숙련"}
+{"k": "Skills#skill[Long Blade]/power[Long Blade Proficiency]@Description", "h": "d3329e89e1", "ko": "두 가지 자세를 사용할 수 있다.\n공격 자세: 주 손에 장검을 들고 있으면 장검과 단검 공격 시 관통 굴림 +1을 얻지만 명중 -2 페널티를 받는다.\n방어 자세: 주 손에 장검을 들고 있는 동안 DV +2를 얻는다."}
+{"k": "Skills#skill[Long Blade]/power[Long Blade Proficiency]@Snippet", "h": "decb5ddb21", "ko": "장검"}
+{"k": "Skills#skill[Long Blade]/power[Lunge]@DisplayName", "h": "4bb65a98e2", "ko": "찌르기"}
+{"k": "Skills#skill[Long Blade]/power[Lunge]@Description", "h": "0b468b8933", "ko": "발동형 · 재사용 대기시간 15턴.\n공격 자세: 빈 공간을 가로질러 적에게 파고들어 관통 굴림 +2로 공격한다. 반드시 빈 공간을 지나야 한다.\n방어 자세: 적을 공격한 뒤 2칸 뒤로 물러난다.\n결투 자세: 관통 굴림 +1로 적을 공격한다. 이 공격은 반드시 명중하며 최소 1회 관통한다."}
+{"k": "Skills#skill[Long Blade]/power[Lunge]@Snippet", "h": "2b76c6027e", "ko": "찌르기"}
+{"k": "Skills#skill[Long Blade]/power[Swipe]@DisplayName", "h": "378dced1d1", "ko": "휘둘러 베기"}
+{"k": "Skills#skill[Long Blade]/power[Swipe]@Description", "h": "cb9b62a2fb", "ko": "발동형 · 재사용 대기시간 15턴.\n공격 자세: 인접한 모든 적을 공격한다.\n방어 자세: 인접한 모든 생물을 1칸 밀어내고 적을 넘어뜨리려 시도한다(힘/민첩 내성 굴림; 난이도 30).\n결투 자세: 적을 공격하고 무장을 해제하려 시도한다(힘 내성 굴림; 난이도 25 + 민첩 수정치). 이 공격은 반드시 명중하며 최소 1회 관통한다."}
+{"k": "Skills#skill[Long Blade]/power[Swipe]@Snippet", "h": "35e09b5c57", "ko": "휘둘러 베기"}
+{"k": "Skills#skill[Long Blade]/power[Dueling Stance]@DisplayName", "h": "30408dce1e", "ko": "결투 자세"}
+{"k": "Skills#skill[Long Blade]/power[Dueling Stance]@Description", "h": "5c877bf1d3", "ko": "결투 자세를 사용할 수 있다. 주 손에 장검을 들고 있는 동안 장검과 단검 공격 시 명중 +2를 얻는다."}
+{"k": "Skills#skill[Long Blade]/power[Dueling Stance]@Snippet", "h": "239503db2d", "ko": "결투 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Aggressive Stance]@DisplayName", "h": "2856b25cef", "ko": "향상된 공격 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Aggressive Stance]@Description", "h": "b6c9bcb1f0", "ko": "공격 자세의 관통 보너스가 +2로 증가하지만, 명중 페널티도 -3으로 증가한다."}
+{"k": "Skills#skill[Long Blade]/power[Improved Aggressive Stance]@Snippet", "h": "3021d85d72", "ko": "향상된 공격 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Defensive Stance]@DisplayName", "h": "e5869ad03f", "ko": "향상된 방어 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Defensive Stance]@Description", "h": "225614b8ed", "ko": "방어 자세의 DV 보너스가 +3으로 증가한다."}
+{"k": "Skills#skill[Long Blade]/power[Improved Defensive Stance]@Snippet", "h": "8b8c639aed", "ko": "향상된 방어 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Dueling Stance]@DisplayName", "h": "7dbfcdda9e", "ko": "향상된 결투 자세"}
+{"k": "Skills#skill[Long Blade]/power[Improved Dueling Stance]@Description", "h": "09493a046f", "ko": "결투 자세의 명중 보너스가 +3으로 증가한다."}
+{"k": "Skills#skill[Long Blade]/power[Improved Dueling Stance]@Snippet", "h": "2309d19afc", "ko": "향상된 결투 자세"}
+{"k": "Skills#skill[Long Blade]/power[En Garde!]@DisplayName", "h": "cd5b483870", "ko": "앙 가르드!"}
+{"k": "Skills#skill[Long Blade]/power[En Garde!]@Description", "h": "dcccaed978", "ko": "발동형 · 재사용 대기시간 100턴. 다음 10턴 동안 찌르기와 휘둘러 베기의 재사용 대기시간이 사라진다."}
+{"k": "Skills#skill[Long Blade]/power[En Garde!]@Snippet", "h": "d9e55a9ea4", "ko": "'앙 가르드!' 외치기"}
+{"k": "Skills#skill[Persuasion]@DisplayName", "h": "c50f5f6415", "ko": "설득"}
+{"k": "Skills#skill[Persuasion]@Description", "h": "ac35a5b533", "ko": "남을 설득하는 데 능숙하다."}
+{"k": "Skills#skill[Persuasion]@Snippet", "h": "a9296ef44f", "ko": "설득"}
+{"k": "Skills#skill[Persuasion]/power[Menacing Stare]@DisplayName", "h": "7b66f42154", "ko": "섬뜩한 눈초리"}
+{"k": "Skills#skill[Persuasion]/power[Menacing Stare]@Description", "h": "5e20faeea8", "ko": "가까운 적을 노려보아 공포에 질려 달아나게 한다."}
+{"k": "Skills#skill[Persuasion]/power[Menacing Stare]@Snippet", "h": "f9d28b4f56", "ko": "섬뜩한 눈초리"}
+{"k": "Skills#skill[Persuasion]/power[Intimidate]@DisplayName", "h": "59bb99641c", "ko": "겁주기"}
+{"k": "Skills#skill[Persuasion]/power[Intimidate]@Description", "h": "4dd1815ae3", "ko": "발동형 · 재사용 대기시간 50턴. 인접한 적대적인 생물에게 공포를 심으려 시도한다(1d8 + [자아 수정치] 관통 굴림 대 MA). 성공하면 겁에 질린 생물이 6d4턴 동안 달아난다."}
+{"k": "Skills#skill[Persuasion]/power[Intimidate]@Snippet", "h": "2a7f890bb5", "ko": "위협하기"}
+{"k": "Skills#skill[Persuasion]/power[Berate]@DisplayName", "h": "ca838628e2", "ko": "호통"}
+{"k": "Skills#skill[Persuasion]/power[Berate]@Description", "h": "b254cb8750", "ko": "발동형 · 재사용 대기시간 50턴. 가까운 생물을 6d6턴 동안 망신 주어 DV, 명중, 자아, 의지에 -4 페널티, 신속에 -10% 페널티를 준다."}
+{"k": "Skills#skill[Persuasion]/power[Berate]@Snippet", "h": "068a1bce4d", "ko": "호통"}
+{"k": "Skills#skill[Persuasion]/power[Snake Oiler]@DisplayName", "h": "44c506e71c", "ko": "약장수"}
+{"k": "Skills#skill[Persuasion]/power[Snake Oiler]@Description", "h": "07f0531d20", "ko": "물물교환 시 자아를 4 높은 것으로 취급한다."}
+{"k": "Skills#skill[Persuasion]/power[Snake Oiler]@Snippet", "h": "cdcca87871", "ko": "흥정하기"}
+{"k": "Skills#skill[Persuasion]/power[Proselytize]@DisplayName", "h": "d51a10958e", "ko": "포교"}
+{"k": "Skills#skill[Persuasion]/power[Proselytize]@Description", "h": "9b55233433", "ko": "지능이 있는 생물을 설득해 동료로 삼는다."}
+{"k": "Skills#skill[Persuasion]/power[Proselytize]@Snippet", "h": "cbad10bfcd", "ko": "포교하기"}
+{"k": "Skills#skill[Persuasion]/power[Inspiring Presence]@DisplayName", "h": "892f18cc16", "ko": "고무하는 풍모"}
+{"k": "Skills#skill[Persuasion]/power[Inspiring Presence]@Description", "h": "c6cdcc546b", "ko": "말로 동료의 용기를 북돋운다."}
+{"k": "Skills#skill[Persuasion]/power[Inspiring Presence]@Snippet", "h": "16952bec14", "ko": "사기 북돋우기"}
+{"k": "Skills#skill[Pistol]@DisplayName", "h": "188e8ee673", "ko": "권총"}
+{"k": "Skills#skill[Pistol]@Description", "h": "13da831db9", "ko": "각종 권총에 능숙하다."}
+{"k": "Skills#skill[Pistol]@Snippet", "h": "31050f7e83", "ko": "권총"}
+{"k": "Skills#skill[Pistol]/power[Steady Hand]@DisplayName", "h": "2618d12390", "ko": "침착한 손"}
+{"k": "Skills#skill[Pistol]/power[Steady Hand]@Description", "h": "397f0c6da4", "ko": "권총 명중률을 계산할 때 민첩을 4 높은 것으로 취급한다."}
+{"k": "Skills#skill[Pistol]/power[Steady Hand]@Snippet", "h": "31050f7e83", "ko": "권총"}
+{"k": "Skills#skill[Pistol]/power[Akimbo]@DisplayName", "h": "408d0a01a1", "ko": "쌍권총"}
+{"k": "Skills#skill[Pistol]/power[Akimbo]@Description", "h": "4836a2eb4d", "ko": "여러 총을 들고 원거리 공격을 할 때마다 각 총으로 1발씩 발사한다."}
+{"k": "Skills#skill[Pistol]/power[Akimbo]@Snippet", "h": "531be85758", "ko": "쌍권총"}
+{"k": "Skills#skill[Pistol]/power[Weak Spotter]@DisplayName", "h": "26fc5c42ba", "ko": "약점 포착"}
+{"k": "Skills#skill[Pistol]/power[Weak Spotter]@Description", "h": "20b61205b0", "ko": "권총으로 치명타를 낼 확률이 5% 높아진다(기본 확률은 5%다)."}
+{"k": "Skills#skill[Pistol]/power[Weak Spotter]@Snippet", "h": "b356b51d22", "ko": "약점 포착"}
+{"k": "Skills#skill[Pistol]/power[Sling and Run]@DisplayName", "h": "99118863b1", "ko": "달리며 쏘기"}
+{"k": "Skills#skill[Pistol]/power[Sling and Run]@Description", "h": "e3caebf72f", "ko": "달리면서 권총을 쏴도 명중률 페널티를 받지 않는다."}
+{"k": "Skills#skill[Pistol]/power[Sling and Run]@Snippet", "h": "36785e7a35", "ko": "달리며 쏘기"}
+{"k": "Skills#skill[Pistol]/power[Disarming Shot]@DisplayName", "h": "dfaa0d6998", "ko": "무장 해제 사격"}
+{"k": "Skills#skill[Pistol]/power[Disarming Shot]@Description", "h": "965b3463f4", "ko": "권총 공격이 명중할 때 민첩에 따른 확률로 상대의 무장을 해제한다."}
+{"k": "Skills#skill[Pistol]/power[Disarming Shot]@Snippet", "h": "9ff6be5af0", "ko": "총으로 무장 해제하기"}
+{"k": "Skills#skill[Pistol]/power[Dead Shot]@DisplayName", "h": "b3bb9f4a6d", "ko": "명사수"}
+{"k": "Skills#skill[Pistol]/power[Dead Shot]@Description", "h": "b771fae140", "ko": "권총 치명타가 더 치명적이 된다."}
+{"k": "Skills#skill[Pistol]/power[Dead Shot]@Snippet", "h": "0d21aafe19", "ko": "치명적인 조준"}
+{"k": "Skills#skill[Pistol]/power[Empty the Clips]@DisplayName", "h": "649e8c2a8e", "ko": "탄창 비우기"}
+{"k": "Skills#skill[Pistol]/power[Empty the Clips]@Description", "h": "1dcf7e7345", "ko": "발동형 · 재사용 대기시간 200턴. 20턴 동안 권총을 쏘는 데 1턴이 아니라 0.5턴만 든다."}
+{"k": "Skills#skill[Pistol]/power[Empty the Clips]@Snippet", "h": "e36c11e4ce", "ko": "탄창 비우기"}
+{"k": "Skills#skill[Pistol]/power[Fastest Gun in the Rust]@DisplayName", "h": "96c9370bf2", "ko": "녹슨 땅에서 가장 빠른 총"}
+{"k": "Skills#skill[Pistol]/power[Fastest Gun in the Rust]@Description", "h": "c3a26cdb6d", "ko": "권총 발사의 행동 비용이 25% 감소한다."}
+{"k": "Skills#skill[Pistol]/power[Fastest Gun in the Rust]@Snippet", "h": "18ef1e0d98", "ko": "번개 같은 속사"}
+{"k": "Skills#skill[Self-discipline]@DisplayName", "h": "482bf57526", "ko": "자기 수양"}
+{"k": "Skills#skill[Self-discipline]@Description", "h": "b1155cb14a", "ko": "자기 수양을 유지하는 데 능숙하다."}
+{"k": "Skills#skill[Self-discipline]@Snippet", "h": "13fcf2f7e4", "ko": "자기 수양"}
+{"k": "Skills#skill[Self-discipline]/power[Meditate]@DisplayName", "h": "22230c3eba", "ko": "명상"}
+{"k": "Skills#skill[Self-discipline]/power[Meditate]@Description", "h": "b6ebbc7a74", "ko": "명상 중에는 3배 빠르게 재생하고, 해로운 상태 효과도 3배 빠르게 사라진다. 명상 중에 할 수 있는 행동은 대기뿐이다. 한 턴에 (의지*3)-60을 넘는 피해를 받으면 명상이 중단된다. 10턴 이상 휴식하면 자동으로 명상을 시작한다."}
+{"k": "Skills#skill[Self-discipline]/power[Meditate]@Snippet", "h": "6e77a66b8e", "ko": "명상"}
+{"k": "Skills#skill[Self-discipline]/power[Fasting Way]@DisplayName", "h": "71eb30fb10", "ko": "단식의 길"}
+{"k": "Skills#skill[Self-discipline]/power[Fasting Way]@Description", "h": "b0114a32f3", "ko": "허기와 갈증이 평소의 절반 속도로 쌓인다.\n식사의 대사 효과가 2배 오래 지속된다."}
+{"k": "Skills#skill[Self-discipline]/power[Fasting Way]@Snippet", "h": "62605771df", "ko": "단식"}
+{"k": "Skills#skill[Self-discipline]/power[Iron Mind]@DisplayName", "h": "aeb8e10b45", "ko": "무쇠 정신"}
+{"k": "Skills#skill[Self-discipline]/power[Iron Mind]@Description", "h": "a33745dafb", "ko": "혼란 상태일 때 매 턴 (의지-10)% 확률로 효과를 떨쳐낸다."}
+{"k": "Skills#skill[Self-discipline]/power[Iron Mind]@Snippet", "h": "d340d8453a", "ko": "무쇠 정신"}
+{"k": "Skills#skill[Self-discipline]/power[Lionheart]@DisplayName", "h": "694c2fef98", "ko": "사자의 심장"}
+{"k": "Skills#skill[Self-discipline]/power[Lionheart]@Description", "h": "b22a8d490e", "ko": "공포 상태일 때 매 턴 (의지-10)% 확률로 효과를 떨쳐낸다."}
+{"k": "Skills#skill[Self-discipline]/power[Lionheart]@Snippet", "h": "0e3735dd8a", "ko": "사자의 심장"}
+{"k": "Skills#skill[Self-discipline]/power[Conatus]@DisplayName", "h": "f24a578cc8", "ko": "코나투스"}
+{"k": "Skills#skill[Self-discipline]/power[Conatus]@Description", "h": "2b9a2cb2b0", "ko": "전력 질주를 10턴 더 지속할 수 있다."}
+{"k": "Skills#skill[Self-discipline]/power[Conatus]@Snippet", "h": "c2e83af312", "ko": "코나투스"}
+{"k": "Skills#skill[Self-discipline]/power[Mind over Body]@DisplayName", "h": "d3cfc341b8", "ko": "육체를 다스리는 정신"}
+{"k": "Skills#skill[Self-discipline]/power[Mind over Body]@Description", "h": "62900feff0", "ko": "허기와 갈증이 평소의 1/6 속도로 쌓인다.\n식사의 대사 효과가 6배 오래 지속된다.\n굶주림 상태가 되어도 페널티를 받지 않는다."}
+{"k": "Skills#skill[Self-discipline]/power[Mind over Body]@Snippet", "h": "f795c5148b", "ko": "정신으로 육체를 다스리기"}
+{"k": "Skills#skill[Shield]@DisplayName", "h": "0827141931", "ko": "방패"}
+{"k": "Skills#skill[Shield]@Description", "h": "37476f6b39", "ko": "방패를 다루는 데 능숙하다."}
+{"k": "Skills#skill[Shield]@Snippet", "h": "c734fe6bc9", "ko": "방패"}
+{"k": "Skills#skill[Shield]/power[Block]@DisplayName", "h": "82dd2cdf36", "ko": "막기"}
+{"k": "Skills#skill[Shield]/power[Block]@Description", "h": "87177efb73", "ko": "방패를 들고 있는 동안 매 턴 근접 공격 1회를 50% 확률로 막는다. 공격을 막으면 그 공격에 한해 방패의 방어도 보너스를 자신의 방어도에 더한다. 방패를 여러 개 장착했다면 턴당 1회 막기 제한은 방패마다 적용되며, 각 공격은 사용 가능한 가장 좋은 방패 하나로만 한 번 막기를 시도할 수 있다."}
+{"k": "Skills#skill[Shield]/power[Block]@Snippet", "h": "000085013a", "ko": "막기"}
+{"k": "Skills#skill[Shield]/power[Shield Slam]@DisplayName", "h": "e8140e7b8d", "ko": "방패 치기"}
+{"k": "Skills#skill[Shield]/power[Shield Slam]@Description", "h": "30d5f105d1", "ko": "발동형 · 재사용 대기시간 40턴. 적을 넘어뜨리려 시도하고 (힘 수정치)d2 + 방패의 AV 보너스만큼 피해를 준다. 적은 저항할 수 있다(힘 내성 굴림; 난이도 20 + 힘 수정치). 방패를 장착한 채 적에게 돌진할 때마다 무료로 방패 치기 공격을 1회 가한다."}
+{"k": "Skills#skill[Shield]/power[Shield Slam]@Snippet", "h": "1016e08e07", "ko": "방패 치기"}
+{"k": "Skills#skill[Shield]/power[Deft Blocking]@DisplayName", "h": "fe759a2aa6", "ko": "능숙한 막기"}
+{"k": "Skills#skill[Shield]/power[Deft Blocking]@Description", "h": "9cbb2adf72", "ko": "방패로 막을 확률이 75%로 높아진다."}
+{"k": "Skills#skill[Shield]/power[Deft Blocking]@Snippet", "h": "f2850e6545", "ko": "능숙한 막기"}
+{"k": "Skills#skill[Shield]/power[Swift Blocking]@DisplayName", "h": "d56851ca8d", "ko": "신속한 막기"}
+{"k": "Skills#skill[Shield]/power[Swift Blocking]@Description", "h": "e65c92c472", "ko": "방패마다 턴당 공격을 1회 더 막을 수 있다."}
+{"k": "Skills#skill[Shield]/power[Swift Blocking]@Snippet", "h": "4a3104e565", "ko": "재빠른 막기"}
+{"k": "Skills#skill[Shield]/power[Staggering Block]@DisplayName", "h": "cd5ec391b5", "ko": "막기로 상대를 휘청이게 하기"}
+{"k": "Skills#skill[Shield]/power[Staggering Block]@Description", "h": "a2a853c2db", "ko": "적의 공격을 막을 때마다 (힘*2)-35% 확률로 적이 1d2턴 동안 기절한다."}
+{"k": "Skills#skill[Shield]/power[Staggering Block]@Snippet", "h": "b93214e7e1", "ko": "막기로 상대를 휘청이게 하기"}
+{"k": "Skills#skill[Shield]/power[Shield Wall]@DisplayName", "h": "6ebba99aee", "ko": "방패벽"}
+{"k": "Skills#skill[Shield]/power[Shield Wall]@Description", "h": "de58001bde", "ko": "다음 3턴 동안 들어오는 모든 근접 공격을 자동으로 막는다(버클러로는 사용할 수 없다)."}
+{"k": "Skills#skill[Shield]/power[Shield Wall]@Snippet", "h": "2fa60fcab7", "ko": "방패로 벽 세우기"}
+{"k": "Skills#skill[Short Blade]@DisplayName", "h": "2cbf8572da", "ko": "단검"}
+{"k": "Skills#skill[Short Blade]@Description", "h": "c668e72451", "ko": "작은 한손 칼과 칼날 무기에 능숙하다."}
+{"k": "Skills#skill[Short Blade]@Snippet", "h": "b971245d76", "ko": "단검"}
+{"k": "Skills#skill[Short Blade]/power[Short Blade Expertise]@DisplayName", "h": "108c06c338", "ko": "단검 정통"}
+{"k": "Skills#skill[Short Blade]/power[Short Blade Expertise]@Description", "h": "fce843ec71", "ko": "단검 공격 시 명중 +1을 얻는다. 또한 주 손에 든 단검으로 공격할 때 행동 비용이 25% 감소한다."}
+{"k": "Skills#skill[Short Blade]/power[Short Blade Expertise]@Snippet", "h": "b971245d76", "ko": "단검"}
+{"k": "Skills#skill[Short Blade]/power[Bloodletter]@DisplayName", "h": "c7f2ffb5f5", "ko": "피 뽑기"}
+{"k": "Skills#skill[Short Blade]/power[Bloodletter]@Description", "h": "0beeca2325", "ko": "관통한 단검 공격은 75% 확률로 적을 출혈 상태로 만든다(턴당 0-1 피해. 건강 내성 굴림; 난이도 20 + 민첩 수정치). 적은 매 턴 출혈을 멈추기 위해 내성 굴림을 하며, 내성 굴림 난이도는 매 턴 1씩 낮아진다. 이 효과는 1 + 민첩 수정치만큼 중첩된다."}
+{"k": "Skills#skill[Short Blade]/power[Bloodletter]@Snippet", "h": "66f9a599af", "ko": "피 뽑기"}
+{"k": "Skills#skill[Short Blade]/power[Jab]@DisplayName", "h": "7220600128", "ko": "빠른 찌르기"}
+{"k": "Skills#skill[Short Blade]/power[Jab]@Description", "h": "183facdb2f", "ko": "보조 손으로 단검 공격을 할 때마다 즉시 같은 무기로 한 번 더 공격한다. 난격 공격에는 발동하지 않는다."}
+{"k": "Skills#skill[Short Blade]/power[Jab]@Snippet", "h": "51a89df2bf", "ko": "짧게 찌르기"}
+{"k": "Skills#skill[Short Blade]/power[Hobble]@DisplayName", "h": "6c1a84ff46", "ko": "발목 베기"}
+{"k": "Skills#skill[Short Blade]/power[Hobble]@Description", "h": "134ae7bdc2", "ko": "주 손의 단검으로 적 방어구의 약점을 노려 공격한다. 명중하면 정확히 1회 관통하고 발목을 벤다(16-20턴 동안 이동 속도 -50%)."}
+{"k": "Skills#skill[Short Blade]/power[Hobble]@Snippet", "h": "0fd8986211", "ko": "발목 베기"}
+{"k": "Skills#skill[Short Blade]/power[Pointed Circle]@DisplayName", "h": "5be66f9339", "ko": "칼끝의 원"}
+{"k": "Skills#skill[Short Blade]/power[Pointed Circle]@Description", "h": "b2b0b578c4", "ko": "주 손에 단검을 들고 적을 제칠 때마다 덤 공격을 1회 가한다. 피 뽑기가 있으면 이 공격이 출혈을 일으킬 확률이 100%가 된다."}
+{"k": "Skills#skill[Short Blade]/power[Pointed Circle]@Snippet", "h": "7daf9aeb14", "ko": "칼끝의 원"}
+{"k": "Skills#skill[Short Blade]/power[Rejoinder]@DisplayName", "h": "658ecf00d8", "ko": "응수"}
+{"k": "Skills#skill[Short Blade]/power[Rejoinder]@Description", "h": "d4db504f74", "ko": "턴마다 한 번, 적의 근접 공격이 빗나가면 40% 확률로 들고 있는 단검으로 덤 공격을 가한다."}
+{"k": "Skills#skill[Short Blade]/power[Rejoinder]@Snippet", "h": "a81254453d", "ko": "응수"}
+{"k": "Skills#skill[Short Blade]/power[Shank]@DisplayName", "h": "025f64ea00", "ko": "쑤시기"}
+{"k": "Skills#skill[Short Blade]/power[Shank]@Description", "h": "d879b02bba", "ko": "발동형 · 재사용 대기시간 10턴(주 손) 또는 20턴(보조 손). 주 손(우선)이나 보조 손에 든 단검으로 근접 공격을 가한다. 적중하면 상대가 겪고 있는 해로운 상태 효과마다 관통 굴림이 +2 증가한다."}
+{"k": "Skills#skill[Short Blade]/power[Shank]@Snippet", "h": "2a4e23e8d6", "ko": "급소 찌르기"}
+{"k": "Skills#skill[Tactics]@DisplayName", "h": "318c88130a", "ko": "전술"}
+{"k": "Skills#skill[Tactics]@Description", "h": "bc0acbf075", "ko": "기본적인 전투 전술에 밝다."}
+{"k": "Skills#skill[Tactics]@Snippet", "h": "3482dd3068", "ko": "전술"}
+{"k": "Skills#skill[Tactics]/power[Hurdle]@DisplayName", "h": "3b730ed150", "ko": "뛰어넘기"}
+{"k": "Skills#skill[Tactics]/power[Hurdle]@Description", "h": "bdae3b0b85", "ko": "전력 질주 중에도 회피도에 불이익을 받지 않으며, 전력 질주를 끊지 않고 도약할 수 있다."}
+{"k": "Skills#skill[Tactics]/power[Hurdle]@Snippet", "h": "15c038ce85", "ko": "뛰어넘기"}
+{"k": "Skills#skill[Tactics]/power[Deft Throwing]@DisplayName", "h": "bd2329cf61", "ko": "능숙한 투척"}
+{"k": "Skills#skill[Tactics]/power[Deft Throwing]@Description", "h": "88109eeb2d", "ko": "투척 사거리가 3 늘어나고, 투척 사거리 안의 대상을 향해 던질 때 투척 편차가 절반으로 줄어든다."}
+{"k": "Skills#skill[Tactics]/power[Deft Throwing]@Snippet", "h": "110d23182c", "ko": "투척"}
+{"k": "Skills#skill[Tactics]/power[Charge]@DisplayName", "h": "d4e1aee46c", "ko": "돌진"}
+{"k": "Skills#skill[Tactics]/power[Charge]@Description", "h": "a0ab3b3b9b", "ko": "앞으로 2칸 또는 3칸 돌진한 뒤, 관통 굴림에 +1을 받고 근접 공격을 가한다."}
+{"k": "Skills#skill[Tactics]/power[Charge]@Snippet", "h": "511bbc23a6", "ko": "돌진"}
+{"k": "Skills#skill[Tactics]/power[Kickback]@DisplayName", "h": "b62970a89b", "ko": "걷어차 밀기"}
+{"k": "Skills#skill[Tactics]/power[Kickback]@Description", "h": "2b0dc711bc", "ko": "근접 사거리 안의 대상에게 원거리 무기를 쏠 때마다 대상을 뒤로 걷어차 밀어내려 한다."}
+{"k": "Skills#skill[Tactics]/power[Kickback]@Snippet", "h": "0bdbd8ce92", "ko": "뒤로 차기"}
+{"k": "Skills#skill[Tactics]/power[Juke]@DisplayName", "h": "5332f76214", "ko": "제치기"}
+{"k": "Skills#skill[Tactics]/power[Juke]@Description", "h": "358d93924f", "ko": "발동형 · 재사용 대기시간 40턴. 행동 비용 없이 1칸 이동한다. 적대적인 상대와 칸을 맞바꿀 수 있다."}
+{"k": "Skills#skill[Tactics]/power[Juke]@Snippet", "h": "1e893f6e67", "ko": "제치기"}
+{"k": "Skills#skill[Tinkering]@DisplayName", "h": "ae84486415", "ko": "땜질"}
+{"k": "Skills#skill[Tinkering]@Description", "h": "7887dc4575", "ko": "유물을 조사하고, 제작하고, 수리하고, 개조하는 데 능숙하다."}
+{"k": "Skills#skill[Tinkering]@Snippet", "h": "e9539a8e94", "ko": "땜질"}
+{"k": "Skills#skill[Tinkering]/power[Gadget Inspector]@DisplayName", "h": "dd011957ff", "ko": "장치 감정사"}
+{"k": "Skills#skill[Tinkering]/power[Gadget Inspector]@Description", "h": "72e5365ac3", "ko": "유물 조사에 훨씬 잘 성공하며, 배선을 설치할 수 있다."}
+{"k": "Skills#skill[Tinkering]/power[Gadget Inspector]@Snippet", "h": "094688d349", "ko": "장치 조사"}
+{"k": "Skills#skill[Tinkering]/power[Disassemble]@DisplayName", "h": "f96ef8437b", "ko": "분해"}
+{"k": "Skills#skill[Tinkering]/power[Disassemble]@Description", "h": "44e23453f4", "ko": "고철과 유물을 분해해 비트를 얻을 수 있다. 물건 설계도의 최상위 비트 1개를 얻고, 남은 비트는 각 50% 확률로 얻는다."}
+{"k": "Skills#skill[Tinkering]/power[Disassemble]@Snippet", "h": "bd8febc485", "ko": "분해"}
+{"k": "Skills#skill[Tinkering]/power[Reverse Engineer]@DisplayName", "h": "cd9b069e28", "ko": "역설계"}
+{"k": "Skills#skill[Tinkering]/power[Reverse Engineer]@Description", "h": "ab7d6ba4e8", "ko": "물건을 분해할 때마다 25% 확률로 그 물건의 제작법을 배운다. 개조된 물건이라면 개조마다 15% 확률로 그 개조법도 배운다."}
+{"k": "Skills#skill[Tinkering]/power[Reverse Engineer]@Snippet", "h": "6c00801575", "ko": "역설계"}
+{"k": "Skills#skill[Tinkering]/power[Scavenger]@DisplayName", "h": "c8b91fa5ec", "ko": "넝마주이"}
+{"k": "Skills#skill[Tinkering]/power[Scavenger]@Description", "h": "496e9ff88c", "ko": "쓰레기 위를 지나갈 때마다 눈썰미 있게 뒤져 가끔 고철을 찾아낸다. 파괴한 로봇에게서도 고철을 추가로 수확한다."}
+{"k": "Skills#skill[Tinkering]/power[Scavenger]@Snippet", "h": "026cf06dfa", "ko": "폐품 수집"}
+{"k": "Skills#skill[Tinkering]/power[Repair]@DisplayName", "h": "5f60b1c2e6", "ko": "수리"}
+{"k": "Skills#skill[Tinkering]/power[Repair]@Description", "h": "56b04e7b00", "ko": "비트로 부서진 물건을 수리할 수 있다."}
+{"k": "Skills#skill[Tinkering]/power[Repair]@Snippet", "h": "8aa4e69ab9", "ko": "수리"}
+{"k": "Skills#skill[Tinkering]/power[Deploy Turret]@DisplayName", "h": "8a0d97aa97", "ko": "포탑 설치"}
+{"k": "Skills#skill[Tinkering]/power[Deploy Turret]@Description", "h": "71e0acba89", "ko": "원거리 무기를 고정 포탑으로 배치할 수 있다."}
+{"k": "Skills#skill[Tinkering]/power[Deploy Turret]@Snippet", "h": "ae3533e721", "ko": "포탑 설치"}
+{"k": "Skills#skill[Tinkering]/power[Lay Mine / Set Bomb]@DisplayName", "h": "54f0008242", "ko": "지뢰 매설 / 폭탄 설치"}
+{"k": "Skills#skill[Tinkering]/power[Lay Mine / Set Bomb]@Description", "h": "6b0f447cc3", "ko": "수류탄을 지뢰로 묻거나 폭탄으로 설치할 수 있다."}
+{"k": "Skills#skill[Tinkering]/power[Lay Mine / Set Bomb]@Snippet", "h": "c83e4c7e24", "ko": "지뢰 매설과 폭탄 설치"}
+{"k": "Skills#skill[Tinkering]/power[Tinker I]@DisplayName", "h": "9cad4d57ea", "ko": "땜질 I"}
+{"k": "Skills#skill[Tinkering]/power[Tinker I]@Description", "h": "dbfc2d9390", "ko": "저급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다. 에너지 전지와 축전기를 충전할 수도 있다."}
+{"k": "Skills#skill[Tinkering]/power[Tinker I]@Snippet", "h": "e9539a8e94", "ko": "땜질"}
+{"k": "Skills#skill[Tinkering]/power[Tinker II]@DisplayName", "h": "d59a0b55a3", "ko": "땜질 II"}
+{"k": "Skills#skill[Tinkering]/power[Tinker II]@Description", "h": "8c406a056c", "ko": "중급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다."}
+{"k": "Skills#skill[Tinkering]/power[Tinker II]@Snippet", "h": "b4bd5479dd", "ko": "고급 땜질"}
+{"k": "Skills#skill[Tinkering]/power[Tinker III]@DisplayName", "h": "ca604f6a88", "ko": "땜질 III"}
+{"k": "Skills#skill[Tinkering]/power[Tinker III]@Description", "h": "f312183aff", "ko": "고급 설계도로 물건을 제작할 수 있으며, 무료 설계도 1개를 얻는다."}
+{"k": "Skills#skill[Tinkering]/power[Tinker III]@Snippet", "h": "f10a5db939", "ko": "장인의 땜질"}
+{"k": "Skills#skill[Wayfaring]@DisplayName", "h": "c142c9faa0", "ko": "야외 생존"}
+{"k": "Skills#skill[Wayfaring]@Description", "h": "399c4d11f8", "ko": "야외 생존에 능숙하다."}
+{"k": "Skills#skill[Wayfaring]@Snippet", "h": "1b5f877aaa", "ko": "야외 생존"}
+{"k": "Skills#skill[Wayfaring]/power[Make Camp]@DisplayName", "h": "961089283f", "ko": "야영"}
+{"k": "Skills#skill[Wayfaring]/power[Make Camp]@Description", "h": "ba6b264818", "ko": "모닥불을 피워 식사를 요리하고 음식을 보존한다."}
+{"k": "Skills#skill[Wayfaring]/power[Make Camp]@Snippet", "h": "f08d433484", "ko": "야영"}
+{"k": "Skills#skill[Wayfaring]/power[Mind's Compass]@DisplayName", "h": "d0c5cecb36", "ko": "마음의 나침반"}
+{"k": "Skills#skill[Wayfaring]/power[Mind's Compass]@Description", "h": "288ee55357", "ko": "길을 잃었을 때 방향을 되찾을 확률이 두 배가 된다.\n길을 잃을 확률이 약 15% 줄어든다.\n세계 지도에서 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Mind's Compass]@Snippet", "h": "e16a44deb9", "ko": "마음의 나침반"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Flower Fields]@DisplayName", "h": "8fad0b47be", "ko": "황야 지식: 꽃밭"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Flower Fields]@Description", "h": "91bae8b5b7", "ko": "세계 지도에서 꽃밭을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n꽃밭에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 꽃밭을 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Flower Fields]@Snippet", "h": "406e10be33", "ko": "꽃밭 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Marshes]@DisplayName", "h": "c80142ca47", "ko": "황야 지식: 습지"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Marshes]@Description", "h": "e50d2d53ed", "ko": "세계 지도에서 염습지와 물덩굴 밭을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n염습지와 물덩굴 밭에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 염습지와 물덩굴 밭을 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Marshes]@Snippet", "h": "324bd4cd4f", "ko": "습지 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Hills and Mountains]@DisplayName", "h": "80724cdd54", "ko": "황야 지식: 언덕과 산"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Hills and Mountains]@Description", "h": "1ce6146e8e", "ko": "세계 지도에서 언덕과 산맥을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n언덕과 산맥에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 언덕과 산맥을 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Hills and Mountains]@Snippet", "h": "424f6c62ea", "ko": "언덕과 산맥 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Canyons]@DisplayName", "h": "2bd07be7f0", "ko": "황야 지식: 협곡"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Canyons]@Description", "h": "77783a5a67", "ko": "세계 지도에서 사막 협곡을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n사막 협곡에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 사막 협곡을 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Canyons]@Snippet", "h": "490ec3ada1", "ko": "사막 협곡 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Salt Dunes]@DisplayName", "h": "d8425540ac", "ko": "황야 지식: 소금 사구"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Salt Dunes]@Description", "h": "acb4644d4e", "ko": "세계 지도에서 소금 사구를 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n소금 사구에서 길을 잃을 확률이 기본 10%에서 1%로 줄어든다.\n세계 지도에서 소금 사구를 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Salt Dunes]@Snippet", "h": "ec318bbc79", "ko": "소금 사막 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Jungles]@DisplayName", "h": "68cb4f58d5", "ko": "황야 지식: 밀림"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Jungles]@Description", "h": "4960886af8", "ko": "세계 지도에서 밀림을 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n밀림에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 밀림을 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Jungles]@Snippet", "h": "2d646aaf97", "ko": "밀림 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Rivers and Lakes]@DisplayName", "h": "79ed06b40f", "ko": "황야 지식: 강과 호수"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Rivers and Lakes]@Description", "h": "f5450505cd", "ko": "세계 지도에서 강과 호수를 건널 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n강과 호수에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 강과 호수를 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Rivers and Lakes]@Snippet", "h": "4bd2dbe26c", "ko": "강과 호수 길 찾기"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Ruins]@DisplayName", "h": "72f56691e8", "ko": "황야 지식: 폐허"}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Ruins]@Description", "h": "fcf9467eb1", "ko": "세계 지도에서 크롬 폐허를 지나갈 때 흥미로운 조우를 겪을 확률이 두 배가 된다.\n폐허에서 길을 잃을 확률이 기본 12%에서 1%로 줄어든다.\n세계 지도에서 폐허를 두 배 빠르게 이동한다."}
+{"k": "Skills#skill[Wayfaring]/power[Wilderness Lore: Ruins]@Snippet", "h": "bb048cd457", "ko": "폐허 길 찾기"}
+{"k": "Skills#skill[Nonlinearity]@DisplayName", "h": "9ec1933f1f", "ko": "비선형성"}
+{"k": "Skills#skill[Nonlinearity]@Description", "h": "fb14d7481e", "ko": "뻗어 나간다."}
+{"k": "Skills#skill[Nonlinearity]@Snippet", "h": "1bf92c7d90", "ko": "비선형성"}
+{"k": "Skills#skill[Nonlinearity]/power[Tomorrowful]@DisplayName", "h": "99385406b1", "ko": "내일을 품은 자"}
+{"k": "Skills#skill[Nonlinearity]/power[Tomorrowful]@Description", "h": "48377d9bbe", "ko": "예지 환영이 두 배 오래 지속된다."}
+{"k": "Skills#skill[Nonlinearity]/power[Tomorrowful]@Snippet", "h": "380a22ba49", "ko": "내일을 오늘 겪기"}

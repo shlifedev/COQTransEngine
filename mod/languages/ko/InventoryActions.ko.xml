@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<inventoryActions Lang="ko" Encoding="utf-8">
+  <inventoryAction Name="InterfaceWithGritGateMainframe">
+    <display>접속</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="InterfaceWithBecomingNook">
+    <display>접속</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="InterfaceWithTerminal">
+    <display>접속</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="WakeSleeper">
+    <display>깨우기</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="DismissProselyte">
+    <display>동행 해제</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="DismissServitor">
+    <display>동행 해제</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionStopFlying">
+    <display>비행 중단 지시</display>
+    <key>_</key>
+  </inventoryAction>
+  <inventoryAction Name="Read">
+    <display>읽기</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ReadUnread">
+    <display>읽기</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CancelLifeDrain">
+    <display>생명력 흡수 취소</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionAttackTarget">
+    <display>대상 공격 지시</display>
+    <preferToHighlight>공격</preferToHighlight>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionToggleEngagementAggressive">
+    <display>공격적 교전 지시</display>
+    <preferToHighlight>교전</preferToHighlight>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionToggleEngagementDefensive">
+    <display>방어적 교전 지시</display>
+    <preferToHighlight>교전</preferToHighlight>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionCome">
+    <display>따라오기 지시</display>
+    <preferToHighlight>따라오기</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionGiveItems">
+    <display>아이템 주기</display>
+    <key>g</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionMoveTo">
+    <display>이동 지시</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionChangeFollowDistance">
+    <display>따라오는 거리 변경 지시</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionStay">
+    <display>제자리 대기 지시</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionAbilityUse">
+    <display>능력 사용 지시</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionRename">
+    <display>이름 변경</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="Untarget">
+    <display>표적 해제</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="Target">
+    <display>표적 지정</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="ShowEffects">
+    <display>효과 보기</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="Apply">
+    <display>사용</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyTo">
+    <display>대상에게 사용</display>
+    <key>A</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyEat">
+    <display>먹기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyToEat">
+    <display>먹이기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyImportant">
+    <display>사용</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyDefault">
+    <display>사용</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugShowAttitude">
+    <display>태도 보기 {{K|[디버그]}}</display>
+    <key>A</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugEnableThinkOutLoud">
+    <display>생각 출력 켜기 {{K|[디버그]}}</display>
+    <key>/</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugDisableThinkOutLoud">
+    <display>생각 출력 끄기 {{K|[디버그]}}</display>
+    <key>/</key>
+  </inventoryAction>
+  <inventoryAction Name="Chat">
+    <display>대화</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="Destroy">
+    <display>{{R|파괴}}</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ResupplyForCloning">
+    <display>재보급 [복제 물약 1드램]</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CmdCustomAbilityAdd">
+    <display>사용자 지정 능력 추가</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="CmdCustomAbilityEdit">
+    <display>사용자 지정 능력 편집</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="BeStoodUp">
+    <display>일으켜 세우기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Pet">
+    <display>쓰다듬기</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="Supply">
+    <display>보급</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Butcher">
+    <display>도축</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadTonics">
+    <display>강장제 장전</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="EjectTonics">
+    <display>강장제 배출</display>
+    <key>j</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadTonic">
+    <display>의료 보조 모듈에 장전</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="ImprintRecoiler">
+    <display>각인</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateRecoilerTeleporter">
+    <display>작동</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Look">
+    <display>살펴보기</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="ReadStory">
+    <display>이야기 떠올리기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="EnterInterior">
+    <display>들어가기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ExitInterior">
+    <display>나가기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="Examine">
+    <display>조사</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="Eat">
+    <display>먹기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="EatSus">
+    <display>먹기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Ascend">
+    <display>올라가기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="AscendCable">
+    <display>올라가기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Descend">
+    <display>내려가기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DescendCable">
+    <display>내려가기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="SleepOnBed">
+    <display>잠자기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="StandUpFromChair">
+    <display>일어서기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="SitOnChair">
+    <display>앉기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Close">
+    <display>닫기</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="Open">
+    <display>열기</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="OpenCasual">
+    <display>열기</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="ExitEnclosing">
+    <display>나가기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="EnterEnclosing">
+    <display>들어가기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateForceProjector">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateForceProjector">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Pray">
+    <display>기도</display>
+    <key>y</key>
+  </inventoryAction>
+  <inventoryAction Name="Desecrate">
+    <display>모독</display>
+    <key>D</key>
+  </inventoryAction>
+  <inventoryAction Name="Detonate">
+    <display>폭발했다</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateAjiConch">
+    <display>불기</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateAnimateObject">
+    <display>작동</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Defibrillate">
+    <display>작동</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RaiseBanner">
+    <display>게양</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="BubbleLevel">
+    <display>뒤집기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="LightCampfire">
+    <display>불 붙이기</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="DrawWithCrayons">
+    <display>그리기</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="BuildFromDataDisk">
+    <display>제작</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="LearnFromDataDisk">
+    <display>배우기</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateHologramBracelet">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateHologramBracelet">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeployInfrastructure">
+    <display>=deployNoun= 설치</display>
+    <key>y</key>
+  </inventoryAction>
+  <inventoryAction Name="FlipBeam">
+    <display>뒤집기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Engrave">
+    <display>새기기</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateFactionDeed">
+    <display>본문 얽기</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleForceEmitterDeactivate">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleForceEmitterActivate">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RifleThroughGarbage">
+    <display>소총</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateGenocideCurio">
+    <display>작동</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="BlowGrandfatherHorn">
+    <display>불기</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="Harvest">
+    <display>수확</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="SmokeHookah">
+    <display>피우기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateMechanicalWings">
+    <display>작동</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivatePassiveFactionDeed">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateTemplarPhylactery">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTemplarPhylactery">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivatePortableWall">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSpiralBorer">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSkyshroud">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSummoningCurio">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleprojector">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Disassemble">
+    <display>분해</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="DisassembleAll">
+    <display>모두 분해</display>
+    <key>M</key>
+  </inventoryAction>
+  <inventoryAction Name="Repair">
+    <display>수리</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="RepairOnActor">
+    <display>수리</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="PressIron">
+    <display>다림질</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateStopsvalinn">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateStopsvalinn">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Tattoo">
+    <display>문신 새기기</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporter">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporterPair">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporterPairCooldown">
+    <display>활성화 [재사용 대기시간 {{C|=turns=}}턴]</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ConfigureTemperatureController">
+    <display>목표 온도 설정</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="SmokeThurible">
+    <display>향 피우기</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTimeCube">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="TorchLight">
+    <display>불 붙이기</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="TorchExtinguish">
+    <display>불 끄기</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="FillSlotted">
+    <display>=subject.basename|strip= 채우기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Unseal">
+    <display>밀봉 해제</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="Seal">
+    <display>밀봉</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="FillFrom">
+    <display>채우기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Drain">
+    <display>비우기</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="Drink">
+    <display>마시기</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Pour">
+    <display>붓기</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="AutoCollectLiquidOn">
+    <display>액체 자동 모으기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="AutoCollectLiquidOff">
+    <display>액체 자동 모으기 중지</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="CollectLiquid">
+    <display>액체 모으기</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CleanWithLiquid">
+    <display>모든 소지품 닦기 [1드램]</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandChangeGrip">
+    <display>쥐는 법 바꾸기</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadMagazineAmmo">
+    <display>장전</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="UnloadMagazineAmmo">
+    <display>장전 해제</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="Psychometry">
+    <display>사이코메트리로 역사 읽기</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="DrinkCharge">
+    <display>전하 마시기</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Unequip">
+    <display>장착 해제</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadoutOn">
+    <display>현재 장비 세트에 추가</display>
+    <key>q</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadoutOff">
+    <display>현재 장비 세트에서 제외</display>
+    <key>q</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadoutCreate">
+    <display>장비 세트 만들기</display>
+    <key>q</key>
+  </inventoryAction>
+  <inventoryAction Name="UnequipSwap">
+    <display>교체</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandTakeObject">
+    <display>줍기</display>
+    <key>g</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandDropObject">
+    <display>방울</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandDropAllObject">
+    <display>모두 떨어뜨리기</display>
+    <key>D</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandAutoEquipObject">
+    <display>장착 (자동)</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandEquipObject">
+    <display>장착 (수동)</display>
+    <key>E</key>
+  </inventoryAction>
+  <inventoryAction Name="FightFire">
+    <display>불 끄기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Attack">
+    <display>공격</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Mod">
+    <display>땜질로 개조</display>
+    <preferToHighlight>땜질</preferToHighlight>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="AddNotes">
+    <display>메모 추가</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="MarkUnimportant">
+    <display>중요 표시 해제</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="MarkImportant">
+    <display>중요 표시</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="RemoveNotes">
+    <display>메모 삭제</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="CleanItem">
+    <display>닦기</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ShowInternals">
+    <display>내부 정보 보기 {{K|[디버그]}}</display>
+    <key>W</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeCapacitor">
+    <display>충전</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeEnergyCell">
+    <display>충전</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeEnergyCellSlotted">
+    <display>=subject.basename|strip= 충전</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="ReplaceSocketCell">
+    <display>전지 교체</display>
+    <preferToHighlight>전지</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ReplaceSocketCellEmpty">
+    <display>전지 장착</display>
+    <preferToHighlight>전지</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="PowerSwitchOff">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="PowerSwitchOn">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RemotePowerSwitchOff">
+    <display>비활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RemotePowerSwitchOn">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="WindUp">
+    <display>태엽 감기</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="Cook">
+    <display>요리</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ExtinguishCampfire">
+    <display>불 끄기</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="CookWhipUp">
+    <display>간단히 식사 만들기</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="CookChooseIngredients">
+    <display>재료를 골라 요리하기</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="CookFromRecipe">
+    <display>요리법대로 요리하기</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CookPreserve">
+    <display>신선한 음식을 저장식으로 만들기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CookPreserveExotic">
+    <display>진귀한 음식을 저장식으로 만들기</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="CookStopBleeding">
+    <display>출혈 멈추기</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatPoison">
+    <display>중독 치료하기</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatIllness">
+    <display>앓음 치료하기</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatDiseaseOnset">
+    <display>초기 질병 치료</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleScrapOff">
+    <display>고철 취급 해제</display>
+    <preferToHighlight>고철</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleScrapOn">
+    <display>고철로 취급</display>
+    <preferToHighlight>고철</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="DisarmMine">
+    <display>해제</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ArmMine">
+    <display>활성화</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="LayMineBomb">
+    <display>세트</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="LayMine">
+    <display>낳았다</display>
+    <key>L</key>
+  </inventoryAction>
+  <inventoryAction Name="PluckPolyp">
+    <display>따기</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="Sacrifice">
+    <display>제물로 바치기</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="FlipSwitch">
+    <display>젖히기</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="VehicleControl">
+    <display>조종</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ReleaseVehicle">
+    <display>내리기</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="RecallVehicle">
+    <display>=vehicleTerm= 호출</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="RepairVehicle">
+    <display>=vehicleTerm= 수리</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateGolemMound">
+    <display>접속</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionEnterVehicle">
+    <display>추종자 탑승 지시</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandSingleSeatEject">
+    <display>사출</display>
+    <key>j</key>
+  </inventoryAction>
+  <inventoryAction Name="StarshipLaunch">
+    <display>발사</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPull">
+    <display>염력으로 끌어당기기</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullOne">
+    <display>염력으로 하나 끌어당기기</display>
+    <key>P</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullAndTake">
+    <display>염력으로 끌어당겨 줍기</display>
+    <preferToHighlight>줍기</preferToHighlight>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullAndTakeOne">
+    <display>염력으로 하나 끌어당겨 줍기</display>
+    <preferToHighlight>줍기</preferToHighlight>
+    <key>T</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticHurl">
+    <display>염력으로 내던지기</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticHurlOne">
+    <display>염력으로 하나 내던지기</display>
+    <key>H</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticMove">
+    <display>염력으로 옮기기</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticMoveOne">
+    <display>염력으로 하나 옮기기</display>
+    <key>M</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleAllowAutogetStart">
+    <display>자동 줍기 시작</display>
+    <preferToHighlight>시작</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleAllowAutogetStop">
+    <display>자동 줍기 중지</display>
+    <preferToHighlight>중지</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+</inventoryActions>

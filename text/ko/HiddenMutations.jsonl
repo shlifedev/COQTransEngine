@@ -1,0 +1,271 @@
+{"k": "HiddenMutations#category[Physical]/mutation[Dark Vision]@DisplayName", "h": "8b4fc981ba", "ko": "암흑 시야"}
+{"k": "HiddenMutations#category[Physical]/mutation[Dark Vision]@BearerDescription", "h": "edd6054756", "ko": "어둠을 꿰뚫어 보는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heightened Smell]@DisplayName", "h": "0b074e09e7", "ko": "예민한 후각"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heightened Smell]@BearerDescription", "h": "18bcf2f3e6", "ko": "후각이 예민한 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Gills]@DisplayName", "h": "26b1b34f22", "ko": "아가미"}
+{"k": "HiddenMutations#category[Physical]/mutation[Gills]@BearerDescription", "h": "58f305022f", "ko": "아가미를 지닌 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Infiltrate]@DisplayName", "h": "88c13dc1ae", "ko": "침투"}
+{"k": "HiddenMutations#category[Physical]/mutation[Infiltrate]@BearerDescription", "h": "f5b9d5e0c6", "ko": "몰래 스며드는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Infiltrate]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heat Absorption]@DisplayName", "h": "d9c7d624b2", "ko": "열 흡수"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heat Absorption]@BearerDescription", "h": "936fc2979e", "ko": "열을 빨아들이는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Wall Climber]@DisplayName", "h": "5fb1007661", "ko": "벽 타기"}
+{"k": "HiddenMutations#category[Physical]/mutation[Wall Climber]@BearerDescription", "h": "081b4938dc", "ko": "벽을 타는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spider Webs]@DisplayName", "h": "d16515875b", "ko": "거미줄"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spider Webs]@BearerDescription", "h": "6ed3dfb12c", "ko": "거미줄을 잣는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]@DisplayName", "h": "4925a59d1d", "ko": "서리 거미줄"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]@BearerDescription", "h": "8069f6a07f", "ko": "서리 거미줄을 잣는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]@DisplayName", "h": "53f3474d59", "ko": "산성 점액샘"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]@BearerDescription", "h": "bd6fb39a27", "ko": "산을 뱉는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]@DisplayName", "h": "7fbe9ebe3d", "ko": "끈끈한 혀"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]@BearerDescription", "h": "3e4368ee22", "ko": "혀가 끈끈한 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spore Puff]@DisplayName", "h": "9a3139088f", "ko": "포자 뿜기"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spore Puff]@BearerDescription", "h": "ababff0290", "ko": "포자를 뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Magnetic Pulse]@DisplayName", "h": "a444746f7d", "ko": "자기 펄스"}
+{"k": "HiddenMutations#category[Physical]/mutation[Magnetic Pulse]@BearerDescription", "h": "ed2c243a9b", "ko": "자기 펄스를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Magnetic Pulse]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]@DisplayName", "h": "98ab9d7ac6", "ko": "성게 토하기"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]@BearerDescription", "h": "35220600a0", "ko": "성게를 토하는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/leveltext/statline[Amount]@DisplayName", "h": "77fad160b2", "ko": "성게 수"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/leveltext/statline[Radius]@DisplayName", "h": "e5aaeaac2e", "ko": "효과 반경"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]@DisplayName", "h": "200f14b1dc", "ko": "파형"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]@BearerDescription", "h": "4ff92acee1", "ko": "파형을 타고 내달리는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]/leveltext/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]@DisplayName", "h": "09cd75ff2f", "ko": "여러 개의 뿔"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]@BearerDescription", "h": "5e7958d6ea", "ko": "뿔이 여럿 돋은 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]/leveltext/statline[Damage]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]/leveltext/statline[Distance]@DisplayName", "h": "2718013383", "ko": "돌진 거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Astral]@DisplayName", "h": "2629d0856e", "ko": "성계의 몸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Astral]@BearerDescription", "h": "2758eef249", "ko": "성계의 몸을 지닌 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]@DisplayName", "h": "4d32f02f72", "ko": "탄소 추출"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]@BearerDescription", "h": "fa9bb07407", "ko": "탄소를 뽑아내는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]/leveltext/statline[BeamDistance]@DisplayName", "h": "db4cb623d2", "ko": "광선 사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]/leveltext/statline[BeamDistance]@Unit", "h": "0803df4ff1", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]@DisplayName", "h": "eee2958af7", "ko": "석화의 눈길"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]@BearerDescription", "h": "1c3e8d4da7", "ko": "눈길로 돌을 만드는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]@DisplayName", "h": "8ea03f366e", "ko": "크렁글의 눈길"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]@BearerDescription", "h": "b40c9ab679", "ko": "눈길로 꿈을 부르는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Font]@DisplayName", "h": "aaa3c8ebfd", "ko": "액체 샘"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Font]@BearerDescription", "h": "e799053aad", "ko": "액체가 배어 나오는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]@DisplayName", "h": "962a154d3d", "ko": "무지개 쌍광선"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]@BearerDescription", "h": "a076920293", "ko": "광선을 허물 벗듯 떨치는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]@DisplayName", "h": "1de484d500", "ko": "구정물 괄약근"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]@BearerDescription", "h": "100e41174e", "ko": "구정물 괄약근을 지닌 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crystallinity]@DisplayName", "h": "f44af61c65", "ko": "결정질"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crystallinity]@BearerDescription", "h": "3f91d53d08", "ko": "몸이 결정질인 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fear Aura]@DisplayName", "h": "f205f3887c", "ko": "공포의 기운"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fear Aura]@BearerDescription", "h": "c11438eb41", "ko": "공포를 두르고 다니는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fear Aura]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Burrowing]@DisplayName", "h": "a8b686b228", "ko": "굴 파기"}
+{"k": "HiddenMutations#category[Physical]/mutation[Burrowing]@BearerDescription", "h": "f3b86a491e", "ko": "땅속에 굴을 파는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Burrowing]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]@DisplayName", "h": "0d11817b69", "ko": "액체 뱉기"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]@BearerDescription", "h": "0e76c0bcc8", "ko": "액체를 뱉는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]@DisplayName", "h": "25069bf7c4", "ko": "빙결 초광선"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]@BearerDescription", "h": "b016bce0c6", "ko": "손이 얼어붙은 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]@DisplayName", "h": "6554f79e0a", "ko": "방어 색소포"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]@BearerDescription", "h": "94812cee21", "ko": "온몸이 번쩍이는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]/leveltext/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]@DisplayName", "h": "067693ab08", "ko": "불 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]@BearerDescription", "h": "ecc37ac1e0", "ko": "불을 내쉬는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]@DisplayName", "h": "6d2d2ac019", "ko": "얼음 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]@BearerDescription", "h": "1d9c156983", "ko": "얼음을 내쉬는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]@DisplayName", "h": "9998f99936", "ko": "정상성 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]@BearerDescription", "h": "087662fe79", "ko": "정상성을 내쉬는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]@DisplayName", "h": "fda20ea797", "ko": "부식 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]@BearerDescription", "h": "6dc521826c", "ko": "숨결이 부식성인 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]@DisplayName", "h": "8455dbee8d", "ko": "혼란 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]@BearerDescription", "h": "110d0df997", "ko": "숨결이 정신을 어지럽히는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]@DisplayName", "h": "03a816feaf", "ko": "기절 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]@BearerDescription", "h": "10ea4ed042", "ko": "숨결이 기절을 부르는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]@DisplayName", "h": "33b6e22792", "ko": "독 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]@BearerDescription", "h": "cc12ef1eb6", "ko": "숨결에 독이 서린 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]@DisplayName", "h": "28aac4dc5e", "ko": "수면 숨결"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]@BearerDescription", "h": "18f2eaf0e8", "ko": "숨결이 잠을 부르는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Plasma Emission]@DisplayName", "h": "7331dd2ad7", "ko": "플라스마 방출"}
+{"k": "HiddenMutations#category[Physical]/mutation[Plasma Emission]@BearerDescription", "h": "5eb5830b2f", "ko": "플라스마를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Plasma Emission]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Gas Generation]@DisplayName", "h": "23ca701c6c", "ko": "독가스 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Gas Generation]@BearerDescription", "h": "52c90d8b09", "ko": "독가스를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Gas Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defoliant Generation]@DisplayName", "h": "07a61d31a8", "ko": "고엽제 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defoliant Generation]@BearerDescription", "h": "4cd7cb930f", "ko": "고엽제를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defoliant Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fungicide Generation]@DisplayName", "h": "c723c1375e", "ko": "살균제 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fungicide Generation]@BearerDescription", "h": "3421ba0662", "ko": "살균제를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fungicide Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusion Gas Generation]@DisplayName", "h": "6b076264d7", "ko": "혼란 가스 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusion Gas Generation]@BearerDescription", "h": "34bdbd5a4f", "ko": "혼란 가스를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusion Gas Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Gas Generation]@DisplayName", "h": "f21b092d76", "ko": "정상성 가스 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Gas Generation]@BearerDescription", "h": "c7255a2e7b", "ko": "정상성 가스를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Gas Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Glitter Dust Generation]@DisplayName", "h": "644e35d598", "ko": "반짝이 가루 생성"}
+{"k": "HiddenMutations#category[Physical]/mutation[Glitter Dust Generation]@BearerDescription", "h": "ac23f181fc", "ko": "반짝이 가루를 내뿜는 자들"}
+{"k": "HiddenMutations#category[Physical]/mutation[Glitter Dust Generation]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Mental]/mutation[Invisibility]@DisplayName", "h": "d516e78e2c", "ko": "투명화"}
+{"k": "HiddenMutations#category[Mental]/mutation[Invisibility]@BearerDescription", "h": "506ffa687e", "ko": "보이지 않는 자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Interdiction]@DisplayName", "h": "c21afb3efa", "ko": "금제"}
+{"k": "HiddenMutations#category[Mental]/mutation[Interdiction]@BearerDescription", "h": "bfea917c26", "ko": "금제를 거는 자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Ley Shifting]@DisplayName", "h": "c645493ed5", "ko": "지맥 이동"}
+{"k": "HiddenMutations#category[Mental]/mutation[Ley Shifting]@BearerDescription", "h": "db5c613125", "ko": "시공간을 옮기는 자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Ley Shifting]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Mental]/mutation[Quantum Fugue]@DisplayName", "h": "676186a1b7", "ko": "양자 둔주"}
+{"k": "HiddenMutations#category[Mental]/mutation[Quantum Fugue]@BearerDescription", "h": "1f3d8a4300", "ko": "양자 도망자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Reflect Shame]@DisplayName", "h": "d025c3b1c3", "ko": "수치 반사"}
+{"k": "HiddenMutations#category[Mental]/mutation[Reflect Shame]@BearerDescription", "h": "3c7486c63c", "ko": "수치를 되비추는 자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]@DisplayName", "h": "249721225e", "ko": "반발 역장"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]@BearerDescription", "h": "f862d14c21", "ko": "밀쳐내는 자들"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]/leveltext/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]/leveltext/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heightened Smell]/leveltext/p/stat[Radius]@Unit", "h": "bfed89e80e", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]/leveltext/p/stat[Range]@Unit", "h": "bfed89e80e", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]/leveltext/p/stat[Range]@Unit", "h": "bfed89e80e", "ko": "칸"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]/leveltext/p/stat[Beams]@Unit", "h": "300faa5d6c", "ko": "줄기의 광선"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]/leveltext/statline[Range]@DisplayName", "h": "f14215f9dd", "ko": "분출 사거리"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]/leveltext/statline[Area]@DisplayName", "h": "cf02e052bc", "ko": "분출 범위"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]/leveltext/statline[Cooldown]@DisplayName", "h": "010c0f7d1b", "ko": "분출 재사용 대기시간"}
+{"k": "HiddenMutations#category[Physical]/mutation[Dark Vision]/description@*", "h": "5791139fd5", "ko": "<p>어둠 속에서도 볼 수 있다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heightened Smell]/description@*", "h": "82ded1a6bb", "ko": "<p>유달리 예민한 후각을 지녔다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heightened Smell]/leveltext@*", "h": "a890314049", "ko": "<p>지형에 따라 보통 최대 <stat Name=\"Radius\" Unit=\"square\" /> 이내에 있는 생물의 기척을 감지한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>근처에서 감지한 생물을 식별할 확률</p></case>\n<default><p>{{rules|근처에서 감지한 생물을 식별할 확률 증가}}</p></default>\n</switch>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Infiltrate]/description@*", "h": "d4ab08706b", "ko": "<p>다른 생물을 데리고 순간이동한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Infiltrate]/leveltext@*", "h": "ce3c0684dd", "ko": "<p>반경 <stat Name=\"TeleportRadius\" /> 이내의 모두를 데리고 가까운 곳으로 순간이동한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heat Absorption]/description@*", "h": "eddecd6c8b", "ko": "<p>열을 흡수해 재생한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Heat Absorption]/leveltext@*", "h": "e76eca0bb4", "ko": "<p>열 피해 면역</p>\n<switch Name=\"HealFactor\">\n<case Value=\"0\" />\n<default><p>열 피해를 입게 될 때마다 대신 그 피해의 <stat Name=\"HealFactor\" />%만큼 회복한다.</p></default>\n</switch>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Wall Climber]/description@*", "h": "3973846f85", "ko": "<p>벽 위로 이동할 수 있으며, 오직 벽 위로만 이동할 수 있다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spider Webs]/leveltext@*", "h": "cc5a94c3f9", "ko": "<p>끈적한 비단실을 자아내는 방적돌기가 두 개 달려 있다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Frost Webs]/description@*", "h": "9a57257bf3", "ko": "<p>가까운 구역을 서리 거미줄로 채운다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Acid Slime Glands]/description@*", "h": "cbf4b50372", "ko": "<p>부식성 산 웅덩이를 뱉는다.</p>\n<br />\n<p>일대를 산성 점액으로 뒤덮는다.</p>\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]/description@*", "h": "564313fb92", "ko": "<p>끈끈한 혀로 먹잇감을 붙잡는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sticky Tongue]/leveltext@*", "h": "502ddd7126", "ko": "<p>가장 가까운 생물을 끌어당긴다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Spore Puff]/description@*", "h": "a511140bbe", "ko": "<p>누구 못지않게 포자를 뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Magnetic Pulse]/description@*", "h": "4bf09ff436", "ko": "<p>강력한 자기 펄스를 방출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Magnetic Pulse]/leveltext@*", "h": "a8bdea302e", "ko": "<p>1턴 동안 예열한 뒤 반경 <stat Name=\"Range\" />의 펄스를 방출해, 생물이 착용한 금속 장비를 포함한 금속 물체를 끌어당기려 한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/description@*", "h": "216fad0f2c", "ko": "<p>여러 종류의 성게를 토해 낸다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Urchin Belching]/leveltext@*", "h": "498c3f9685", "ko": "<p>가까운 구역에 성게를 토해 낸다.</p>\n<statline Name=\"Amount\" DisplayName=\"Number of urchins\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Radius\" DisplayName=\"Radius\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]/description@*", "h": "fb78d01e1d", "ko": "<p>파형을 따라 질주한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Waveform]/leveltext@*", "h": "307a58dbde", "ko": "<p>한 방향으로 질주하며 통과한 생물에게 피해를 준다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fear Aura]/description@*", "h": "109a3ca978", "ko": "<p>주변 생물을 겁먹게 한다.</p>\n<br />\n<p>인접한 생물이 공포에 질려 달아나게 한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<p>또한 때때로 저절로 생물을 겁먹게 한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Burrowing]/description@*", "h": "29ec7bba20", "ko": "<p>굴을 파서 땅속을 이동할 수 있다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Burrowing]/leveltext@*", "h": "be28575b6e", "ko": "<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Spitter]/description@*", "h": "84d387a5d2", "ko": "<p><stat Name=\"Liquid\" Filters=\"을\" /> 뱉어 웅덩이를 만든다.</p>\n<br />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]/description@*", "h": "d1a71e069e", "ko": "<p>입에서 서리 줄기를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Freezing Ultraray]/leveltext@*", "h": "48075c8571", "ko": "<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 서리 광선을 내뿜는다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<p>얼굴 장신구 착용 불가</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]/description@*", "h": "33a959d07a", "ko": "<p>스트레스 상황에서 번쩍인다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defensive Chromatophores]/leveltext@*", "h": "3f20500e97", "ko": "<p>번쩍이는 동안에는 행동할 수 없다.</p>\n<p>주변의 적대적인 생물을 <stat Name=\"ConfusionRank\" />등급 혼란에 빠뜨린다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/description@*", "h": "2b3c75821b", "ko": "<p>불을 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fire Breath]/leveltext@*", "h": "1e37044b91", "ko": "<p>부채꼴로 불을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\" />\n<default><p>{{rules|온도 상승}}</p></default>\n</switch>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/description@*", "h": "45a9300dbd", "ko": "<p>얼음을 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Ice Breath]/leveltext@*", "h": "808e22997e", "ko": "<p>부채꼴로 얼음을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\" />\n<default><p>{{rules|온도 하강}}</p></default>\n</switch>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/description@*", "h": "e4e47a5368", "ko": "<p>정상성 가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Breath]/leveltext@*", "h": "0784d8ed17", "ko": "<p>부채꼴로 정상성 가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/description@*", "h": "9906c20c20", "ko": "<p>부식 가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Corrosive Breath]/leveltext@*", "h": "fb68fc1da8", "ko": "<p>부채꼴로 부식 가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/description@*", "h": "affe2b7635", "ko": "<p>혼란 가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusing Breath]/leveltext@*", "h": "0ec6256ab7", "ko": "<p>부채꼴 모양으로 혼란 가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/description@*", "h": "02de692e1c", "ko": "<p>기절 가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Stun Breath]/leveltext@*", "h": "e8717f370f", "ko": "<p>부채꼴 모양으로 기절 가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/description@*", "h": "fed0c8d751", "ko": "<p>독가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Breath]/leveltext@*", "h": "acfa0bb055", "ko": "<p>부채꼴 모양으로 독가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/description@*", "h": "2d0c9aa066", "ko": "<p>수면 가스를 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Sleep Breath]/leveltext@*", "h": "6807fc34c5", "ko": "<p>부채꼴 모양으로 수면 가스를 내뿜는다.</p>\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Plasma Emission]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 분출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Plasma Emission]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 방출한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Gas Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 분출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Poison Gas Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 방출한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defoliant Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 분출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Defoliant Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 방출한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fungicide Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 분출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Fungicide Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 방출한다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]/description@*", "h": "73c29c387e", "ko": "<p>머리에서 여러 개의 뿔이 솟아 있다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Multiple Horns]/leveltext@*", "h": "a8f8cd5e9c", "ko": "<p>근접 공격 시 20% 확률로 상대를 뿔로 들이받는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage increment\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>뿔로 들이받으면 출혈을 일으킬 수 있다.</p></case>\n<default><p>{{rules|출혈 내성 굴림 난이도와 강도 증가}}</p></default>\n</switch>\n<p>AV +<stat Name=\"AV\" /></p>\n<p>투구를 착용할 수 없다.</p>\n<p>1턴 준비 후 파괴적인 돌진을 감행할 수 있다.</p>\n<statline Name=\"Distance\" DisplayName=\"Charge distance\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Astral]/description@*", "h": "ac011d19d9", "ko": "<p>또 다른 현실 차원에서 살아간다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]/description@*", "h": "da66764b2c", "ko": "<p>살아 있는 물질에서 탄소를 추출한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Decarbonizer]/leveltext@*", "h": "05813f869e", "ko": "<p>3턴 준비 후 대상의 사지를 절단하는 광선을 발사한다.</p>\n<statline Name=\"BeamDistance\" DisplayName=\"Beam distance\" Unit=\"space\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]/description@*", "h": "8802422a64", "ko": "<p>눈길이 닿는 것을 돌로 만든다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Lithifying Gaze]/leveltext@*", "h": "f35166a6d6", "ko": "<p><stat Name=\"Delay\" />턴 준비 후 <stat Name=\"Range\" Unit=\"square\" /> 거리까지 눈길을 던져 대상을 돌로 만들 수 있다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]/description@*", "h": "798cc8b48a", "ko": "<p>눈길로 깨어 꾸는 꿈을 불러일으킨다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crungling Gaze]/leveltext@*", "h": "a79a80c9b2", "ko": "<p><stat Name=\"Delay\" />턴 준비 후 <stat Name=\"Range\" Unit=\"square\" /> 거리까지 눈길을 던져 대상을 깨어 꾸는 꿈으로 보낼 수 있다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Liquid Font]/description@*", "h": "b6c627dfec", "ko": "<p>남부럽지 않게 몸에서 액체가 배어 나온다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]/description@*", "h": "15d3486887", "ko": "<p>빛과 물질의 스펙트럼을 아우르는 강력한 광선을 허물 벗듯 내뿜는다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Irisdual Beam]/leveltext@*", "h": "5076017092", "ko": "<p><stat Name=\"Duration\" /> 동안 매 턴 무작위 적에게 <stat Name=\"Beams\" Unit=\"beam\" Filters=\"을\" /> 발사한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]/description@*", "h": "a563a600fb", "ko": "<p>괄약근으로 죈 구정물 호스가 달려 있어, 주변 액체를 후루룩 빨아들인 뒤 적에게 뿜어 간혹 넘어뜨린다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Bilge Sphincter]/leveltext@*", "h": "64de41fd61", "ko": "<p>힘 +6</p>\n<p>AV +1</p>\n<p>산성 저항 +100</p>\n<p>연체동물 평판 +300</p>\n<p>구정물 괄약근은 근접 무기로 쓰인다.</p>\n<p>액체가 200드램 이상 고인 칸을 지날 때 이동 속도 +50</p>\n<p>현재 칸의 액체를 주변 구역에 뿜어낼 수 있다.</p>\n<statline Name=\"Range\" DisplayName=\"Spew range\" />\n<statline Name=\"Area\" DisplayName=\"Spew area\" />\n<p>액체 뿜기로 대상을 넘어뜨릴 확률: 캐릭터 레벨 대비 힘/민첩 내성 굴림</p>\n<statline Name=\"Cooldown\" DisplayName=\"Spew cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crystallinity]/description@*", "h": "7283fbd1de", "ko": "<p>결정질의 존재다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Crystallinity]/leveltext@*", "h": "27636e3856", "ko": "<p>AV +4</p>\n<p>전기 저항 -50</p>\n<p>25% 확률로 빛 계열 공격을 굴절시킨다.</p>\n<p>자신의 비생물학적 복제체를 만드는 효과가 복제체를 두 배로 생성한다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusion Gas Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Confusion Gas Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 뿜어낸다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Gas Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Normality Gas Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 뿜어낸다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Physical]/mutation[Glitter Dust Generation]/description@*", "h": "05b301ecde", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>"}
+{"k": "HiddenMutations#category[Physical]/mutation[Glitter Dust Generation]/leveltext@*", "h": "347f564c2d", "ko": "<p><stat Name=\"Duration\" /> 동안 가스를 뿜어낸다.</p>\n<switch Name=\"LevelMatch\">\n<case Value=\"raise\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 증가}}</p></case>\n<case Value=\"lower\"><p>{{rules|<stat Name=\"LevelEffectDescription\" /> 감소}}</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Mental]/mutation[Invisibility]/description@*", "h": "5a61c1b9c9", "ko": "<p>모습이 보이지 않는다.</p>"}
+{"k": "HiddenMutations#category[Mental]/mutation[Ley Shifting]/description@*", "h": "20dca2043a", "ko": "<p>주변 지역의 시공간을 이동시킨다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "HiddenMutations#category[Mental]/mutation[Reflect Shame]/description@*", "h": "07aaf21886", "ko": "<p>근처 생물의 수치스러운 낯빛을 되비춘다.</p>"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]/description@*", "h": "09127bf5b3", "ko": "<p>주변에 반발 역장을 일으켜 적을 뒤로 날려 보낸다.</p>"}
+{"k": "HiddenMutations#category[Mental]/mutation[Repelling Force]/leveltext@*", "h": "38c5a9db6c", "ko": "<statline Name=\"Area\" DisplayName=\"Area\" />\n<switch Name=\"LevelMatch\">\n<case Value=\"true\"><p>생물이 폭발 중심에서 밀려난다.</p></case>\n<default><p>{{rules|밀어내는 힘 증가}}</p></default>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}

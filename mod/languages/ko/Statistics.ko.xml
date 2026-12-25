@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<statistics Lang="ko" Encoding="utf-8">
+  <statistic Name="Strength">
+    <displayName>힘</displayName>
+    <displayNameSingular>힘</displayNameSingular>
+    <displayTitle>힘</displayTitle>
+    <displayTitleSingular>힘</displayTitleSingular>
+    <shortName>힘</shortName>
+    <shortTitle>힘</shortTitle>
+    <narrationName>힘</narrationName>
+    <helpText>{{W|힘}}은 근접 피해량(방어구 관통을 높임), 강제 이동에 저항하는 능력, 운반 한도를 결정한다.</helpText>
+  </statistic>
+  <statistic Name="Agility">
+    <displayName>민첩</displayName>
+    <displayNameSingular>민첩</displayNameSingular>
+    <displayTitle>민첩</displayTitle>
+    <displayTitleSingular>민첩</displayTitleSingular>
+    <shortName>민첩</shortName>
+    <shortTitle>민첩</shortTitle>
+    <narrationName>민첩</narrationName>
+    <helpText>{{W|민첩}}은 근접·원거리 무기의 명중률과 공격 회피 확률을 결정한다.</helpText>
+  </statistic>
+  <statistic Name="Toughness">
+    <displayName>건강</displayName>
+    <displayNameSingular>건강</displayNameSingular>
+    <displayTitle>건강</displayTitle>
+    <displayTitleSingular>건강</displayTitleSingular>
+    <shortName>건강</shortName>
+    <shortTitle>건강</shortTitle>
+    <narrationName>건강</narrationName>
+    <helpText>{{W|건강}}은 체력과 체력 재생 속도, 독과 질병에 저항하는 능력을 결정한다.</helpText>
+  </statistic>
+  <statistic Name="Intelligence">
+    <displayName>지능</displayName>
+    <displayNameSingular>지능</displayNameSingular>
+    <displayTitle>지능</displayTitle>
+    <displayTitleSingular>지능</displayTitleSingular>
+    <shortName>지능</shortName>
+    <shortTitle>지능</shortTitle>
+    <narrationName>지능</narrationName>
+    <helpText>{{W|지능}}은 스킬 포인트 수와 유물을 조사하는 능력을 결정한다.</helpText>
+  </statistic>
+  <statistic Name="Willpower">
+    <displayName>의지</displayName>
+    <displayNameSingular>의지</displayNameSingular>
+    <displayTitle>의지</displayTitle>
+    <displayTitleSingular>의지</displayTitleSingular>
+    <shortName>의지</shortName>
+    <shortTitle>의지</shortTitle>
+    <narrationName>의지</narrationName>
+    <helpText>{{W|의지}}는 사용 능력의 재사용 대기시간과 체력 재생 속도를 조정하며, 정신 공격에 저항하는 능력을 결정한다.</helpText>
+  </statistic>
+  <statistic Name="Ego">
+    <displayName>자아</displayName>
+    <displayNameSingular>자아</displayNameSingular>
+    <displayTitle>자아</displayTitle>
+    <displayTitleSingular>자아</displayTitleSingular>
+    <shortName>자아</shortName>
+    <shortTitle>자아</shortTitle>
+    <narrationName>자아</narrationName>
+    <helpText>{{W|자아}}는 정신 변이의 위력, 상인과 흥정하는 능력, 다른 살아 있는 생물의 의지를 지배하는 능력을 결정한다.</helpText>
+  </statistic>
+  <statistic Name="AV">
+    <displayName>AV</displayName>
+    <displayNameSingular>AV</displayNameSingular>
+    <displayTitle>AV</displayTitle>
+    <displayTitleSingular>AV</displayTitleSingular>
+    <shortName>AV</shortName>
+    <shortTitle>AV</shortTitle>
+    <narrationName>AV</narrationName>
+    <helpText>{{W|방어도(AV)}}는 물리 공격에 맞았을 때 얼마나 잘 막아 내는지 나타낸다. 이 수치가 높을수록 상대의 공격이 방어구를 관통해 피해를 주는 횟수가 줄어든다.</helpText>
+  </statistic>
+  <statistic Name="DV">
+    <displayName>DV</displayName>
+    <displayNameSingular>DV</displayNameSingular>
+    <displayTitle>DV</displayTitle>
+    <displayTitleSingular>DV</displayTitleSingular>
+    <shortName>DV</shortName>
+    <shortTitle>DV</shortTitle>
+    <narrationName>DV</narrationName>
+    <helpText>{{W|회피도(DV)}}는 물리 공격에 맞을 확률을 나타낸다. 이 수치가 높을수록 상대의 공격에 맞을 가능성이 낮아진다. DV에는 민첩 수정치가 반영된다.</helpText>
+  </statistic>
+  <statistic Name="MA">
+    <displayName>MA</displayName>
+    <displayNameSingular>MA</displayNameSingular>
+    <displayTitle>MA</displayTitle>
+    <displayTitleSingular>MA</displayTitleSingular>
+    <shortName>MA</shortName>
+    <shortTitle>MA</shortTitle>
+    <narrationName>MA</narrationName>
+    <helpText>{{W|정신 방어도(MA)}}는 정신 공격을 얼마나 잘 막아내는지 나타낸다. 수치가 높을수록 적의 정신 공격이 방어를 관통해 해를 입힐 가능성이 낮아진다. MA에는 의지 수정치가 반영된다.</helpText>
+  </statistic>
+  <statistic Name="Speed">
+    <displayName>신속</displayName>
+    <displayNameSingular>신속</displayNameSingular>
+    <displayTitle>신속</displayTitle>
+    <displayTitleSingular>신속</displayTitleSingular>
+    <shortName>QN</shortName>
+    <shortTitle>QN</shortTitle>
+    <narrationName>신속</narrationName>
+    <helpText>{{W|신속}}은 모든 행동을 수행하는 속도를 나타낸다.</helpText>
+  </statistic>
+  <statistic Name="MoveSpeed">
+    <displayName>이동 속도</displayName>
+    <displayNameSingular>이동 속도</displayNameSingular>
+    <displayTitle>이동 속도</displayTitle>
+    <displayTitleSingular>이동 속도</displayTitleSingular>
+    <shortName>MS</shortName>
+    <shortTitle>MS</shortTitle>
+    <narrationName>이동 속도</narrationName>
+    <helpText>{{W|이동 속도}}는 걷거나 날 때의 속도를 나타낸다.</helpText>
+  </statistic>
+  <statistic Name="Temperature">
+    <displayName>온도</displayName>
+    <displayNameSingular>온도</displayNameSingular>
+    <displayTitle>온도</displayTitle>
+    <displayTitleSingular>온도</displayTitleSingular>
+    <shortName>T</shortName>
+    <shortTitle>T</shortTitle>
+    <narrationName>온도</narrationName>
+    <helpText>{{W|온도}}는 얼마나 뜨겁거나 차가운지 나타낸다. 너무 차가워지면 신속이 감소하고 물리적 행동을 하지 못할 수 있다. 너무 뜨거워지면 불이 붙어 매 턴 피해를 입을 수 있다.</helpText>
+  </statistic>
+  <statistic Name="AcidResistance">
+    <displayName>산성 저항</displayName>
+    <displayNameSingular>산성 저항</displayNameSingular>
+    <displayTitle>산성 저항</displayTitle>
+    <displayTitleSingular>산성 저항</displayTitleSingular>
+    <shortName>AR</shortName>
+    <shortTitle>AR</shortTitle>
+    <narrationName>산성 저항</narrationName>
+    <helpText>{{W|산성 저항}}은 산성 피해를 얼마나 경감하는지 결정한다. 수치가 100이 되면 산성 피해에 면역이 된다.</helpText>
+  </statistic>
+  <statistic Name="ColdResistance">
+    <displayName>냉기 저항</displayName>
+    <displayNameSingular>냉기 저항</displayNameSingular>
+    <displayTitle>냉기 저항</displayTitle>
+    <displayTitleSingular>냉기 저항</displayTitleSingular>
+    <shortName>CR</shortName>
+    <shortTitle>CR</shortTitle>
+    <narrationName>냉기 저항</narrationName>
+    <helpText>{{W|냉기 저항}}은 냉기 피해를 얼마나 경감하고 온도를 낮추는 효과를 얼마나 막아내는지 결정한다. 수치가 100이 되면 냉기 피해에 면역이 되며 온도가 낮아지지 않는다.</helpText>
+  </statistic>
+  <statistic Name="ElectricResistance">
+    <displayName>전기 저항</displayName>
+    <displayNameSingular>전기 저항</displayNameSingular>
+    <displayTitle>전기 저항</displayTitle>
+    <displayTitleSingular>전기 저항</displayTitleSingular>
+    <shortName>ER</shortName>
+    <shortTitle>ER</shortTitle>
+    <narrationName>전기 저항</narrationName>
+    <helpText>{{W|전기 저항}}은 전기 피해를 얼마나 경감하고 전류에 얼마나 저항하는지 결정한다. 수치가 100이 되면 전기 피해에 면역이 되며 전기가 통하지 않는다.</helpText>
+  </statistic>
+  <statistic Name="HeatResistance">
+    <displayName>열 저항</displayName>
+    <displayNameSingular>열 저항</displayNameSingular>
+    <displayTitle>열 저항</displayTitle>
+    <displayTitleSingular>열 저항</displayTitleSingular>
+    <shortName>HR</shortName>
+    <shortTitle>HR</shortTitle>
+    <narrationName>열 저항</narrationName>
+    <helpText>{{W|열 저항}}은 열 피해를 얼마나 경감하고 온도를 높이는 효과를 얼마나 막아내는지 결정한다. 수치가 100이 되면 열 피해에 면역이 되며 온도가 높아지지 않는다.</helpText>
+  </statistic>
+  <statistic Name="Hitpoints">
+    <displayName>체력</displayName>
+    <displayNameSingular>체력</displayNameSingular>
+    <displayTitle>체력</displayTitle>
+    <displayTitleSingular>체력</displayTitleSingular>
+    <shortName>HP</shortName>
+    <shortTitle>HP</shortTitle>
+    <narrationName>생명력</narrationName>
+  </statistic>
+  <statistic Name="AP">
+    <displayName>능력치 점수</displayName>
+    <displayNameSingular>능력치 점수</displayNameSingular>
+    <displayTitle>능력치 점수</displayTitle>
+    <displayTitleSingular>능력치 점수</displayTitleSingular>
+    <shortName>AP</shortName>
+    <shortTitle>AP</shortTitle>
+    <narrationName>능력치 점수</narrationName>
+  </statistic>
+  <statistic Name="MP">
+    <displayName>변이 점수</displayName>
+    <displayNameSingular>변이 점수</displayNameSingular>
+    <displayTitle>변이 점수</displayTitle>
+    <displayTitleSingular>변이 점수</displayTitleSingular>
+    <shortName>MP</shortName>
+    <shortTitle>MP</shortTitle>
+    <narrationName>변이 점수</narrationName>
+  </statistic>
+  <statistic Name="SP">
+    <displayName>기술 점수</displayName>
+    <displayNameSingular>기술 점수</displayNameSingular>
+    <displayTitle>기술 점수</displayTitle>
+    <displayTitleSingular>기술 점수</displayTitleSingular>
+    <shortName>SP</shortName>
+    <shortTitle>SP</shortTitle>
+    <narrationName>기술 점수</narrationName>
+  </statistic>
+  <statistic Name="XP">
+    <displayName>경험치</displayName>
+    <displayNameSingular>경험치</displayNameSingular>
+    <displayTitle>경험치</displayTitle>
+    <displayTitleSingular>경험치</displayTitleSingular>
+    <shortName>XP</shortName>
+    <shortTitle>XP</shortTitle>
+    <narrationName>경험치</narrationName>
+  </statistic>
+  <statistic Name="XPValue">
+    <displayName>경험치 값</displayName>
+    <displayNameSingular>경험치 값</displayNameSingular>
+    <displayTitle>경험치 값</displayTitle>
+    <displayTitleSingular>경험치 값</displayTitleSingular>
+    <shortName>XV</shortName>
+    <shortTitle>XV</shortTitle>
+    <narrationName>경험치 값</narrationName>
+  </statistic>
+  <statistic Name="Level">
+    <displayName>레벨</displayName>
+    <displayNameSingular>레벨</displayNameSingular>
+    <displayTitle>레벨</displayTitle>
+    <displayTitleSingular>레벨</displayTitleSingular>
+    <shortName>LV</shortName>
+    <shortTitle>Lv</shortTitle>
+    <narrationName>레벨</narrationName>
+  </statistic>
+  <statistic Name="Energy">
+    <displayName>에너지</displayName>
+    <displayNameSingular>에너지</displayNameSingular>
+    <displayTitle>에너지</displayTitle>
+    <displayTitleSingular>에너지</displayTitleSingular>
+    <shortName>EN</shortName>
+    <shortTitle>EN</shortTitle>
+    <narrationName>에너지</narrationName>
+  </statistic>
+</statistics>

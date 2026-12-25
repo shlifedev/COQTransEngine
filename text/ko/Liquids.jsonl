@@ -1,0 +1,282 @@
+{"k": "Liquids#liquid[Acid]/waterRitualName@#", "h": "434b0a6daa", "ko": "산성 가스"}
+{"k": "Liquids#liquid[Algae]/waterRitualName@#", "h": "52169aa4ea", "ko": "조류(藻類)"}
+{"k": "Liquids#liquid[BrainBrine]/waterRitualName@#", "h": "5f80558638", "ko": "뇌 염수"}
+{"k": "Liquids#liquid[Cider]/waterRitualName@#", "h": "951140b851", "ko": "사과주"}
+{"k": "Liquids#liquid[Convalessence]/adjective@#", "h": "66fabced54", "ko": "{{C|발광하는}}"}
+{"k": "Liquids#liquid[Convalessence]/smearedAdjective@#", "h": "66fabced54", "ko": "{{C|발광하는}}"}
+{"k": "Liquids#liquid[Convalessence]/smearedName@#", "h": "66fabced54", "ko": "{{C|발광하는}}"}
+{"k": "Liquids#liquid[GreenGoo]/circulatoryLossNoun@#", "h": "136f4d0358", "ko": "점액체"}
+{"k": "Liquids#liquid[Honey]/waterRitualName@#", "h": "9d75342c10", "ko": "꿀"}
+{"k": "Liquids#liquid[Honey]/part[SnackOnDrink]@Message", "h": "609ce85240", "ko": "맛있다!"}
+{"k": "Liquids#liquid[Lava]/waterRitualName@#", "h": "cd2f5f1f07", "ko": "용암"}
+{"k": "Liquids#liquid[Oil]/adjective@#", "h": "121f086478", "ko": "{{K|기름 섞인}}"}
+{"k": "Liquids#liquid[Oil]/smearedAdjective@#", "h": "121f086478", "ko": "{{K|기름 묻은}}"}
+{"k": "Liquids#liquid[Oil]/smearedName@#", "h": "121f086478", "ko": "{{K|기름 묻은}}"}
+{"k": "Liquids#liquid[Ooze]/circulatoryLossNoun@#", "h": "136f4d0358", "ko": "점액체"}
+{"k": "Liquids#liquid[Ooze]/waterRitualName@#", "h": "136f4d0358", "ko": "점액체"}
+{"k": "Liquids#liquid[PrimordialSoup]/adjective@#", "h": "cf47dc2f82", "ko": "{{c|수프 섞인}}"}
+{"k": "Liquids#liquid[PrimordialSoup]/smearedAdjective@#", "h": "cf47dc2f82", "ko": "{{c|수프 묻은}}"}
+{"k": "Liquids#liquid[PrimordialSoup]/smearedName@#", "h": "cf47dc2f82", "ko": "{{c|수프 묻은}}"}
+{"k": "Liquids#liquid[Putrescence]/waterRitualName@#", "h": "1e14a36bf5", "ko": "썩은 물"}
+{"k": "Liquids#liquid[Sap]/smearedAdjective@#", "h": "d095587b09", "ko": "{{W|수액 묻은}}"}
+{"k": "Liquids#liquid[Sap]/smearedName@#", "h": "d095587b09", "ko": "{{W|수액 묻은}}"}
+{"k": "Liquids#liquid[Slime]/circulatoryLossNoun@#", "h": "136f4d0358", "ko": "점액체"}
+{"k": "Liquids#liquid[Sludge]/circulatoryLossNoun@#", "h": "136f4d0358", "ko": "점액체"}
+{"k": "Liquids#liquid[Sunslag]/waterRitualName@#", "h": "98d7f92457", "ko": "태양 용재"}
+{"k": "Liquids#liquid[Water]/waterRitualName@#", "h": "6d5a45920a", "ko": "물"}
+{"k": "Liquids#liquid[WarmStatic]/adjective@#", "h": "edf9fde75e", "ko": "{{Y|엔트로피 섞인}}"}
+{"k": "Liquids#liquid[WarmStatic]/smearedAdjective@#", "h": "edf9fde75e", "ko": "{{Y|엔트로피 묻은}}"}
+{"k": "Liquids#liquid[WarmStatic]/smearedName@#", "h": "edf9fde75e", "ko": "{{Y|엔트로피 묻은}}"}
+{"k": "Liquids#liquid[Acid]/smearedAdjective@#", "h": "6d429b441b", "ko": "{{G|산성}}"}
+{"k": "Liquids#liquid[Acid]/smearedName@#", "h": "3d3790d950", "ko": "{{G|산에 뒤덮인}}"}
+{"k": "Liquids#liquid[Acid]/stainedName@#", "h": "75decabe08", "ko": "{{G|산}}"}
+{"k": "Liquids#liquid[Acid]/part[MessageOnDrink]@Message", "h": "a1877ede6f", "ko": "{{G|타들어간다!}}"}
+{"k": "Liquids#liquid[Acid]/part[DamageOnDrink]@Message", "h": "98170dc87c", "ko": "{{G|산을 마셔서}}"}
+{"k": "Liquids#liquid[Acid]/part[AcidEating]@DamageMessage", "h": "4d41687612", "ko": "{{G|산}} 때문에"}
+{"k": "Liquids#liquid[Asphalt]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Asphalt]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Asphalt]/displayName@#", "h": "1305ef56d2", "ko": "{{K|아스팔트}}"}
+{"k": "Liquids#liquid[Asphalt]/adjective@#", "h": "f5a7aade67", "ko": "{{K|타르 섞인}}"}
+{"k": "Liquids#liquid[Asphalt]/waterRitualName@#", "h": "680254bad1", "ko": "타르"}
+{"k": "Liquids#liquid[Asphalt]/smearedAdjective@#", "h": "f5a7aade67", "ko": "{{K|타르 묻은}}"}
+{"k": "Liquids#liquid[Asphalt]/smearedName@#", "h": "ddb9fe981a", "ko": "{{K|타르에 뒤덮인}}"}
+{"k": "Liquids#liquid[Asphalt]/stainedName@#", "h": "9c3059e37d", "ko": "{{K|타르}}"}
+{"k": "Liquids#liquid[Asphalt]/part[MessageOnDrink]@Message", "h": "f21a675a8c", "ko": "{{K|타는 듯 쓰라리다!}}"}
+{"k": "Liquids#liquid[Asphalt]/part[DamageOnDrink]@Message", "h": "c0e7d2dcb3", "ko": "{{K|아스팔트를 마셔서}}"}
+{"k": "Liquids#liquid[Algae]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Algae]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Algae]/displayName@#", "h": "3e6cb137e0", "ko": "{{g|조류}}"}
+{"k": "Liquids#liquid[Algae]/adjective@#", "h": "e753967db6", "ko": "{{g|조류 낀}}"}
+{"k": "Liquids#liquid[Algae]/smearedAdjective@#", "h": "e753967db6", "ko": "{{g|조류 낀}}"}
+{"k": "Liquids#liquid[Algae]/smearedName@#", "h": "1491457618", "ko": "{{g|조류에 뒤덮인}}"}
+{"k": "Liquids#liquid[Algae]/stainedName@#", "h": "3e6cb137e0", "ko": "{{g|조류}}"}
+{"k": "Liquids#liquid[Algae]/part[SnackOnDrink]@Message", "h": "d71fc926b3", "ko": "염수가 입안을 따갑게 찌르고 숨결을 호수 공기로 채운다."}
+{"k": "Liquids#liquid[Blood]/circulatoryLossTerm@#", "h": "53da93b574", "ko": "출혈"}
+{"k": "Liquids#liquid[Blood]/circulatoryLossNoun@#", "h": "de4b87d30b", "ko": "출혈"}
+{"k": "Liquids#liquid[Blood]/displayName@#", "h": "18471d8ce3", "ko": "{{r|피}}"}
+{"k": "Liquids#liquid[Blood]/adjective@#", "h": "b0da2e2de8", "ko": "{{r|피 섞인}}"}
+{"k": "Liquids#liquid[Blood]/waterRitualName@#", "h": "c2c4a896be", "ko": "피"}
+{"k": "Liquids#liquid[Blood]/smearedAdjective@#", "h": "b0da2e2de8", "ko": "{{r|피 묻은}}"}
+{"k": "Liquids#liquid[Blood]/smearedName@#", "h": "b0da2e2de8", "ko": "{{r|피 묻은}}"}
+{"k": "Liquids#liquid[Blood]/stainedName@#", "h": "18471d8ce3", "ko": "{{r|피}}"}
+{"k": "Liquids#liquid[Blood]/part[MessageOnDrink]@Message", "h": "35325bab2f", "ko": "쇠 맛이 난다."}
+{"k": "Liquids#liquid[BrainBrine]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[BrainBrine]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[BrainBrine]/displayName@#", "h": "2031c32791", "ko": "{{brainbrine|뇌 염수}}"}
+{"k": "Liquids#liquid[BrainBrine]/adjective@#", "h": "ff6ed2c7cf", "ko": "{{nervous|신경 곤두선}}"}
+{"k": "Liquids#liquid[BrainBrine]/smearedAdjective@#", "h": "ff6ed2c7cf", "ko": "{{nervous|신경 곤두선}}"}
+{"k": "Liquids#liquid[BrainBrine]/smearedName@#", "h": "ff6ed2c7cf", "ko": "{{nervous|신경 곤두선}}"}
+{"k": "Liquids#liquid[BrainBrine]/stainedName@#", "h": "d2586a6755", "ko": "{{brainbrine|뇌 염수}}"}
+{"k": "Liquids#liquid[Cider]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Cider]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Cider]/displayName@#", "h": "9c935c75f6", "ko": "{{cider|사과주}}"}
+{"k": "Liquids#liquid[Cider]/adjective@#", "h": "f4379fa699", "ko": "{{cider|향신료 든}}"}
+{"k": "Liquids#liquid[Cider]/smearedAdjective@#", "h": "430875a28c", "ko": "{{cider|향긋한}}"}
+{"k": "Liquids#liquid[Cider]/smearedName@#", "h": "430875a28c", "ko": "{{cider|향긋한}}"}
+{"k": "Liquids#liquid[Cider]/stainedName@#", "h": "9c935c75f6", "ko": "{{cider|사과주}}"}
+{"k": "Liquids#liquid[Cider]/part[DrankWine]@Message", "h": "de37be0315", "ko": "알싸하고 맛있다."}
+{"k": "Liquids#liquid[CloningDraught]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[CloningDraught]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[CloningDraught]/displayName@#", "h": "42f323d4bc", "ko": "{{cloning|복제 물약}}"}
+{"k": "Liquids#liquid[CloningDraught]/adjective@#", "h": "671f9c0f0f", "ko": "{{cloning|균질화된}}"}
+{"k": "Liquids#liquid[CloningDraught]/waterRitualName@#", "h": "0569983f18", "ko": "물약"}
+{"k": "Liquids#liquid[CloningDraught]/smearedAdjective@#", "h": "671f9c0f0f", "ko": "{{cloning|균질화된}}"}
+{"k": "Liquids#liquid[CloningDraught]/smearedName@#", "h": "671f9c0f0f", "ko": "{{cloning|균질화된}}"}
+{"k": "Liquids#liquid[CloningDraught]/stainedName@#", "h": "0665f56955", "ko": "{{cloning|복제 물약}}"}
+{"k": "Liquids#liquid[CloningDraught]/part[CloningBehaviors]@DrinkMessage", "h": "dca6594e60", "ko": "섬뜩할 만큼 양가적인 감정이 든다."}
+{"k": "Liquids#liquid[Convalessence]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Convalessence]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Convalessence]/displayName@#", "h": "851fc6d1fb", "ko": "{{C|회복액}}"}
+{"k": "Liquids#liquid[Convalessence]/waterRitualName@#", "h": "93957a2d87", "ko": "회복액"}
+{"k": "Liquids#liquid[Convalessence]/stainedName@#", "h": "851fc6d1fb", "ko": "{{C|회복액}}"}
+{"k": "Liquids#liquid[Convalessence]/part[MessageOnDrink]@Message", "h": "d3ebca0c65", "ko": "톡 쏘며 거품이 인다!"}
+{"k": "Liquids#liquid[Convalessence]/freezeObject[CryoGas]/verb@#", "h": "f920c20db0", "ko": "승화했다"}
+{"k": "Liquids#liquid[Gel]/slipperyMessage@#", "h": "a6425b98b5", "ko": "{{Y|=subject.name|이= 겔에 미끄러졌다!}}"}
+{"k": "Liquids#liquid[Gel]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Gel]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Gel]/displayName@#", "h": "bffe9b0518", "ko": "{{Y|겔}}"}
+{"k": "Liquids#liquid[Gel]/adjective@#", "h": "245d6ce254", "ko": "{{Y|미끌미끌한}}"}
+{"k": "Liquids#liquid[Gel]/waterRitualName@#", "h": "c7d9ff99c1", "ko": "겔"}
+{"k": "Liquids#liquid[Gel]/smearedAdjective@#", "h": "245d6ce254", "ko": "{{Y|미끌미끌한}}"}
+{"k": "Liquids#liquid[Gel]/smearedName@#", "h": "245d6ce254", "ko": "{{Y|미끌미끌한}}"}
+{"k": "Liquids#liquid[Gel]/stainedName@#", "h": "bffe9b0518", "ko": "{{Y|겔}}"}
+{"k": "Liquids#liquid[Gel]/part[MessageOnDrink]@Message", "h": "01fb0a967f", "ko": "몹시 기름지다."}
+{"k": "Liquids#liquid[GreenGoo]/circulatoryLossTerm@#", "h": "a3de08fb52", "ko": "삼출"}
+{"k": "Liquids#liquid[GreenGoo]/displayName@#", "h": "44dfc1347e", "ko": "{{G|녹색 끈끈이}}"}
+{"k": "Liquids#liquid[GreenGoo]/adjective@#", "h": "4cc1b4f2c4", "ko": "{{G|끈끈이 섞인}}"}
+{"k": "Liquids#liquid[GreenGoo]/waterRitualName@#", "h": "3f95edc039", "ko": "녹색 끈끈이"}
+{"k": "Liquids#liquid[GreenGoo]/smearedAdjective@#", "h": "4cc1b4f2c4", "ko": "{{G|끈끈이 묻은}}"}
+{"k": "Liquids#liquid[GreenGoo]/smearedName@#", "h": "4cc1b4f2c4", "ko": "{{G|끈끈이 묻은}}"}
+{"k": "Liquids#liquid[Acid]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Acid]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Acid]/displayName@#", "h": "75decabe08", "ko": "{{G|산}}"}
+{"k": "Liquids#liquid[Acid]/adjective@#", "h": "6d429b441b", "ko": "{{G|산성}}"}
+{"k": "Liquids#liquid[GreenGoo]/stainedName@#", "h": "f2f69281c8", "ko": "{{G|녹색 끈끈이}}"}
+{"k": "Liquids#liquid[GreenGoo]/part[PoisonOnGoingProne]@Message", "h": "bf517b140d", "ko": "독성 녹색 끈끈이에 눈이 타는 듯 쓰라렸다."}
+{"k": "Liquids#liquid[GreenGoo]/part[PoisonOnDrink]@Message", "h": "1d5d0c9f3f", "ko": "혈관을 타고 독이 퍼지는 느낌이 들었다!"}
+{"k": "Liquids#liquid[GreenGoo]/part[MessageOnDrink]@Message", "h": "00b07578c0", "ko": "끔찍한 맛이다!"}
+{"k": "Liquids#liquid[Honey]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Honey]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Honey]/displayName@#", "h": "53a3a5c008", "ko": "{{w|꿀}}"}
+{"k": "Liquids#liquid[Honey]/adjective@#", "h": "89afc2623e", "ko": "{{w|꿀 섞인}}"}
+{"k": "Liquids#liquid[Honey]/smearedAdjective@#", "h": "c173735de1", "ko": "{{w|끈적한}}"}
+{"k": "Liquids#liquid[Honey]/smearedName@#", "h": "c173735de1", "ko": "{{w|끈적한}}"}
+{"k": "Liquids#liquid[Honey]/stainedName@#", "h": "53a3a5c008", "ko": "{{w|꿀}}"}
+{"k": "Liquids#liquid[Ink]/slipperyMessage@#", "h": "80d2dfcf3d", "ko": "{{K|=subject.name|이= 먹물에 미끄러졌다!}}"}
+{"k": "Liquids#liquid[Ink]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Ink]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Ink]/displayName@#", "h": "355e364e23", "ko": "{{K|먹물}}"}
+{"k": "Liquids#liquid[Ink]/adjective@#", "h": "c1130b07e7", "ko": "{{K|먹물 섞인}}"}
+{"k": "Liquids#liquid[Ink]/waterRitualName@#", "h": "ec437ab60a", "ko": "먹물"}
+{"k": "Liquids#liquid[Ink]/smearedAdjective@#", "h": "c1130b07e7", "ko": "{{K|먹물 묻은}}"}
+{"k": "Liquids#liquid[Ink]/smearedName@#", "h": "c1130b07e7", "ko": "{{K|먹물 묻은}}"}
+{"k": "Liquids#liquid[Ink]/stainedName@#", "h": "355e364e23", "ko": "{{K|먹물}}"}
+{"k": "Liquids#liquid[Ink]/part[MessageOnDrink]@Message", "h": "1c21c91acd", "ko": "먹물 맛이 아주 진하다."}
+{"k": "Liquids#liquid[Lava]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Lava]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Lava]/displayName@#", "h": "9083c26af4", "ko": "{{lava|용암}}"}
+{"k": "Liquids#liquid[Lava]/adjective@#", "h": "02d2891985", "ko": "{{lava|용암 섞인}}"}
+{"k": "Liquids#liquid[Lava]/smearedAdjective@#", "h": "02d2891985", "ko": "{{lava|용암 묻은}}"}
+{"k": "Liquids#liquid[Lava]/smearedName@#", "h": "e29e12a04e", "ko": "{{lava|용암에 뒤덮인}}"}
+{"k": "Liquids#liquid[Lava]/stainedName@#", "h": "9083c26af4", "ko": "{{lava|용암}}"}
+{"k": "Liquids#liquid[Lava]/part[MessageOnDrink]@Message", "h": "eee9d7dc54", "ko": "{{lava|타들어 간다!}}"}
+{"k": "Liquids#liquid[Lava]/part[DamageOnDrink]@Message", "h": "c39e7fb81a", "ko": "{{lava|용암을 마셔서}}"}
+{"k": "Liquids#liquid[Lava]/part[AccomplishmentOnDrink]/accomplishment@#", "h": "c300ef0a4d", "ko": "이유는 알 수 없으나, 용암을 마셨다."}
+{"k": "Liquids#liquid[Lava]/part[AccomplishmentOnDrink]/muralText@#", "h": "1cf62d59fc", "ko": "주관적 경험의 스핑크스가 비밀로 간직한 까닭에, =name|은= 금단의 차를 마셨다."}
+{"k": "Liquids#liquid[Lava]/part[AccomplishmentOnDrink]/gospelText@#", "h": "e9e04e3a67", "ko": "=player.zone.name|을= 여행하던 중, =name|은= =landmark.nearest=의 선술집에 들렀다. 그곳에서 내기에 져 수줍게 용암 한 드램을 마셨다. 기적적으로 아무 상처 없이 선술집을 나섰다."}
+{"k": "Liquids#liquid[Lava]/freezeObject[SmallBoulder]/verb@#", "h": "583a9bd006", "ko": "굳었다"}
+{"k": "Liquids#liquid[Lava]/freezeObject[MediumBoulder]/verb@#", "h": "583a9bd006", "ko": "굳었다"}
+{"k": "Liquids#liquid[Lava]/freezeObject[Shale]/verb@#", "h": "583a9bd006", "ko": "굳었다"}
+{"k": "Liquids#liquid[NeutronFlux]/circulatoryLossTerm@#", "h": "d5b8a3a713", "ko": "플럭스 유출"}
+{"k": "Liquids#liquid[NeutronFlux]/circulatoryLossNoun@#", "h": "47004e5590", "ko": "플럭스 유출"}
+{"k": "Liquids#liquid[NeutronFlux]/displayName@#", "h": "1cea37febd", "ko": "{{neutronic|중성자}} {{Y|플럭스}}"}
+{"k": "Liquids#liquid[NeutronFlux]/adjective@#", "h": "fdccea92cb", "ko": "{{neutronic|중성자}}"}
+{"k": "Liquids#liquid[NeutronFlux]/waterRitualName@#", "h": "ab35ba20c8", "ko": "플럭스"}
+{"k": "Liquids#liquid[NeutronFlux]/smearedAdjective@#", "h": "fdccea92cb", "ko": "{{neutronic|중성자}}"}
+{"k": "Liquids#liquid[NeutronFlux]/smearedName@#", "h": "adb4b40e0f", "ko": "{{neutronic|중성화된}}"}
+{"k": "Liquids#liquid[NeutronFlux]/stainedName@#", "h": "826bdd9312", "ko": "{{neutronic|플럭스}}"}
+{"k": "Liquids#liquid[Oil]/slipperyMessage@#", "h": "190865766b", "ko": "{{C|=subject.name|이= 기름에 미끄러졌다!}}"}
+{"k": "Liquids#liquid[Oil]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Oil]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Oil]/displayName@#", "h": "78b1771b8b", "ko": "{{K|기름}}"}
+{"k": "Liquids#liquid[Oil]/waterRitualName@#", "h": "a5f58c39cc", "ko": "기름"}
+{"k": "Liquids#liquid[Oil]/stainedName@#", "h": "78b1771b8b", "ko": "{{K|기름}}"}
+{"k": "Liquids#liquid[Oil]/part[MessageOnDrink]@Message", "h": "91a01d320e", "ko": "{{K|역겹다!}}"}
+{"k": "Liquids#liquid[Ooze]/circulatoryLossTerm@#", "h": "a3de08fb52", "ko": "진액 유출"}
+{"k": "Liquids#liquid[Ooze]/displayName@#", "h": "27cf2ffba6", "ko": "{{K|검은 진액}}"}
+{"k": "Liquids#liquid[Ooze]/adjective@#", "h": "75ce192827", "ko": "{{K|진액 흐르는}}"}
+{"k": "Liquids#liquid[Ooze]/smearedAdjective@#", "h": "75ce192827", "ko": "{{K|진액 흐르는}}"}
+{"k": "Liquids#liquid[Ooze]/smearedName@#", "h": "75ce192827", "ko": "{{K|진액 흐르는}}"}
+{"k": "Liquids#liquid[Ooze]/stainedName@#", "h": "851da21f76", "ko": "{{K|검은 진액}}"}
+{"k": "Liquids#liquid[Ooze]/part[MessageOnDrink]@Message", "h": "596823a9ce", "ko": "구역질 나는 맛이다!"}
+{"k": "Liquids#liquid[Ooze]/part[DiseaseOnGoingProne]@Message", "h": "909351b1be", "ko": "부패한 검은 진액이 입안으로 튀어 들어왔다. 끔찍한 맛에 헛구역질을 했다."}
+{"k": "Liquids#liquid[Ooze]/part[DiseaseOnDrink]@Message", "h": "bc14355d57", "ko": "속이 메스꺼워졌다!"}
+{"k": "Liquids#liquid[PrimordialSoup]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[PrimordialSoup]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[PrimordialSoup]/displayName@#", "h": "3f8c0e9873", "ko": "{{c|원시 수프}}"}
+{"k": "Liquids#liquid[PrimordialSoup]/waterRitualName@#", "h": "93ad1edafa", "ko": "수프"}
+{"k": "Liquids#liquid[PrimordialSoup]/stainedName@#", "h": "dbb68d8cc5", "ko": "{{c|수프}}"}
+{"k": "Liquids#liquid[PrimordialSoup]/part[SoupSludgeSpawner]/spawnMessage@#", "h": "b5d939ede3", "ko": "반응하던 액체가 엉겨 붙어 =object.name:withTitles|이= 되었다."}
+{"k": "Liquids#liquid[PrimordialSoup]/part[SoupSludgeSpawner]/stopMessage@#", "h": "63f5bf753c", "ko": "액체의 반응이 멈췄다."}
+{"k": "Liquids#liquid[PrimordialSoup]/part[SoupSludgeSpawner]/startMessage@#", "h": "26baa4e4a3", "ko": "=subject.to.the.direction= 있는 원시 수프가 =liquid.name|과= 반응하기 시작했다."}
+{"k": "Liquids#liquid[PrimordialSoup]/part[HydrateOnDrink]@Message", "h": "9018db0e85", "ko": "뱃속에서 수프가 출렁이는 느낌이 들었다."}
+{"k": "Liquids#liquid[Putrescence]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Putrescence]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Putrescence]/displayName@#", "h": "af0a9d0041", "ko": "{{putrid|썩은 물}}"}
+{"k": "Liquids#liquid[Putrescence]/adjective@#", "h": "11896ef52c", "ko": "{{putrid|부패한}}"}
+{"k": "Liquids#liquid[Putrescence]/smearedAdjective@#", "h": "11896ef52c", "ko": "{{putrid|부패한}}"}
+{"k": "Liquids#liquid[Putrescence]/smearedName@#", "h": "11896ef52c", "ko": "{{putrid|부패한}}"}
+{"k": "Liquids#liquid[Putrescence]/stainedName@#", "h": "af0a9d0041", "ko": "{{putrid|썩은 물}}"}
+{"k": "Liquids#liquid[Putrescence]/part[VomitOnDrink]@Message", "h": "4fc025f89e", "ko": "역겨운 맛이다!"}
+{"k": "Liquids#liquid[Salt]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Salt]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Salt]/displayName@#", "h": "d0db978146", "ko": "{{Y|소금}}"}
+{"k": "Liquids#liquid[Salt]/adjective@#", "h": "08423206aa", "ko": "{{Y|짠}}"}
+{"k": "Liquids#liquid[Salt]/waterRitualName@#", "h": "b295d11713", "ko": "소금"}
+{"k": "Liquids#liquid[Salt]/smearedAdjective@#", "h": "08423206aa", "ko": "{{Y|소금 묻은}}"}
+{"k": "Liquids#liquid[Salt]/smearedName@#", "h": "efe65c823c", "ko": "{{Y|소금 낀}}"}
+{"k": "Liquids#liquid[Salt]/stainedName@#", "h": "d0db978146", "ko": "{{Y|소금}}"}
+{"k": "Liquids#liquid[Salt]/part[SaltOnDrink]@Message", "h": "8afc932ef8", "ko": "으엑, 짜다!"}
+{"k": "Liquids#liquid[Salt]/part[AltAdjectiveWhenPurityBelow]@Alt", "h": "f77cabec12", "ko": "{{w|찝찔한}}"}
+{"k": "Liquids#liquid[Salt]/freezeObject[Halite]/verb@#", "h": "583a9bd006", "ko": "굳었다"}
+{"k": "Liquids#liquid[Sap]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Sap]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Sap]/displayName@#", "h": "0f119fc0ed", "ko": "{{W|수액}}"}
+{"k": "Liquids#liquid[Sap]/adjective@#", "h": "2df27a9cf6", "ko": "{{W|달콤한}}"}
+{"k": "Liquids#liquid[Sap]/waterRitualName@#", "h": "f4603bd4ae", "ko": "수액"}
+{"k": "Liquids#liquid[Sap]/stainedName@#", "h": "0f119fc0ed", "ko": "{{W|수액}}"}
+{"k": "Liquids#liquid[Sap]/part[SnackOnDrink]@Message", "h": "65bedcf01f", "ko": "달콤한 맛이 난다."}
+{"k": "Liquids#liquid[Slime]/slipperyMessage@#", "h": "9b6e5fbff2", "ko": "{{slimy|=subject.name|이= 점액에 미끄러졌다!}}"}
+{"k": "Liquids#liquid[Slime]/circulatoryLossTerm@#", "h": "a3de08fb52", "ko": "배어남"}
+{"k": "Liquids#liquid[Slime]/displayName@#", "h": "5f3c82d6bb", "ko": "{{slimy|점액}}"}
+{"k": "Liquids#liquid[Slime]/adjective@#", "h": "03ad1fb514", "ko": "{{slimy|점액 섞인}}"}
+{"k": "Liquids#liquid[Slime]/waterRitualName@#", "h": "91d9c4ecb6", "ko": "액체"}
+{"k": "Liquids#liquid[Slime]/smearedAdjective@#", "h": "03ad1fb514", "ko": "{{slimy|점액 묻은}}"}
+{"k": "Liquids#liquid[Slime]/smearedName@#", "h": "03ad1fb514", "ko": "{{slimy|점액 묻은}}"}
+{"k": "Liquids#liquid[Slime]/stainedName@#", "h": "258e574a79", "ko": "{{g|점액}}"}
+{"k": "Liquids#liquid[Slime]/part[ConfuseOnDrink]@Message", "h": "eec6dd6731", "ko": "역겹도록 미끈거린다!"}
+{"k": "Liquids#liquid[Sludge]/circulatoryLossTerm@#", "h": "a3de08fb52", "ko": "배어남"}
+{"k": "Liquids#liquid[Sludge]/displayName@#", "h": "bfec0a423c", "ko": "{{w|갈색 곤죽}}"}
+{"k": "Liquids#liquid[Sludge]/adjective@#", "h": "d5bcb30344", "ko": "{{w|곤죽 섞인}}"}
+{"k": "Liquids#liquid[Sludge]/waterRitualName@#", "h": "28af7e99ff", "ko": "갈색 곤죽"}
+{"k": "Liquids#liquid[Sludge]/smearedAdjective@#", "h": "d5bcb30344", "ko": "{{w|곤죽 묻은}}"}
+{"k": "Liquids#liquid[Sludge]/smearedName@#", "h": "d5bcb30344", "ko": "{{w|곤죽 묻은}}"}
+{"k": "Liquids#liquid[Sludge]/stainedName@#", "h": "9e0f92802e", "ko": "{{w|갈색 곤죽}}"}
+{"k": "Liquids#liquid[Sludge]/part[RustOnGoingProne]@Message", "h": "1c9ee0493c", "ko": "갈색 곤죽이 입안으로 튀어 들어왔다. 쇠맛에 인상을 찌푸렸다."}
+{"k": "Liquids#liquid[Sludge]/part[PoisonOnDrink]@Message", "h": "bc14355d57", "ko": "속이 메스껍다!"}
+{"k": "Liquids#liquid[Sludge]/part[MessageOnDrink]@Message", "h": "32d28c0047", "ko": "끔찍하다!"}
+{"k": "Liquids#liquid[Sunslag]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Sunslag]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Sunslag]/displayName@#", "h": "3481aba4bc", "ko": "{{sunslag|태양 용재}}"}
+{"k": "Liquids#liquid[Sunslag]/adjective@#", "h": "c7b851eddc", "ko": "{{radiant|찬란한}}"}
+{"k": "Liquids#liquid[Sunslag]/smearedAdjective@#", "h": "c7b851eddc", "ko": "{{radiant|찬란한}}"}
+{"k": "Liquids#liquid[Sunslag]/smearedName@#", "h": "c7b851eddc", "ko": "{{radiant|찬란한}}"}
+{"k": "Liquids#liquid[Sunslag]/stainedName@#", "h": "3481aba4bc", "ko": "{{sunslag|태양 용재}}"}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/tooMuchMessage@#", "h": "aad9181ae9", "ko": "눈부신 빛이 입안을 태웠지만, 더는 기운을 끌어올릴 수 없다."}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/noStatMessage@#", "h": "bc18ee44d1", "ko": "눈부신 빛이 입안을 태웠다."}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/boostedMessage@#", "h": "ec7cafcd7e", "ko": "\n        눈부신 빛이 입안을 태우며 생기를 불어넣었다.\n\n        신속이 영구히 {{rules|=boost=}} 증가했다.\n      "}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/accomplishmentText@#", "h": "38a208f43d", "ko": "팔라듐 산호초의 눈부신 진액을 마시고 신속해졌다."}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/muralText@#", "h": "5688f598e1", "ko": "성읍의 뼈를 쪼개어 골수를 마시는 =player.name|을= 보라! 우리의 사드여, 성읍의 생혈로 신속해지라!"}
+{"k": "Liquids#liquid[Sunslag]/part[SunSlagOnDrink]/gospelText@#", "h": "2b734ba6fe", "ko": "=terrain.t|을= 여행하던 =player.name|은= =landmark.nearest=의 선술집에 들렀다. 그곳에서 내기에 이겨 의기양양하게 태양 용재 한 드램을 들이켰다. 이내 신속해져 도무지 쫓을 수 없는 속도로 선술집을 떠났다."}
+{"k": "Liquids#liquid[Water]/slipperyMessage@#", "h": "e351b2781d", "ko": "{{C|=subject.name|이= 얼음에 미끄러졌다!}}"}
+{"k": "Liquids#liquid[Water]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Water]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Water]/displayName@#", "h": "51d07587da", "ko": "{{B|물}}"}
+{"k": "Liquids#liquid[Water]/adjective@#", "h": "7154a391e3", "ko": "{{Y|묽은}}"}
+{"k": "Liquids#liquid[Water]/smearedAdjective@#", "h": "ddd8f10bb8", "ko": "{{B|젖은}}"}
+{"k": "Liquids#liquid[Water]/smearedName@#", "h": "ddd8f10bb8", "ko": "{{B|젖은}}"}
+{"k": "Liquids#liquid[Water]/stainedName@#", "h": "51d07587da", "ko": "{{B|물}}"}
+{"k": "Liquids#liquid[Water]/part[WaterHydration]/amphibiousMessage@#", "h": "e71f76dc7f", "ko": "=subject.name|이= 몸에 물을 부었다!"}
+{"k": "Liquids#liquid[Water]/part[WaterHydration]/freshMessage@#", "h": "7e861037d9", "ko": "아, 상쾌하다!"}
+{"k": "Liquids#liquid[Water]/part[AltSmearedAdjectiveWhenSecondaryTo]@Alt", "h": "ddd8f10bb8", "ko": "{{B|젖은}}"}
+{"k": "Liquids#liquid[Water]/part[AltSmearedAdjectiveWhenMixed]@Alt", "h": "7154a391e3", "ko": "{{Y|묽은}}"}
+{"k": "Liquids#liquid[Water]/part[AltNameWhenPure]@Alt", "h": "c0206b806f", "ko": "{{B|맑은 물}}"}
+{"k": "Liquids#liquid[Wax]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Wax]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Wax]/displayName@#", "h": "fcc50d2c7a", "ko": "{{Y|녹은 밀랍}}"}
+{"k": "Liquids#liquid[Wax]/adjective@#", "h": "201996394f", "ko": "{{Y|밀랍 섞인}}"}
+{"k": "Liquids#liquid[Wax]/waterRitualName@#", "h": "653470783a", "ko": "밀랍"}
+{"k": "Liquids#liquid[Wax]/smearedAdjective@#", "h": "7c4d81ba97", "ko": "{{Y|밀랍 묻은}}"}
+{"k": "Liquids#liquid[Wax]/smearedName@#", "h": "7c4d81ba97", "ko": "{{Y|밀랍 묻은}}"}
+{"k": "Liquids#liquid[Wax]/stainedName@#", "h": "b470eacfc0", "ko": "{{Y|밀랍}}"}
+{"k": "Liquids#liquid[Wax]/part[TemperatureChangeOnDrink]@Message", "h": "a0c974a75e", "ko": "뜨겁고 역겹다."}
+{"k": "Liquids#liquid[Wax]/freezeObject[Wax Nodule]/verb@#", "h": "4571d89c21", "ko": "엉겼다"}
+{"k": "Liquids#liquid[Wax]/freezeObject[Wax Block]/verb@#", "h": "583a9bd006", "ko": "굳었다"}
+{"k": "Liquids#liquid[Wine]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[Wine]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[Wine]/displayName@#", "h": "47a8fdc3b8", "ko": "{{m|포도주}}"}
+{"k": "Liquids#liquid[Wine]/adjective@#", "h": "6326cbd7dd", "ko": "{{m|포도주 섞인}}"}
+{"k": "Liquids#liquid[Wine]/waterRitualName@#", "h": "e4fd69b08a", "ko": "포도주"}
+{"k": "Liquids#liquid[Wine]/smearedAdjective@#", "h": "6326cbd7dd", "ko": "{{m|포도주에 젖은}}"}
+{"k": "Liquids#liquid[Wine]/smearedName@#", "h": "6326cbd7dd", "ko": "{{m|포도주에 젖은}}"}
+{"k": "Liquids#liquid[Wine]/stainedName@#", "h": "47a8fdc3b8", "ko": "{{m|포도주}}"}
+{"k": "Liquids#liquid[Wine]/part[HydrateOnDrink]@Message", "h": "182387da9b", "ko": "몸을 데우는 한 모금에 얼굴이 달아올랐다!"}
+{"k": "Liquids#liquid[WarmStatic]/circulatoryLossTerm@#", "h": "ee85e87e3b", "ko": "누출"}
+{"k": "Liquids#liquid[WarmStatic]/circulatoryLossNoun@#", "h": "065c5c297f", "ko": "누출"}
+{"k": "Liquids#liquid[WarmStatic]/displayName@#", "h": "7809cacbd2", "ko": "{{Y|따뜻한 정전기}}"}
+{"k": "Liquids#liquid[WarmStatic]/waterRitualName@#", "h": "de161f33ec", "ko": "따뜻한 정전기"}
+{"k": "Liquids#liquid[WarmStatic]/stainedName@#", "h": "7809cacbd2", "ko": "{{Y|따뜻한 정전기}}"}
+{"k": "Liquids#liquid[WarmStatic]/part[GlitchOnPour]/messageObject@#", "h": "fde39255b3", "ko": "=subject.name|이= 오류를 일으켜 =object.name|로= 변했다."}
+{"k": "Liquids#liquid[WarmStatic]/part[GlitchOnPour]/messageZone@#", "h": "625db15ca3", "ko": "주변 공간에 오류가 일어나기 시작했다."}
+{"k": "Liquids#liquid[WarmStatic]/part[GlitchOnPour]/accomplishmentObject@#", "h": "8a6c110105", "ko": "우주의 날 엔트로피를 사물에 부어, 오류가 일어나며 다른 것으로 변하게 했다."}
+{"k": "Liquids#liquid[WarmStatic]/part[GlitchOnPour]/accomplishmentZone@#", "h": "fcfef55cb6", "ko": "우주의 날 엔트로피를 땅에 부어 주변 공간에 오류가 일어나게 했다."}

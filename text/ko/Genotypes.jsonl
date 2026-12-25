@@ -1,0 +1,14 @@
+{"k": "Genotypes#genotype[Mutated Human]@DisplayName", "h": "85c4865a58", "ko": "변이 인간"}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Strength]@ChargenDescription", "h": "fea704c56a", "ko": "{{W|힘}}은 근접 공격이 상대의 방어구를 관통하는 정도, 근접 공격의 피해량, 강제 이동에 버티는 능력, 운반 한도를 결정한다."}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Agility]@ChargenDescription", "h": "a9eff8a177", "ko": "{{W|민첩}}은 근접 무기와 원거리 무기의 명중률, 공격을 피하는 능력을 결정한다."}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Toughness]@ChargenDescription", "h": "ff74ed6afe", "ko": "{{W|건강}}은 체력, 자연 치유 속도, 독과 질병에 버티는 능력을 결정한다."}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Intelligence]@ChargenDescription", "h": "f6977661ab", "ko": "{{W|지능}}은 기술 점수와 유물을 조사하는 능력을 결정한다."}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Willpower]@ChargenDescription", "h": "c04f60b050", "ko": "{{W|의지}}는 사용 능력의 재사용 대기시간을 줄이고, 정신 공격에 버티는 능력을 결정하며, 자연 치유 속도를 바꾼다."}
+{"k": "Genotypes#genotype[Mutated Human]/stat[Ego]@ChargenDescription", "h": "4bdbd56dc6", "ko": "{{W|자아}}는 정신 변이의 위력, 상인과 흥정하는 능력, 다른 생물의 의지를 지배하는 능력을 결정한다."}
+{"k": "Genotypes#genotype[True Kin]@DisplayName", "h": "076fd5153c", "ko": "순혈인"}
+{"k": "Genotypes#genotype[True Kin]/stat[Strength]@ChargenDescription", "h": "fea704c56a", "ko": "{{W|힘}}은 근접 공격이 상대의 방어구를 관통하는 정도, 근접 공격의 피해량, 강제 이동에 버티는 능력, 운반 한도를 결정한다."}
+{"k": "Genotypes#genotype[True Kin]/stat[Agility]@ChargenDescription", "h": "a9eff8a177", "ko": "{{W|민첩}}은 근접 무기와 원거리 무기의 명중률, 공격을 피하는 능력을 결정한다."}
+{"k": "Genotypes#genotype[True Kin]/stat[Toughness]@ChargenDescription", "h": "ff74ed6afe", "ko": "{{W|건강}}은 체력, 자연 치유 속도, 독과 질병에 버티는 능력을 결정한다."}
+{"k": "Genotypes#genotype[True Kin]/stat[Intelligence]@ChargenDescription", "h": "f6977661ab", "ko": "{{W|지능}}은 기술 점수와 유물을 조사하는 능력을 결정한다."}
+{"k": "Genotypes#genotype[True Kin]/stat[Willpower]@ChargenDescription", "h": "c04f60b050", "ko": "{{W|의지}}는 사용 능력의 재사용 대기시간을 줄이고, 정신 공격에 버티는 능력을 결정하며, 자연 치유 속도를 바꾼다."}
+{"k": "Genotypes#genotype[True Kin]/stat[Ego]@ChargenDescription", "h": "4566817d15", "ko": "{{W|자아}}는 상인과 흥정하는 능력, 다른 생물의 의지를 지배하는 능력을 결정한다."}

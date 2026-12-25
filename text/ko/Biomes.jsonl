@@ -1,0 +1,21 @@
+{"k": "Biomes#biome[Slimy]/variant[Weak]/adjective@#", "h": "b50f228e71", "ko": "점액"}
+{"k": "Biomes#biome[Rusty]/variant[Weak]/adjective@#", "h": "df9728c9e5", "ko": "녹"}
+{"k": "Biomes#biome[Fungal]/variant[Weak]/noun@#", "h": "5f1fc12a56", "ko": "버섯 군락"}
+{"k": "Biomes#biome[Fungal]/variant[Medium]/noun@#", "h": "139172060d", "ko": "버섯 숲"}
+{"k": "Biomes#biome[Fungal]/variant[Strong]/noun@#", "h": "2d1ea73d85", "ko": "버섯 삼림"}
+{"k": "Biomes#biome[Fungal]/variant[Strong]/journalSecret@#", "h": "3c9658aa17", "ko": "{{m|버섯}} 삼림"}
+{"k": "Biomes#biome[Slimy]/variant[Weak]/noun@#", "h": "f1399da746", "ko": "점액 지대"}
+{"k": "Biomes#biome[Slimy]/variant[Medium]/noun@#", "h": "4724bece54", "ko": "점액 들판"}
+{"k": "Biomes#biome[Slimy]/variant[Medium]/adjective@#", "h": "9279495227", "ko": "점액에 젖은"}
+{"k": "Biomes#biome[Slimy]/variant[Strong]/noun@#", "h": "af9af089c6", "ko": "점액 늪"}
+{"k": "Biomes#biome[Slimy]/variant[Strong]/journalSecret@#", "h": "786833ab79", "ko": "{{g|점액}} 늪"}
+{"k": "Biomes#biome[Tarry]/variant[Weak]/noun@#", "h": "f7aa106cf1", "ko": "타르 지대"}
+{"k": "Biomes#biome[Tarry]/variant[Weak]/adjective@#", "h": "9308e31d2b", "ko": "타르 묻은"}
+{"k": "Biomes#biome[Tarry]/variant[Medium]/noun@#", "h": "cbffc2b39e", "ko": "타르 웅덩이"}
+{"k": "Biomes#biome[Tarry]/variant[Strong]/noun@#", "h": "d9b46539bd", "ko": "불타는 타르 구덩이"}
+{"k": "Biomes#biome[Tarry]/variant[Strong]/journalSecret@#", "h": "3ce8992197", "ko": "{{fiery|불타는}} {{K|타르}} 구덩이"}
+{"k": "Biomes#biome[Rusty]/variant[Weak]/noun@#", "h": "40ef544680", "ko": "녹 지대"}
+{"k": "Biomes#biome[Rusty]/variant[Medium]/noun@#", "h": "b212e2f04a", "ko": "녹 들판"}
+{"k": "Biomes#biome[Rusty]/variant[Medium]/adjective@#", "h": "0d476ce960", "ko": "녹으로 뒤덮인"}
+{"k": "Biomes#biome[Rusty]/variant[Strong]/noun@#", "h": "dc645ceb82", "ko": "녹 늪"}
+{"k": "Biomes#biome[Rusty]/variant[Strong]/journalSecret@#", "h": "51f5682013", "ko": "{{rusty|녹}} 늪"}

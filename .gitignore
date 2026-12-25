@@ -1,0 +1,27 @@
+# 원작 게임, 해독한 코드, 남의 모드, 시험 실행 폴더. 절대 올리지 않는다
+original/
+reference/
+run/
+# 번역 중간 자료. 결과는 text/ko 에 합쳐져 있다
+text/batch/
+text/parts/
+text/pilot/
+text/move-rejected.json
+# 해독한 게임 코드를 옮겨 적은 자료
+research/
+text/glue/uncovered.jsonl
+text/glue/manual.jsonl
+# 방식을 고를 때 만든 시험 모드
+test/poc/
+test/poc-official/
+test/desc-list.txt
+# 한 번 쓰고 끝난 집계 스크립트
+/churn.py
+/count.py
+/overlap.py
+/overlap2.py
+__pycache__/
+bin/
+obj/
+.DS_Store
+*.log

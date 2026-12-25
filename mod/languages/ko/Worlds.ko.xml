@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<worlds Lang="ko" Encoding="utf-8">
+  <world Name="ThinWorld" Load="Merge" DisplayName="얇은 세계" />
+  <world Name="Tzimtzlum" Load="Merge" DisplayName="침츨룸" />
+  <world Name="Interior" Load="Merge" DisplayName="내부">
+    <cell Name="Golem" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="조종실" NameContext="골렘" />
+    </cell>
+    <cell Name="TempleMechaMkI" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="조종실" NameContext="성전 메카 1형" />
+    </cell>
+    <cell Name="TempleMechaMkII" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="조종실" NameContext="성전 메카 2형" />
+    </cell>
+    <cell Name="Mover" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="아트리움" NameContext="이동차" />
+    </cell>
+    <cell Name="ShevaStarship" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="엑소더스" NameContext="별뱃사람의 부두" />
+    </cell>
+    <cell Name="ShevaStarCarousel" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="브크브틀 3" NameContext="별뱃사람의 부두" />
+    </cell>
+    <cell Name="Coda" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="코다" />
+    </cell>
+  </world>
+  <world Name="JoppaWorld" Load="Merge" DisplayName="쿼드">
+    <cell Name="DefaultJoppaCell" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="탁 트인 하늘" IndefiniteArticle="" />
+      <zone Level="11-20" x="0-2" y="0-2" Load="Merge" Name="지하 동굴" />
+      <zone Level="21-30" x="0-2" y="0-2" Load="Merge" Name="지하 동굴" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="지하 동굴" />
+      <zone Level="41-49" x="0-2" y="0-2" Load="Merge" Name="지하 동굴" />
+    </cell>
+    <cell Name="WaterCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="소금 강 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="소금 강" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="지하 강" />
+    </cell>
+    <cell Name="LakeHinnomCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="힌놈 호수 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="힌놈 호수" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="힌놈 호수 밑 동굴" />
+    </cell>
+    <cell Name="PalladiumReefCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="팔라듐 산호초 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="팔라듐 산호초" IndefiniteArticle="" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="지하 산호초" />
+    </cell>
+    <cell Name="YdFreeholdCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="이드 자유령 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="이드 자유령" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="이드 자유령" IndefiniteArticle="" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="지하 산호초" />
+      <zone Level="11" x="1" y="1" Load="Merge" ProperName="true" Name="이드 자유령" />
+    </cell>
+    <cell Name="MoonStairCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="달의 계단 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="달의 계단" IndefiniteArticle="" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="지하 계단" />
+    </cell>
+    <cell Name="EynRojCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="에인 로즈 상공" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="에인 로즈" />
+      <zone Level="11-15" x="1" y="1" Load="Merge" ProperName="false" Name="결정질 뿌리" />
+      <zone Level="16-40" x="1" y="1" Load="Merge" ProperName="false" Name="결정질 뿌리" />
+      <zone Level="41-48" x="1" y="1" Load="Merge" ProperName="false" Name="결정질 뿌리" />
+      <zone Level="49" x="1" y="1" Load="Merge" ProperName="false" Name="결정질 뿌리" />
+    </cell>
+    <cell Name="FlowerfieldCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="꽃밭 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="꽃밭" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="꽃밭 지하" />
+    </cell>
+    <cell Name="WatervineCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="염습지 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="염습지" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="염습지 지하" />
+    </cell>
+    <cell Name="SaltMarsh" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="염습지 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="염습지" />
+    </cell>
+    <cell Name="Jungle" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="밀림 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="밀림" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="밀림 지하" />
+    </cell>
+    <cell Name="DeepJungle" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="깊은 밀림 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="깊은 밀림" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="깊은 밀림 지하" />
+    </cell>
+    <cell Name="Fungal" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="무지개 숲 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="무지개 숲" IndefiniteArticle="" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="무지개 숲" />
+    </cell>
+    <cell Name="Fungal Outskirts" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="무지개 숲 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="무지개 숲" IndefiniteArticle="" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="" NameContext="무지개 숲" />
+    </cell>
+    <cell Name="DesertCanyon" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="사막 협곡 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="사막 협곡" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="사막 협곡 지하" />
+    </cell>
+    <cell Name="Hills" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="언덕 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="언덕" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="언덕 지하" />
+    </cell>
+    <cell Name="Mountains" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="산맥 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="산맥" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="산맥 지하" />
+    </cell>
+    <cell Name="SaltDesertCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="소금 사막 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="소금 사막" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="소금 사막 지하" />
+    </cell>
+    <cell Name="SixDayStilt" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="장대 들 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="장대 들" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="엿새 장대" />
+    </cell>
+    <cell Name="Kyakukya" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="캬쿠캬 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="캬쿠캬" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="캬쿠캬" />
+    </cell>
+    <cell Name="Joppa" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="조파 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="조파" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="조파" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="물에 잠긴 굴" />
+    </cell>
+    <cell Name="JoppaRuins" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="조파 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="조파" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="조파" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="물에 잠긴 굴" />
+    </cell>
+    <cell Name="Rustwell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="녹슨 우물 지대 상공" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="녹슨 우물" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="녹슨 우물" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="녹슨 우물" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="녹슨 우물" />
+    </cell>
+    <cell Name="Gritgate" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="그릿 게이트 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="그릿 게이트" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="그릿 게이트" />
+      <zone Level="11-29" x="0-2" y="0-2" Load="Merge" Name="아래쪽 굴" NameContext="그릿 게이트" />
+      <zone Level="12" x="1" y="0" Load="Merge" Name="아래쪽 굴" NameContext="그릿 게이트" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="아래쪽 굴" NameContext="그릿 게이트" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="입구 층" NameContext="그릿 게이트" />
+      <zone Level="13" x="2" y="0" Load="Merge" ProperName="true" Name="그릿 게이트" />
+      <zone Level="13" x="1" y="0" Load="Merge" ProperName="true" Name="그릿 게이트" />
+      <zone Level="14" x="1" y="0" Load="Merge" ProperName="true" Name="바라스룸의 서재" NameContext="그릿 게이트" />
+      <zone Level="15" x="1" y="0" Load="Merge" Name="아래쪽 굴" NameContext="그릿 게이트" />
+    </cell>
+    <cell Name="Golgotha" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="골고타 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="골고타" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="골고타" />
+      <zone Level="11-14" x="1" y="1" Load="Merge" Name="쓰레기 투하로" NameContext="골고타" />
+      <zone Level="15" x="1" y="1" Load="Merge" ProperName="true" Name="배설강" NameContext="골고타" />
+      <zone Level="16-20" x="1" y="1" Load="Merge" Name="지하 동굴" />
+      <zone Level="21-30" x="1" y="1" Load="Merge" Name="지하 동굴" />
+      <zone Level="31-40" x="1" y="1" Load="Merge" Name="지하 동굴" />
+      <zone Level="41-49" x="1" y="1" Load="Merge" Name="지하 동굴" />
+    </cell>
+    <cell Name="rusted archway" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="녹슨 아치길 상공" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="녹슨 아치길" />
+      <zone Level="11-13" x="1" y="1" Load="Merge" Name="" NameContext="녹슨 아치길" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="" NameContext="녹슨 아치길" />
+    </cell>
+    <cell Name="Asphalt Mines" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="아스팔트 광산 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" NameContext="아스팔트 광산" />
+      <zone Level="10" x="1" y="1" Load="Merge" NameContext="아스팔트 광산" />
+      <zone Level="11-14" x="0-2" y="0-2" Load="Merge" Name="위쪽 수직갱" NameContext="아스팔트 광산" />
+      <zone Level="15" x="0-2" y="0-2" Load="Merge" Name="중간 수직갱" NameContext="아스팔트 광산" />
+      <zone Level="16-18" x="0-2" y="0-2" Load="Merge" Name="중간 수직갱" NameContext="아스팔트 광산" />
+      <zone Level="19-22" x="0-2" y="0-2" Load="Merge" Name="깊은 수직갱" NameContext="아스팔트 광산" />
+      <zone Level="23-27" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="어둠밑" NameContext="아스팔트 광산" />
+      <zone Level="28" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="뼈의 도시" NameContext="아스팔트 광산" />
+      <zone Level="29" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="대해" NameContext="아스팔트 광산" />
+      <zone Level="30-35" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="우르의 굴" NameContext="아스팔트 광산" />
+      <zone Level="36-40" x="0-2" y="0-2" Load="Merge" ProperName="true" Name="출렁이는 광막" NameContext="아스팔트 광산" />
+      <zone Level="40" x="1" y="1" Load="Merge" ProperName="true" Name="출렁이는 광막" NameContext="아스팔트 광산" />
+    </cell>
+    <cell Name="Bethesda Susa" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="베데스다 수사 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="베데스다 수사" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="베데스다 수사" />
+      <zone Level="11-26" x="1" y="1" Load="Merge" Name="굴" NameContext="베데스다 수사" />
+      <zone Level="11" x="1" y="0" Load="Merge" Name="강 통로" NameContext="베데스다 수사" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="무너진 선창" NameContext="베데스다 수사" />
+      <zone Level="11" x="1" y="2" Load="Merge" Name="강 통로" NameContext="베데스다 수사" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="치유의 못" NameContext="베데스다 수사" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="치유의 못" NameContext="베데스다 수사" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="치유의 못" NameContext="베데스다 수사" />
+      <zone Level="15" x="1" y="1" Load="Merge" Name="버려진 병동" NameContext="베데스다 수사" />
+      <zone Level="16-17" x="1" y="1" Load="Merge" Name="무너진 병동" NameContext="베데스다 수사" />
+      <zone Level="18" x="1" y="1" Load="Merge" Name="무너진 병동" NameContext="베데스다 수사" />
+      <zone Level="19-20" x="1" y="1" Load="Merge" Name="무너진 병동" NameContext="베데스다 수사" />
+      <zone Level="21" x="1" y="1" Load="Merge" Name="버려진 병동" NameContext="베데스다 수사" />
+      <zone Level="22" x="1" y="1" Load="Merge" Name="버려진 병동" NameContext="베데스다 수사" />
+      <zone Level="23" x="1" y="1" Load="Merge" Name="사이버네틱스 병동" NameContext="베데스다 수사" />
+      <zone Level="24" x="1" y="1" Load="Merge" ProperName="true" Name="냉동 구역" NameContext="베데스다 수사" />
+      <zone Level="25" x="1" y="1" Load="Merge" ProperName="true" Name="냉동 구역" NameContext="베데스다 수사" />
+      <zone Level="26" x="1" y="1" Load="Merge" ProperName="true" Name="바위 사원" NameContext="베데스다 수사" />
+      <zone Level="27-30" x="1" y="1" Load="Merge" Name="지하 동굴" />
+      <zone Level="31-40" x="1" y="1" Load="Merge" Name="지하 동굴" />
+      <zone Level="41-49" x="1" y="1" Load="Merge" Name="지하 동굴" />
+    </cell>
+    <cell Name="BananaGrove" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="바나나 숲 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="바나나 숲" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="바나나 숲 지하" />
+    </cell>
+    <cell Name="TheSpindle" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="스핀들 주변 하늘" IndefiniteArticle="" />
+      <zone Level="11" x="0-2" y="0-2" Load="Merge" Name="민중의 지하묘지" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="구조 늑재" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="1" y="2" Load="Merge" Name="대현관" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="0" y="2" Load="Merge" Name="대현관" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="0" y="0" Load="Merge" Name="대현관" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="0" y="1" Load="Merge" Name="대현관" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="2" y="0" Load="Merge" Name="연결 복도" NameContext="먹는 자들의 무덤" />
+      <zone Level="10" x="2" y="2" Load="Merge" Name="연결 복도" NameContext="먹는 자들의 무덤" />
+      <zone Level="9" x="0" y="0-2" Load="Merge" Name="봉안소: 지주와 환전상" NameContext="먹는 자들의 무덤" />
+      <zone Level="9" x="1-2" y="0" Load="Merge" Name="화장장" NameContext="먹는 자들의 무덤" />
+      <zone Level="9" x="1-2" y="2" Load="Merge" Name="화장장" NameContext="먹는 자들의 무덤" />
+      <zone Level="9" x="2" y="1" Load="Merge" Name="화장장 기계실" NameContext="먹는 자들의 무덤" />
+      <zone Level="8" x="0-2" y="0-2" Load="Merge" Name="아래 묘실: 전사와 스승" NameContext="먹는 자들의 무덤" />
+      <zone Level="8" x="1" y="1" Load="Merge" Name="스핀들 수로" IndefiniteArticle="" />
+      <zone Level="7" x="0-2" y="0-2" Load="Merge" Name="위 묘실: 사제와 왕족" NameContext="먹는 자들의 무덤" />
+      <zone Level="7" x="1" y="1" Load="Merge" Name="스핀들 수로" IndefiniteArticle="" />
+      <zone Level="6" x="0-2" y="0-2" Load="Merge" Name="구조 늑재" NameContext="먹는 자들의 무덤" />
+      <zone Level="6" x="0" y="2" Load="Merge" Name="문턱의 길" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="0" y="2" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="0" y="1" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="0" y="0" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="1" y="0" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="2" y="0" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="2" y="1" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="5" x="2" y="2" Load="Merge" Name="=sultan:1=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="0" y="2" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="0" y="1" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="0" y="0" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="1" y="0" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="2" y="0" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="2" y="1" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="4" x="2" y="2" Load="Merge" Name="=sultan:2=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="0" y="2" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="0" y="1" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="0" y="0" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="1" y="0" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="2" y="0" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="2" y="1" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="3" x="2" y="2" Load="Merge" Name="=sultan:3=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="0" y="2" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="0" y="1" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="0" y="0" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="1" y="0" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="2" y="0" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="2" y="1" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="2" x="2" y="2" Load="Merge" Name="=sultan:4=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="0" y="2" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="0" y="1" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="0" y="0" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="1" y="0" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="2" y="0" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="2" y="1" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="1" x="2" y="2" Load="Merge" Name="=sultan:5=의 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="0" y="2" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="0" y="1" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="0" y="0" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="1" y="0" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="2" y="0" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="2" y="1" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0" x="2" y="2" Load="Merge" Name="미완성 무덤" NameContext="먹는 자들의 무덤" />
+      <zone Level="0-14" x="1" y="1" Load="Merge" Name="스핀들 수로" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="승천의 방" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="밧줄 격실" IndefiniteArticle="" />
+      <zone Level="0-5" x="1" y="2" Load="Merge" Name="스핀들 주변 하늘" IndefiniteArticle="" />
+    </cell>
+    <cell Name="Omonporch" Load="Merge">
+      <zone Level="6-9" x="0-2" y="0-2" Load="Merge" Name="오몬포치 상공" IndefiniteArticle="" />
+      <zone Level="0-5" x="1" y="0" Load="Merge" Name="오몬포치 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="" NameContext="오몬포치" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="바나나 숲 지하" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="쌍문으로 가는 회랑" NameContext="오몬포치" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="술탄들의 안뜰" NameContext="오몬포치" />
+      <zone Level="10" x="0" y="0" Load="Merge" ProperName="true" Name="에즈라" />
+    </cell>
+    <cell Name="Redrock" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="붉은 바위 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="외곽" NameContext="붉은 바위" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" ProperName="true" Name="붉은 바위" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="" NameContext="붉은 바위" />
+      <zone Level="12" x="1" y="1" Load="Merge" Name="" NameContext="붉은 바위" />
+      <zone Level="13" x="1" y="1" Load="Merge" Name="" NameContext="붉은 바위" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="" NameContext="붉은 바위" />
+      <zone Level="14" x="1" y="2" Load="Merge" Name="" NameContext="붉은 바위" />
+    </cell>
+    <cell Name="JoppaRedrockChannel" Load="Merge">
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="염습지" />
+      <zone Level="14" x="1" y="0" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="1" Load="Merge" Name="물에 잠긴 굴" />
+      <zone Level="14" x="1" y="2" Load="Merge" Name="물에 잠긴 굴" />
+    </cell>
+    <cell Name="RuinsCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="폐허 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="폐허" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="폐허 지하" />
+      <zone Level="16-20" x="0-2" y="0-2" Load="Merge" Name="폐허 지하" />
+      <zone Level="21-30" x="0-2" y="0-2" Load="Merge" Name="폐허 지하" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="폐허 지하" />
+    </cell>
+    <cell Name="BaroqueRuinsCell" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="바로크 폐허 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="바로크 폐허" />
+      <zone Level="11-15" x="0-2" y="0-2" Load="Merge" Name="바로크 폐허 지하" />
+      <zone Level="16-30" x="0-2" y="0-2" Load="Merge" Name="바로크 폐허 지하" />
+      <zone Level="31-40" x="0-2" y="0-2" Load="Merge" Name="바로크 폐허 지하" />
+    </cell>
+    <cell Name="JoppaTutorialArea" Load="Merge">
+      <zone Level="5-9" x="0-2" y="0-2" Load="Merge" Name="염습지 상공" IndefiniteArticle="" />
+      <zone Level="10" x="0-2" y="0-2" Load="Merge" Name="염습지" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="염습지" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="염습지" />
+      <zone Level="11" x="1" y="1" Load="Merge" Name="염습지" />
+      <zone Level="11" x="1" y="0" Load="Merge" Name="염습지" />
+    </cell>
+  </world>
+  <world Name="NorthSheva" Load="Merge" DisplayName="북셰바">
+    <cell Name="DefaultNorthShevaCell" Load="Merge">
+      <zone Level="0-9" x="0-2" y="0-2" Load="Merge" Name="높은 궤도" />
+    </cell>
+    <cell Name="ArrivariumCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="도착의 전당" NameContext="북셰바" />
+    </cell>
+    <cell Name="EarthGateCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="대지의 문" NameContext="북셰바" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="검은 벽" NameContext="북셰바" IndefiniteArticle="" />
+      <zone Level="10" x="1" y="2" Load="Merge" Name="검은 벽" NameContext="북셰바" IndefiniteArticle="" />
+    </cell>
+    <cell Name="TifaretCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="얕은 계단" NameContext="북셰바" />
+      <zone Level="9" x="1" y="2" Load="Merge" Name="얕은 계단" NameContext="북셰바" />
+      <zone Level="8" x="1" y="2" Load="Merge" Name="에이돌론의 다리" NameContext="북셰바" />
+      <zone Level="8" x="2" y="2" Load="Merge" Name="티파레트 곶" NameContext="북셰바" />
+    </cell>
+    <cell Name="ArkStopCell" Load="Merge">
+      <zone Level="10" x="1" y="0" Load="Merge" Name="북방 방주" NameContext="북셰바" IndefiniteArticle="" />
+      <zone Level="10" x="0" y="0" Load="Merge" Name="북방 방주" NameContext="북셰바" IndefiniteArticle="" />
+    </cell>
+    <cell Name="ArkArchCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="방호 아치" NameContext="북방 방주" />
+      <zone Level="10" x="1" y="1" Load="Merge" Name="방호 아치" NameContext="북방 방주" />
+      <zone Level="10" x="1" y="0" Load="Merge" Name="방호 아치" NameContext="북방 방주" />
+    </cell>
+    <cell Name="ArkSiachCell" Load="Merge">
+      <zone Level="10" x="1" y="2" Load="Merge" Name="대시아흐" NameContext="북방 방주" />
+      <zone Level="10" x="2" y="2" Load="Merge" Name="나무로 깎은 방" NameContext="북방 방주" IndefiniteArticle="" />
+    </cell>
+    <cell Name="QuayStopCell" Load="Merge">
+      <zone Level="10" x="2" y="2" Load="Merge" Name="별뱃사람의 부두" NameContext="북셰바" />
+    </cell>
+    <cell Name="QuayCellSurface" Load="Merge">
+      <zone Level="10" x="0" y="2" Load="Merge" Name="북쪽 계류장" NameContext="별뱃사람의 부두" />
+    </cell>
+    <cell Name="QuayCell" Load="Merge">
+      <zone Level="10" x="0" y="0" Load="Merge" Name="북쪽 계류장" NameContext="별뱃사람의 부두" />
+      <zone Level="10" x="0" y="1" Load="Merge" Name="북쪽 계류장" NameContext="별뱃사람의 부두" />
+    </cell>
+    <cell Name="StarOrchidTempleCell" Load="Merge">
+      <zone Level="10" x="1" y="1" Load="Merge" Name="별난초 사원" />
+      <zone Level="9" x="1" y="1" Load="Merge" Name="별난초 사원" />
+      <zone Level="8" x="1" y="1" Load="Merge" Name="별난초 사원" />
+    </cell>
+  </world>
+</worlds>

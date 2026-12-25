@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<sparkingbaetyls Lang="ko" Encoding="utf-8">
+  <rewards>
+    <reward Name="MeleeWeapon" Description="강대한 무기" />
+    <reward Name="Armor" Description="찬란한 의복" />
+    <reward Name="MissileWeapon" Description="작열하는 대포" />
+    <reward Name="Artifact" Description="기이한 장치" />
+    <reward Name="AttributePoints" Description="드높은 기량" />
+    <reward Name="MutationPoints" Description="드높은 기량" />
+    <reward Name="SkillPoints" Description="한층 깊어진 기술" />
+    <reward Name="Reputation" Description="드넓은 명성" />
+  </rewards>
+</sparkingbaetyls>

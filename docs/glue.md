@@ -1,0 +1,44 @@
+# 코드에 박힌 영어를 한국어로 바꾸는 법 (glue)
+
+번역표(`Strings.xml` 등)에 없는 영어가 코드에 약 2,500곳 있다. 전체 문장이거나("You can't do that."), 조각을 이어 붙인 문장이다("You hit (x2) for 5 damage with your dagger! [14]").
+게임 코드는 그대로 두고, **완성된 영어 문장이 화면으로 나가기 직전의 몇 군데(문)** 에서 영어 문장 모양을 알아보고 한국어 문장으로 바꾼다. 규칙, 저장값, ID는 한 글자도 건드리지 않는다.
+
+## 문장표 형식
+장부 `text/ko/Glue.jsonl`, 한 줄에 하나. 문법은 게임의 공식 치환자와 같다.
+
+```json
+{"k": "Glue#XRL.World.Parts/Combat.cs:MeleeAttackWithWeaponInternal/3@log", "en": "You don't penetrate =a's= armor with =b's= =c=. {{y|[=roll=]}}", "ko": "=a=의 방어구를 뚫지 못했다. {{y|[=roll=]}}", "hint": "a: Defender, b: Attacker, c: Weapon, roll: value"}
+```
+
+- `=이름=` 은 빈칸이다. 한국어에서는 `=이름|을=` 처럼 조사(`은 이 을 과 로 이다`)를 붙인다. 순서를 바꾸거나 빼도 된다.
+- 빈칸 이름 뒤 표시가 영어 쪽 모양을 정한다.
+  - `=a=` 이름. 영어로 "you / yourself / himself / itself …"가 오면 "당신", "자신"으로 바꿔 넣는다.
+  - `=a's=` 소유격. "your / its / 스냅조's / 스냅조의" 를 모두 받고, 값은 `a` 로 넣는다(당신, 스냅조). 한국어 모드는 "your " 를 빼고 내보내므로 뒤에 물건이 이어지면 주인이 없어도 맞는다.
+  - `=v:hit=` 동사. "hit / hits" 를 모두 받는다. 한국어에서는 쓰지 않는다.
+  - `=n#=` 숫자만. `=n=` 아무 글.
+  - `=[why]=` 다시 이 표에서 찾아 바꾸는 조각(가지). 예: `You take =n#= damage =[why]=` 의 `why` 는 `from =a's= explosion!` → `=a=의 폭발로` 를 다시 찾는다. **이것으로 문장이 트리가 된다.**
+- 영어의 `[...:이름]` 은 있거나 없거나 하는 부분이다. 한국어에서 `[이름?있을 때:없을 때]`(안에 칸을 넣어도 된다).
+- 주어가 플레이어일 때: 한국어 맨 앞이 `=a|이= ` / `=a|은= ` 이고 a 가 플레이어면 그 부분을 뺀다("당신이 스냅조를 물었다" → "스냅조를 물었다").
+- 같은 영어가 여러 곳에서 나오면 한 줄로 합친다. 문(`@log @popup @label @desc @name @float`)이 달라 뜻이 갈리면 나눈다.
+
+배포본에서는 `mod/languages/ko/Glue.ko.xml` (`<kodglue Lang="ko"><t at="log" en="…" ko="…"/></kodglue>`) 로 만들고(`tools/text.py build`), `mod/scripts/Glue.cs` 가 `DataManager.YieldXMLStreamsWithRoot("kodglue")` 로 읽는다.
+
+## 문
+글이 화면에 나가기 직전만 고른다. 저장되거나 비교에 쓰이는 값이 지나가는 곳은 안 된다.
+- log: `MessageQueue.AddPlayerMessage` (문장이 완성된 뒤, 색을 씌우기 전)
+- popup: `Popup` 의 제목, 본문, 선택지, 입력 안내
+- float: 떠오르는 글자
+- desc: 살펴보기, 능력/효과/변이 설명 (줄 단위)
+- label: `UITextSkin` 최종 단계 (줄 단위, 위에서 놓친 것과 프리팹에 박힌 글)
+- name: `Laterality`(왼/오른…), `Grammar.Pluralize`, `Grammar.MakePossessive` 처럼 이름을 만드는 곳. 한글이 섞이면 영어 규칙("s", "'s")을 붙이지 않는다.
+
+못 찾은 영어는 원문 그대로 내보내고(절대 죽지 않는다), 시험판에서는 파일에 모은다.
+
+## 틀 맞추기
+- 틀의 고정 글자가 차례대로 들어 있는지 먼저 보고(`Rule.Possible`), 맞을 때만 정규식을 돌린다. 정규식 하나는 25ms 를 넘기면 그 틀만 건너뛴다. 예전에는 줄 전체를 포기해서 긴 문장이 영어로 나갔다.
+- 여러 문단은 통째로 찾고, 영어 문장이 남으면 문단마다 다시 찾는다.
+- `TextBuilder` 를 거친 글은 `{{W|…}}` 가 `&W…&y` 로 바뀌어 온다. 되돌려서 다시 찾는다.
+- 시험 게임의 `player.log` 에서 `[Glue]` 를 찾으면 시간 초과와 오류가 보인다.
+
+## 게임이 업데이트되면
+`tools/glue` 추출기를 새 코드에 다시 돌려 앞 결과와 비교한다. 바뀐 문장만 다시 번역한다.

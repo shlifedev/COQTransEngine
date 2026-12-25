@@ -1,0 +1,424 @@
+{"k": "Naming#namestyles/namestyle[Qudish Banana Grove Site]/templates/template@Name", "h": "ebe10f3aa8", "ko": "바나나 숲 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Baroque Ruins Site]/templates/template@Name", "h": "a3c01afca8", "ko": "=name= 바로크 폐허"}
+{"k": "Naming#namestyles/namestyle[Qudish Deep Jungle Site]/templates/template@Name", "h": "3b7657b914", "ko": "깊은 밀림 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Desert Canyon Site]/templates/template@Name", "h": "4b21d001d5", "ko": "사막 협곡 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Flower Fields Site]/templates/template@Name", "h": "9e9b5d1fb1", "ko": "꽃밭 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Fungal Site]/templates/template@Name", "h": "4ddedd531d", "ko": "버섯숲 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Hills Site]/templates/template@Name", "h": "e407dcc522", "ko": "언덕 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Jungle Site]/templates/template@Name", "h": "1fc9f9ca9d", "ko": "밀림 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Lake Hinnom Site]/templates/template@Name", "h": "af63938bee", "ko": "힌놈 물가 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Moon Stair Site]/templates/template@Name", "h": "32f1d2ec4b", "ko": "달의 계단 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Mountains Site]/templates/template@Name", "h": "bf38769910", "ko": "산맥 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Palladium Reef Site]/templates/template@Name", "h": "90d74b0ab1", "ko": "팔라듐 산호초 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Ruins Site]/templates/template@Name", "h": "47565aba28", "ko": "=name= 폐허"}
+{"k": "Naming#namestyles/namestyle[Qudish Salt Dunes Site]/templates/template@Name", "h": "f2fa3104ea", "ko": "소금 사구 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Salt Marsh Site]/templates/template@Name", "h": "e5a8047a29", "ko": "염습지 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Spindle Site]/templates/template@Name", "h": "d33ad64f84", "ko": "스핀들 =name="}
+{"k": "Naming#namestyles/namestyle[Qudish Water Site]/templates/template@Name", "h": "af63938bee", "ko": "물가 =name="}
+{"k": "Naming#namestyles/namestyle[Ekuemekiyyen]/templatevars/templatevar[suffix]/value@Name", "h": "d312cc75dc", "ko": "카"}
+{"k": "Naming#namestyles/namestyle[Ekuemekiyyen]/templatevars/templatevar[suffix]/value@Name~2", "h": "81d211101e", "ko": "키"}
+{"k": "Naming#namestyles/namestyle[Ekuemekiyyen]/templatevars/templatevar[suffix]/value@Name~3", "h": "78fa105380", "ko": "쿠"}
+{"k": "Naming#namestyles/namestyle[Ekuemekiyyen]/templatevars/templatevar[suffix]/value@Name~4", "h": "65a7da8f45", "ko": "코"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templates/template@Name", "h": "a855d1efa5", "ko": "=rings= 개코원숭이 =position="}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[rings]/value@Name", "h": "440274d176", "ko": "7고리"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name", "h": "562c7e751a", "ko": "바람둥이"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~2", "h": "73d196d3cd", "ko": "수수께끼꾼"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~3", "h": "2d015b626a", "ko": "은둔자"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~4", "h": "be769c3e2d", "ko": "멋쟁이"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~5", "h": "62d262f827", "ko": "선동가"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~6", "h": "364d37be77", "ko": "왕"}
+{"k": "Naming#namestyles/namestyle[Baboon Hero Title]/templatevars/templatevar[position]/value@Name~7", "h": "6911adcc6c", "ko": "여왕"}
+{"k": "Naming#namestyles/namestyle[Clam]/postfixes/postfix@Name", "h": "ef1feb0016", "ko": "조개"}
+{"k": "Naming#namestyles/namestyle[Crab]/postfixes/postfix@Name", "h": "13e87b4d20", "ko": "게"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templates/template@Name", "h": "19b4315695", "ko": "=adjective= =creatureTypeCap= =position="}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name", "h": "e540072061", "ko": "메아리치는"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name~2", "h": "6832d7fe03", "ko": "미쳐 날뛰는"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name~3", "h": "b82206364c", "ko": "다리 많은"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name~4", "h": "6e04f08f8e", "ko": "육중한"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name~5", "h": "ea59ae72c2", "ko": "외집게"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[adjective]/value@Name~6", "h": "61088ec31d", "ko": "등딱지 갈라진"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name", "h": "a7c94b10b6", "ko": "태곳적 원로"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name~2", "h": "7385d55df3", "ko": "심연 기는 자"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name~3", "h": "ca7ea6902f", "ko": "골리앗"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name~4", "h": "46b4a42ed2", "ko": "군주"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name~5", "h": "c773f3d0a8", "ko": "족장"}
+{"k": "Naming#namestyles/namestyle[Crab Hero Title]/templatevars/templatevar[position]/value@Name~6", "h": "9ffad1a678", "ko": "잰걸음꾼"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name", "h": "26d60909ea", "ko": "별을 보는"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name~2", "h": "2d0fbcd8b8", "ko": "심장을 깨무는"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name~3", "h": "f970e53521", "ko": "두 번 말하는"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name~4", "h": "566651565c", "ko": "혼을 마시는"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name~5", "h": "8e954a9cca", "ko": "흰 손가락의"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Epithet]/templatevars/templatevar[epithet]/value@Name~6", "h": "53fe8d04f6", "ko": "갈라진 뿔의"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templates/template@Name", "h": "1f6ebc44d5", "ko": "=clan= 씨족의 염소인 주술사"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name", "h": "468726b21a", "ko": "호투르"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name~2", "h": "0a63a26b5b", "ko": "아이벡스"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name~3", "h": "df5d466476", "ko": "솔"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name~4", "h": "32545c0aef", "ko": "흰혀"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name~5", "h": "69e541e37a", "ko": "이르"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Hero Title]/templatevars/templatevar[clan]/value@Name~6", "h": "b81dad77f8", "ko": "므님"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name", "h": "1273827574", "ko": "재"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~2", "h": "b406fb57b2", "ko": "검은"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~3", "h": "24652e28b9", "ko": "피"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~4", "h": "bcf605d6bb", "ko": "뼈"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~5", "h": "7158b43207", "ko": "갈라진"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~6", "h": "94b5c4a419", "ko": "고사리"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~7", "h": "2a37335eeb", "ko": "심장"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~8", "h": "846b90266c", "ko": "달"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~9", "h": "752fbb3657", "ko": "이끼"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~10", "h": "0a858c95bc", "ko": "비"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~11", "h": "91fe9d7818", "ko": "수액"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~12", "h": "bdb525090e", "ko": "해골"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~13", "h": "85a7de6e27", "ko": "별"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[prefix]/value@Name~14", "h": "37619fc130", "ko": "흰"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[sultan]/value@Name", "h": "d9adadd7c2", "ko": "레셰프"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name", "h": "4c9e34ef42", "ko": "바"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~2", "h": "321f2afb88", "ko": "바아아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~3", "h": "5a247b79ba", "ko": "바아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~4", "h": "73c069c14e", "ko": "바아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~5", "h": "2967b081d6", "ko": "바아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~6", "h": "72d87312a3", "ko": "바아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~7", "h": "2b28f35e88", "ko": "나아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~8", "h": "af372b01a7", "ko": "나아아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~9", "h": "b44d7fb654", "ko": "나아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~10", "h": "8f07c9322e", "ko": "나아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~11", "h": "868861ee27", "ko": "나아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~12", "h": "21ae742a4f", "ko": "라"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~13", "h": "705c69fe18", "ko": "라아아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~14", "h": "28cc559b56", "ko": "라아아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~15", "h": "80123710b0", "ko": "라아아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~16", "h": "d5b6425379", "ko": "라아아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[suffix]/value@Name~17", "h": "046b038bb3", "ko": "라아"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name", "h": "254cc21654", "ko": "덤불"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~2", "h": "80b24d51bb", "ko": "골"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~3", "h": "2721cc12b5", "ko": "골짝"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~4", "h": "ac0c7b965e", "ko": "빈터"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~5", "h": "c226bcbeea", "ko": "협곡"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~6", "h": "c2e70b00db", "ko": "벼랑골"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~7", "h": "74b5148da8", "ko": "숲"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~8", "h": "cf185b44b0", "ko": "풀밭"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~9", "h": "dc76e9f0c0", "ko": "뿌리"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~10", "h": "24c4de7fef", "ko": "골짜기"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~11", "h": "2134ba967e", "ko": "들숲"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~12", "h": "8245da4d96", "ko": "눈물숲"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[forest]/value@Name~13", "h": "e8002c1690", "ko": "수풀"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name", "h": "abf1da7e9f", "ko": "굽이"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~2", "h": "6a20d919ef", "ko": "물목"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~3", "h": "fa5bd38090", "ko": "활굽이"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~4", "h": "12376c425a", "ko": "틈"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~5", "h": "4ea6e712ad", "ko": "초승달"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~6", "h": "3dde59ff3d", "ko": "심연"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~7", "h": "51a4b13bc7", "ko": "못"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~8", "h": "4e3e01b9af", "ko": "별"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~9", "h": "e9cede9b80", "ko": "공허"}
+{"k": "Naming#namestyles/namestyle[Goatfolk Site]/templatevars/templatevar[location]/value@Name~10", "h": "bd84832874", "ko": "우물"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name", "h": "1273827574", "ko": "재"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~2", "h": "b406fb57b2", "ko": "검은"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~3", "h": "bf44c9857b", "ko": "유령"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~4", "h": "f596e6062c", "ko": "먼지"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~5", "h": "96433896e4", "ko": "망령"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~6", "h": "846b90266c", "ko": "달"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~7", "h": "ceee0a13f8", "ko": "꿈"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~8", "h": "85a7de6e27", "ko": "별"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~9", "h": "37619fc130", "ko": "흰"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~10", "h": "1ced325ddd", "ko": "잿빛"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~11", "h": "c44485517e", "ko": "어스름"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~12", "h": "04d6677c31", "ko": "희미한"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~13", "h": "4db13aa08e", "ko": "황혼"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~14", "h": "9802157b5e", "ko": "영원"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[prefix]/value@Name~15", "h": "109085beaa", "ko": "무"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[sultan]/value@Name", "h": "d9adadd7c2", "ko": "레셰프"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name", "h": "4c9e34ef42", "ko": "바"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~2", "h": "321f2afb88", "ko": "바아아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~3", "h": "5a247b79ba", "ko": "바아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~4", "h": "73c069c14e", "ko": "바아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~5", "h": "2967b081d6", "ko": "바아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~6", "h": "72d87312a3", "ko": "바아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~7", "h": "2b28f35e88", "ko": "나아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~8", "h": "af372b01a7", "ko": "나아아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~9", "h": "b44d7fb654", "ko": "나아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~10", "h": "8f07c9322e", "ko": "나아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~11", "h": "868861ee27", "ko": "나아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~12", "h": "21ae742a4f", "ko": "라"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~13", "h": "705c69fe18", "ko": "라아아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~14", "h": "28cc559b56", "ko": "라아아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~15", "h": "80123710b0", "ko": "라아아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~16", "h": "d5b6425379", "ko": "라아아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[suffix]/value@Name~17", "h": "046b038bb3", "ko": "라아"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name", "h": "254cc21654", "ko": "덤불"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~2", "h": "80b24d51bb", "ko": "골"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~3", "h": "2721cc12b5", "ko": "골짝"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~4", "h": "ac0c7b965e", "ko": "빈터"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~5", "h": "c226bcbeea", "ko": "협곡"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~6", "h": "c2e70b00db", "ko": "벼랑골"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~7", "h": "74b5148da8", "ko": "숲"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~8", "h": "cf185b44b0", "ko": "풀밭"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~9", "h": "dc76e9f0c0", "ko": "뿌리"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~10", "h": "24c4de7fef", "ko": "골짜기"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~11", "h": "2134ba967e", "ko": "들숲"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~12", "h": "8245da4d96", "ko": "눈물숲"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~13", "h": "e8002c1690", "ko": "수풀"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[forest]/value@Name~14", "h": "89f0efa175", "ko": "웅덩이"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name", "h": "4ea6e712ad", "ko": "초승달"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~2", "h": "3dde59ff3d", "ko": "심연"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~3", "h": "51a4b13bc7", "ko": "못"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~4", "h": "4e3e01b9af", "ko": "별"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~5", "h": "e9cede9b80", "ko": "공허"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~6", "h": "bd84832874", "ko": "우물"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~7", "h": "5f04a8843e", "ko": "꿈"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~8", "h": "b5941e5fe3", "ko": "신화"}
+{"k": "Naming#namestyles/namestyle[Qlippoth Site]/templatevars/templatevar[location]/value@Name~9", "h": "2ec3d0c752", "ko": "고요"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Honorific]/templates/template@Name", "h": "1022382532", "ko": "=honorific= 신머리"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Epithet]/templates/template@Name", "h": "d5e36d9a2a", "ko": "=adjective= 신머리"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Title]/templates/template@Name", "h": "e04d90bbd7", "ko": "=noun1=의 신머리"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Title]/templates/template@Name~2", "h": "e4db239f78", "ko": "=noun1|과= =noun2=의 신머리"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Title]/templates/template@Name~3", "h": "252513ed15", "ko": "=adj= =noun1=의 신머리"}
+{"k": "Naming#namestyles/namestyle[Godhed Hero Title]/templates/template@Name~4", "h": "fc95d5e0cf", "ko": "온갖 =noun1=의 신머리"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templates/template@Name", "h": "31745d0b8e", "ko": "=adjective= 스냅조 =occupation="}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name", "h": "def6e47c57", "ko": "굳은살 박인"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~2", "h": "d6bd3a2562", "ko": "무시무시한"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~3", "h": "645bc899ce", "ko": "발 빠른"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~4", "h": "300e79fb91", "ko": "우람한"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~5", "h": "de31af58da", "ko": "박식한"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~6", "h": "8977b8da60", "ko": "날랜"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[adjective]/value@Name~7", "h": "131d3831b7", "ko": "굳센"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name", "h": "25eae60a52", "ko": "곰 몰이꾼"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name~2", "h": "8f994bf64a", "ko": "불 뿜는 자"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name~3", "h": "96ac31ea7f", "ko": "배 가르는 자"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name~4", "h": "364d37be77", "ko": "왕"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name~5", "h": "5766a10ad3", "ko": "두개골 쪼개는 자"}
+{"k": "Naming#namestyles/namestyle[Snapjaw Hero Title]/templatevars/templatevar[occupation]/value@Name~6", "h": "3ab8c6c726", "ko": "아이 먹는 자"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templates/template@Name", "h": "71ea17c35f", "ko": "=adjective= 트롤 =occupation="}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name", "h": "986f16f209", "ko": "뒤틀린"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~2", "h": "59464cb121", "ko": "영원한"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~3", "h": "300e79fb91", "ko": "우람한"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~4", "h": "4654477078", "ko": "짐승 같은"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~5", "h": "6832d7fe03", "ko": "미쳐 날뛰는"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~6", "h": "0fc948370f", "ko": "고무 가죽의"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~7", "h": "3eae020af0", "ko": "피에 굶주린"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[adjective]/value@Name~8", "h": "7a3f21b9a5", "ko": "머리 둘 달린"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[occupation]/value@Name", "h": "f988daba90", "ko": "두개골 수집가"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[occupation]/value@Name~2", "h": "f716e78ec8", "ko": "심장 먹는 자"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[occupation]/value@Name~3", "h": "7777598142", "ko": "사냥 두령"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[occupation]/value@Name~4", "h": "823581c7aa", "ko": "식인귀"}
+{"k": "Naming#namestyles/namestyle[Troll Hero Title]/templatevars/templatevar[occupation]/value@Name~5", "h": "d7a92bfd11", "ko": "동굴왕"}
+{"k": "Naming#namestyles/namestyle[Mechanimist Hero Title]/templatevars/templatevar[cognomen]/value@Name", "h": "ab95daf406", "ko": "셰키나가 고른 자"}
+{"k": "Naming#namestyles/namestyle[Mechanimist Hero Title]/templatevars/templatevar[cognomen]/value@Name~2", "h": "f9721a13cf", "ko": "크롬으로 팽팽한 자"}
+{"k": "Naming#namestyles/namestyle[Mechanimist Hero Title]/templatevars/templatevar[cognomen]/value@Name~3", "h": "664fcd2cc5", "ko": "은빛 아버지들의 총아"}
+{"k": "Naming#namestyles/namestyle[Mechanimist Hero Title]/templatevars/templatevar[cognomen]/value@Name~4", "h": "3fac89e8c6", "ko": "베틸 소년"}
+{"k": "Naming#namestyles/namestyle[Bear Hero Title]/templates/template@Name", "h": "439b72665a", "ko": "꿀 사랑으로 이름난 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templates/template@Name", "h": "923080f305", "ko": "=adjective="}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name", "h": "4cae17b079", "ko": "알록달록한"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~2", "h": "4d459dfb9a", "ko": "우아한"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~3", "h": "d178a5bd66", "ko": "맵시 있는"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~4", "h": "ffad6acebc", "ko": "무지갯빛"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~5", "h": "bc7e10f658", "ko": "세련된"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~6", "h": "216b3dda31", "ko": "능청스러운"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~7", "h": "34ad0a82e3", "ko": "잘 차려입은"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Epithet]/templatevars/templatevar[adjective]/value@Name~8", "h": "9204320957", "ko": "옷 잘 갖춘"}
+{"k": "Naming#namestyles/namestyle[Ape Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Robot]/prefixes/prefix@Name", "h": "4da9c2db96", "ko": "[오류: 16진수 누락]"}
+{"k": "Naming#namestyles/namestyle[Robot]/infixes/infix@Name", "h": "4da9c2db96", "ko": "[오류: 16진수 누락]"}
+{"k": "Naming#namestyles/namestyle[Robot]/postfixes/postfix@Name", "h": "4da9c2db96", "ko": "[오류: 16진수 누락]"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templates/template@Name", "h": "5e625a6bb9", "ko": "=disposition="}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name", "h": "ec0fdd7466", "ko": "심술궂은"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name~2", "h": "4c3b9aaeec", "ko": "성마른"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name~3", "h": "a8290907e5", "ko": "투덜대는"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name~4", "h": "cd63a7a06b", "ko": "침울한"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name~5", "h": "347c0dc58c", "ko": "불평 많은"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Epithet]/templatevars/templatevar[disposition]/value@Name~6", "h": "edb1382034", "ko": "퉁명스러운"}
+{"k": "Naming#namestyles/namestyle[Tortoise Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Arachnid Hero Title]/templates/template@Name", "h": "fadafd89ff", "ko": "거미줄 명장으로 이름난 전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templates/template@Name", "h": "f1e0bfbeeb", "ko": "=singer="}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templatevars/templatevar[singer]/value@Name", "h": "fa4fe5be9e", "ko": "시를 읊는"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templatevars/templatevar[singer]/value@Name~2", "h": "3061333efc", "ko": "떠돌며 노래하는"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templatevars/templatevar[singer]/value@Name~3", "h": "5e0f3b0f5b", "ko": "노래 잘하는"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templatevars/templatevar[singer]/value@Name~4", "h": "3b5049fdfe", "ko": "고운 소리로 노래하는"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Epithet]/templatevars/templatevar[singer]/value@Name~5", "h": "cf41f67a8d", "ko": "연가를 부르는"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Title]/templatevars/templatevar[disposition]/value@Name", "h": "6eb295ee38", "ko": "수심에 잠긴"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Title]/templatevars/templatevar[disposition]/value@Name~2", "h": "e86b4785d1", "ko": "쾌활한"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Title]/templatevars/templatevar[disposition]/value@Name~3", "h": "5afd8015d7", "ko": "시무룩한"}
+{"k": "Naming#namestyles/namestyle[Bird Hero Title]/templatevars/templatevar[disposition]/value@Name~4", "h": "c441111693", "ko": "흥겨운"}
+{"k": "Naming#namestyles/namestyle[Worm]/postfixes/postfix@Name~19", "h": "d3bd1eb71f", "ko": "벌레"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name", "h": "4593713137", "ko": "너도밤"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~4", "h": "7ca6c1515a", "ko": "알뿌리"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~5", "h": "77a95648a0", "ko": "덤불"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~6", "h": "654edb122a", "ko": "고사리"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~7", "h": "dcaf7b24e1", "ko": "잎새"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~8", "h": "74b5148da8", "ko": "숲"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~10", "h": "9879824174", "ko": "잎"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~13", "h": "0de4b80a5f", "ko": "이끼"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~14", "h": "d9bf71cd4f", "ko": "참나무"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~15", "h": "2d02a8f51c", "ko": "솔"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~16", "h": "d6a0ca33c0", "ko": "자두"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~17", "h": "dc76e9f0c0", "ko": "뿌리"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~19", "h": "278f7c86db", "ko": "떨기"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~20", "h": "5881ce9206", "ko": "잔가지"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~21", "h": "b41c614650", "ko": "가문비"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~24", "h": "37ef056290", "ko": "덩굴"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~25", "h": "ca70918e52", "ko": "버들"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~26", "h": "e8002c1690", "ko": "나무"}
+{"k": "Naming#namestyles/namestyle[Plant]/postfixes/postfix@Name~27", "h": "07bc21afbb", "ko": "풀"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name", "h": "b30d291951", "ko": "녹포자"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~2", "h": "9d8d070fde", "ko": "주름버섯"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~3", "h": "f8fdf8dfb7", "ko": "그물버섯"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~4", "h": "ac4be5ac63", "ko": "갓"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~5", "h": "96fdff65c5", "ko": "자실체"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~6", "h": "f5f662b86e", "ko": "군락"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~7", "h": "34546ab3c7", "ko": "고리균사"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~8", "h": "39769eaf88", "ko": "주름"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~9", "h": "a28369c8f1", "ko": "균사"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~10", "h": "a7eeceea24", "ko": "지의"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~11", "h": "2110f1e76f", "ko": "곰팡이"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~12", "h": "35a2b08719", "ko": "곰보버섯"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~13", "h": "9fbd5e53f8", "ko": "갓껍질"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~14", "h": "f245a9b7cd", "ko": "포자자루"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~15", "h": "5f1e994162", "ko": "관공"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~16", "h": "9c411aa12e", "ko": "원생균"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~17", "h": "1db62b78d5", "ko": "버섯"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~18", "h": "6227120ab7", "ko": "종균"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~19", "h": "f5c1f93238", "ko": "포자"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~20", "h": "377a599d22", "ko": "송이"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~21", "h": "2d787601df", "ko": "엽상체"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~22", "h": "0c57243ad6", "ko": "버섯떼"}
+{"k": "Naming#namestyles/namestyle[Fungus]/postfixes/postfix@Name~23", "h": "3f934d6595", "ko": "갓배꼽"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name", "h": "fb2d9765bf", "ko": "발굽 빠른"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name~2", "h": "948139266e", "ko": "날쌔게 깡충대는"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name~3", "h": "aac62cd335", "ko": "까불며 뛰노는"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name~4", "h": "25d755902d", "ko": "발굽 잰"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name~5", "h": "3350e3ae7a", "ko": "껑충껑충 뛰는"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero]/templatevars/templatevar[adjective]/value@Name~6", "h": "c812719a4f", "ko": "연처럼 춤추는"}
+{"k": "Naming#namestyles/namestyle[Antelope Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Urchin]/postfixes/postfix@Name~19", "h": "538668615f", "ko": "성게"}
+{"k": "Naming#namestyles/namestyle[Templar Hero Title]/templates/template@Name", "h": "0b59ca41d5", "ko": "참된 자들의 전쟁광"}
+{"k": "Naming#namestyles/namestyle[Templar Commander Title]/templates/template@Name", "h": "6f2892b1b7", "ko": "거룩한 성전의 기사단장"}
+{"k": "Naming#namestyles/namestyle[Templar Wraith Title]/templates/template@Name", "h": "d880f07135", "ko": "이진 명예단의 망령 성전기사"}
+{"k": "Naming#namestyles/namestyle[Templar Grand Newfather Honorific]/templates/template@Name", "h": "88536e0f29", "ko": "대새아버지"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha Honorific]/templates/template@Name", "h": "9786ad2371", "ko": "고위 메카"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name", "h": "0570b92fa1", "ko": "빛"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~2", "h": "4ddc5d8409", "ko": "진주"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~3", "h": "afe003f117", "ko": "순결"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~4", "h": "489c8fd4b6", "ko": "명예"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~5", "h": "4ff88aaddb", "ko": "자유"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~6", "h": "102712c7c9", "ko": "신앙"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~7", "h": "c1df0ba9ae", "ko": "창백"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~8", "h": "4e3e01b9af", "ko": "별"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~9", "h": "c76ac2e9cd", "ko": "승리"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~10", "h": "5ffe533b83", "ko": "진실"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~11", "h": "24a878ae01", "ko": "전쟁"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~12", "h": "22fa6121da", "ko": "태양"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~13", "h": "46dcd4dd65", "ko": "달"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~14", "h": "d27a1f1177", "ko": "정의"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~15", "h": "e71ea0d336", "ko": "확신"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~16", "h": "d95b79cfc9", "ko": "공정"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~17", "h": "0e55ac372e", "ko": "보석"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~18", "h": "38464bf083", "ko": "바위"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~19", "h": "b90d94578d", "ko": "크롬"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~20", "h": "187770cf5a", "ko": "순백"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 1]/prefixes/prefix@Name~21", "h": "9235afd3e9", "ko": "지고"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~2", "h": "f0cbc0ee7d", "ko": "아들"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~3", "h": "6490e67e82", "ko": "딸"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~4", "h": "2453f80431", "ko": "겨레"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~5", "h": "0e93069c40", "ko": "아이"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~6", "h": "a2620cbc10", "ko": "낮"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~7", "h": "1be2a44cb5", "ko": "밤"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~8", "h": "c52888225c", "ko": "가을"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~9", "h": "248902131a", "ko": "봄"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~10", "h": "6420ed4d83", "ko": "여름"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~11", "h": "1ef41af417", "ko": "겨울"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~12", "h": "da68bf3a55", "ko": "무리"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~13", "h": "eee727e91a", "ko": "포식자"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~14", "h": "2cd4ba9308", "ko": "돼지"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~15", "h": "73bebb3baa", "ko": "군마"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~16", "h": "8c14c8aed9", "ko": "암말"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~17", "h": "45525cce73", "ko": "샤"}
+{"k": "Naming#namestyles/namestyle[Templar Mecha 2]/postfixes/postfix@Name~18", "h": "c4b038d031", "ko": "두목"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templates/template@Name", "h": "9d9bacbcb2", "ko": "=adjective= 바라스룸 문하 =role="}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[adjective]/value@Name", "h": "b5719e1f2a", "ko": "칭송받는"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[adjective]/value@Name~2", "h": "994bb86dd6", "ko": "저명한"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[adjective]/value@Name~3", "h": "a63eb7d527", "ko": "존경받는"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[role]/value@Name", "h": "375a34c014", "ko": "아르코노트"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[role]/value@Name~2", "h": "1dfbba5b5f", "ko": "강사"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[role]/value@Name~3", "h": "e867deac15", "ko": "땜장이"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Hero Title]/templatevars/templatevar[role]/value@Name~4", "h": "a9bd7a5b58", "ko": "지도교사"}
+{"k": "Naming#namestyles/namestyle[Seeker]/templates/template@Name", "h": "86aaa8e2c0", "ko": "더는-=name=-아닌-자"}
+{"k": "Naming#namestyles/namestyle[Seeker Hero Title]/templatevars/templatevar[position]/value@Name", "h": "5a303d73d7", "ko": "프토의 종"}
+{"k": "Naming#namestyles/namestyle[Seeker Dervish Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Pariah Hero Title]/templates/template@Name", "h": "3670438f5d", "ko": "=creatureTypeCap= 외톨이"}
+{"k": "Naming#namestyles/namestyle[Barathrumite Pariah Hero Title]/templates/template@Name", "h": "904d1bf799", "ko": "=creatureTypeCap= 우상파괴자"}
+{"k": "Naming#namestyles/namestyle[Mechanimist Pariah Hero Title]/templates/template@Name", "h": "0143682863", "ko": "=creatureTypeCap= 이단자"}
+{"k": "Naming#namestyles/namestyle[General Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Lair Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Newly Sentient Being Hero Epithet]/templates/template@Name", "h": "dcb664ee33", "ko": "=descriptor="}
+{"k": "Naming#namestyles/namestyle[Newly Sentient Being Hero Title]/templates/template@Name", "h": "86ad3b7e24", "ko": "전설적인 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Newly Sentient Being Hero Title]/templates/template@Name~2", "h": "eb0aef5b8b", "ko": "이름난 =creatureType="}
+{"k": "Naming#namestyles/namestyle[Newly Sentient Being Hero Extra Title]/templates/template@Name", "h": "f4a6151a5e", "ko": "=clientele=의 벗"}
+{"k": "Naming#namestyles/namestyle[Mayor Honorific]/templatevars/templatevar[mayorSyn]/value@Name", "h": "e6a04b67d2", "ko": "촌장"}
+{"k": "Naming#namestyles/namestyle[Mayor Honorific]/templatevars/templatevar[mayorSyn]/value@Name~2", "h": "f429030cf5", "ko": "장로"}
+{"k": "Naming#namestyles/namestyle[Mayor Title]/templates/template@Name", "h": "16d57b4721", "ko": "마을 =mayorSyn="}
+{"k": "Naming#namestyles/namestyle[Mayor Title]/templates/template@Name~2", "h": "554e602e90", "ko": "마을 =mayorSyn="}
+{"k": "Naming#namestyles/namestyle[Mayor Title]/templatevars/templatevar[mayorSyn]/value@Name", "h": "e6a04b67d2", "ko": "촌장"}
+{"k": "Naming#namestyles/namestyle[Mayor Title]/templatevars/templatevar[mayorSyn]/value@Name~2", "h": "f429030cf5", "ko": "장로"}
+{"k": "Naming#namestyles/namestyle[King Honorific]/templatevars/templatevar[monarchSyn]/value@Name", "h": "481902ec14", "ko": "왕"}
+{"k": "Naming#namestyles/namestyle[King Honorific]/templatevars/templatevar[monarchSynCap]/value@Name", "h": "364d37be77", "ko": "왕"}
+{"k": "Naming#namestyles/namestyle[Queen Honorific]/templatevars/templatevar[monarchSyn]/value@Name", "h": "4101141092", "ko": "여왕"}
+{"k": "Naming#namestyles/namestyle[Queen Honorific]/templatevars/templatevar[monarchSynCap]/value@Name", "h": "6911adcc6c", "ko": "여왕"}
+{"k": "Naming#namestyles/namestyle[Councilor Honorific]/templatevars/templatevar[councilorSyn]/value@Name", "h": "c2bc65ada3", "ko": "의원"}
+{"k": "Naming#namestyles/namestyle[Councilor Honorific]/templatevars/templatevar[councilorSynCap]/value@Name", "h": "5bbb7574ab", "ko": "의원"}
+{"k": "Naming#namestyles/namestyle[Senator Honorific]/templatevars/templatevar[councilorSyn]/value@Name", "h": "9844a3b1d5", "ko": "원로원 의원"}
+{"k": "Naming#namestyles/namestyle[Senator Honorific]/templatevars/templatevar[councilorSynCap]/value@Name", "h": "775c139b42", "ko": "원로원 의원"}
+{"k": "Naming#namestyles/namestyle[Parliamentarian Honorific]/templatevars/templatevar[councilorSyn]/value@Name", "h": "2bb28d907a", "ko": "의회 의원"}
+{"k": "Naming#namestyles/namestyle[Parliamentarian Honorific]/templatevars/templatevar[councilorSynCap]/value@Name", "h": "a7616332d4", "ko": "의회 의원"}
+{"k": "Naming#namestyles/namestyle[Viceroy Honorific]/templatevars/templatevar[viceroySyn]/value@Name", "h": "5897f39f7b", "ko": "총독"}
+{"k": "Naming#namestyles/namestyle[Viceroy Honorific]/templatevars/templatevar[viceroySynCap]/value@Name", "h": "0923a58419", "ko": "총독"}
+{"k": "Naming#namestyles/namestyle[Governor Honorific]/templatevars/templatevar[viceroySyn]/value@Name", "h": "a7d66620f9", "ko": "주지사"}
+{"k": "Naming#namestyles/namestyle[Governor Honorific]/templatevars/templatevar[viceroySynCap]/value@Name", "h": "a7d66620f9", "ko": "주지사"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templates/template@Name", "h": "d0bfcc1470", "ko": "=wiseAdjective="}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name", "h": "6486af5669", "ko": "박학한"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~2", "h": "be65756cec", "ko": "사려 깊은"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~3", "h": "c3bd776c44", "ko": "슬기로운"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~4", "h": "6f4ce2d935", "ko": "분별 있는"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~5", "h": "23e5763633", "ko": "빈틈없는"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~6", "h": "4932cb7c04", "ko": "지혜로운"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~7", "h": "ae0258ebc4", "ko": "신중한"}
+{"k": "Naming#namestyles/namestyle[Administrator Epithet]/templatevars/templatevar[wiseAdjective]/value@Name~8", "h": "a5b171d72e", "ko": "현명한"}
+{"k": "Naming#namestyles/namestyle[Warden Honorific]/templates/template@Name", "h": "d0b96381ec", "ko": "파수꾼"}
+{"k": "Naming#namestyles/namestyle[Warden Two-Headed Honorific]/templates/template@Name", "h": "e4fc3c4acb", "ko": "파수꾼"}
+{"k": "Naming#namestyles/namestyle[Warden Plural Honorific]/templates/template@Name", "h": "e4fc3c4acb", "ko": "파수꾼"}
+{"k": "Naming#namestyles/namestyle[Merchant Title]/templates/template@Name", "h": "f2fccd8c5b", "ko": "마을 상인"}
+{"k": "Naming#namestyles/namestyle[Merchant Title]/templates/template@Name~2", "h": "de34bdc6cf", "ko": "마을 상인"}
+{"k": "Naming#namestyles/namestyle[Dromad Merchant Title]/templates/template@Name", "h": "892d2e4292", "ko": "드로마드 상인"}
+{"k": "Naming#namestyles/namestyle[Tinker Title]/templates/template@Name", "h": "804e70b8ca", "ko": "마을 땜장이"}
+{"k": "Naming#namestyles/namestyle[Tinker Title]/templates/template@Name~2", "h": "4bd94124c2", "ko": "마을 땜장이"}
+{"k": "Naming#namestyles/namestyle[Apothecary Title]/templates/template@Name", "h": "85e208c467", "ko": "마을 약제사"}
+{"k": "Naming#namestyles/namestyle[Apothecary Title]/templates/template@Name~2", "h": "57eb908ef0", "ko": "마을 약제사"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name", "h": "bd4b01946d", "ko": "으아"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~2", "h": "e7acd25ca0", "ko": "바악"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~3", "h": "7fddc36c34", "ko": "가르"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~4", "h": "79c96b7c15", "ko": "므그"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~5", "h": "c5db7969dc", "ko": "크아"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~6", "h": "3b0fa055ea", "ko": "르그"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~7", "h": "07ab76be99", "ko": "우르"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~8", "h": "fdf943dd85", "ko": "우르르"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name", "h": "606ec6e9bd", "ko": "아아아"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~2", "h": "37ce6edac5", "ko": "아악"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~3", "h": "8bf4bfe199", "ko": "아르그"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~4", "h": "dc6e8df64c", "ko": "가아"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~5", "h": "fc5d4b9117", "ko": "흐흐"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~6", "h": "a52ef05079", "ko": "마악"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~7", "h": "7dd85e2a44", "ko": "르르"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/infixes/infix@Name~8", "h": "e3e58dce4b", "ko": "크르"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/postfixes/postfix@Name~5", "h": "931885e1c1", "ko": "아아!"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/postfixes/postfix@Name~6", "h": "de76570aad", "ko": "우우!"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/postfixes/postfix@Name~7", "h": "f958a02525", "ko": "크아아!!!"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/postfixes/postfix@Name~8", "h": "b37c7b254c", "ko": "르그!"}
+{"k": "Naming#namestyles/namestyle[FuriousConfused]/postfixes/postfix@Name~9", "h": "5932d9733e", "ko": "크르!!"}
+{"k": "Naming#namestyles/namestyle[Agolgot Gyre Wight Honorific]/templates/template@Name", "h": "66393b1ec5", "ko": "관 착유꾼"}
+{"k": "Naming#namestyles/namestyle[Agolgot Gyre Wight Epithet]/templates/template@Name", "h": "ec9b440da8", "ko": "아골고트의"}
+{"k": "Naming#namestyles/namestyle[Bethsaida Gyre Wight Honorific]/templates/template@Name", "h": "758a8cf11b", "ko": "소용돌이 쌍둥이"}
+{"k": "Naming#namestyles/namestyle[Bethsaida Gyre Wight Epithet]/templates/template@Name", "h": "71fed35bb5", "ko": "벳사이다의"}
+{"k": "Naming#namestyles/namestyle[Shug'ruith Gyre Wight Honorific]/templates/template@Name", "h": "be7a6a372d", "ko": "심연의"}
+{"k": "Naming#namestyles/namestyle[Shug'ruith Gyre Wight Epithet]/templates/template@Name", "h": "9945261c29", "ko": "슈그루이스의"}
+{"k": "Naming#namestyles/namestyle[Rermadon Gyre Wight Honorific]/templates/template@Name", "h": "7915459675", "ko": "가스로 빛나는"}
+{"k": "Naming#namestyles/namestyle[Rermadon Gyre Wight Epithet]/templates/template@Name", "h": "4abd1ecb52", "ko": "-레르마돈"}
+{"k": "Naming#namestyles/namestyle[Qas Gyre Wight Title]/templates/template@Name", "h": "8d83eb32f6", "ko": "카스의 신부 들러리"}
+{"k": "Naming#namestyles/namestyle[Qon Gyre Wight Title]/templates/template@Name", "h": "c301ce683d", "ko": "콘의 신부 들러리"}

@@ -1,0 +1,657 @@
+{"k": "HiddenObjects#object[Ehalcodon]/part[Render]@DisplayName", "h": "e843f92494", "ko": "{{M|에할코돈}}"}
+{"k": "HiddenObjects#object[Ehalcodon]/part[Description]@Short", "h": "82559b822c", "ko": "거대한 존재가 시야 위쪽을 가득 채우며 신광을 발한다. 스핀들의 반짝임이 내려앉은 엉덩이가 이 차원의 지성 있는 배경 복사가 빚어낸 생물의 형상을 떠받치고, 넓고 띠무늬가 새겨진 날개는 항성풍을 타고 날아오를 듯 날이 서 있다. 끝으로 =pronouns.possessive= 투과 유리 피부 아래에서 소용돌이치는 이중 홍채빛이 불가능의 초스펙트럼으로 굴절되어 몸 밖으로 코르뉘 나선을 그리며 쏟아져 나온다."}
+{"k": "HiddenObjects#object[Ehalcodon]/part[Honorifics]@Ordinary", "h": "fa9ab42868", "ko": "{{M|별이 빚은}}"}
+{"k": "HiddenObjects#object[Ehalcodon]/part[BlowAwayGas]@Message", "h": "362feea609", "ko": "=subject.T|이= 줄무늬 날개를 퍼덕여 =gas|을= 날려 버렸다!"}
+{"k": "HiddenObjects#object[Ehalcodon]/part[TimeCubeProtection]@Message", "h": "b232d70483", "ko": "=subject.T|이= 시공간 고치 속으로 들어갔다!"}
+{"k": "HiddenObjects#object[Nephal_Starhoof]/part[Render]@DisplayName", "h": "d75f0a61d0", "ko": "별자국 발굽"}
+{"k": "HiddenObjects#object[Prism Girshling]/part[Render]@DisplayName", "h": "12fb0f1dff", "ko": "프리즘 기르시링"}
+{"k": "HiddenObjects#object[Prism Girshling Cresh]/part[Render]@DisplayName", "h": "08dfe2468c", "ko": "프리즘 크레시"}
+{"k": "HiddenObjects#object[LightCircleEhalcodon]/part[Render]@DisplayName", "h": "b1a42e8b0c", "ko": "{{ehalcodon|에할코돈}} 화음의 빛의 고리"}
+{"k": "HiddenObjects#object[LightCircleEhalcodon]/part[Description]@Short", "h": "84dc83216a", "ko": "원시 우주의 항성 폭발 분출물로 이루어진 첨탑들이 영점 주위를 선회하며 비결정론적 신의 무지갯빛 광채 속으로 흐려진다."}
+{"k": "HiddenObjects#object[BaseEaterGreatMachineShrine]/part[Render]@DisplayName", "h": "caddb65306", "ko": "위대한 기계의 사당"}
+{"k": "HiddenObjects#object[BaseEaterGreatMachineShrine]/part[Description]@Short", "h": "ec9923038a", "ko": "대리석으로 빚은 먹는 자들이 위대한 기계와 사제다운 조화를 이루며 무릎을 꿇고, 지렛대를 당기고 수전을 가동해 연산된 의지를 이끌고 또 그 뜻에 이끌린다. 수정 다이오드로 이루어진 연단은 수십만 광년 너머에서 소용돌이치는 행성 문명들을 한눈에 내려다보는 계기판 구실을 한다."}
+{"k": "HiddenObjects#object[Eater Globe]/part[Render]@DisplayName", "h": "0033e68e8c", "ko": "허공에 뜬 지구의"}
+{"k": "HiddenObjects#object[Eater Globe]/part[Description]@Short", "h": "35eacf8e1a", "ko": "높은 부조로 새겨진 모래빛 주름과 옹이 형상들이 구체 모형의 사파이어 표면을 왕관처럼 덮고 있다. 축척의 대비, 바다와 육지의 비율, 그리고 이런 물건을 고안하는 데 동원된 집단적 지혜를 마주하면 현기증이 인다."}
+{"k": "HiddenObjects#object[BaseSpindleSupport]/part[Render]@DisplayName", "h": "a2e3b5c2fb", "ko": "결속 팔"}
+{"k": "HiddenObjects#object[BaseSpindleSupport]/part[Description]@Short", "h": "dd38047688", "ko": "테두리 달린 원초강 닻이 가늘어지는 쟈우스의 띠를 낮은 대지 지점에 단단히 고정하고 있다."}
+{"k": "HiddenObjects#object[Spindle Ribbon]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[Spindle Ribbon]/part[Description]@Short", "h": "87dc44d42c", "ko": "종이 두께로 깎아 낸 탄소 티끌의 기포 진 띠가 고정 장치에 맞물려 빗질하듯 스치더니, 하늘을 향해 점점 가늘어지며 무 속으로 사라진다."}
+{"k": "HiddenObjects#object[Left Spindle Ribbon]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[Right Spindle Ribbon]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[Spindle Ribbon Top]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[Spindle Ribbon Top]/part[Description]@Short", "h": "87dc44d42c", "ko": "종이 두께로 깎아 낸 탄소 티끌의 기포 진 띠가 고정 장치에 맞물려 빗질하듯 스치더니, 하늘을 향해 점점 가늘어지며 무 속으로 사라진다."}
+{"k": "HiddenObjects#object[Left Spindle Ribbon Top]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[Right Spindle Ribbon Top]/part[Render]@DisplayName", "h": "1c1fb291aa", "ko": "그래핀 띠"}
+{"k": "HiddenObjects#object[TerrainCosmos]/part[Render]@DisplayName", "h": "55169c44d5", "ko": "보석 박힌 우주"}
+{"k": "HiddenObjects#object[TerrainCosmos]/part[Description]@Short", "h": "47496f3f33", "ko": "시야 절두체가 별빛 촛불의 무지개 모자이크로 가득 찬다. 아득한 심연 너머 티끌의 섬들이 그 빛을 부드럽게 누그러뜨리고, 빛점들은 방추처럼 번뜩이며 깜빡인다. 하나의 조망으로 마주한 그 너비는 의식을 압도하고, 정신은 헤아릴 수 없는 화소들을 온전한 플라톤적 형상으로 환원하려 분주히 움직인다."}
+{"k": "HiddenObjects#object[TerrainWorld]/part[Render]@DisplayName", "h": "cba0a18ec8", "ko": "푸른 구슬 세계"}
+{"k": "HiddenObjects#object[TerrainWorld]/part[Description]@Short", "h": "8959aec70e", "ko": "거대한 빙붕이 녹아내려 사파이어빛 바다를 채우고, 그 물결은 떠다니는 현무암과 석회의 벌집 지형을 적신다. 이 높은 곳에서는 수백만 줄기의 흐르는 등고선이 해안선 무늬를 이루며, 그 하나하나가 달팽이나 나무, 혹은 벼농사꾼의 한 분기군을 품고 있을지도 모른다."}
+{"k": "HiddenObjects#object[TerrainHalo]/part[Render]@DisplayName", "h": "9837c09c74", "ko": "대기의 후광"}
+{"k": "HiddenObjects#object[TerrainHalo]/part[Description]@Short", "h": "9ae6909df8", "ko": "대기의 솜털 같은 기운이 구슬 위를 소용돌이치며, 끝없는 계절 속에서 겹쳐지고 흩어지기를 되풀이한다. 타는 듯한 바닷바람이 부드러운 산들바람으로 식어 가며, 숨 쉬는 세계의 생명 리듬을 엮어 낸다."}
+{"k": "HiddenObjects#object[TerrainExtrasolarFungi]/part[Render]@DisplayName", "h": "b59148c641", "ko": "태양계 밖 균류"}
+{"k": "HiddenObjects#object[TerrainExtrasolarFungi]/part[Description]@Short", "h": "3a74d40a12", "ko": "짙고 기이한 빛깔을 띤 거대한 자실체들이 해면 갈래에 달라붙어 포자를 내뿜는다. 포자들은 스핀들 밧줄의 정전기를 향해 휘어지며 날아올라 반짝이는 가루처럼 흩뿌려진다."}
+{"k": "HiddenObjects#object[TerrainSolarRibbon]/part[Render]@DisplayName", "h": "791564019d", "ko": "태양 띠"}
+{"k": "HiddenObjects#object[TerrainSolarRibbon]/part[Description]@Short", "h": "d18e856e0a", "ko": "햇빛에 취한 납작한 도체의 초타원들이 땋은 띠를 빈틈없이 메우고 있다. 그 띠는 햇빛과 반사되어 흘러내리는 빛을 가장 잘 받아내도록 휘어져 있다."}
+{"k": "HiddenObjects#object[TerrainSpindleTether]/part[Render]@DisplayName", "h": "659f758faf", "ko": "스핀들 밧줄"}
+{"k": "HiddenObjects#object[TerrainSpindleTether]/part[Description]@Short", "h": "309467d069", "ko": "기포 진 마노의 띠가 북쪽으로 휘어져 구름의 우물 속으로 곤두박질치며, 아래쪽 기울어진 대륙붕과 어우러져 흐려진다."}
+{"k": "HiddenObjects#object[TerrainSpindleTether]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainSpindleTether]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainSkyBridge]/part[Render]@DisplayName", "h": "3639110eec", "ko": "남향 다리"}
+{"k": "HiddenObjects#object[TerrainSkyBridge]/part[Description]@Short", "h": "a965928d04", "ko": "아래층 굴의 그늘진 어스름에서 남쪽으로 뻗은 다리가 창공을 가로질러 솟아오르며, 발아래 햇빛을 품은 바다가 그 밑면을 비춘다."}
+{"k": "HiddenObjects#object[TerrainSurfaceStratum]/part[Render]@DisplayName", "h": "5b7ba7fd6d", "ko": "겉층"}
+{"k": "HiddenObjects#object[TerrainSurfaceStratum]/part[Description]@Short", "h": "d9398e370c", "ko": "섬유질이 짙은 복합재 판들이 겹겹이 깎여 나가, 높은 궤도의 폴리스들이 들어설 평탄한 주름 지반을 이룬다."}
+{"k": "HiddenObjects#object[TerrainSuperStratum]/part[Render]@DisplayName", "h": "2bff7936aa", "ko": "위층"}
+{"k": "HiddenObjects#object[TerrainSuperStratum]/part[Description]@Short", "h": "43b46227fb", "ko": "네모지게 깎인 섬유질 복합재가 셰바 너머 북쪽으로 솟아올라, 높은 메사에서 낮은 선반 단층을 비스듬히 내려다보는 시야를 열어 준다."}
+{"k": "HiddenObjects#object[TerrainUnderstratum]/part[Render]@DisplayName", "h": "729190436c", "ko": "아래층"}
+{"k": "HiddenObjects#object[TerrainUnderstratum]/part[Description]@Short", "h": "e5fd83bf87", "ko": "햇볕을 쬐는 겉면 폴리스 아래로, 속이 빈 거대한 섬유질 동굴들이 지도로 그릴 수 없는 미궁을 이루며 화석화된 하층 문화의 천년기를 품고 있다."}
+{"k": "HiddenObjects#object[TerrainShatteredStratum]/part[Render]@DisplayName", "h": "07aa3378db", "ko": "부서진 층"}
+{"k": "HiddenObjects#object[TerrainShatteredStratum]/part[Description]@Short", "h": "52548c07a9", "ko": "거대 버팀목들이 껍질째 벗겨져 해진 복합재 밧줄로 얽힌 채, 시간의 폭력에 산산이 부서져 공기 없는 진공 속에 얼어붙어 있다."}
+{"k": "HiddenObjects#object[TerrainUnderhorn]/part[Render]@DisplayName", "h": "51f5f511a9", "ko": "아랫뿔"}
+{"k": "HiddenObjects#object[TerrainUnderhorn]/part[Description]@Short", "h": "3a8a784fba", "ko": "초전도 은이 박쥐처럼 낮은 층 아래에 매달려 드리우고, 발아래 들끓는 부식토층을 향해 신호를 쏜다."}
+{"k": "HiddenObjects#object[TerrainMoverRail]/part[Render]@DisplayName", "h": "4292b3e7bc", "ko": "이동차 선로"}
+{"k": "HiddenObjects#object[TerrainMoverRail]/part[Description]@Short", "h": "05903e447c", "ko": "초전도 목재로 짠 긴 선로가 북셰바를 가로지르며, 자기 부상으로 이동차를 하늘로 굽은 정거장까지 실어 나른다."}
+{"k": "HiddenObjects#object[TerrainMoverStop]/part[Render]@DisplayName", "h": "74f073ceb2", "ko": "이동차 정거장"}
+{"k": "HiddenObjects#object[TerrainMoverStop]/part[Description]@Short", "h": "8e1a70eb21", "ko": "걸쇠 마름모가 이동차 가마의 다리와 자기적으로 맞물려 잠기며, 행차의 의례를 마무리한다."}
+{"k": "HiddenObjects#object[TerrainMoverStopRuined]/part[Render]@DisplayName", "h": "e9abf11093", "ko": "무너진 이동차 정거장"}
+{"k": "HiddenObjects#object[TerrainMoverStopRuined]/part[Description]@Short", "h": "ff073f5c79", "ko": "걸쇠는 터져 열리고 자기 전하는 바깥으로 흘러나가, 더는 이동차를 붙잡아 둘 수 없다."}
+{"k": "HiddenObjects#object[TerrainArrivarium]/part[Render]@DisplayName", "h": "bb9e3e103a", "ko": "도착의 전당"}
+{"k": "HiddenObjects#object[TerrainArrivarium]/part[Description]@Short", "h": "393ca81205", "ko": "스핀들 밧줄의 셰바 쪽 끝자락이 도착실의 잠금장치에 단단히 물려 있다. 안정화 공이들이 징을 울려, 지반 고정 궤도에 선 셰바들의 진동 편차를 고르게 가라앉힌다."}
+{"k": "HiddenObjects#object[TerrainArrivarium]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainArrivarium]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainEarthGate]/part[Render]@DisplayName", "h": "380bf2a5b1", "ko": "대지의 문"}
+{"k": "HiddenObjects#object[TerrainEarthGate]/part[Description]@Short", "h": "6f77284310", "ko": "어깨 꺾인 아치와 대문이 지상의 나무와 모래에서 별의 횃대로, 또 그 반대로 흐르는 길을 형상화한다. 통과 과수원의 대문 발치에서는 선조의 거대한 셰일 석판들이 의례용 그릇들을 빙 둘러싸고 있다."}
+{"k": "HiddenObjects#object[TerrainEarthGate]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainEarthGate]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainEarthGateFlank]/part[Render]@DisplayName", "h": "380bf2a5b1", "ko": "대지의 문"}
+{"k": "HiddenObjects#object[TerrainEarthGateFlank]/part[Description]@Short", "h": "6f77284310", "ko": "어깨 꺾인 아치와 대문이 지상의 나무와 모래에서 별의 횃대로, 또 그 반대로 흐르는 길을 형상화한다. 통과 과수원의 대문 발치에서는 선조의 거대한 셰일 석판들이 의례용 그릇들을 빙 둘러싸고 있다."}
+{"k": "HiddenObjects#object[TerrainEarthGateFlank]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainEarthGateFlank]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainTifaret]/part[Render]@DisplayName", "h": "23630815ea", "ko": "티파레트 곶"}
+{"k": "HiddenObjects#object[TerrainTifaret]/part[Description]@Short", "h": "4c1c7c1a9e", "ko": "신노로트들이 한가운데에서 교차하며, 푸른 회당 안 황금 황도의 운행을 타고 북셰바의 심장부를 오가는 이동차들을 끌어올리고 내보낸다."}
+{"k": "HiddenObjects#object[TerrainTifaret]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainTifaret]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainNorthernArk]/part[Render]@DisplayName", "h": "cc34b1ea12", "ko": "북방 방주"}
+{"k": "HiddenObjects#object[TerrainNorthernArk]/part[Description]@Short", "h": "b378416440", "ko": "노파 구역은 초두뇌를 지키고자 먼지구름 지느러미를 위층에 용접하고 미궁석으로 미로를 둘렀다. 그 전자기 우리이자 양자 신전 안에서, 대시아흐의 꿈틀거림이 비결정론적 코어로부터 흘러넘친다."}
+{"k": "HiddenObjects#object[TerrainNorthernArk]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainNorthernArk]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainStarfarersQuay]/part[Render]@DisplayName", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "HiddenObjects#object[TerrainStarfarersQuay]/part[Description]@Short", "h": "ad152f2288", "ko": "한때 천 갈래 별의 백성 길의 배꼽을 덮었던 높은 돔 아래로 무카르나스가 쏟아져 내린다. 이제는 노래하는 종소리만이 생명의 응답 없는 경기장에 울려 퍼진다."}
+{"k": "HiddenObjects#object[TerrainStarOrchidTemple]/part[Render]@DisplayName", "h": "7a3616aee3", "ko": "별난초 사원"}
+{"k": "HiddenObjects#object[TerrainStarOrchidTemple]/part[Description]@Short", "h": "109510c818", "ko": "별배의 배기열에 구워진 외계 석회 첨탑 정원이 낮은 다차 위로 우뚝 드리운다. 층층이 쌓인 대척점 주랑 너머로 수련이 난간을 타고 올라 제 모습을 엿본다. 이곳은 관문의 터다."}
+{"k": "HiddenObjects#object[TerrainGreatMachineTemple]/part[Render]@DisplayName", "h": "e26f67322c", "ko": "위대한 기계의 사원"}
+{"k": "HiddenObjects#object[TerrainGreatMachineTemple]/part[Description]@Short", "h": "89d1008abf", "ko": "별에서 얻은 금속으로 만든 톱니바퀴들이 돛자락에 가려진 채 느리게 돌며 대륙 규모의 주판 양옆을 지킨다. 기름이 타올라 기능성 신전을 밝히니, 이곳은 72중 평화의 회당이자 그 칙령을 굴리는 기관이기도 하다."}
+{"k": "HiddenObjects#object[TerrainGreatMachineTemple]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainGreatMachineTemple]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainDarkMatterMast]/part[Render]@DisplayName", "h": "1ac28dc3f0", "ko": "암흑물질 돛대"}
+{"k": "HiddenObjects#object[TerrainDarkMatterMast]/part[Description]@Short", "h": "74a756763d", "ko": "빛을 비껴 보내는 묵직한 물질로 깎은 높은 돛대들이 국부 성단 곳곳의 우주항 위로 세워졌다. 그리하여 지맥이 휘어지고 유동하는 문화의 새 물길이 열렸다."}
+{"k": "HiddenObjects#object[TerrainStarshipMoor]/part[Render]@DisplayName", "h": "be57a714fc", "ko": "별배 계류장"}
+{"k": "HiddenObjects#object[TerrainStarshipMoor]/part[Description]@Short", "h": "e4b70cf49f", "ko": "허공을 찌르는 거대한 부두마다 별배 격납고가 점점이 박혀 있고, 허물어져 가는 대리석 대로가 격자로 가로지른다. 사분구 돔 너머로 보석 박힌 우주가 반짝인다."}
+{"k": "HiddenObjects#object[TerrainObservationLune]/part[Render]@DisplayName", "h": "81ca5f106b", "ko": "관측 활꼴"}
+{"k": "HiddenObjects#object[TerrainObservationLune]/part[Description]@Short", "h": "e0303aef19", "ko": "거품 낀 왕국의 신화적 사건 흐름을 들여다보고자, 점술 액체를 담은 거대한 원통이 층에 멍에처럼 결박되어 있다."}
+{"k": "HiddenObjects#object[TerrainObservationLune]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainObservationLune]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainObservationLune R]/part[Render]@DisplayName", "h": "81ca5f106b", "ko": "관측 활꼴"}
+{"k": "HiddenObjects#object[TerrainQor]/part[Render]@DisplayName", "h": "afb673a3c5", "ko": "코르 왕국"}
+{"k": "HiddenObjects#object[TerrainQor]/part[Description]@Short", "h": "3d42ce839d", "ko": "먹는 자들은 무슨 뜻으로 동화 속 백성을 길러 내어, 그들의 깃발이 수정 우주 전체 위에 나부낀다고 믿게 두었을까. 그런 뜻이 있었더라도 이미 잊혔다."}
+{"k": "HiddenObjects#object[TerrainQor]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainQor]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainMotedForest]/part[Render]@DisplayName", "h": "321dbf45b6", "ko": "티끌 숲"}
+{"k": "HiddenObjects#object[TerrainMotedForest]/part[Description]@Short", "h": "59e0ec39bc", "ko": "별가루 티끌이 마법의 수관 사이로 비처럼 내려 바람에 소용돌이친다. 티끌들은 거품 속 빛을 굴절시켜 눈에 보이지 않는 빛깔로 스며들며, 촉촉하고 더없이 보드라운 잎을 단 나무들을 토닥인다."}
+{"k": "HiddenObjects#object[TerrainLakeAvalon]/part[Render]@DisplayName", "h": "a26a1e43dc", "ko": "아발론 호수"}
+{"k": "HiddenObjects#object[TerrainLakeAvalon]/part[Description]@Short", "h": "674facec2e", "ko": "신성한 호수의 수면이 숲의 주술적 노랫소리를 잠재우고 거대한 달을 비춘다. 사파이어빛 바다와 재의 대륙이 물결의 투영 속에서 떨고 있다."}
+{"k": "HiddenObjects#object[TerrainGlassDome]/part[Render]@DisplayName", "h": "07c2cb4e38", "ko": "유리 돔"}
+{"k": "HiddenObjects#object[TerrainGlassDome]/part[Description]@Short", "h": "597453bf8f", "ko": "거대한 캡슐(외벽이자 세계의 표피)은 겉모습이 아니라 진실 속에서 왕국을 품으며, 왕국과 그 왕의 관계를 뒤집어 놓는다."}
+{"k": "HiddenObjects#object[TerrainSeedVault]/part[Render]@DisplayName", "h": "35e61553ad", "ko": "씨앗 금고"}
+{"k": "HiddenObjects#object[TerrainSeedVault]/part[Description]@Short", "h": "16f519689b", "ko": "벽화가 그려진 수조들 안에 지상 식물상의 천년기를 보존하는 거대한 액체 생물 은행이 담겨 있다. 그곳에 새겨진 식물 색인은 문화의 이동을 비추는 동시에 예견한다. 늪지 주민들은 기름진 흙을 좇아 강을 거슬러 오르다가, 육식성 계통군이 번성하면 협곡으로 물러난다."}
+{"k": "HiddenObjects#object[TerrainSeedVault]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainSeedVault]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainConsulate]/part[Render]@DisplayName", "h": "34e736f643", "ko": "삼각자리 영사관"}
+{"k": "HiddenObjects#object[TerrainConsulate]/part[Description]@Short", "h": "65aaf2ba00", "ko": "나선형 삼각 첨탑 장식은 이 성단에 위상을 안겨 준 흐르는 성군을 형상화한다. 알파, 베트, 달렛은 은하핵에서 솟아나 꽃을 피우고, 위대한 기계의 같은 황도 궤적을 따라 나아가며, 장차 맺어질 결합을 기도와 놀이로 불러낼 열 명의 꽃잎 존재를 보냈다."}
+{"k": "HiddenObjects#object[TerrainConsulate]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainConsulate]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainConsulate U]/part[Render]@DisplayName", "h": "34e736f643", "ko": "삼각자리 영사관"}
+{"k": "HiddenObjects#object[TerrainConsulate U]/part[Description]@Short", "h": "65aaf2ba00", "ko": "나선형 삼각 첨탑 장식은 이 성단에 위상을 안겨 준 흐르는 성군을 형상화한다. 알파, 베트, 달렛은 은하핵에서 솟아나 꽃을 피우고, 위대한 기계의 같은 황도 궤적을 따라 나아가며, 장차 맺어질 결합을 기도와 놀이로 불러낼 열 명의 꽃잎 존재를 보냈다."}
+{"k": "HiddenObjects#object[TerrainConsulate U]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainConsulate U]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore L]/part[Render]@DisplayName", "h": "24a185b375", "ko": "자이 에그레고르"}
+{"k": "HiddenObjects#object[TerrainJyEgregore L]/part[Description]@Short", "h": "ee49d47be2", "ko": "기이한 사념체가 잊힌 국부 지성의 흐름에서 깨어나, 표면의 자외선 욕조 속에 해면 같은 사람 모양 혹으로 웅크려 앉았다. 오래전에 바싹 말라 버린 내장 덩어리는 시간의 바이스에 짓눌려 종이 펄프와 다름없는 모습으로 굳어 있다."}
+{"k": "HiddenObjects#object[TerrainJyEgregore L]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore L]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore C]/part[Render]@DisplayName", "h": "24a185b375", "ko": "자이 에그레고르"}
+{"k": "HiddenObjects#object[TerrainJyEgregore C]/part[Description]@Short", "h": "ee49d47be2", "ko": "기이한 사념체가 잊힌 국부 지성의 흐름에서 깨어나, 표면의 자외선 욕조 속에 해면 같은 사람 모양 혹으로 웅크려 앉았다. 오래전에 바싹 말라 버린 내장 덩어리는 시간의 바이스에 짓눌려 종이 펄프와 다름없는 모습으로 굳어 있다."}
+{"k": "HiddenObjects#object[TerrainJyEgregore C]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore C]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore R]/part[Render]@DisplayName", "h": "24a185b375", "ko": "자이 에그레고르"}
+{"k": "HiddenObjects#object[TerrainJyEgregore R]/part[Description]@Short", "h": "ee49d47be2", "ko": "기이한 사념체가 잊힌 국부 지성의 흐름에서 깨어나, 표면의 자외선 욕조 속에 해면 같은 사람 모양 혹으로 웅크려 앉았다. 오래전에 바싹 말라 버린 내장 덩어리는 시간의 바이스에 짓눌려 종이 펄프와 다름없는 모습으로 굳어 있다."}
+{"k": "HiddenObjects#object[TerrainJyEgregore R]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainJyEgregore R]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainDishHorn]/part[Render]@DisplayName", "h": "311ac2088c", "ko": "접시 뿔"}
+{"k": "HiddenObjects#object[TerrainDishHorn]/part[Description]@Short", "h": "49bd5e411a", "ko": "포물선 집신판이 우주의 아득한 너비에서 날아온 신호를 받아 울림 나팔로 되불러 보낸다."}
+{"k": "HiddenObjects#object[TerrainTerrarium]/part[Render]@DisplayName", "h": "777a916f24", "ko": "테라리움"}
+{"k": "HiddenObjects#object[TerrainTerrarium]/part[Description]@Short", "h": "6b72dc5370", "ko": "지상 식물과 외계의 풀나무가 온실 거품 속에서 무성히 자라난다. 뿌리는 섬유질 층을 주무르듯 파고들고, 잎사귀는 허공 너머 해를 향해 고개를 내민다."}
+{"k": "HiddenObjects#object[TerrainShatteredTerrarium]/part[Render]@DisplayName", "h": "18011a2f58", "ko": "깨진 테라리움"}
+{"k": "HiddenObjects#object[TerrainShatteredTerrarium]/part[Description]@Short", "h": "5cc4e00eed", "ko": "깨진 진공 유리 틈으로 걸러지지 않은 햇빛과 먼지, 포자 군체가 밀려들면서, 드러난 식물상이 기이한 혹과 온갖 변이에 시달리고 있다."}
+{"k": "HiddenObjects#object[TerrainFarmShelf]/part[Render]@DisplayName", "h": "7722e23563", "ko": "자외선 재배 선반"}
+{"k": "HiddenObjects#object[TerrainFarmShelf]/part[Description]@Short", "h": "0312bc3068", "ko": "거대한 흙더미를 계단식으로 깎아, 허공에 뿌리내리고 태양 빛의 온 스펙트럼을 마시도록 개량한 작물을 심었다."}
+{"k": "HiddenObjects#object[TerrainNorthForum]/part[Render]@DisplayName", "h": "bf419de4d9", "ko": "북쪽 광장"}
+{"k": "HiddenObjects#object[TerrainNorthForum]/part[Description]@Short", "h": "f2d3489c96", "ko": "개선문 날실과 시장 돔들이 포장된 위층 골짜기를 따라 늘어서 있다. 메디나와 노파 구역의 먹는 자들이 이곳에서 순환 의례를 벌이곤 했다."}
+{"k": "HiddenObjects#object[TerrainNorthForum]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainNorthForum]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainSheshDacha]/part[Render]@DisplayName", "h": "4905c2b706", "ko": "셰시 다차"}
+{"k": "HiddenObjects#object[TerrainSheshDacha]/part[Description]@Short", "h": "3456623892", "ko": "별의 왕래로 아래 메디나가 붐비고 먹는 자들이 위쪽에서 더 많은 시간을 보내려 들자, 셰시 카님의 둥근 지붕 별장들이 무더기로 돋아났다."}
+{"k": "HiddenObjects#object[TerrainShevaDacha]/part[Render]@DisplayName", "h": "3097ed9356", "ko": "셰바 다차"}
+{"k": "HiddenObjects#object[TerrainShevaDacha]/part[Description]@Short", "h": "32b934fc92", "ko": "별장들이 셰시 카님을 가득 메우자, 뒤늦게 위로 올라온 이들과 변방을 채우던 별의 백성들이 거품 남쪽, 북부 대륙의 판벽 장막 절벽을 바짝 껴안은 셰바에 터전을 잡았다."}
+{"k": "HiddenObjects#object[TerrainLowMedina]/part[Render]@DisplayName", "h": "51e2c67f9a", "ko": "아래 메디나"}
+{"k": "HiddenObjects#object[TerrainLowMedina]/part[Description]@Short", "h": "247e1eb1f7", "ko": "겉층의 낡고 구획된 폴리스들은 서약단 이전의 태고적에 쟈우스를 타고 올라온 먹는 자 씨족과 길드의 터전이었다. 그들은 이곳에서 초창기 별의 화물을 실어 나르며, 스스로 몸을 끌어올려 벗어난 저 푸른 대리석 구슬을 날것의 경이 속에 내려다보았다."}
+{"k": "HiddenObjects#object[TerrainHighMedina]/part[Render]@DisplayName", "h": "5547e2b1fe", "ko": "위 메디나"}
+{"k": "HiddenObjects#object[TerrainHighMedina]/part[Description]@Short", "h": "e811116e3c", "ko": "초기 먹는 자들이 아래 메디나에 자리 잡기도 전, 방주에 지상 유전체를 실어 머나먼 하늘에 씨앗을 뿌릴 채비를 하던 시절에, 쟈우스 건설을 둘러싼 신정 정치와 신화적 산문 논쟁 속에서 최초의 폴리스들이 일어섰다. 어찌 된 영문인지 그들은 여전히 서 있다."}
+{"k": "HiddenObjects#object[TerrainBazaarOfSamech]/part[Render]@DisplayName", "h": "878d746a51", "ko": "사메크의 시장"}
+{"k": "HiddenObjects#object[TerrainBazaarOfSamech]/part[Description]@Short", "h": "886cfb5769", "ko": "우주항의 바람 그늘 아래 대장터의 절충식 아케이드가 솟아 있다. 시장은 예순 별의 풍요를 천막 회랑 속에 빽빽이 채워 넣었다. 십억 올 융단, 소달구지에 실린 거대 연산기, 독이 든 향수, 그리고 차가운 복숭아가 그 안에 있었다."}
+{"k": "HiddenObjects#object[TerrainBazaarOfSamech]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainBazaarOfSamech]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[TerrainOutworldVault]/part[Render]@DisplayName", "h": "889aea7e0e", "ko": "외계 금고"}
+{"k": "HiddenObjects#object[TerrainOutworldVault]/part[Description]@Short", "h": "0cf0e67029", "ko": "별의 백성이 바친 가장 값진 예물들은 다이아몬드화 제타크롬과 관으로 끌어온 정지장 금고에 보관되었다. 이동차에서 바라보는 시야만으로는 시간의 이온화가 옛 은행의 이 시공간 방책을 약화시켰는지 짐작할 길 없다."}
+{"k": "HiddenObjects#object[TerrainTelescope]/part[Render]@DisplayName", "h": "4b17a9e606", "ko": "점치는 뿔"}
+{"k": "HiddenObjects#object[TerrainTelescope]/part[Description]@Short", "h": "5bb87fa83c", "ko": "나팔관과 그 안의 거대한 벌집 거울은 이 차원과 이웃 차원의 가장 아득한 끝자락에서 촉촉한 빛을 거두어 들인다. 먹는 자들은 이것으로 우주 탄생의 첫 순간과, 그보다 앞선 영겁의 세월을 들여다보았다."}
+{"k": "HiddenObjects#object[TerrainForceCore]/part[Render]@DisplayName", "h": "55ea163f12", "ko": "역장핵"}
+{"k": "HiddenObjects#object[TerrainForceCore]/part[Description]@Short", "h": "f1e5883639", "ko": "기계 우리들이 후류에서 빨아들여 국부 시공간을 빚는 데 쓰는 날것의 힘을 저장한다. 간혹 비수학적 요동이 일어나면 푸시톤이 빠져나가 옆 차원 은하의 광선을 코어 한복판에 내리꽂기도 한다."}
+{"k": "HiddenObjects#object[TerrainForceCore R]/part[Render]@DisplayName", "h": "55ea163f12", "ko": "역장핵"}
+{"k": "HiddenObjects#object[TerrainForceCore R]/part[Description]@Short", "h": "f1e5883639", "ko": "기계 우리들이 후류에서 빨아들여 국부 시공간을 빚는 데 쓰는 날것의 힘을 저장한다. 간혹 비수학적 요동이 일어나면 푸시톤이 빠져나가 옆 차원 은하의 광선을 코어 한복판에 내리꽂기도 한다."}
+{"k": "HiddenObjects#object[OmniForcefield]/part[Render]@DisplayName", "h": "1693e7dae6", "ko": "역장 장벽"}
+{"k": "HiddenObjects#object[OmniForcefield]/part[Description]@Short", "h": "38f9b878d7", "ko": "전위가 자홍빛 육각 그물망으로 편광되어 위상 스펙트럼의 모든 층에 맞물려 있다. 어떤 물체도 예외 없이 가로막힌다."}
+{"k": "HiddenObjects#object[Fluent Lock]/part[Render]@DisplayName", "h": "fe3abae0fe", "ko": "유체 자물쇠"}
+{"k": "HiddenObjects#object[Fluent Lock]/part[Description]@Short", "h": "afa6d42204", "ko": "요변성 유체 한 방울이 구심력에 이끌려 수반 아래로 내려앉는다. 짝을 이룬 잠금장치들과 맞물려 움직이며 북셰바를 정지 궤도에 안정시키고 1g의 주변 압력을 모사한다."}
+{"k": "HiddenObjects#object[Fluent Lock]/part[ChargeSink]@NameForStatus", "h": "aa94a6c218", "ko": "궤도 안정화"}
+{"k": "HiddenObjects#object[Phasic Screw]/part[Render]@DisplayName", "h": "6d3a33d336", "ko": "위상 나사"}
+{"k": "HiddenObjects#object[Phasic Screw]/part[Description]@Short", "h": "696f56ad6e", "ko": "석영질 판들이 자극 둘레를 날카로운 나선형으로 회전한다. 거울 같은 그 면들이 옆 차원에서 날아든 입자를 약해진 간극 주머니 너머로 반사하며, 에너지의 일부를 포획한다."}
+{"k": "HiddenObjects#object[Phasic Screw]/part[ChargeSink]@NameForStatus", "h": "8b91aaeb39", "ko": "초차원 회전기"}
+{"k": "HiddenObjects#object[Circumcestral Eater Monument]/part[Render]@DisplayName", "h": "41c7156865", "ko": "환조상 기념비"}
+{"k": "HiddenObjects#object[Circumcestral Eater Monument]/part[Description]@Short", "h": "1f63f64f22", "ko": "조각된 거석의 형상이 마음속 비좁은 통로에 잊혀 있던 신경세포 무리를 전율시키며, 최초의 사유가 싹트던 아득한 과거의 문턱과 불현듯 맞닿게 한다. 이내 시간의 땋은 가닥 위에서 어느 방향을 기억하고 있는 것인지 모호한 의심이 스며든다."}
+{"k": "HiddenObjects#object[Eater Mounted Monument]/part[Render]@DisplayName", "h": "2c80452e1e", "ko": "신성한 트러스"}
+{"k": "HiddenObjects#object[Eater Mounted Monument]/part[Description]@Short", "h": "9d60eb9f9a", "ko": "신성한 판권기가 삼각형 진열대 위에 모셔져 있어, 소수의 주기에 맞추어 의례와 우상 숭배적 성찰의 발길이 닿는다."}
+{"k": "HiddenObjects#object[ShevaBrazier]/part[Render]@DisplayName", "h": "49e327fab4", "ko": "허공에 뜬 화로"}
+{"k": "HiddenObjects#object[ShevaBrazier]/part[Description]@Short", "h": "ae70cc63c0", "ko": "우주 태초의 별 찌꺼기가 난초빛과 쪽빛을 띠며 타오른다."}
+{"k": "HiddenObjects#object[ShevaBrazierGreen]/part[Description]@Short", "h": "b72c661c81", "ko": "우주 태초의 별 찌꺼기가 나뭇잎빛과 공작석빛을 띠며 타오른다."}
+{"k": "HiddenObjects#object[ChevronWall]/part[Render]@DisplayName", "h": "39d65fce59", "ko": "크롬 히부르"}
+{"k": "HiddenObjects#object[ChevronWall]/part[Description]@Short", "h": "0fd85cc18a", "ko": "안드로메다의 채석장에서 별항해로 실어 온 아주룸을 크롬으로 담금질하고, 천궁을 떠받치도록 치베르의 의례 형상으로 깎아냈다."}
+{"k": "HiddenObjects#object[BaseShevaHydraulicPipe]/part[Render]@DisplayName", "h": "a9e0b2e6aa", "ko": "장식 관"}
+{"k": "HiddenObjects#object[BaseShevaHydraulicPipe]/part[Description]@Short", "h": "102bdd0ef1", "ko": "서른 태양 세계의 녹인 모래를 위상학적으로 불가능한 형상으로 불어 빚고, 별 없는 금으로 된 마감 장식을 씌웠다."}
+{"k": "HiddenObjects#object[Eater Sign 1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "HiddenObjects#object[Eater Sign 1]/part[Description]@Short", "h": "ace97eb4f1", "ko": "별불꽃 성상이 홀로그램 청동 판 위를 뛰어다닌다."}
+{"k": "HiddenObjects#object[Eater Sign 1]/part[Chat]@Says", "h": "aae95c83e1", "ko": "서쪽으로, 파편 방면"}
+{"k": "HiddenObjects#object[Eater Sign 2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "HiddenObjects#object[Eater Sign 2]/part[Description]@Short", "h": "ace97eb4f1", "ko": "별불꽃 성상이 홀로그램 청동 판 위를 뛰어다닌다."}
+{"k": "HiddenObjects#object[Eater Sign 2]/part[Chat]@Says", "h": "279863a372", "ko": "동쪽으로, 티파레트 곶의 이동차 방면"}
+{"k": "HiddenObjects#object[Eater Sign 3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "HiddenObjects#object[Eater Sign 3]/part[Description]@Short", "h": "ace97eb4f1", "ko": "별불꽃 성상이 홀로그램 청동 판 위를 뛰어다닌다."}
+{"k": "HiddenObjects#object[Eater Sign 3]/part[Chat]@Says", "h": "172520cd11", "ko": "동쪽으로, 부두 방면"}
+{"k": "HiddenObjects#object[StationWall]/part[Render]@DisplayName", "h": "544d35362e", "ko": "정거장 벽"}
+{"k": "HiddenObjects#object[MotedAir]/part[Render]@DisplayName", "h": "67aacba2e4", "ko": "우주의 진공"}
+{"k": "HiddenObjects#object[MotedAir]/part[Description]@Short", "h": "312939256e", "ko": "무지갯빛 광자가 백만 년의 장정을 마치고 이곳 공허의 낮은 압력 속에 다다른다."}
+{"k": "HiddenObjects#object[MotedAir]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[VacuumEdgeGlassWall]/part[Render]@DisplayName", "h": "83b3dbd1a8", "ko": "진공 경계 유리"}
+{"k": "HiddenObjects#object[VacuumEdgeGlassWall]/part[Description]@Short", "h": "acfa7ec2fc", "ko": "중성자별 궤도의 압력 농장에서 돌 아닌 돌을 갈아 얻은 모래를 별배의 배기열로 압착 소성해 깨지지 않는 투명한 유리판으로 빚어냈다. 별빛 띠가 흐르는 공허를 비추면서도 그 위협을 막아 준다."}
+{"k": "HiddenObjects#object[QuantumReverbLightRail]/part[Render]@DisplayName", "h": "bc73139a2d", "ko": "빛 레일건"}
+{"k": "HiddenObjects#object[Fromshunter]/part[Render]@DisplayName", "h": "6b0ea874e5", "ko": "방출 선로 전환기"}
+{"k": "HiddenObjects#object[Fromshunter]/part[Description]@Short", "h": "6862d6953a", "ko": "화승 광선이 최근 지맥에 각인된 생물의 윤곽을 따라 그린 뒤 표본을 뒤섞어 진정한 무작위 결과를 빚어낸다. 수천 년의 세월과 무량대수의 비트가 홀로그램 현재의 병목을 지나 하나로 스러진다."}
+{"k": "HiddenObjects#object[ProjectileFromShunter]/part[Render]@DisplayName", "h": "1524d1934c", "ko": "{{o|이탈 광선}}"}
+{"k": "HiddenObjects#object[ProjectileFromShunter]/part[Projectile]@PassByVerb", "h": "30dcfaef37", "ko": "형체를 흩뜨리며 스쳐 지나갔다"}
+{"k": "HiddenObjects#object[ProjectileFromShunter]/part[TreatAsSolid]@Message", "h": "ea06de8092", "ko": "어둠이 =subject.t|을= 집어삼켰다!"}
+{"k": "HiddenObjects#object[Gimeleth]/part[Render]@DisplayName", "h": "b578e3a9ec", "ko": "기멜레트"}
+{"k": "HiddenObjects#object[Gimeleth]/part[Description]@Short", "h": "2d3f4db2cc", "ko": "테두리가 돋고 길게 휘어진 거대한 금속판은 세 손 조각가 종족의 김 서린 대지 위에 자리한 마녀 법정의 배치를 본떴다. 그곳 퀸컹크스 달 아래에서 전쟁의 음유시인들이 의례적 전투에 얽혀 든다."}
+{"k": "HiddenObjects#object[Gimeleth]/part[RulesDescription]@Text", "h": "0e46325b5d", "ko": "이 무기에는 무기 유형을 바꾸는 손잡이가 여럿 달려 있다."}
+{"k": "HiddenObjects#object[Eater Vessel 1]/part[Render]@DisplayName", "h": "a53f68fe07", "ko": "허공에 뜬 그릇"}
+{"k": "HiddenObjects#object[Eater Vessel 1]/part[Description]@Short", "h": "6809658716", "ko": "그릇 표면에 대륙처럼 펼쳐진 질감은 외계의 손이 남긴 흔적으로, 안개 자욱한 이계의 화덕에서 흙을 빚어 중력의 털을 벗겨 내기 전에 새겨진 것이다."}
+{"k": "HiddenObjects#object[Eater Vessel 2]/part[Render]@DisplayName", "h": "a53f68fe07", "ko": "허공에 뜬 그릇"}
+{"k": "HiddenObjects#object[Bending Gjaus]/part[Render]@DisplayName", "h": "3bb2d5ce9d", "ko": "휘어지는 쟈우스"}
+{"k": "HiddenObjects#object[Bending Gjaus]/part[Description]@Short", "h": "863cd17455", "ko": "공기를 꿀꺽이는 녹경 방추가 보이지 않는 위상 공간에 올라타 그 틈새로 별에 취한 조각을 쏘아 넣는다."}
+{"k": "HiddenObjects#object[Moon-and-Sun Shade]/part[Render]@DisplayName", "h": "6dd4f4c8d2", "ko": "달과 해 차양"}
+{"k": "HiddenObjects#object[Moon-and-Sun Shade]/part[Description]@Short", "h": "7d924c8633", "ko": "눈부시고 물기 어린 별 잎사귀의 수관이 뿌리 위로 매혹적인 그림자를 드리운다."}
+{"k": "HiddenObjects#object[Earth Gate W]/part[Render]@DisplayName", "h": "380bf2a5b1", "ko": "대지의 문"}
+{"k": "HiddenObjects#object[Earth Gate W]/part[Description]@Short", "h": "d85e486865", "ko": "별 청동 문에 새겨진 홈마다 배양된 녹청이 자라난다. 맞물린 양쪽 문짝 가운데에는 표류하는 터키석 바다 위에 마노 섬이 떠 있는 거대한 보석 구체가 박혀 있다. 문판 가장자리에는 존재의 무수한 양태가 고부조로 새겨져 있다. 먹는 자들이 별빛 띠 흐르는 하늘로 사슬을 올리고 내리며, 별먼지를 삼키고, 존재의 안개 낀 가장자리로 의례의 옆돌기를 하며 나아간다."}
+{"k": "HiddenObjects#object[Earth Gate W]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[Earth Gate E]/part[Render]@DisplayName", "h": "380bf2a5b1", "ko": "대지의 문"}
+{"k": "HiddenObjects#object[Earth Gate E]/part[Description]@Short", "h": "d85e486865", "ko": "별 청동 문에 새겨진 홈마다 배양된 녹청이 자라난다. 맞물린 양쪽 문짝 가운데에는 표류하는 터키석 바다 위에 마노 섬이 떠 있는 거대한 보석 구체가 박혀 있다. 문판 가장자리에는 존재의 무수한 양태가 고부조로 새겨져 있다. 먹는 자들이 별빛 띠 흐르는 하늘로 사슬을 올리고 내리며, 별먼지를 삼키고, 존재의 안개 낀 가장자리로 의례의 옆돌기를 하며 나아간다."}
+{"k": "HiddenObjects#object[Earth Gate E]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "HiddenObjects#object[Sheva Bell]/part[Render]@DisplayName", "h": "1c45060309", "ko": "노래하는 종"}
+{"k": "HiddenObjects#object[Sheva Bell]/part[Description]@Short", "h": "3b3be03052", "ko": "번들거리는 별 청동 울림테를 로탁톤의 완전한 입에 맞추어 주조하고 제타크롬 종추를 달았다. 종을 울리면 음파가 청자의 주관적 경험과 맞물려 변조되며 존재와 떠남의 의례를 알린다."}
+{"k": "HiddenObjects#object[Sheva Bell]/part[Interactable]@Action", "h": "11d56afd27", "ko": "울렸다"}
+{"k": "HiddenObjects#object[Blueshifted Chrome]/part[Render]@DisplayName", "h": "2b6963de85", "ko": "청색편이 크롬"}
+{"k": "HiddenObjects#object[Blueshifted Chrome]/part[Description]@Short", "h": "bfac17a5fd", "ko": "액체를 신선하고 유동적으로 간직하도록 우물 모양으로 조각한 장식 수조에 빛이 번들거린다. 수조를 빚은 크롬 광석은 관찰자의 기준틀 쪽으로 밀어낸 뒤 정지장 기관으로 그 빛깔을 고정한 것이다."}
+{"k": "HiddenObjects#object[BaseMoverChute]/part[Render]@DisplayName", "h": "70ea8e3ab6", "ko": "역장 난간"}
+{"k": "HiddenObjects#object[BaseMoverChute]/part[Description]@Short", "h": "5bc0efeb95", "ko": "초전도 목재로 만든 활강로가 인접한 지맥과 운율을 맞추어 마찰 없는 활주를 선사한다."}
+{"k": "HiddenObjects#object[BaseEaterFloorClock]/part[Render]@DisplayName", "h": "5c1ae28d8b", "ko": "이동차 황도"}
+{"k": "HiddenObjects#object[BaseEaterFloorClock]/part[Description]@Short", "h": "84fc3b411c", "ko": "비결정적 수체계의 금박 숫자가 황도 모자이크의 둘레 안쪽에 늘어서 있다."}
+{"k": "HiddenObjects#object[Rubble Blue]/part[Render]@DisplayName", "h": "5ce94cfcdc", "ko": "잔해"}
+{"k": "HiddenObjects#object[Eater Hookah]/part[Render]@DisplayName", "h": "b8660ceb6f", "ko": "허공에 뜬 물담배"}
+{"k": "HiddenObjects#object[Eater Hookah]/part[Description]@Short", "h": "12ec178858", "ko": "별빛 어린 장미금 꽃병이 지면 위에 떠서 수정 줄기 다발에 흔들린다. 전체가 어우러진 이 예술적 관로는 볕을 쬐는 백조를 떠올리게 한다."}
+{"k": "HiddenObjects#object[Mover]/part[Render]@DisplayName", "h": "9e10e28cb9", "ko": "이동차"}
+{"k": "HiddenObjects#object[Mover]/part[Description]@Short", "h": "b934e85986", "ko": "세계의 바깥 가장자리에서 온 산호와 나무줄기가 자화된 가마의 다리를 타고 황금 지붕을 향해 기어오른다. 떠남의 의례에 맞추어 풍경이 울리고, 문마다 과실 향 연기가 쏟아져 나온다."}
+{"k": "HiddenObjects#object[Mover Exit]/part[Render]@DisplayName", "h": "7518107653", "ko": "출구 차원문"}
+{"k": "HiddenObjects#object[Mover Exit]/part[Description]@Short", "h": "eb0c83d3c6", "ko": "출구를 나선 승객은 정지한 세계라는 인공물과 다시 마주한다."}
+{"k": "HiddenObjects#object[Mover Baetyl]/part[Render]@DisplayName", "h": "efb84a98d6", "ko": "조종사 베틸"}
+{"k": "HiddenObjects#object[Mover Baetyl]/part[Description]@Short", "h": "9ff7658311", "ko": "신성한 수학의 열기가 공기를 태우고 증명 끝과 함께 식어 내린 매끄러운 돌 위로 유리 렌즈가 껍질처럼 굳었다. 그 표피와 운석층 아래에서는 전기 심장이 자석의 별밭 위에서 갈리며 지리공간의 복종 속에 깜빡인다."}
+{"k": "HiddenObjects#object[Mover Wall]/part[Render]@DisplayName", "h": "87cc30df71", "ko": "별 청동 비늘"}
+{"k": "HiddenObjects#object[Mover Wall]/part[Description]@Short", "h": "16c9c7c57c", "ko": "살아 있는 중배엽 층 위에 사이버네틱으로 심은 열성 청동이 공간을 빈틈없이 채우는 고운 쪽매맞춤을 이룬다."}
+{"k": "HiddenObjects#object[Mover Chair]/part[Render]@DisplayName", "h": "364d98d9fd", "ko": "넓은 의자"}
+{"k": "HiddenObjects#object[Mover Chair]/part[Description]@Short", "h": "237c24beea", "ko": "널찍한 나무 의자는 사이버네틱으로 커진 둔부나 정신화학적으로 줄어든 한 쌍, 혹은 존재론적으로 압축된 셋이 앉기에도 넉넉하다."}
+{"k": "HiddenObjects#object[BaseMoverCouch]/part[Render]@DisplayName", "h": "68e0dce54a", "ko": "소파"}
+{"k": "HiddenObjects#object[BaseMoverCouch]/part[Description]@Short", "h": "60a4c4ea0b", "ko": "아치형 소파는 지금 여기라는 무딘 폭정 아래 이동차의 나그네들을 한데 모은다. 코븐의 달 세계에서 나무를 닮은 것을 베어 만든 나무 좌석에는 백 천년기의 역사 동안 앉아 간 모든 이가 남긴 흔적이 하나씩 새겨져 있다.\n"}
+{"k": "HiddenObjects#object[Eater Thurible]/part[Render]@DisplayName", "h": "7852945390", "ko": "황금 향로"}
+{"k": "HiddenObjects#object[Eater Thurible]/part[Description]@Short", "h": "6a5dee2dec", "ko": "중성자별의 충돌로 융합된 눈부신 태양철에 마름모꼴 연기 창을 새겨 넣고, 불타는 씨앗이 담긴 도가니 위에 씌웠다."}
+{"k": "HiddenObjects#object[Eater Chimes]/part[Render]@DisplayName", "h": "8342038364", "ko": "의식용 풍경"}
+{"k": "HiddenObjects#object[Eater Chimes]/part[Description]@Short", "h": "39492cfeea", "ko": "인근 성단의 저마다 다른 광택 경암으로 주조한 종의 별자리가 이동차 의식에 소리의 깊이와 폭을 더한다."}
+{"k": "HiddenObjects#object[Rubble Black]/part[Render]@DisplayName", "h": "5ce94cfcdc", "ko": "잔해"}
+{"k": "HiddenObjects#object[Dock Door N]/part[Render]@DisplayName", "h": "8bbf1cd5dd", "ko": "격납고 문"}
+{"k": "HiddenObjects#object[Dock Door S]/part[Render]@DisplayName", "h": "8bbf1cd5dd", "ko": "격납고 문"}
+{"k": "HiddenObjects#object[BaseStarshipPlatform N]/part[Render]@DisplayName", "h": "be54f075d6", "ko": "별배 승강장"}
+{"k": "HiddenObjects#object[BaseStarshipPlatform N]/part[Description]@Short", "h": "21ff9603cb", "ko": "보석 박힌 우주의 빛에 달아오른 검은 격자 위로 육백 세계의 발굽 자국 서명이 먼지 속에 찍혀 있다."}
+{"k": "HiddenObjects#object[BaseStarshipPlatform S]/part[Render]@DisplayName", "h": "be54f075d6", "ko": "별배 승강장"}
+{"k": "HiddenObjects#object[HangarWall]/part[Render]@DisplayName", "h": "0471099a3e", "ko": "크리스틸 격납고 판"}
+{"k": "HiddenObjects#object[HangarWall]/part[Description]@Short", "h": "bbae6590af", "ko": "별빛으로 물든 드넓은 금속판이 별배 격납고를 감싸며 천 가지 문자가 겹겹이 새겨진 양피지 노릇을 한다."}
+{"k": "HiddenObjects#object[HangarWall]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "HiddenObjects#object[Eel Grass]/part[Render]@DisplayName", "h": "50ab6cee78", "ko": "거머리말"}
+{"k": "HiddenObjects#object[Eel Grass]/part[Description]@Short", "h": "25000313be", "ko": "물결치는 떼풀이 목마른 듯 허공을 더듬으며, 머나먼 왜성의 독기 어린 플레어로부터 몸을 지키려 밀랍을 분비한다."}
+{"k": "HiddenObjects#object[Eel Grass]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "HiddenObjects#object[Eel Grass]/xtagGrammar@adjunctNoun", "h": "843b8f53d1", "ko": "무더기"}
+{"k": "HiddenObjects#object[Wheel of Qv]/part[Render]@DisplayName", "h": "3afc951eb2", "ko": "크브의 바퀴"}
+{"k": "HiddenObjects#object[Wheel of Qv]/part[Description]@Short", "h": "7a3ebedf39", "ko": "덩굴의 나선이 숨겨진 제8차원의 공간 압력에 맞서 죄어든다(이 압력은 덩굴이 늘 잠겨 지내는 기이유체의 밀도 바깥에서만 작용한다). 그때마다 고체 아르곤의 십자 침이 알려진 모든 대지 금속을 썩히는 진동수로 불평하듯 울린다. \n"}
+{"k": "HiddenObjects#object[Wheel of Qv]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "HiddenObjects#object[Wheel of Qv]/xtagGrammar@adjunctNoun", "h": "843b8f53d1", "ko": "무더기"}
+{"k": "HiddenObjects#object[StarshipGeometricWall]/part[Render]@DisplayName", "h": "2a6f9af0ee", "ko": "기하학 격벽"}
+{"k": "HiddenObjects#object[StarshipGeometricWall]/part[Description]@Short", "h": "10ac5e2f7e", "ko": "풀크리트와 금속, 발포재 띠가 우주의 진공을 막아 주고 밋밋한 내부에 고운 시각적 질감을 더해, 기나긴 항해 내내 마음을 북돋운다."}
+{"k": "HiddenObjects#object[StarshipGeometricWallBright Endcap]/part[Render]@DisplayName", "h": "cfa582c080", "ko": "내부"}
+{"k": "HiddenObjects#object[StarshipGeometricWall L Endcap]/part[Render]@DisplayName", "h": "cfa582c080", "ko": "내부"}
+{"k": "HiddenObjects#object[StarshipGeometricWall R Endcap]/part[Render]@DisplayName", "h": "cfa582c080", "ko": "내부"}
+{"k": "HiddenObjects#object[StarshipBed W]/part[Render]@DisplayName", "h": "e762210052", "ko": "오목한 잠자리"}
+{"k": "HiddenObjects#object[StarshipBed W]/part[Description]@Short", "h": "01607b6f77", "ko": "기하학 격벽에 나무를 깎아 만든 오목한 자리에 담요가 둘러지고 무늬 직물 커튼이 드리워져 있다. 별과 별 사이의 기나긴 공허 속에서 다면체 기관의 잔잔한 진동에 흔들리며, 선원들은 행성 거주민은 알지 못하는 평온한 잠의 경지에 이른다."}
+{"k": "HiddenObjects#object[StarshipBed E]/part[Render]@DisplayName", "h": "e762210052", "ko": "오목한 잠자리"}
+{"k": "HiddenObjects#object[StarshipBed E]/part[Description]@Short", "h": "01607b6f77", "ko": "기하학 격벽에 나무를 깎아 만든 오목한 자리에 담요가 둘러지고 무늬 직물 커튼이 드리워져 있다. 별과 별 사이의 기나긴 공허 속에서 다면체 기관의 잔잔한 진동에 흔들리며, 선원들은 행성 거주민은 알지 못하는 평온한 잠의 경지에 이른다."}
+{"k": "HiddenObjects#object[StarshipBookshelf W]/part[Render]@DisplayName", "h": "fd42146552", "ko": "붙박이 책장"}
+{"k": "HiddenObjects#object[StarshipBookshelf W]/part[Description]@Short", "h": "5ee3d30e06", "ko": "비 내리는 녹주석 세계의 나무에서 켜낸 참나무 널빤지가 격벽에 못 박혀 있다. 그 아래 놓인 바닥 방석에 앉으면 아늑한 낮은 시선으로 고서의 무지갯빛 책등을 바라볼 수 있으니, 책 한 권마다 우주의 머나먼 구석으로 통하는 문이다."}
+{"k": "HiddenObjects#object[StarshipBookshelf E]/part[Render]@DisplayName", "h": "fd42146552", "ko": "붙박이 책장"}
+{"k": "HiddenObjects#object[StarshipBookshelf E]/part[Description]@Short", "h": "5ee3d30e06", "ko": "비 내리는 녹주석 세계의 나무에서 켜낸 참나무 널빤지가 격벽에 못 박혀 있다. 그 아래 놓인 바닥 방석에 앉으면 아늑한 낮은 시선으로 고서의 무지갯빛 책등을 바라볼 수 있으니, 책 한 권마다 우주의 머나먼 구석으로 통하는 문이다."}
+{"k": "HiddenObjects#object[Starship1 Floor Cushion]/part[Description]@Short", "h": "df6a0f4cbf", "ko": "산악 모아새가 스스로 뽑은 깃털을 수천 년 전 벨벳 방석에 채워 넣었고, 얼마 뒤 사메크의 시장에서 팔렸다."}
+{"k": "HiddenObjects#object[Starship1 Wooden Table]/part[Render]@DisplayName", "h": "0e2a50f8b1", "ko": "참나무 탁자"}
+{"k": "HiddenObjects#object[Starship1 Wooden Table]/part[Description]@Short", "h": "410801f54e", "ko": "비를 머금고 자란 짙은 참나무를 다듬어 간결한 각도로 못질했다. 고요한 우주의 끝자락에서 사유를 정돈할 수 있도록 나뭇결 살아 있는 캔버스를 펼쳐 보인다."}
+{"k": "HiddenObjects#object[Starship1 Wooden Chair]/part[Render]@DisplayName", "h": "31fa411a1b", "ko": "참나무 의자"}
+{"k": "HiddenObjects#object[Starship1 Wooden Chair]/part[Description]@Short", "h": "50be36de5d", "ko": "머나먼 세계 언덕 마을의 의자 장인이 비를 머금고 자란 짙은 참나무로 빚은 좌석이다. 별을 바라보는 사색과 아래를 향한 집중이 이상적으로 어우러지도록 각도를 잡았다."}
+{"k": "HiddenObjects#object[Starship Pilot Console]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "HiddenObjects#object[Starship Pilot Console]/part[Description]@Short", "h": "61a0a6fbbe", "ko": "초승달 모양 유리판에 나선 팔과 그 사이를 흐르는 끝없는 수로가 비친다. 집게, 슬라이더, 휘슬러, 다이얼이 테두리를 따라 늘어서 다양체 너머의 항해를 돕는다."}
+{"k": "HiddenObjects#object[Starship Pilot Console]/part[ChargeSink]@NameForStatus", "h": "0ce9e1987d", "ko": "성간 비행 제어"}
+{"k": "HiddenObjects#object[Starship Copilot Console]/part[Render]@DisplayName", "h": "df625ae5d0", "ko": "부조종 콘솔"}
+{"k": "HiddenObjects#object[Starship Copilot Console]/part[Description]@Short", "h": "15acc869df", "ko": "배와 별의 진단 기록이 초승달 모양 유리판을 타고 데이터 은행으로 쏟아져 내린다. 계기판 양옆의 굽은 판에는 젖힘 스위치와 밀기 패드, 정밀 구체가 늘어서 다양체 너머의 조회를 돕는다."}
+{"k": "HiddenObjects#object[Starship Copilot Console]/part[ChargeSink]@NameForStatus", "h": "df984a9fb9", "ko": "성간 비행 감시"}
+{"k": "HiddenObjects#object[Starship1 ExitHatch]/part[Render]@DisplayName", "h": "b9dc34a711", "ko": "출구 해치"}
+{"k": "HiddenObjects#object[Starship1 ExitHatch]/part[Description]@Short", "h": "2f8a2071fa", "ko": "기름칠한 궤도 위에 접이식 육각 판이 맞물려 있다."}
+{"k": "HiddenObjects#object[Starship1 Pilot Seat]/part[Render]@DisplayName", "h": "18e175802a", "ko": "조종석"}
+{"k": "HiddenObjects#object[Starship1 Pilot Seat]/part[Description]@Short", "h": "31391f8ce2", "ko": "좌석 방석은 조석열에 풀려나 흘러넘치는 얼어붙은 바다빛 비닐로 감싸여 있다. 납작한 팔걸이 판에는 조작 다이얼과 슬라이더, 스위치가 격자로 늘어서 있다."}
+{"k": "HiddenObjects#object[Starship1 Pilot Seat]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 장치"}
+{"k": "HiddenObjects#object[Starship1 Copilot Seat]/part[Render]@DisplayName", "h": "7cac3f6227", "ko": "부조종석"}
+{"k": "HiddenObjects#object[Starship1 Copilot Seat]/part[Description]@Short", "h": "31391f8ce2", "ko": "좌석 방석은 조석열에 풀려나 흘러넘치는 얼어붙은 바다빛 비닐로 감싸여 있다. 납작한 팔걸이 판에는 조작 다이얼과 슬라이더, 스위치가 격자로 늘어서 있다."}
+{"k": "HiddenObjects#object[Starship1 Copilot Seat]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 장치"}
+{"k": "HiddenObjects#object[Starship1 Passenger Seat]/part[Render]@DisplayName", "h": "5b58a33e2a", "ko": "승객석"}
+{"k": "HiddenObjects#object[Starship1 Passenger Seat]/part[Description]@Short", "h": "5399908e8b", "ko": "좌석 스펀지에는 기묘한 등 자국이 패여 있고, 열두 가지 땀이 뒤섞여 물든 채 금속 단상 위에 균형을 잡고 있다."}
+{"k": "HiddenObjects#object[Starship1 Passenger Seat]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 장치"}
+{"k": "HiddenObjects#object[Starship1 Tree Sculpture]/part[Render]@DisplayName", "h": "d2e1518a2e", "ko": "삼각자리 나무 조각상"}
+{"k": "HiddenObjects#object[Starship1 Tree Sculpture]/part[Description]@Short", "h": "7e9177c9a1", "ko": "청동 혹은 청동 비슷한 금속 지주가 이웃 성단 특유의 나선 삼각형으로 휘어져 있다. 금빛 녹청이 난해하고 시적인 무늬로 그 위를 감싼다."}
+{"k": "HiddenObjects#object[Starship Ornate Potted Plant 2]/part[Description]@Short", "h": "b9237b2933", "ko": "매끈한 녹빛 식물 엽이 크롬 새김이 든 고대 가마솥 밖으로 펼쳐져 나온다. 흙에 묶인 동족처럼 살아 숨 쉬지만, 그 생체 정보에는 시들지 않는 씨앗이 접목되어 있다."}
+{"k": "HiddenObjects#object[Starship Ornate Potted Plant 3]/part[Description]@Short", "h": "b9237b2933", "ko": "매끈한 녹빛 식물 엽이 크롬 새김이 든 고대 가마솥 밖으로 펼쳐져 나온다. 흙에 묶인 동족처럼 살아 숨 쉬지만, 그 생체 정보에는 시들지 않는 씨앗이 접목되어 있다."}
+{"k": "HiddenObjects#object[Starship1 Power Core]/part[Render]@DisplayName", "h": "9223c83db4", "ko": "동력 다면체"}
+{"k": "HiddenObjects#object[Starship1 Power Core]/part[Description]@Short", "h": "a676dfd703", "ko": "자기 횃불이 다면체 안에서 고융합의 배출 가스를 뿜으며 그을리고, 격실은 잠재된 힘으로 덜컹거린다."}
+{"k": "HiddenObjects#object[Starship1 Status Panel]/part[Render]@DisplayName", "h": "a63def7192", "ko": "상태 패널"}
+{"k": "HiddenObjects#object[Starship1 Status Panel]/part[Description]@Short", "h": "e2d31d3668", "ko": "진공 유리와 크롬의 바탕 위로 다이오드가 다면체 수열에 따라 깜빡인다."}
+{"k": "HiddenObjects#object[Starship1 Status Panel]/part[ChargeSink]@NameForStatus", "h": "aae9feb5d9", "ko": "다면체 상태 다이오드"}
+{"k": "HiddenObjects#object[Starship1 Cargo Crate]/part[Render]@DisplayName", "h": "42ad5eb857", "ko": "화물 상자"}
+{"k": "HiddenObjects#object[Starship1 Cargo Crate]/part[Description]@Short", "h": "1e43f8d320", "ko": "진공을 견디는 거품나무 각목에 몰약, 별자기, 눈가루를 입힌 복숭아의 잔향이 감돈다."}
+{"k": "HiddenObjects#object[Starship1 Pilaster]/part[Render]@DisplayName", "h": "eb7b8ea7a1", "ko": "벽기둥"}
+{"k": "HiddenObjects#object[Starship1 Pilaster]/part[Description]@Short", "h": "9efd49e85f", "ko": "금속 버팀 기둥에 화물이 긁고 간 자국, 헤드론 파편, 플라스마 포탄, 침상 딱정벌레가 문 흔적이 패어 있다."}
+{"k": "HiddenObjects#object[Starship1 Comms]/part[Render]@DisplayName", "h": "645970f98d", "ko": "통신 리본"}
+{"k": "HiddenObjects#object[Starship1 Comms]/part[Description]@Short", "h": "9e76a61838", "ko": "회전축에서 세 가닥의 꼬인 전선이 늘어져 있고, 끝마다 육방향 확성기가 달려 있다. 서로 다른 옥타브의 잡음이 음향 풍경 속으로 쏟아져 내린다."}
+{"k": "HiddenObjects#object[Starship1 Comms]/part[ChargeSink]@NameForStatus", "h": "5814aa914b", "ko": "음성 투사"}
+{"k": "HiddenObjects#object[Star Carousel Wall]/part[Render]@DisplayName", "h": "e59c9b0dff", "ko": "크리스포일 아가미"}
+{"k": "HiddenObjects#object[Star Carousel Wall]/part[Description]@Short", "h": "e8887b42c5", "ko": "종이처럼 얇은 크리스틸 조직이 부드러운 물결을 이루며 흔들려 회전목마 내부에 공기를 불어넣는다. 이 벽 안에 있으면 거대한 섬물고기 뱃속에 들어와 있는 듯한 기분이 든다."}
+{"k": "HiddenObjects#object[Star Carousel Infested Wall]/part[Render]@DisplayName", "h": "7a404e7bfd", "ko": "감염된 크리스포일 아가미"}
+{"k": "HiddenObjects#object[Star Carousel Infested Wall]/part[Description]@Short", "h": "909bceb49a", "ko": "크브의 바퀴에서 축축한 손처럼 뻗어 나온 흡반이 회전목마의 종이 같은 아가미를 움켜쥐고, 그 아래로 걸쭉하고 점액 묻은 물이 웅덩이를 이룬다. 기생체의 무게에 짓눌린 벽이 헐떡이며 쌕쌕거린다."}
+{"k": "HiddenObjects#object[Star Carousel Pilot Console]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "HiddenObjects#object[Star Carousel Pilot Console]/part[Description]@Short", "h": "945aefca32", "ko": "조화로운 비율로 배열된 음향 막대 패널이 조각된 푸른 빛 속에서 빛난다. 공간에는 지나간 비행의 잔여 입력 도식이 낮게 웅웅거린다."}
+{"k": "HiddenObjects#object[Star Carousel Pilot Console]/part[ChargeSink]@NameForStatus", "h": "f19e4251a4", "ko": "나선 질주"}
+{"k": "HiddenObjects#object[Star Carousel Pilot Console N]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "HiddenObjects#object[Star Carousel Pilot Console S]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "HiddenObjects#object[Star Carousel Passenger Console 1]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "HiddenObjects#object[Star Carousel Passenger Console 1]/part[Description]@Short", "h": "c95ea5ee05", "ko": "수분 분배관을 나타낸 시청각 영상이 패널의 홀로그램 표면 위로 튀어 오른다. 아래쪽 조명에서 작고 잔잔한 무의 선율이 울려 퍼진다."}
+{"k": "HiddenObjects#object[Star Carousel Passenger Console 1]/part[ChargeSink]@NameForStatus", "h": "c54cb7cdc8", "ko": "이질 수분 분배관"}
+{"k": "HiddenObjects#object[Star Carousel Passenger Console 2]/part[Render]@DisplayName", "h": "80f71ccf4c", "ko": "승객 콘솔"}
+{"k": "HiddenObjects#object[Star Carousel ExitHatch]/part[Render]@DisplayName", "h": "b9dc34a711", "ko": "출구 해치"}
+{"k": "HiddenObjects#object[Star Carousel ExitHatch]/part[Description]@Short", "h": "602923912f", "ko": "완벽한 원형의 이끼 바닥이 사인파 모양으로 갈라지며 서로 마주한 어둠 사이를 드나들 길을 연다."}
+{"k": "HiddenObjects#object[Star Carousel Pilot Seat]/part[Render]@DisplayName", "h": "18e175802a", "ko": "조종석"}
+{"k": "HiddenObjects#object[Star Carousel Pilot Seat]/part[Description]@Short", "h": "7a062c63fe", "ko": "어긋난 높이에서 회전하는 초승달형 좌판이 각양각색의 몸 기하학에 맞춰 집중된 자세를 잡아 준다."}
+{"k": "HiddenObjects#object[Star Carousel Pilot Seat]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 장치"}
+{"k": "HiddenObjects#object[Star Carousel Passenger Seat]/part[Render]@DisplayName", "h": "5b58a33e2a", "ko": "승객석"}
+{"k": "HiddenObjects#object[Star Carousel Passenger Seat]/part[Description]@Short", "h": "7a062c63fe", "ko": "어긋난 높이에서 회전하는 초승달형 좌판이 각양각색의 몸 기하학에 맞춰 집중된 자세를 잡아 준다."}
+{"k": "HiddenObjects#object[Star Carousel Passenger Seat]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 장치"}
+{"k": "HiddenObjects#object[Star Carousel Table]/part[Render]@DisplayName", "h": "e9692f8f2b", "ko": "층의 여인상 기둥"}
+{"k": "HiddenObjects#object[Star Carousel Table]/part[Description]@Short", "h": "1fc8e75101", "ko": "외계 석회암이 어깨처럼 유려하게 흘러내리다 물건을 얹을 수 있는 평평한 머리로 끝난다. 새겨진 돌피리 생물이 눈 없는 시선으로 응시한다."}
+{"k": "HiddenObjects#object[Star Carousel Display Case]/part[Render]@DisplayName", "h": "c9660a13bb", "ko": "프랙탈 장식장"}
+{"k": "HiddenObjects#object[Star Carousel Display Case]/part[Description]@Short", "h": "d32e1d9d4d", "ko": "비 머금고 자란 진한 참나무를 깎아 온갖 크기의 선반을 갖춘 진기품 진열장으로 만들었다. 아치형 천장을 얹은 이 궤짝은 이제 백 세계의 장터가 되었다."}
+{"k": "HiddenObjects#object[Star Carousel Power Core]/part[Render]@DisplayName", "h": "7ab5dc510b", "ko": "기묘액 코어"}
+{"k": "HiddenObjects#object[Star Carousel Power Core]/part[Description]@Short", "h": "2fc1be1a85", "ko": "작고 구멍 뚫린 우주적 무게의 구체 안에 별빛처럼 밝은 물점액이 담겨 있다. 그 물질은 어느 순간 바다처럼 유리벽을 타고 흐르다가 다음 순간 밑면으로 쿵 하고 떨어진다. 아원자 단위의 권태로움이 배어 나온다."}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 1]/part[Render]@DisplayName", "h": "ccb411725f", "ko": "수분 물담뱃대"}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 1]/part[Description]@Short", "h": "3756eb48de", "ko": "어스름한 회전목마 속에서 번성한 가습 이끼와 물말이 테라리움에 군락을 이루었다. 끝이 꺾인 줄기 하나가 호를 그리며 뻗어 나와, 생명력 넘치는 수프에서 연기 한 모금을 뿜어낸다."}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 2]/part[Render]@DisplayName", "h": "4ae36ee628", "ko": "장식용 이끼 꼬투리"}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 2]/part[Description]@Short", "h": "829a7e0934", "ko": "외계 이끼 계통군이 알 수 없는 사회 역학을 구체화한 리본 무늬를 이룬다. 천장 걸쇠에서 구체 모양으로 매달려 별을 항해하는 집주인들의 경탄을 자아낸다."}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 3]/part[Render]@DisplayName", "h": "63241fe3c5", "ko": "따뜻한 엿보기"}
+{"k": "HiddenObjects#object[Star Carousel Art Sculpture 3]/part[Description]@Short", "h": "ef2b70c202", "ko": "회전목마의 호흡계는 더 넓은 생체기계 감각 물질망 속에 자리한다. 그 마디들이 합류하는 지점에서 줄기 같은 덩굴을 뻗어 올려 사물을 보는 분홍빛 눈 하나를 받치고 있다. 진단 결과에 따르면 주위를 둘러보는 행위가 함선을 진정시킨다."}
+{"k": "HiddenObjects#object[Star Carousel Star Chart L]/part[Render]@DisplayName", "h": "61cc9522d3", "ko": "홀로그램 성도"}
+{"k": "HiddenObjects#object[Star Carousel Star Chart L]/part[Description]@Short", "h": "23958588a5", "ko": "눈부신 모항성 망이 시차 운동을 하며 명멸한다. 각 성계는 교역로, 변하는 주권 경계, 은하단의 수렴으로 다양체 안에서 이어져 있다. 더 작은 이음선들은 방대한 기행문의 개인적인 기록을 나타내며, 그림 전체를 초차원적 서사로 바꾼다."}
+{"k": "HiddenObjects#object[Star Carousel Star Chart C]/part[Render]@DisplayName", "h": "61cc9522d3", "ko": "홀로그램 성도"}
+{"k": "HiddenObjects#object[Star Carousel Star Chart R]/part[Render]@DisplayName", "h": "61cc9522d3", "ko": "홀로그램 성도"}
+{"k": "HiddenObjects#object[CrysteelBraidWall]/part[Render]@DisplayName", "h": "a3911c3ce9", "ko": "크리스틸 땋음"}
+{"k": "HiddenObjects#object[CrysteelBraidWall]/part[Description]@Short", "h": "decf605302", "ko": "특별한 계급의 녹색 대장장이들이 크리스틸 용광로 하부 메디나에 살며, 아직 무른 쇳물을 빼내어 장갑 낀 양손으로 직접 땋아 장인의 작품을 빚어냈다. 조석열에 적응한 탓에 지상으로 돌아가 자신들의 피조물이 쓰이는 모습을 볼 수는 없었으나, 달의 시간에 치르는 의식이 그 앞날을 내다보는 예지력을 내려 주었다."}
+{"k": "HiddenObjects#object[HyperconductiveLabyrinthite]/part[Render]@DisplayName", "h": "c079c24301", "ko": "초전도 미궁석"}
+{"k": "HiddenObjects#object[HyperconductiveLabyrinthite]/part[Description]@Short", "h": "23c4e39336", "ko": "도시처럼 복잡한 비잔티움 문양으로 새긴 인조 금 판이 음의 저항으로 전류를 흘려보낸다. 빛나는 투조 장식의 거대한 아치길이 방주의 연산 코어를 감싸 완충하며, 유입되는 전자를 불꽃벽에 흡수해 내부 성소를 전자기 교란으로부터 막아 낸다."}
+{"k": "HiddenObjects#object[Red Etz Trellis]/part[Render]@DisplayName", "h": "df21968e71", "ko": "붉은 에츠 격자 시렁"}
+{"k": "HiddenObjects#object[Red Etz Trellis]/part[Description]@Short", "h": "1a0ec1fb58", "ko": "타는 듯한 진홍빛 외계 목재가 끝없이 자라나는 식물의 미로 생울타리와 격자 시렁을 이룬다."}
+{"k": "HiddenObjects#object[ReshephWall1]/part[Render]@DisplayName", "h": "1cb655d6dc", "ko": "진공 선속 처리기"}
+{"k": "HiddenObjects#object[ReshephWall1]/part[Description]@Short", "h": "90afe686e3", "ko": "다중 시공간의 촘촘한 차원 위로 피어난 색역학적 개화가 단일 프리즘 너머로 비친다. 꽃잎을 쳐내듯 강제로 좁힌 시야각이 연산과 유사한 무언가를 낳는다."}
+{"k": "HiddenObjects#object[ReshephWall1]/part[ChargeSink]@NameForStatus", "h": "fa645f6bc0", "ko": "색역학적 개화"}
+{"k": "HiddenObjects#object[ReshephWall2]/part[Render]@DisplayName", "h": "078bc2e5e2", "ko": "기억 원환체"}
+{"k": "HiddenObjects#object[ReshephWall2]/part[Description]@Short", "h": "2990098b7b", "ko": "젤리처럼 변한 원환면은 추적된 정보가 미끄러지고 엉겨 붙기에 이상적인 위상 표면을 이룬다."}
+{"k": "HiddenObjects#object[ReshephWall2]/part[ChargeSink]@NameForStatus", "h": "5a34cc3159", "ko": "현상학적 분류"}
+{"k": "HiddenObjects#object[ReshephWall3]/part[Render]@DisplayName", "h": "cd5ff29704", "ko": "메인프레임 상태 패널"}
+{"k": "HiddenObjects#object[ReshephWall3]/part[Description]@Short", "h": "a9db4dba59", "ko": "진공 유리와 제타크롬이 펼쳐진 평면 위로 다이오드가 소용돌이치며 깜빡인다."}
+{"k": "HiddenObjects#object[ReshephWall3]/part[ChargeSink]@NameForStatus", "h": "62c9d41467", "ko": "감각질 관측"}
+{"k": "HiddenObjects#object[ReshephWall4]/part[Render]@DisplayName", "h": "21e4e5ae1e", "ko": "메인프레임 모니터"}
+{"k": "HiddenObjects#object[ReshephWall4]/part[Description]@Short", "h": "9fed96ccb8", "ko": "비결정론적 코어의 안녕을 전하기 위해 거대한 부수현상 영역이 고안되고 해석되어 언어 토큰으로 변환된다."}
+{"k": "HiddenObjects#object[ReshephWall4]/part[ChargeSink]@NameForStatus", "h": "27f445a5c9", "ko": "게슈탈트 부수현상"}
+{"k": "HiddenObjects#object[ReshephWall5]/part[Render]@DisplayName", "h": "557924a217", "ko": "광자 드라이브"}
+{"k": "HiddenObjects#object[ReshephWall5]/part[Description]@Short", "h": "f250619b34", "ko": "레이저 헤드가 나선 은하의 구동을 따라가며 암흑 물질 원판 위에 홀로그램을 새겨 넣는다."}
+{"k": "HiddenObjects#object[ReshephWall5]/part[ChargeSink]@NameForStatus", "h": "ee82c45751", "ko": "배경복사 겹침문서"}
+{"k": "HiddenObjects#object[ReshephWall6]/part[Render]@DisplayName", "h": "efcff223aa", "ko": "정상성 통풍구"}
+{"k": "HiddenObjects#object[ReshephWall6]/part[Description]@Short", "h": "5e0010eed2", "ko": "연산 코어를 자유롭고 현상학적으로 유연하게 유지하기 위해 결정화하는 정상성의 돌풍이 배기 통풍구로 내뿜어진다."}
+{"k": "HiddenObjects#object[ReshephWall6]/part[ChargeSink]@NameForStatus", "h": "cedab51728", "ko": "직교화 처리량"}
+{"k": "HiddenObjects#object[ReshephWall7]/part[Render]@DisplayName", "h": "8993c2d68d", "ko": "참난수 추출기"}
+{"k": "HiddenObjects#object[ReshephWall7]/part[Description]@Short", "h": "80fb1d7b4a", "ko": "기계가 충분히 빠른 속도로 세계를 돌렸다 멈추면, 표본은 추출할 수 있어도 모형화할 수는 없는 감각질이 생겨난다."}
+{"k": "HiddenObjects#object[ReshephWall7]/part[ChargeSink]@NameForStatus", "h": "ef5bd0d101", "ko": "세계 생성/세계 파괴"}
+{"k": "HiddenObjects#object[BaseHologramProjector]/part[Render]@DisplayName", "h": "0e8af79062", "ko": "홀로그램 투영기"}
+{"k": "HiddenObjects#object[BaseHologramProjector]/part[Description]@Short", "h": "850229cc2d", "ko": "스위치가 먼 원 위의 입자 산란을 정렬하고 예리하게 파고드는 빛을 비춘다."}
+{"k": "HiddenObjects#object[BaseHologramProjector Barathrum]/part[Render]@DisplayName", "h": "0e8af79062", "ko": "홀로그램 투영기"}
+{"k": "HiddenObjects#object[HologramCircle]/part[Render]@DisplayName", "h": "637abf8d38", "ko": "빛의 무대"}
+{"k": "HiddenObjects#object[HologramCircle]/part[Description]@Short", "h": "940cd751aa", "ko": "흩어졌던 점들이 기록된 위치에 정렬되어 빛의 극장 속에서 피어난다."}
+{"k": "HiddenObjects#object[BaseTriumHologram]/part[Render]@DisplayName", "h": "ba1a91b4a6", "ko": "홀로그램"}
+{"k": "HiddenObjects#object[Barathrum Hologram]/part[Render]@DisplayName", "h": "74a862255f", "ko": "바라스룸의 홀로그램"}
+{"k": "HiddenObjects#object[Barathrum Hologram]/part[Description]@Short", "h": "0f7992157d", "ko": "어린 우르시브의 환한 용모와 짧은 가시털 갈기가 해어지는 빛의 캔버스마저 뚫고 나온다. 새로운 목적 의식으로 어깨를 뒤로 젖혔고, 두 눈은 레이저처럼 정밀하게 전경을 꿰뚫는다."}
+{"k": "HiddenObjects#object[Archon Hologram]/part[Render]@DisplayName", "h": "6c1281a9ce", "ko": "집정 메인프레임의 홀로그램"}
+{"k": "HiddenObjects#object[Archon Hologram]/part[Description]@Short", "h": "89536f6e83", "ko": "차폐된 구근 안에 가둔 우주의 폭발적 에너지가 피스톤으로 밀려 들어가 거대하고 날 선 지능이 되는 광경이 형상을 이룬다. 거기서 먹는 자들의 위대한 기계 집정관들이 신탁소 안에서 분열했고, 베틸을 손가락 삼아 깨어 있는 세계를 깎아냈다."}
+{"k": "HiddenObjects#object[Rebekah Hologram]/part[Render]@DisplayName", "h": "3bc31e0bfc", "ko": "리브가의 홀로그램"}
+{"k": "HiddenObjects#object[Rebekah Hologram]/part[Description]@Short", "h": "a0ca45d2aa", "ko": "예복이 작은 어깨 너머로 흘러내리고, 비스듬히 드리운 베일이 익명의 각도로 기운 얼굴에 글리치 일렁이는 윤곽을 씌운다. 마침내 소매 끝 레이스에서 벗어난 한 손이 마법의 등불처럼 티끌 빛을 머금고 어여쁘게 빛난다."}
+{"k": "HiddenObjects#object[Resheph Hologram]/part[Render]@DisplayName", "h": "7d130688d6", "ko": "위에 계신 레셰프의 홀로그램"}
+{"k": "HiddenObjects#object[Resheph Hologram]/part[Description]@Short", "h": "f74bdf6c54", "ko": "어깨에서 흘러내리는 옷자락에는 신화적 산문의 필연성이 깃들어 있고, 두 손가락의 표식은 지상의 치유하는 평화와 천궁과의 합일을 아울러 암시한다."}
+{"k": "HiddenObjects#object[BaseArkCore]/part[Render]@DisplayName", "h": "8841fbf61c", "ko": "비결정론적 코어"}
+{"k": "HiddenObjects#object[BaseArkCore]/part[Description]@Short", "h": "27fc2cfea3", "ko": "푸른색, 자홍색, 진홍색 장막이 달과 해 차양과 극초신성 금으로 된 신성한 격납고 위로 드리워져 있다(이 색채 사양은 내부의 신령한 영감에서 태어난 기계 존재가 직접 내려 준 것이다). 날것의 비물질이 용기 경계 밖으로 적정되어 나오고, 통제된 분량으로 수로를 타고 연산 장치로 흘러들어 간다. 연산 장치는 그것을 분해하여 계산 불가능한 일, 곧 무에서 결정을 내리는 일을 수행한다."}
+{"k": "HiddenObjects#object[BaseArkCore]/part[ChargeSink]@NameForStatus", "h": "65421deeda", "ko": "비물질성"}
+{"k": "HiddenObjects#object[Sheyd]/part[Render]@DisplayName", "h": "97d653f963", "ko": "셰이드"}
+{"k": "HiddenObjects#object[Sheyd]/part[Description]@Short", "h": "a31ec5f64f", "ko": "기름 묻은 피부 조직이 연옥의 회색 소용돌이를 이루며 휘감기다 발톱 끝에서 다이아몬드처럼 굳는다. 셰이드들은 신의 달에서 별을 건너 실려 와 백 년에 걸친 의식 끝에 기계 집정관들에게 거래되어 애완동물로 길러졌다. 역사가 술탄국의 어두운 우물 아래로 길게 드리워지자, 귀한 홍채 유액을 노린 밀렵으로 결국 멸종하고 말았다."}
+{"k": "HiddenObjects#object[Sheyd_Claw]/part[Render]@DisplayName", "h": "d7839da40d", "ko": "{{K|다이아몬드}} 발톱"}
+{"k": "HiddenObjects#object[Wood-Carved Bookshelf]/part[Render]@DisplayName", "h": "c783f7ae62", "ko": "목각 책장"}
+{"k": "HiddenObjects#object[Wood-Carved Bookshelf]/part[Description]@Short", "h": "ec9109f2fd", "ko": "성에 사는 목공 장인들이 노움의 숲 건축을 본떠 바깥 천구의 이야기를 담아 둘 장식장을 짰다."}
+{"k": "HiddenObjects#object[Wood-Carved Bed]/part[Render]@DisplayName", "h": "da25987ef6", "ko": "목각 침대"}
+{"k": "HiddenObjects#object[Wood-Carved Bed]/part[Description]@Short", "h": "fa6f8b592b", "ko": "꿈꾸는 골짜기 들머리에 누운 이들은 상감 세공의 미로 속에서 길을 잃고 바다거품 같은 부드러움 속으로 녹아든다."}
+{"k": "HiddenObjects#object[Wood-Carved Chair]/part[Render]@DisplayName", "h": "cdb7dda86d", "ko": "목각 의자"}
+{"k": "HiddenObjects#object[Wood-Carved Chair]/part[Description]@Short", "h": "1af4fcde80", "ko": "목공 장인은 평생을 나무 한 그루와 친밀한 대화를 나누며 보낸다. 노년에 이르러 거대한 달의 운율이 생각의 더 큰 자리를 차지하게 되면, 마침내 증기의 기술을 터득하여 심재를 뜻대로 구부린다."}
+{"k": "HiddenObjects#object[Wood-Carved Clothespress]/part[Render]@DisplayName", "h": "07b57a0afc", "ko": "목각 옷장"}
+{"k": "HiddenObjects#object[Wood-Carved Clothespress]/part[Description]@Short", "h": "dbbe943e5d", "ko": "해시계 아래 완성되는 옷장이나 장식장치고 비밀 서랍이 없는 법은 없다. 아이들은 그곳에 요정의 선물을 간직해 두었다가 죽음의 투영이 찾아오는 밤에 다시 꺼내 본다."}
+{"k": "HiddenObjects#object[Wood-Carved Table]/part[Render]@DisplayName", "h": "4903c61bfe", "ko": "목각 탁자"}
+{"k": "HiddenObjects#object[Wood-Carved Table]/part[Description]@Short", "h": "97789daca3", "ko": "마법사 탁자 상판의 사려 깊은 곡면은 마법의 궤적을 따라가려는 배움의 정신을 위해 세계가죽의 모습을 빌린다."}
+{"k": "HiddenObjects#object[Moted Lamp]/part[Render]@DisplayName", "h": "80be457111", "ko": "티끌 등불"}
+{"k": "HiddenObjects#object[Moted Lamp]/part[Description]@Short", "h": "facd5c24b9", "ko": "요정 이끼가 기둥에 가루를 뿌려 무지개 이슬로 촉촉이 적신다. 갓 안쪽에서는 요정의 마법이 구체의 영원 속에서 흐른다."}
+{"k": "HiddenObjects#object[Qorish Veil]/part[Render]@DisplayName", "h": "c23177c1da", "ko": "코르의 여마법사 베일"}
+{"k": "HiddenObjects#object[Qorish Veil]/part[Description]@Short", "h": "235ac42f03", "ko": "힘의 노래가 티끌 숲에서 터져 나와 세계가죽을 타고 오를 때, 비스듬히 드리운 베일이 여마법사의 귀와 눈을 지켜 준다."}
+{"k": "HiddenObjects#object[Qorish Gown]/part[Render]@DisplayName", "h": "38d47e2c77", "ko": "코르의 여마법사 예복"}
+{"k": "HiddenObjects#object[Qorish Gown]/part[Description]@Short", "h": "70aa891cf4", "ko": "소매의 미세한 바느질에는 수정 천구와 거대한 달의 전 역사가 적어도 요정의 시각으로 암호화되어 있다. 왕국과 성의 우물 속에서, 수놓은 결은 가면무도회의 춤에 맞잡은 장갑 낀 손의 압력을 그대로 되돌려 준다."}
+{"k": "HiddenObjects#object[Star Orchid Limestone]/part[Render]@DisplayName", "h": "d6ad4f2cc3", "ko": "별난초 석회"}
+{"k": "HiddenObjects#object[Star Orchid Limestone]/part[Description]@Short", "h": "0a3f14e2f5", "ko": "별배 배기가스에 녹아 붙은 날것의 성간방해석에는 껍데기 생물의 생체 기하학과 다채로운 빛깔이 남아 있다. 머지않아 압력을 받고 연마되어 석재 형태로 다듬어질 것이다."}
+{"k": "HiddenObjects#object[Starship Nozzle]/part[Render]@DisplayName", "h": "e69e959c5e", "ko": "별배 분사구"}
+{"k": "HiddenObjects#object[Starship Nozzle]/part[Description]@Short", "h": "1a2f41303f", "ko": "배기공 길드가 별배의 검게 그을린 노즐에서 떼어 낸 금속을 녹여 거대한 비계로 주조했다. 광낸 표면에는 타 죽은 공허 생물의 윤곽이 여전히 남아 있다."}
+{"k": "HiddenObjects#object[BaseStarOrchidTemplePlaqueEndcap]/part[Render]@DisplayName", "h": "e69e959c5e", "ko": "별배 분사구"}
+{"k": "HiddenObjects#object[BaseStarOrchidTemplePlaqueEndcap]/part[Description]@Short", "h": "1a2f41303f", "ko": "배기공 길드가 별배의 검게 그을린 노즐에서 떼어 낸 금속을 녹여 거대한 비계로 주조했다. 광낸 표면에는 타 죽은 공허 생물의 윤곽이 여전히 남아 있다."}
+{"k": "HiddenObjects#object[BaseStarOrchidTemplePlaque]/part[Render]@DisplayName", "h": "035eeb954a", "ko": "신전 헌정 명판"}
+{"k": "HiddenObjects#object[Star Orchid Temple Projector]/part[Render]@DisplayName", "h": "804617753e", "ko": "신전 투영기"}
+{"k": "HiddenObjects#object[Star Orchid Temple Projector]/part[Description]@Short", "h": "258f742db9", "ko": "시공간 사이의 비눗물 막에 잠겼던 흔적으로 초차원적 찌꺼기가 투영 원판 위에서 번들거린다. 원판은 초월적 얽힘에서 끊어져 이제 침묵하고, 그 받침은 이끼가 번성할 그늘벽이 되어 준다."}
+{"k": "HiddenObjects#object[BaseStarOrchidTempleGate]/part[Render]@DisplayName", "h": "6407fc2896", "ko": "신전 대문"}
+{"k": "HiddenObjects#object[BaseStarOrchidTempleGate]/part[Description]@Short", "h": "40a2c1430f", "ko": "초차원적 필라멘트가 계단과 단상, 고리 대문을 주위 풍경 위로 대리석 부조처럼 돋을새김해 놓았다. 이계 신전의 홀로그램 전경은 스러져 사라지고, 그 대신 이 땅의 백합이 틀을 채우고 있다."}
+{"k": "HiddenObjects#object[Engine Crabs]/part[Render]@DisplayName", "h": "79e7171763", "ko": "엔진 게"}
+{"k": "HiddenObjects#object[Engine Crabs]/part[Description]@Short", "h": "76a9157098", "ko": "크롬 껍데기를 두른 작은 십각류들은 다면체 기관에 기생하며 추진 화염의 유출액을 마시고 전도선을 갉아먹으며 별 사이를 누볐다. 퇴역선의 노즐 밖으로 튕겨 나와 고철장까지 파도 타듯 흘러든 지금은 은퇴 정원을 그리며 사색에 잠겨 있다."}
+{"k": "HiddenObjects#object[Star Orchid Lily]/part[Render]@DisplayName", "h": "d3ecdb7c34", "ko": "별난초 백합"}
+{"k": "HiddenObjects#object[Star Orchid Lily]/part[Description]@Short", "h": "0e96fa2a19", "ko": "불타는 배기가스 빛깔의 별 모양 꽃에서 푸릇한 엽 다섯 장이 떨어져 내린다. 땅속줄기의 충동에 이끌려 원을 그리며 떠돈다."}
+{"k": "HiddenObjects#object[Nails of Jy]/part[Render]@DisplayName", "h": "0e9fc05572", "ko": "자이의 손톱"}
+{"k": "HiddenObjects#object[Nails of Jy]/part[Description]@Short", "h": "c7d6708ff7", "ko": "이계의 진홍빛 욕망에서 뻗은 날카로운 싹이 땅을 향한 장갑 너머로 허공을 찌른다. 인공 바람이 불어와 싹을 부채처럼 펼치면 반짝이며 쉭쉭 소리를 낸다."}
+{"k": "HiddenObjects#object[Ring of Moss]/part[Render]@DisplayName", "h": "d807f1f274", "ko": "이끼 반지"}
+{"k": "HiddenObjects#object[Spoken Ionic]/part[Render]@DisplayName", "h": "50df80052b", "ko": "{{zetachrome|공유결합의 심장 안에서 말해진 이온}}"}
+{"k": "HiddenObjects#object[Spoken Ionic]/part[Description]@Short", "h": "7bf8d4c480", "ko": "나무의 잔가지와 줄기가 휘어진 곡선을 보면, 자연적인 별의 탄생으로는 도저히 나올 수 없는 기하학적으로 복잡한 고향의 성좌가 짐작된다. 리본은 유리처럼 빛을 흩뿌리며 탁한 공기에 맞춰 춤추는데, 낯익은 흔적이라곤 말끔히 깎여 나간 문명의 기이한 깃발 같다. 낯선 연못가에 자리 잡은 이 이방의 존재는 난해한 의식을 치르듯 뿌리로 차가운 물을 들이켠다."}
+{"k": "HiddenObjects#object[Coda Player Statue]/part[Render]@DisplayName", "h": "1a84c9e6fa", "ko": "플레이어 조각상"}
+{"k": "HiddenObjects#object[Chiliad Village Monument Post]/part[Render]@DisplayName", "h": "d847e47f19", "ko": "돌 앙크"}
+{"k": "HiddenObjects#object[Chiliad Village Monument Post]/part[Description]@Short", "h": "406d3e9adf", "ko": "포물선 같은 삶을 사색하며 조각한 뒤집힌 석회 고리 아래로, 매장된 껍데기가 빼꼼히 고개를 내민다."}
+{"k": "HiddenObjects#object[Chiliad Village Monument Orb]/part[Description]@Short", "h": "0153c98c91", "ko": "매끄러운 돌 위로 유리 렌즈가 껍질처럼 굳어 붙었고, 양극의 운동 지느러미는 잘려 나갔다."}
+{"k": "HiddenObjects#object[Chiliad Chest]/part[Description]@Short", "h": "385743ead9", "ko": "나선형으로 깎아 낸 황동 모서리 장식이 낡은 나무 궤짝의 바닥을 단단히 여민다. 연체동물 장인의 양식을 따라 윗부분은 금속도 문장도 없이 맨살 그대로 남겨 두었다."}
+{"k": "HiddenObjects#object[Chiliad Bottle]/part[Description]@Short", "h": "2f1c7246b4", "ko": "바다를 닮은 목에 달린 고리는 석회로 이루어진 커다란 양손에 맞도록 둥글게 말려 있다. 그릇에서는 포도주와 몰약 향이 풍긴다."}
+{"k": "HiddenObjects#object[Chiliad Vase]/part[Description]@Short", "h": "836b7eed19", "ko": "벌어진 양 손잡이와 목에 남은 엄지 자국은 도공이 서둘러 흙을 빚어 다음 주문을 구워 냈음을 보여 준다. 그러나 실용적인 모서리는 느긋하게 바른 진한 장과빛 유약 덕에 한결 부드러워졌다."}
+{"k": "HiddenObjects#object[Chiliad Basket]/part[Description]@Short", "h": "60a28448a6", "ko": "염색한 골풀과 야자 엽상체를 저장고 보관용으로 서향을 따라 팽팽히 엮어 냈다. 삐져나온 가닥은 짙은 사과빛 붉은색으로 물들어 있다."}
+{"k": "HiddenObjects#object[Chiliad Floor Cusion]/part[Description]@Short", "h": "0ef2337c89", "ko": "염소 털을 채운 돔 모양 베개가 낮고 해를 향한 안식의 각도를 내어 준다."}
+{"k": "HiddenObjects#object[Chiliad Table]/part[Description]@Short", "h": "4bb42657a7", "ko": "타원 무늬가 새겨진 거대한 나무 판자에 다리를 세워 옛 왕의 연회 탁자로 삼았었다. 이윽고 분쟁의 도끼가 이를 산산이 쪼개 버리자, 그 조각은 사방으로 옮겨져 매끄럽게 깎여 다시 평평한 판을 이루었다."}
+{"k": "HiddenObjects#object[Chiliad Oven]/part[Description]@Short", "h": "d585eb2f9b", "ko": "두꺼운 점토 화덕에서 타닥거리는 불길과 함께 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 따라온다. 높다란 차양에는 새 계절의 꿀과 잼으로 그림이 그려져 있다."}
+{"k": "HiddenObjects#object[Chiliad Torchpost]/part[Description]@Short", "h": "5dc5a8aa61", "ko": "말린 나무와 오목한 철로 이룬 불타는 두 갈래 기둥이 거처를 밝힌다."}
+{"k": "HiddenObjects#object[Chiliad Unlit Torchpost]/part[Description]@Short", "h": "5dc5a8aa61", "ko": "말린 나무와 오목한 철로 이룬 불타는 두 갈래 기둥이 거처를 밝힌다."}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Description]@Short", "h": "46d3721106", "ko": "원소 주기율표 저편에서 온 고철 조각을 용접해 신화적 형상을 빚어냈다: =body.features=. 오래된 수프와 흘러내린 =catalyst|이= 녹슨 몸통에 얼룩져 있으며, 어스름한 불빛 아래 취한 자세는 죽어 가는 =atzmus.creature=의 존재감을 자아낸다. 철제 사지는 =armament.skill.snippet=의 형태로 두드려 만들었고, 몸의 중심에는 =hamsa.an=의 부서진 인장이 걸려 있다."}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Message", "h": "b5a2529538", "ko": "=object.Does:are= 너무 낡고 녹슬어 들어갈 수 없다."}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[ChargeSink]@NameForStatus", "h": "f656a223dc", "ko": "원동기"}
+{"k": "HiddenObjects#object[Chiliad Slynth Joppa]/part[Render]@DisplayName", "h": "0a8d555fd8", "ko": "슬린스 물대는 이"}
+{"k": "HiddenObjects#object[Chiliad Slynth Joppa]/part[Description]@Short", "h": "9dc5327019", "ko": "챙처럼 뻗은 잎이 낡은 모자처럼 축 늘어져 한낮의 소금 태양으로부터 빛나는 눈을 가려 준다. 베이기 쉬운 연약한 뿌리를 다치지 않도록 숙련된 조심스러움으로 덩굴낫을 휘두른다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Grit Gate]/part[Render]@DisplayName", "h": "61cdc4a94c", "ko": "슬린스 렌치 수도승"}
+{"k": "HiddenObjects#object[Chiliad Slynth Grit Gate]/part[Description]@Short", "h": "ef3e9fab72", "ko": "손가락 줄기가 땜질에 알맞은 길이로 자라났고, 렌치를 돌리는 회전력을 높이고자 지하 대지를 움켜쥔 뿌리에 힘을 단단히 준다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Bey Lah]/part[Render]@DisplayName", "h": "f52e8c7ed4", "ko": "슬린스 정찰병"}
+{"k": "HiddenObjects#object[Chiliad Slynth Bey Lah]/part[Description]@Short", "h": "9932d4b696", "ko": "허공의 냄새를 킁킁 맡으며 마른 흙바닥을 뒷뿌리로 쿵쿵 구른다. 알싸한 황톳빛 꽃잎이 화관에서 흩날려 넓은 둔부 위로 풀밭처럼 내려앉는다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Kyakukya]/part[Render]@DisplayName", "h": "5a4e20e8b6", "ko": "슬린스 사과주쟁이"}
+{"k": "HiddenObjects#object[Chiliad Slynth Kyakukya]/part[Description]@Short", "h": "ab51104ab7", "ko": "버섯 무리가 화관에 공생의 뿌리를 내렸다. 줄기는 그을려 향신료가 송송 묻어 있고, 나무 국자로 알싸한 펀치를 젓고 있다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Ezra]/part[Render]@DisplayName", "h": "e5189e0153", "ko": "슬린스 추방자"}
+{"k": "HiddenObjects#object[Chiliad Slynth Ezra]/part[Description]@Short", "h": "0a36b3588b", "ko": "푸르른 화관이 옆으로 드리운 면사포처럼 어깨를 타고 흘러내리며, 손가락 줄기가 번뜩이는 음극 위에서 꿈틀거린다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Yd Freehold]/part[Render]@DisplayName", "h": "391892ca55", "ko": "슬린스 피리꾼"}
+{"k": "HiddenObjects#object[Chiliad Slynth Yd Freehold]/part[Description]@Short", "h": "96800793c4", "ko": "손가락 줄기가 나무 피리 위를 톡톡 튀며 미끄러지고, 주름진 뿌리로 옆걸음 지그 춤을 춘다. 머리에 얹힌 꽃의 꽃잎은 즐거운 동시성 속에서 시시각각 빛깔을 바꾼다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Mechanimists]/part[Render]@DisplayName", "h": "488dfa32be", "ko": "슬린스 선창자"}
+{"k": "HiddenObjects#object[Chiliad Slynth Mechanimists]/part[Description]@Short", "h": "ff2355e2bd", "ko": "이 꽃존재는 크롬 교회의 다이오드 두건을 쓰고 성가의 운율에 맞춰 마른 꽃잎을 바스락거리며 부딪친다. 매끄럽게 닦인 크롬 브로치가 목 부근의 잎사귀를 집어 고정하고 있다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Mopango]/part[Render]@DisplayName", "h": "7d5a4c5e24", "ko": "슬린스 벗"}
+{"k": "HiddenObjects#object[Chiliad Slynth Mopango]/part[Description]@Short", "h": "239771b042", "ko": "푸르른 중심부에서 부드럽고 은은한 빛이 퍼져 나오고, 모든 잎사귀가 작은 태양을 향하듯 그쪽으로 휘어져 있다. 그 위에서는 맑은 눈이 몽상적인 의지로 반짝인다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Chavvah]/part[Render]@DisplayName", "h": "21e45b42fe", "ko": "수정 슬린스"}
+{"k": "HiddenObjects#object[Chiliad Slynth Chavvah]/part[Description]@Short", "h": "0ae79d5d71", "ko": "백열하는 수정 조각이 화관의 한가운데에 박혀 눈을 대신해 시야의 빛을 발한다. 푸르른 몸 둘레의 공기는 거친 웅웅거림으로 진동한다."}
+{"k": "HiddenObjects#object[Chiliad Slynth Village]/part[Render]@DisplayName", "h": "7526456d9f", "ko": "슬린스 마을 사람"}
+{"k": "HiddenObjects#object[Chiliad Slynth Village]/part[Description]@Short", "h": "73203a4516", "ko": "무성한 푸른 잎이 스스로 엮여 삼각형 앞치마를 이루었으며, 기이하면서도 공적인 사명감을 띤 채 몸을 기울이고 있다. 따뜻한 두 눈에서 화기애애한 정감이 묻어난다."}
+{"k": "HiddenObjects#object[Nacham's Loom]/part[Render]@DisplayName", "h": "7e518b0475", "ko": "나캄의 베틀"}
+{"k": "HiddenObjects#object[Nacham's Loom]/part[Description]@Short", "h": "3d33f23121", "ko": "납작한 금속판이 날실 말이에서 거꾸로 풀려 나와 전선 가닥으로 갈라진다. 분리 바디의 살은 정신전도성 힘으로 윙윙거린다."}
+{"k": "HiddenObjects#object[Kah's Conveyor]/part[Render]@DisplayName", "h": "3d9c886049", "ko": "카의 운반기"}
+{"k": "HiddenObjects#object[Kah's Conveyor]/part[Description]@Short", "h": "cc13a9d1e5", "ko": "리본 모양 전선이 구동 장치를 8자 고리 형태로 통과하며 영구 운동으로 끊임없이 순환한다."}
+{"k": "HiddenObjects#object[Va'am's Blower]/part[Render]@DisplayName", "h": "85e7cf34ce", "ko": "바암의 송풍기"}
+{"k": "HiddenObjects#object[Va'am's Blower]/part[Description]@Short", "h": "8df07f1246", "ko": "파도 북이 구동 바퀴에 맞물려 공기와 전기 입자를 감압 깔때기 아래로 밀어 넣는다."}
+{"k": "HiddenObjects#object[Dagasha's Crucifix]/part[Render]@DisplayName", "h": "bf1e0f211c", "ko": "다가샤의 십자가"}
+{"k": "HiddenObjects#object[Dagasha's Crucifix]/part[Description]@Short", "h": "0245989194", "ko": "수정 가시털로 엮인 가지 격자가 상징적인 십자가 모양으로 뒤틀려 있다. 그 안으로 들어서는 자는 강제로 오목하게 굽어든다."}
+{"k": "HiddenObjects#object[TauNoLongerFigurine]/part[Render]@DisplayName", "h": "c96e7f2f77", "ko": "수정의 비탄 {{B|사파이어}} 작은 조각상"}
+{"k": "HiddenObjects#object[TauNoLongerFigurine]/part[Description]@Short", "h": "58a8502a3b", "ko": "유동하는 바다를 죽은 격자로 떠밀고, 타인의 꿈속으로 종유석처럼 내려와 꿈꾸는 자를 증발시키는 밤의 공포를 다면체로 정교하게 깎아 낸 형상이다."}
+{"k": "HiddenObjects#object[WanderingTauFigurine]/part[Render]@DisplayName", "h": "3394076ce3", "ko": "방랑하는 보석 {{B|사파이어}} 작은 조각상"}
+{"k": "HiddenObjects#object[WanderingTauFigurine]/part[Description]@Short", "h": "90e6c57433", "ko": "모여든 지평선 아래 모든 언덕 마을마다 '찾아온 보석'의 이야기가 전해진다. 그녀에게서 많은 것을 배우기도 하고 적은 것을 배우기도 하지만, 넓고 찬란한 다면체의 초상만큼은 언제나 변함이 없다."}
+{"k": "HiddenObjects#object[DeadTauFigurine]/part[Render]@DisplayName", "h": "4c53991bcc", "ko": "꿈을 깨는 자 {{B|사파이어}} 작은 조각상"}
+{"k": "HiddenObjects#object[DeadTauFigurine]/part[Description]@Short", "h": "94c1738774", "ko": "복잡한 수정 구조가 영원히 산산조각 나는 찰나를 담아냈다. 조각은 정지해 있기에 오히려 극도로 역동적이며, 그 생략된 틈새마다 모든 가능성을 새겨 넣었다가 끝내 아무것도 아닌 것으로 귀결된다."}
+{"k": "HiddenObjects#object[Godling]/part[Render]@DisplayName", "h": "f962631cdd", "ko": "기르시 작은 신"}
+{"k": "HiddenObjects#object[Godling]/part[Description]@Short", "h": "aee3d72d6b", "ko": "날개와 발굽, 등뼈를 지닌 존재가 세월의 무게에 짓눌려 구부정하게 서 있다. 혀는 깊고 애잔한 메아리를 랄랄라 읊조리고, 안색은 감정의 밝은 스펙트럼으로 빛난다. 반투명 피부 아래에서는 무지갯빛 기름이 소용돌이치며 3차원 띠 모양의 무지개를 쏘아 올려 사방으로 흩뿌린다. 그 존재는 부르지도 않았는데 그곳에서 기다린다."}
+{"k": "HiddenObjects#object[True Godling]/part[Render]@DisplayName", "h": "f962631cdd", "ko": "기르시 작은 신"}
+{"k": "HiddenObjects#object[True Godling]/part[Description]@Short", "h": "7a0300cbd3", "ko": "날개와 발굽, 등뼈를 지닌 존재가 세월의 무게에 짓눌려 구부정하게 서 있다. 혀는 깊고 애잔한 메아리를 랄랄라 읊조리고, 안색은 감정의 밝은 스펙트럼으로 빛난다. 다중 혈통으로 프랙털화된 모자이크 피부 아래에서는 무지갯빛 기름이 소용돌이치며 7차원 띠 모양의 무지개를 쏘아 올려 사방으로 흩뿌린다. 그 존재는 부르지도 않았는데 그곳에서 기다린다."}
+{"k": "HiddenObjects#object[Fool of the Gyre]/part[Render]@DisplayName", "h": "4431ce58f3", "ko": "소용돌이의 광대"}
+{"k": "HiddenObjects#object[Fool of the Gyre]/part[Description]@Short", "h": "b98b5c18eb", "ko": "천 년 묵은 어릿광대 옷을 입은 날씬한 형체가 껑충거리자 아치형 갓에 매달린 작은 방울이 댕그랑댕그랑 울린다. 모두를 기다리거나 아무도 기다리지 않으며 버려진 교단에 홀로 남아, 더욱 풍요로운 현실의 이면에서 광대의 특권으로 말을 건넨다."}
+{"k": "HiddenObjects#object[Chiliad Hologram Locket]/part[Render]@DisplayName", "h": "7b70e2be54", "ko": "곰 로켓 목걸이"}
+{"k": "HiddenObjects#object[Chiliad Hologram Locket]/part[Description]@Short", "h": "4340fcb36a", "ko": "운석 홍줄마노로 깎은 카메오에 알 수 없는 씨족의 문장이 화려한 필체로 새겨져 있으며, 획 끝마다 자그마한 톱니바퀴와 돛이 장식되어 있다."}
+{"k": "HiddenObjects#object[Starshiib Hologram]/part[Render]@DisplayName", "h": "553417b05a", "ko": "외계인의 홀로그램"}
+{"k": "HiddenObjects#object[Starshiib Hologram]/part[Description]@Short", "h": "ff1e8bf27c", "ko": "방해석 나사 크기로 줄어든 가시털이 육각 격자 모양으로 몸을 뒤덮고, 온갖 표정을 담아내는 귀가 쿼크처럼 위아래로 휙휙 움직인다. 빛 조각상의 외곽이 생명의 미세한 움직임으로 째깍거리는 동안에도 제독의 자이로스코프 외투는 미동도 없이 정지해 있다."}
+{"k": "HiddenObjects#object[Amaranthine Dust]/part[Render]@DisplayName", "h": "c3167c8ff8", "ko": "{{r|시들지 않는 티끌}}"}
+{"k": "HiddenObjects#object[Amaranthine Dust]/part[Description]@Short", "h": "b07a6c71a0", "ko": "어스름한 수정이 산산이 깨지고 갈려 먼지가 되니, 자아의 백만 세계가 무너져 내렸다."}
+{"k": "HiddenObjects#object[LoveAndFearCompleted]/part[Render]@DisplayName", "h": "ea76cf3acd", "ko": "{{W|베이 라의 사랑 이야기}}"}
+{"k": "HiddenObjects#object[LoveAndFearCompleted]/part[Description]@Short", "h": "93b2e67f81", "ko": "해지고 세월에 얼룩진 양피지 여러 장이 가장자리를 따라 어떤 접착제로 엮여 있다."}
+{"k": "HiddenObjects#object[LoveAndFearUncompleted]/part[Render]@DisplayName", "h": "7bfccd79f2", "ko": "{{W|베이 라의 공포 이야기}}"}
+{"k": "HiddenObjects#object[LoveAndFearUncompleted]/part[Description]@Short", "h": "93b2e67f81", "ko": "해지고 세월에 얼룩진 양피지 여러 장이 가장자리를 따라 어떤 접착제로 엮여 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Antelopes]/part[Render]@DisplayName", "h": "a4452e9f5b", "ko": "=creatureRegionAdjective= 쿠두"}
+{"k": "HiddenObjects#object[Chiliad Creature Antelopes]/part[Description]@Short", "h": "512b76169f", "ko": "당당하게 치켜든 머리 위로 거대한 나선뿔이 솟아 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Apes]/part[Render]@DisplayName", "h": "1ce555db36", "ko": "=creatureRegionAdjective= 유인원"}
+{"k": "HiddenObjects#object[Chiliad Creature Apes]/part[Description]@Short", "h": "614baba9d5", "ko": "낮게 웅크려 소박한 휴식을 취하고 있으며, 뺨에는 색색의 털 뭉치가 돋아나 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Arachnids]/part[Render]@DisplayName", "h": "e0bcc18374", "ko": "=creatureRegionAdjective= 전갈"}
+{"k": "HiddenObjects#object[Chiliad Creature Arachnids]/part[Description]@Short", "h": "a687565139", "ko": "윤기 나는 갑각이 흙바닥을 스치고, 날카롭게 벼린 꼬리 가시가 완벽한 기하학 곡선을 그리며 휘어져 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Baboons]/part[Render]@DisplayName", "h": "bf1dac6ec2", "ko": "개코원숭이 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Baboons]/part[Description]@Short", "h": "d4eb2f1408", "ko": "털북숭이 능선이 긴 소금 바람을 받아넘기고, 재빠른 꼬리가 땅바닥을 내리친다."}
+{"k": "HiddenObjects#object[Chiliad Creature Baetyls]/part[Render]@DisplayName", "h": "3eecae773e", "ko": "=creatureRegionAdjective= 베틸"}
+{"k": "HiddenObjects#object[Chiliad Creature Baetyls]/part[Description]@Short", "h": "86e0b53c52", "ko": "이끼를 두른 수정 구체가 숙련된 관조 속에 웅크리고 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Baetyls]/part[PartsGas]@NameForStatus", "h": "f70980afc5", "ko": "입자 척력"}
+{"k": "HiddenObjects#object[Chiliad Creature Barathrumites]/part[Render]@DisplayName", "h": "31afac7294", "ko": "우르시브 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Barathrumites]/part[Description]@Short", "h": "f44d0121c0", "ko": "어깨가 축 처져 있고 가시털 끝이 어둡게 물들기 시작했다."}
+{"k": "HiddenObjects#object[Chiliad Creature Bears]/part[Render]@DisplayName", "h": "d667f26be3", "ko": "=creatureRegionAdjective= 곰"}
+{"k": "HiddenObjects#object[Chiliad Creature Bears]/part[Description]@Short", "h": "c0e26fbbd0", "ko": "거대한 털 날개가 귀에 붙은 벌레를 쫓아낸 뒤, 널찍한 곰의 등 위로 내려앉는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Birds]/part[Render]@DisplayName", "h": "0f6c7ba6e4", "ko": "=creatureRegionAdjective= 모아"}
+{"k": "HiddenObjects#object[Chiliad Creature Birds]/part[Description]@Short", "h": "a40292c87c", "ko": "상당히 긴 목을 떨어 날파리를 쫓아내고, 오도독거리는 주둥이로 미처 도망치지 못한 놈들을 낚아챈다."}
+{"k": "HiddenObjects#object[Chiliad Creature Cannibals]/part[Render]@DisplayName", "h": "c96392d8b6", "ko": "=creatureRegionAdjective= 식인종"}
+{"k": "HiddenObjects#object[Chiliad Creature Cannibals]/part[Description]@Short", "h": "99c816838c", "ko": "무겁고 짙은 공기의 무게가 땅딸막한 엉덩이 위로 몸을 짓누른다."}
+{"k": "HiddenObjects#object[Chiliad Creature Cats]/part[Render]@DisplayName", "h": "4c22ccc8e3", "ko": "=creatureRegionAdjective= 고양이"}
+{"k": "HiddenObjects#object[Chiliad Creature Cats]/part[Description]@Short", "h": "15e6cf7612", "ko": "일정한 박자의 그르렁거림이 끊임없는 인내로 후두에서 흘러나온다."}
+{"k": "HiddenObjects#object[Chiliad Creature Chavvah]/part[Render]@DisplayName", "h": "8ee016d505", "ko": "=creatureRegionAdjective= 차임"}
+{"k": "HiddenObjects#object[Chiliad Creature Chavvah]/part[Description]@Short", "h": "7f2ea1526c", "ko": "안절부절못하는 수정이 몸을 돌리고 뻗어 대며 주변의 빛줄기를 부순다."}
+{"k": "HiddenObjects#object[Chiliad Creature Consortium]/part[Render]@DisplayName", "h": "2f63685a0d", "ko": "연합 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Consortium]/part[Description]@Short", "h": "c4d704089a", "ko": "이 식물은 타인의 기척에 몸을 부풀린 채 부드러운 빛을 쬐고 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Crabs]/part[Render]@DisplayName", "h": "8efadfa826", "ko": "=creatureRegionAdjective= 게"}
+{"k": "HiddenObjects#object[Chiliad Creature Crabs]/part[Description]@Short", "h": "f7ba91c8da", "ko": "땅바닥 가까이 낮게 떠다니며 풀을 두 가닥씩 싹둑 잘라 낸다."}
+{"k": "HiddenObjects#object[Chiliad Creature Cragmensch]/part[Render]@DisplayName", "h": "924654f670", "ko": "크래그멘슈 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Cragmensch]/part[Description]@Short", "h": "abedfbeb4c", "ko": "바위 선반이 스스로를 철사와 숄, 구슬로 치장했다."}
+{"k": "HiddenObjects#object[Chiliad Creature Daughters]/part[Render]@DisplayName", "h": "4b7606b549", "ko": "=creatureRegionAdjective= 딸"}
+{"k": "HiddenObjects#object[Chiliad Creature Daughters]/part[Description]@Short", "h": "f7fe58a5e9", "ko": "수도복에 흙이 묻고 렌치에는 녹가루가 앉아 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Dogs]/part[Render]@DisplayName", "h": "636ba266ee", "ko": "=creatureRegionAdjective= 개"}
+{"k": "HiddenObjects#object[Chiliad Creature Dogs]/part[Description]@Short", "h": "b472716d7d", "ko": "멀리서 들려오는 울음소리에 초승달 모양 귀를 쫑긋 세우고 바람 냄새를 맡는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Dromads]/part[Render]@DisplayName", "h": "83b8c66c94", "ko": "드로마드 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Dromads]/part[Description]@Short", "h": "81a6b2d261", "ko": "빳빳한 바람결에 맞춰 목을 흔들며 혹을 앞으로 으쓱 내민다."}
+{"k": "HiddenObjects#object[Chiliad Creature Equines]/part[Render]@DisplayName", "h": "d0de548802", "ko": "=creatureRegionAdjective= 얼룩말"}
+{"k": "HiddenObjects#object[Chiliad Creature Equines]/part[Description]@Short", "h": "839f36c257", "ko": "줄무늬 옆구리가 시선을 끌어당겼다가 어지럽게 흩뜨린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Farmers]/part[Render]@DisplayName", "h": "05b93cc596", "ko": "=creatureRegionAdjective= 농부"}
+{"k": "HiddenObjects#object[Chiliad Creature Farmers]/part[Description]@Short", "h": "0263aac869", "ko": "다져진 흙을 꿰뚫어 보듯 응시하며 손가락 사이로 진흙을 비빈다."}
+{"k": "HiddenObjects#object[Chiliad Creature Wardens]/part[Render]@DisplayName", "h": "08d695be0f", "ko": "=creatureRegionAdjective= 파수꾼"}
+{"k": "HiddenObjects#object[Chiliad Creature Wardens]/part[Description]@Short", "h": "731fe3f8c7", "ko": "긴장한 팔로 무기를 버텨 쥔 채, 절제된 의심을 담아 눈길을 마주한다."}
+{"k": "HiddenObjects#object[Chiliad Creature Fish]/part[Render]@DisplayName", "h": "e2d7563f99", "ko": "=creatureRegionAdjective= 물고기"}
+{"k": "HiddenObjects#object[Chiliad Creature Fish]/part[Description]@Short", "h": "762bf6ab98", "ko": "화려하고 부드러운 지느러미가 몸에서 리본처럼 나부끼고, 납작한 머리에서 호기심 어린 눈이 내다본다."}
+{"k": "HiddenObjects#object[Chiliad Creature Flowers]/part[Render]@DisplayName", "h": "b789d55b04", "ko": "꽃피는 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Flowers]/part[Description]@Short", "h": "3284bd2108", "ko": "바람을 탐하는 암술머리와 암술대가 당당한 꽃봉오리 주머니에서 뻗어 나온다."}
+{"k": "HiddenObjects#object[Chiliad Creature Frogs]/part[Render]@DisplayName", "h": "b699af06a7", "ko": "=creatureRegionAdjective= 개구리"}
+{"k": "HiddenObjects#object[Chiliad Creature Frogs]/part[Description]@Short", "h": "0d4d7d2543", "ko": "뿌리 내린 진흙에서 난 작은 생물이 당당하게 뛰어오른다."}
+{"k": "HiddenObjects#object[Chiliad Creature Fungi]/part[Render]@DisplayName", "h": "b7de94a359", "ko": "=creatureRegionAdjective= 균류"}
+{"k": "HiddenObjects#object[Chiliad Creature Fungi]/part[Description]@Short", "h": "74980e8390", "ko": "선명한 균사가 땅바닥의 진흙을 핥아 올린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Girsh]/part[Render]@DisplayName", "h": "9a22ffd8d3", "ko": "=creatureRegionAdjective= 기르시링"}
+{"k": "HiddenObjects#object[Chiliad Creature Girsh]/part[Description]@Short", "h": "e57db3079a", "ko": "별난초 빛깔의 침이 송곳니 끝에 고여 땅으로 뚝뚝 떨어진다."}
+{"k": "HiddenObjects#object[Chiliad Creature Goatfolk]/part[Render]@DisplayName", "h": "a2c70a6148", "ko": "염소인 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Goatfolk]/part[Description]@Short", "h": "a97e4c5580", "ko": "발굽으로 아치를 그리며 서서 하늘을 향해 당당히 메에에 울부짖는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Prey]/part[Render]@DisplayName", "h": "f8858c92c3", "ko": "=creatureRegionAdjective= 염소"}
+{"k": "HiddenObjects#object[Chiliad Creature Prey]/part[Description]@Short", "h": "3afaca4b08", "ko": "벌레가 들끓는 옴 오른 털 엉덩이가 평화롭고 염소다운 박자로 흔들린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Gyre Wights]/part[Render]@DisplayName", "h": "ebd34ba646", "ko": "소용돌이의 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Gyre Wights]/part[Description]@Short", "h": "485d87dc74", "ko": "삶과 죽음의 시종이 별과 고향의 애가에 맞춰 깡총거릴 때마다, 등까지 늘어지는 머리망이 변태하듯 변덕스레 출렁인다."}
+{"k": "HiddenObjects#object[Chiliad Creature Hermits]/part[Render]@DisplayName", "h": "38e8da3cf8", "ko": "=creatureRegionAdjective= 은둔자"}
+{"k": "HiddenObjects#object[Chiliad Creature Hermits]/part[Description]@Short", "h": "3df99d7ece", "ko": "다시마가 늘어진 유리로 주워 만든 수조 방울이 은둔자를 깨어 있는 세상과 떼어 놓는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Entropic]/part[Render]@DisplayName", "h": "ae69165941", "ko": "엔트로피 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Entropic]/part[Description]@Short", "h": "af81f5ce36", "ko": "문명의 연골로 빚어진 가시가 바깥 차원의 무역풍에 깎여 불쾌한 형상을 띠고 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Hindren]/part[Render]@DisplayName", "h": "c30fc8a6ad", "ko": "힌드렌 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Hindren]/part[Description]@Short", "h": "4ab323a2c4", "ko": "곱슬털 다발이 자그마한 뿔 위로 흘러내리며, 뒷엉덩이에는 여느 짐승보다 긴장이 덜 서려 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Insects]/part[Render]@DisplayName", "h": "580248d906", "ko": "=creatureRegionAdjective= 파리"}
+{"k": "HiddenObjects#object[Chiliad Creature Insects]/part[Description]@Short", "h": "5080cfc444", "ko": "종이처럼 얇은 한 쌍의 키틴 모자이크 날개가 짙은 공기를 치고, 뒤쪽에서는 유리 같은 구근 마디가 달그락거린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Issachari]/part[Render]@DisplayName", "h": "4329614628", "ko": "이사카리 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Issachari]/part[Description]@Short", "h": "cc47669653", "ko": "바람이 술 달린 소브와 목도리를 인간의 몸에 밀착시킨다. 천에는 소금과 별로 갈라진 하늘의 무늬와 운을 맞춘 자수가 놓여 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Mechanimists]/part[Render]@DisplayName", "h": "c1f06f04c8", "ko": "메카니미스트 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Mechanimists]/part[Description]@Short", "h": "6b0f62c0b6", "ko": "크롬 교회의 다이오드 두건을 쓰고 있으나, 야전 로브에는 의전 특유의 경직됨이 조금도 남아 있지 않다."}
+{"k": "HiddenObjects#object[Chiliad Creature Merchants]/part[Render]@DisplayName", "h": "3ba424c005", "ko": "=creatureRegionAdjective= 상인"}
+{"k": "HiddenObjects#object[Chiliad Creature Merchants]/part[Description]@Short", "h": "0611262df7", "ko": "오드룸의 세 주머니 양식으로 만든 가방이 땀에 젖어 등에 달라붙어 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Mollusks]/part[Render]@DisplayName", "h": "a8337cc51a", "ko": "=creatureRegionAdjective= 조개"}
+{"k": "HiddenObjects#object[Chiliad Creature Mollusks]/part[Description]@Short", "h": "2752d6ea6a", "ko": "기계에 긁힌 이매패 껍데기 밖으로 지방질 조직이 손도끼 모양으로 비어져 나온다."}
+{"k": "HiddenObjects#object[Chiliad Creature Mopango]/part[Render]@DisplayName", "h": "b2068de360", "ko": "모팡고 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Mopango]/part[Description]@Short", "h": "1704094900", "ko": "부드러운 내면의 빛이 이어진 비늘에서 번져 나와 목에 두른 주름진 어깨 망토를 후광처럼 감싼다."}
+{"k": "HiddenObjects#object[Chiliad Creature Strangers]/part[Render]@DisplayName", "h": "416026b765", "ko": "수수께끼의 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Naphtaali]/part[Render]@DisplayName", "h": "047838deb4", "ko": "나프탈리 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Naphtaali]/part[Description]@Short", "h": "44cab8b896", "ko": "이끼 털이 빽빽하게 자라 열매까지 맺었으며, 밝은 청록빛 눈이 민얀의 것과 똑같은 가면 너머로 내다본다."}
+{"k": "HiddenObjects#object[Chiliad Creature Oozes]/part[Render]@DisplayName", "h": "90749c120f", "ko": "=creatureRegionAdjective= 점액체"}
+{"k": "HiddenObjects#object[Chiliad Creature Oozes]/part[Description]@Short", "h": "8434503d86", "ko": "유리 막 안에 갇힌 끈적한 흐름이 매끄러운 방울을 공중에 띄워 둔다."}
+{"k": "HiddenObjects#object[Chiliad Creature Templar]/part[Render]@DisplayName", "h": "63de5951e9", "ko": "성전기사단 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Templar]/part[Description]@Short", "h": "f02edf43ff", "ko": "두드리고 닦아 칠을 천 겹 입힌 사슬갑옷이 역동하던 세월의 짐으로 기사를 짓누른다. 투구에 새겨진 빛바랜 마름모 인장은 여전히 완고한 형이상학을 고집한다."}
+{"k": "HiddenObjects#object[Chiliad Creature Roots]/part[Render]@DisplayName", "h": "0e48da4e95", "ko": "=creatureRegionAdjective= 뿌리"}
+{"k": "HiddenObjects#object[Chiliad Creature Roots]/part[Description]@Short", "h": "71f8b297d4", "ko": "해면 같은 조직이 거꾸로 감긴 나선으로 뻗어, 땅속 어딘가에서 피어나는 식물을 위해 지상의 공기를 맛본다."}
+{"k": "HiddenObjects#object[Chiliad Creature Snapjaws]/part[Render]@DisplayName", "h": "90a36a47de", "ko": "스냅조 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Snapjaws]/part[Description]@Short", "h": "09db3316dc", "ko": "막대기와 가시 돋친 견갑이 털북숭이 주둥이의 각도에 맞춰 정렬되고, 귀가 기이하면서도 낯익은 기쁨에 실룩거린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Robots]/part[Render]@DisplayName", "h": "5b97ba4590", "ko": "기계 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Robots]/part[Description]@Short", "h": "b76bc4feae", "ko": "어깨 레이더가 살아 움직이는 견장처럼 테두리를 펼치고 달의 시간에 맞춰 회전하며, 통 장화가 기계적인 걸음으로 종종거린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Succulents]/part[Render]@DisplayName", "h": "97a9f7f8c8", "ko": "=creatureRegionAdjective= 선인장"}
+{"k": "HiddenObjects#object[Chiliad Creature Succulents]/part[Description]@Short", "h": "e2fc4d116b", "ko": "홈이 파인 팔이 흔들리며 짙은 공기에서 습기를 빨아들이고, 점토 항아리의 금 간 틈새로 성장을 향한 허기가 드러난다."}
+{"k": "HiddenObjects#object[Chiliad Creature Svardym]/part[Render]@DisplayName", "h": "cb88d07582", "ko": "스바르딤 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Svardym]/part[Description]@Short", "h": "b5e403e8b5", "ko": "고단한 세월의 무게가 개구리족의 고막을 축 늘어뜨리고 잎사귀 젖은 대지에 묶어 두었다."}
+{"k": "HiddenObjects#object[Chiliad Creature Swine]/part[Render]@DisplayName", "h": "60b92a64b1", "ko": "=creatureRegionAdjective= 돼지"}
+{"k": "HiddenObjects#object[Chiliad Creature Swine]/part[Description]@Short", "h": "6896b7628f", "ko": "마을살이가 돼지의 몸을 기울게 하고 엉덩이 털을 닳아 없어지게 했다. 앞발굽 역시 금속 도구를 다룬 흔적으로 벌어져 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Tortoises]/part[Render]@DisplayName", "h": "5de10ff88b", "ko": "=creatureRegionAdjective= 거북"}
+{"k": "HiddenObjects#object[Chiliad Creature Tortoises]/part[Description]@Short", "h": "3f642a02bc", "ko": "억겁의 바람 선반이 배딱지를 낡고 매끈한 돌처럼 갈아 놓았고, 껍데기 두른 벗의 입가에는 씁쓸한 미소가 남았다."}
+{"k": "HiddenObjects#object[Chiliad Creature Trees]/part[Render]@DisplayName", "h": "b225345c2b", "ko": "그늘 드리우는 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Trees]/part[Description]@Short", "h": "e0e1b54684", "ko": "극진한 손길로 가지치기하고 물을 머금게 했으며, 화분은 하품하는 달 양식으로 유약을 다시 입혔다."}
+{"k": "HiddenObjects#object[Chiliad Creature Trolls]/part[Render]@DisplayName", "h": "506513b366", "ko": "트롤 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Trolls]/part[Description]@Short", "h": "6aab524193", "ko": "굳은 진흙으로 이루어진 바위 존재의 어깨와 등에 난 압력 균열 사이로 머리카락과 풀이 자라난다."}
+{"k": "HiddenObjects#object[Chiliad Creature Unshelled Reptiles]/part[Render]@DisplayName", "h": "f86b6a6b6a", "ko": "=creatureRegionAdjective= 도마뱀"}
+{"k": "HiddenObjects#object[Chiliad Creature Unshelled Reptiles]/part[Description]@Short", "h": "08d0dc1c59", "ko": "미끄러지는 족속이 작은 세상의 골짜기와 틈새를 누비기 위해 몸을 낮게 웅크린다."}
+{"k": "HiddenObjects#object[Chiliad Creature Urchins]/part[Render]@DisplayName", "h": "c96687c93d", "ko": "가시 돋친 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Urchins]/part[Description]@Short", "h": "fa8717c617", "ko": "반죽처럼 무르고 햇볕에 바랜 구형 몸통 위로 알록달록한 가시가 톱니처럼 뻗어 있다."}
+{"k": "HiddenObjects#object[Chiliad Creature Vines]/part[Render]@DisplayName", "h": "802e38e9a9", "ko": "=creatureRegionAdjective= 덩굴"}
+{"k": "HiddenObjects#object[Chiliad Creature Vines]/part[Description]@Short", "h": "363b171147", "ko": "침 뱉는 잎부리 둘이 서로의 목을 다듬어 주고, 뜯어낸 잡초를 씹어 씨앗 뭉치로 빚는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Water]/part[Render]@DisplayName", "h": "81d23b287e", "ko": "=creatureRegionAdjective= 남작"}
+{"k": "HiddenObjects#object[Chiliad Creature Water]/part[Description]@Short", "h": "389d9326e9", "ko": "부유 계급 사이에서 앉음의 기예는 양자 색역학만큼이나 미묘하게 연마된다. 보행 가마에 걸터앉아 풋풋한 영역을 음미한다."}
+{"k": "HiddenObjects#object[Chiliad Creature Winged Mammals]/part[Render]@DisplayName", "h": "7df9e9c97b", "ko": "=creatureRegionAdjective= 박쥐"}
+{"k": "HiddenObjects#object[Chiliad Creature Winged Mammals]/part[Description]@Short", "h": "f51e091945", "ko": "눈이 넓은 박쥐가 사체로 어둑해진 공간에서 성가시게 날갯짓한다."}
+{"k": "HiddenObjects#object[Chiliad Creature Worms]/part[Render]@DisplayName", "h": "41f9fa33cd", "ko": "=creatureRegionAdjective= 벌레"}
+{"k": "HiddenObjects#object[Chiliad Creature Worms]/part[Description]@Short", "h": "3530659b01", "ko": "무례한 세월이 고리 마디를 가장 가느다란 꼴로 굴려 하나의 덩이로 짓이겨 놓았다. 녹아내리는 침 줄기가 입둘레와 땅을 잇는다."}
+{"k": "HiddenObjects#object[Chiliad Creature Seekers]/part[Render]@DisplayName", "h": "705eeb0232", "ko": "눈먼 길의 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Seekers]/part[Description]@Short", "h": "1f6a42f7fe", "ko": "후기 구도자 양식의 가로 리본이 습기 찬 공기 속에서 나부끼고, 별다른 몸짓 없이 흠 소리를 내며 두건의 흙을 털어낸다."}
+{"k": "HiddenObjects#object[Chiliad Creature Pariahs]/part[Render]@DisplayName", "h": "9a6e6ff1f1", "ko": "동족의 외톨이 =creatureRegionNoun="}
+{"k": "HiddenObjects#object[Chiliad Creature Hoof]/part[Render]@DisplayName", "h": "af912aaa1a", "ko": "발굽"}
+{"k": "HiddenObjects#object[Chiliad Creature Fangs]/part[Render]@DisplayName", "h": "eb63631d82", "ko": "송곳니"}
+{"k": "HiddenObjects#object[Chiliad Creature Pincer]/part[Render]@DisplayName", "h": "0383b9a5c0", "ko": "집게발"}
+{"k": "HiddenObjects#object[Chiliad Creature Claw]/part[Render]@DisplayName", "h": "0383b9a5c0", "ko": "발톱"}
+{"k": "HiddenObjects#object[Chiliad Creature Spade]/part[Render]@DisplayName", "h": "8485030fa1", "ko": "삽"}
+{"k": "HiddenObjects#object[Chiliad Creature Peck]/part[Render]@DisplayName", "h": "dc3713c4ec", "ko": "부리"}
+{"k": "HiddenObjects#object[Chiliad Creature Prism Point]/part[Render]@DisplayName", "h": "15f11ce5c2", "ko": "{{Y|프리즘 촉}}"}
+{"k": "HiddenObjects#object[Chiliad Creature Pistil]/part[Render]@DisplayName", "h": "1d653fade4", "ko": "암술"}
+{"k": "HiddenObjects#object[Chiliad Creature Nodule]/part[Render]@DisplayName", "h": "e20611b090", "ko": "결절"}
+{"k": "HiddenObjects#object[Chiliad Creature Horns]/part[Render]@DisplayName", "h": "9b77fc16c0", "ko": "뿔"}
+{"k": "HiddenObjects#object[Chiliad Creature Muscular Foot]/part[Render]@DisplayName", "h": "e3ea9d1596", "ko": "근육질 발"}
+{"k": "HiddenObjects#object[Chiliad Creature Pseudopod]/part[Render]@DisplayName", "h": "df9e421e7b", "ko": "위족"}
+{"k": "HiddenObjects#object[Chiliad Creature Strangle]/part[Render]@DisplayName", "h": "e97c7148a4", "ko": "조르는 덩굴"}
+{"k": "HiddenObjects#object[Chiliad Creature Spines]/part[Render]@DisplayName", "h": "d208427948", "ko": "가시"}
+{"k": "HiddenObjects#object[Chiliad Creature Bark]/part[Render]@DisplayName", "h": "cc86fbef66", "ko": "나무껍질"}
+{"k": "HiddenObjects#object[Chiliad Creature Bands]/part[Render]@DisplayName", "h": "d167f479ea", "ko": "조이는 띠"}
+{"k": "HiddenObjects#object[Ehalcodon]/tag[PronounSet]@Value", "h": "071e612787", "ko": "qe/qem/qyr"}
+{"k": "HiddenObjects#object[TerrainNorthSheva]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "HiddenObjects#object[TerrainSpindleTether]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainArrivarium]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainEarthGate]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainEarthGateFlank]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainTifaret]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainNorthernArk]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainStarOrchidTemple]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainMotedForest]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainLakeAvalon]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainSeedVault]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainConsulate]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainConsulate U]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainJyEgregore L]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainJyEgregore C]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainJyEgregore R]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainNorthForum]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[TerrainBazaarOfSamech]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[StarshipGeometricWall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[Star Carousel Wall]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[Star Orchid Limestone]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "HiddenObjects#object[Ring of Moss]/part[Description]@Short", "h": "8d9addf0b1", "ko": "솜털 돋은 성소초가 죽은 풀줄기 고리 위로 자라나 신전의 그늘을 들이마신다."}
+{"k": "HiddenObjects#object[Chiliad Village Monument Orb]/part[Render]@DisplayName", "h": "3a7ccb2053", "ko": "유리질 구체"}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Action", "h": "3674951ec2", "ko": "들어가기"}
+{"k": "HiddenObjects#object[Chiliad Creature Chavvah]/xtagTextFragments@PoeticFeatures", "h": "1a7434527e", "ko": "굴절하는 피부,프리즘 손가락,맑은 광채"}
+{"k": "HiddenObjects#object[Chiliad Creature Goatfolk]/xtagTextFragments@PoeticFeatures", "h": "9325527847", "ko": "근육질 가슴,나선형 뿔,낮은 그르렁거림"}
+{"k": "HiddenObjects#object[Chiliad Creature Strangers]/part[Description]@Short", "h": "a015009c6c", "ko": "술 달린 짧은 망토(잊힌 강가에서 땋아 만든 것)는 신중한 고요가 깃든 호리호리한 자태를 돋보이게 한다."}
+{"k": "HiddenObjects#object[Sheyd]/tag[PetResponse]@Value", "h": "3f524e07a8", "ko": "=subject.name|이= 찌르륵 울었다."}

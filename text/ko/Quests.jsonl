@@ -1,0 +1,256 @@
+{"k": "Quests#quest[What's Eating the Watervine?]@Name", "h": "055918dce2", "ko": "무엇이 물덩굴을 갉아먹는가?"}
+{"k": "Quests#quest[What's Eating the Watervine?]@Accomplishment", "h": "c6eeb1a1fa", "ko": "갉아먹힌 물덩굴의 수수께끼를 풀고 조파 마을 사람들에게 기르시의 위협을 경고했다."}
+{"k": "Quests#quest[What's Eating the Watervine?]@Hagiograph", "h": "bba996da5a", "ko": "=year=년 =month=의 달, =name|은= 크롬 아치 아래로 걸어 들어가 기르시링 무리를 물리치고 시들어 가는 작물을 치유했다."}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Travel to Red Rock]@Name", "h": "2140b432b1", "ko": "붉은 바위로 가기"}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Travel to Red Rock]/text@#", "h": "be16fbf05c", "ko": "조파에서 북쪽으로 두 파라상 떨어진 붉은 바위로 가라."}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Find the Vermin]@Name", "h": "6fde5189d0", "ko": "해충 찾기"}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Find the Vermin]/text@#", "h": "26ddfc365e", "ko": "조파의 물덩굴을 갉아먹는 생물을 찾아라."}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Get a Corpse]@Name", "h": "4999322cd9", "ko": "시체 구하기"}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Get a Corpse]/text@#", "h": "a264a889f6", "ko": "그 생물 중 하나의 시체를 모아라."}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Return with the Corpse]@Name", "h": "62466d46bd", "ko": "시체를 들고 돌아가기"}
+{"k": "Quests#quest[What's Eating the Watervine?]/step[Return with the Corpse]/text@#", "h": "83ead769f5", "ko": "물덩굴 해충의 시체를 들고 조파로 돌아가라."}
+{"k": "Quests#quest[Raising Indrix]@Name", "h": "73263f6423", "ko": "인드릭스 일으켜 세우기"}
+{"k": "Quests#quest[Raising Indrix]@Hagiograph", "h": "3774d23c1c", "ko": "오, 은총이여! =name|은= 생명이 들끓는 밀림에서 검은 유리 조각을 되찾아, 그 조각으로 회로를 구동하는 기계 염소에게 돌려주었다."}
+{"k": "Quests#quest[Raising Indrix]@Gospel", "h": "e26b1dfb09", "ko": "캬쿠캬 인근 밀림을 방랑하던 중, =name|은= 어둑한 별의 궤도를 돌며 그 광대한 강착 원반 위에 자아의 초석을 쌓아 올리는 꿈을 꾸었다. 그때부터 =name|은= 별빛 없는 삼각 프리즘을 몸에 지니고 다녔다."}
+{"k": "Quests#quest[Raising Indrix]/step[Find Mamon Souldrinker]@Name", "h": "3da372a846", "ko": "영혼 마시는 마몬 찾기"}
+{"k": "Quests#quest[Raising Indrix]/step[Find Mamon Souldrinker]/text@#", "h": "5c7c6328e1", "ko": "염소인 마을로 가서 영혼 마시는 마몬을 찾아라."}
+{"k": "Quests#quest[Raising Indrix]/step[Recover the Amaranthine Prism]@Name", "h": "8c892a111a", "ko": "시들지 않는 프리즘 되찾기"}
+{"k": "Quests#quest[Raising Indrix]/step[Recover the Amaranthine Prism]/text@#", "h": "bc90193472", "ko": "시들지 않는 프리즘을 파수꾼 인드릭스에게 돌려주어라."}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]@Name", "h": "de340850aa", "ko": "아르기브에게 잡동사니 가져다주기"}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]@Accomplishment", "h": "a4107e8165", "ko": "노인에게 장신구를 가져다주었다."}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]@Hagiograph", "h": "0e83951934", "ko": "물과 덩굴의 신전 안에서 =name|은= 한 노인에게 크롬의 가치를 일깨워 주었다."}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]/step[Find a Knickknack]@Name", "h": "aff9857933", "ko": "잡동사니 찾기"}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]/step[Find a Knickknack]/text@#", "h": "b5e1530f2d", "ko": "조파 주변 지역에서 유물을 찾아라."}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]/step[Return to Argyve]@Name", "h": "d38f046294", "ko": "아르기브에게 돌아가기"}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]/step[Return to Argyve]/text@#", "h": "1157a257d9", "ko": "유물을 아르기브에게 가져가라."}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]@Name", "h": "9b6a1a923e", "ko": "아르기브에게 잡동사니 하나 더 가져다주기"}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]@Accomplishment", "h": "8f5cac9584", "ko": "노인에게 장신구를 하나 더 가져다주었다."}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]@Hagiograph", "h": "2c71972cac", "ko": "한낮의 소금 태양 아래 강철의 그림자 속에서 =name|은= 한 노인에게 크롬의 가치를 일깨워 주었다."}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]/step[Find Another Knickknack]@Name", "h": "82e44509a4", "ko": "잡동사니 하나 더 찾기"}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]/step[Find Another Knickknack]/text@#", "h": "85a9340e32", "ko": "조파 주변 지역에서 또 다른 유물을 찾아라."}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]/step[Return to Argyve]@Name", "h": "d38f046294", "ko": "아르기브에게 돌아가기"}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]/step[Return to Argyve]/text@#", "h": "988a74c25a", "ko": "유물을 들고 아르기브에게 돌아가라."}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]@Name", "h": "366492f438", "ko": "기묘전선 도관... 유레카!"}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]@Accomplishment", "h": "73007e2070", "ko": "도움을 받아 아르기브가 기이한 신호를 포착했다."}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]@Hagiograph", "h": "dd4236c4e7", "ko": "늪의 가호 아래, =name|은= 기묘전선 도관을 발명하여 숨겨진 신호를 포착했다."}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]@Gospel", "h": "60388e8dcd", "ko": "오아시스 마을 조파 인근의 외딴 공방에서, =name|과= 수습생 아르기브는 울려 퍼지는 북소리와 달궈진 전선의 기운을 불러일으키는 장치를 발명했다. 그들은 이를 기묘전선 도관이라 이름 붙였다."}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]/step[Find 200 Feet of Wire]@Name", "h": "f98f1fac85", "ko": "전선 200피트 찾기"}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]/step[Find 200 Feet of Wire]/text@#", "h": "89514b1110", "ko": "조파 동쪽의 녹슨 우물에서 전선 200피트를 찾아라."}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]/step[Return to Argyve]@Name", "h": "d38f046294", "ko": "아르기브에게 돌아가기"}
+{"k": "Quests#quest[Weirdwire Conduit... Eureka!]/step[Return to Argyve]/text@#", "h": "6856416f6d", "ko": "아르기브에게 전선을 전하라."}
+{"k": "Quests#quest[A Canticle for Barathrum]@Name", "h": "5e85684366", "ko": "바라스룸을 위한 찬송"}
+{"k": "Quests#quest[A Canticle for Barathrum]@Accomplishment", "h": "d42f3b93ee", "ko": "그릿 게이트의 은거지에서 바라스룸 문하와 이야기를 나누었다."}
+{"k": "Quests#quest[A Canticle for Barathrum]@Hagiograph", "h": "0097525973", "ko": "=name|은= 땅 밑에 사는 평화로운 가시곰들을 위해 찬가를 짓고 불렀다."}
+{"k": "Quests#quest[A Canticle for Barathrum]@Gospel", "h": "f3aa3c3573", "ko": "서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 그들은 =name=의 원반 같은 눈을 보고 =name|을= 일원으로 받아들여 일족의 비밀을 가르쳐 주었다."}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Travel to Grit Gate]@Name", "h": "2ddd34f71e", "ko": "그릿 게이트로 가기"}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Travel to Grit Gate]/text@#", "h": "7c8676a1ec", "ko": "조파 북동쪽의 폐허가 된 지하 대문으로 이동하라."}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Locate the Barathrumite Enclave]@Name", "h": "7c5bedb2cf", "ko": "바라스룸 문하의 은거지 찾기"}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Locate the Barathrumite Enclave]/text@#", "h": "2939d49766", "ko": "그릿 게이트 안에서 바라스룸 문하의 은거지를 찾아라."}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Speak with the Barathrumites]@Name", "h": "a5ac0cd8e2", "ko": "바라스룸 문하와 이야기하기"}
+{"k": "Quests#quest[A Canticle for Barathrum]/step[Speak with the Barathrumites]/text@#", "h": "11e90c7c5f", "ko": "바라스룸 문하에게 아르기브의 기이한 신호를 물어보라."}
+{"k": "Quests#quest[A Signal in the Noise]@Name", "h": "70b54bc3fb", "ko": "잡음 속의 신호"}
+{"k": "Quests#quest[A Signal in the Noise]@Accomplishment", "h": "d42f3b93ee", "ko": "그릿 게이트의 은거지에서 바라스룸 문하와 이야기를 나누었다."}
+{"k": "Quests#quest[A Signal in the Noise]@Hagiograph", "h": "0097525973", "ko": "=name|은= 땅 밑에 사는 평화로운 가시곰들을 위해 찬가를 짓고 불렀다."}
+{"k": "Quests#quest[A Signal in the Noise]@Gospel", "h": "f3aa3c3573", "ko": "서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 그들은 =name=의 원반 같은 눈을 보고 =name|을= 일원으로 받아들여 일족의 비밀을 가르쳐 주었다."}
+{"k": "Quests#quest[A Signal in the Noise]/step[Travel to Grit Gate]@Name", "h": "2ddd34f71e", "ko": "그릿 게이트로 가기"}
+{"k": "Quests#quest[A Signal in the Noise]/step[Travel to Grit Gate]/text@#", "h": "3ff00ee423", "ko": "서쪽 밀림의 폐허가 된 지하 대문으로 이동하라."}
+{"k": "Quests#quest[A Signal in the Noise]/step[Locate the Barathrumite Enclave]@Name", "h": "7c5bedb2cf", "ko": "바라스룸 문하의 은거지 찾기"}
+{"k": "Quests#quest[A Signal in the Noise]/step[Locate the Barathrumite Enclave]/text@#", "h": "2939d49766", "ko": "그릿 게이트 안에서 바라스룸 문하의 은거지를 찾아라."}
+{"k": "Quests#quest[A Signal in the Noise]/step[Speak with the Barathrumites]@Name", "h": "a5ac0cd8e2", "ko": "바라스룸 문하와 이야기하기"}
+{"k": "Quests#quest[A Signal in the Noise]/step[Speak with the Barathrumites]/text@#", "h": "70b7e33ad7", "ko": "바라스룸 문하에게 기이한 신호를 물어보라."}
+{"k": "Quests#quest[More Than a Willing Spirit]@Name", "h": "10440cd636", "ko": "마음만으로는 부족한 일"}
+{"k": "Quests#quest[More Than a Willing Spirit]@Accomplishment", "h": "61e72e5e3d", "ko": "골고타의 험난함을 이겨 내고 바라스룸 문하에게 기량을 증명했다."}
+{"k": "Quests#quest[More Than a Willing Spirit]@Hagiograph", "h": "1513683958", "ko": "=year= =month=의 달에, =name|은= 점액에 흠뻑 젖은 채 승리를 거두며 골고타의 쓰레기 투하로에서 걸어 나왔다."}
+{"k": "Quests#quest[More Than a Willing Spirit]@Gospel", "h": "fc1b95e6b1", "ko": "서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 불결한 점액을 뒤집어쓴 =name=의 모습 덕분에, 일족은 =name|을= 무리에 받아들이고 자신들의 비밀을 전수했다."}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Travel to Golgotha]@Name", "h": "b09969369c", "ko": "골고타로 가기"}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Travel to Golgotha]/text@#", "h": "ffc5beeb0e", "ko": "그릿 게이트 북쪽의 거대한 동굴 골고타로 이동하라."}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Find a Dysfunctional Waydroid]@Name", "h": "0aea51238c", "ko": "고장 난 웨이드로이드 찾기"}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Find a Dysfunctional Waydroid]/text@#", "h": "462544a70f", "ko": "골고타의 폐허 속에서 고장 난 웨이드로이드를 찾아라."}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Repair the Waydroid]@Name", "h": "1049ebccd8", "ko": "웨이드로이드 수리하기"}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Repair the Waydroid]/text@#", "h": "2092f3813a", "ko": "웨이드로이드를 수리하라."}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Return to Grit Gate]@Name", "h": "e4257565a8", "ko": "그릿 게이트로 돌아가기"}
+{"k": "Quests#quest[More Than a Willing Spirit]/step[Return to Grit Gate]/text@#", "h": "c694ff271f", "ko": "웨이드로이드를 데리고 그릿 게이트로 돌아가 바라스룸 문하와 이야기하라."}
+{"k": "Quests#quest[Decoding the Signal]@Name", "h": "e38e9c696d", "ko": "신호 해독"}
+{"k": "Quests#quest[Decoding the Signal]@Accomplishment", "h": "a04024cd0f", "ko": "바위 사원의 베틸과 대화를 나누고 수수께끼의 신호를 해독했다."}
+{"k": "Quests#quest[Decoding the Signal]@Hagiograph", "h": "6660571333", "ko": "용맹하도다! =name|은= 벌어진 빙붕의 입 속으로 뛰어들어 성스러운 언어로 베틸과 대화를 나누었다."}
+{"k": "Quests#quest[Decoding the Signal]@Gospel", "h": "e6ae9c8182", "ko": "거대한 얼음 덩어리 안에서, =name|은= 불꽃 튀는 베틸과 속삭이듯 맹세를 주고받으며 메카니미스트와의 우정을 굳건히 했다."}
+{"k": "Quests#quest[Decoding the Signal]/step[Get Q Girl's Instructions onto the Data Disk]@Name", "h": "df0a322efe", "ko": "데이터 디스크에 큐 걸의 지시 담기"}
+{"k": "Quests#quest[Decoding the Signal]/step[Get Q Girl's Instructions onto the Data Disk]/text@#", "h": "48dce584f9", "ko": "공방에 있는 큐 걸과 이야기하여 베틸에게 전할 지시를 디스크에 기록해 달라고 부탁하라."}
+{"k": "Quests#quest[Decoding the Signal]/step[Locate the Mechanimist Compound at Bethesda Susa]@Name", "h": "140613fbbe", "ko": "베데스다 수사에서 메카니미스트 거점 찾기"}
+{"k": "Quests#quest[Decoding the Signal]/step[Locate the Mechanimist Compound at Bethesda Susa]/text@#", "h": "c74c996950", "ko": "북쪽의 거대한 동굴 베데스다 수사로 이동하여 메카니미스트 사원을 찾아라."}
+{"k": "Quests#quest[Decoding the Signal]/step[Decode the Signal]@Name", "h": "5560cb3c43", "ko": "신호 해독하기"}
+{"k": "Quests#quest[Decoding the Signal]/step[Decode the Signal]/text@#", "h": "c0b70fb2fa", "ko": "메카니미스트 구역에 침투하여 베틸과 접촉하고 신호를 해독하라."}
+{"k": "Quests#quest[Decoding the Signal]/step[Return to Grit Gate]@Name", "h": "e4257565a8", "ko": "그릿 게이트로 돌아가기"}
+{"k": "Quests#quest[Decoding the Signal]/step[Return to Grit Gate]/text@#", "h": "7e029f0ee8", "ko": "그릿 게이트로 돌아가 오토와 이야기하라."}
+{"k": "Quests#quest[O Glorious Shekhinah!]@Name", "h": "5cca3e94df", "ko": "오, 영광스러운 셰키나여!"}
+{"k": "Quests#quest[O Glorious Shekhinah!]@Accomplishment", "h": "d9674be0ef", "ko": "개종자의 권유를 받아 엿새 장대의 상인 장터와 웅장한 대성당을 방문했다."}
+{"k": "Quests#quest[O Glorious Shekhinah!]@Hagiograph", "h": "ba13e53e3f", "ko": "=name|은= 북서쪽의 소금 평원을 가로질러 엿새 장대의 상인 장터와 웅장한 대성당에 다다랐다. 그곳에서 장대의 백성이 술탄을 기리는 찬가를 불렀다."}
+{"k": "Quests#quest[O Glorious Shekhinah!]@Gospel", "h": "8535174d31", "ko": "텅 빈 평원을 가로지른 끝에, =name|은= 엿새 장대의 상인 장터와 대성당에 이르렀다. 그곳에서 메카니미스트와 벗이 되고 성스러운 우물 아래로 유물을 던져 넣었다."}
+{"k": "Quests#quest[O Glorious Shekhinah!]/step[Make a Pilgrimage to the Six Day Stilt]@Name", "h": "7667b0d950", "ko": "엿새 장대로 순례하기"}
+{"k": "Quests#quest[O Glorious Shekhinah!]/step[Make a Pilgrimage to the Six Day Stilt]/text@#", "h": "c5a823d403", "ko": "대소금사막을 가로질러 상인 장터와 메카니미스트 대성당을 찾아가라. 개종자가 그곳에서 장신구를 바치라고 권했다."}
+{"k": "Quests#quest[The Earl of Omonporch]@Name", "h": "bc90c55266", "ko": "오몬포치의 백작"}
+{"k": "Quests#quest[The Earl of Omonporch]@Accomplishment", "h": "d052e3e64d", "ko": "아스포델의 일을 처리하고 스핀들 기슭의 터를 확보했다."}
+{"k": "Quests#quest[The Earl of Omonporch]@Hagiograph", "h": "16d245a497", "ko": "=year= =month=에, =name|은= 사랑스러운 아스포델을 오몬포치의 백작이자 스핀들 쟈우스의 수호자로 임명했다."}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Travel to Omonporch]@Name", "h": "0a5438b03e", "ko": "오몬포치로 가기"}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Travel to Omonporch]/text@#", "h": "88d0111338", "ko": "북쪽 오몬포치의 스핀들로 이동하라."}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Secure the Spindle]@Name", "h": "20d38d0a70", "ko": "스핀들 확보하기"}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Secure the Spindle]/text@#", "h": "5003a2d771", "ko": "스핀들 아래의 터를 장악하라."}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Return to Grit Gate]@Name", "h": "e4257565a8", "ko": "그릿 게이트로 돌아가기"}
+{"k": "Quests#quest[The Earl of Omonporch]/step[Return to Grit Gate]/text@#", "h": "f06c7960fe", "ko": "그릿 게이트로 돌아가 성공을 보고하라."}
+{"k": "Quests#quest[Grave Thoughts]@Name", "h": "f6cfa8b471", "ko": "무덤 같은 생각"}
+{"k": "Quests#quest[Grave Thoughts]/step[Investigate the Rumbling]@Name", "h": "9adde76e30", "ko": "땅울림 조사하기"}
+{"k": "Quests#quest[Grave Thoughts]/step[Investigate the Rumbling]/text@#", "h": "24de1456bc", "ko": "메인프레임에 접속하여 은거지를 둘러싼 셰일을 스캔하라."}
+{"k": "Quests#quest[Grave Thoughts]/step[Speak to Otho]@Name", "h": "b2be8f6c37", "ko": "오토와 이야기하기"}
+{"k": "Quests#quest[Grave Thoughts]/step[Speak to Otho]/text@#", "h": "cae59f2ba9", "ko": "메인프레임실 인터콤으로, 혹은 직접 오토와 이야기하라."}
+{"k": "Quests#quest[A Call to Arms]@Name", "h": "42b14b9492", "ko": "전투 소집"}
+{"k": "Quests#quest[A Call to Arms]@Accomplishment", "h": "0d82267b39", "ko": "푸투스 성전기사단의 습격으로부터 그릿 게이트를 용감히 지켜 냈다."}
+{"k": "Quests#quest[A Call to Arms]@Hagiograph", "h": "d52fd9ceba", "ko": "=name|은= 아들과 딸 대대를 거대한 메인프레임에 처박아 산산조각 내어, 주위 신전에 유리와 갈륨이 비처럼 쏟아지게 했다."}
+{"k": "Quests#quest[A Call to Arms]@Gospel", "h": "24573f916f", "ko": "=year= =month=에, =name|은= 피로 물든 그릿 게이트 전투에서 성전기사단 연합군에 맞서 결정적인 승리를 거두었다. 그릿 게이트는 뜨거운 갈륨과 깨진 유리로 처참히 파괴되어 오토의 묘지라 불리게 되었다."}
+{"k": "Quests#quest[A Call to Arms]/step[Prepare Defenses]@Name", "h": "eb7c820a6b", "ko": "방어 준비하기"}
+{"k": "Quests#quest[A Call to Arms]/step[Prepare Defenses]/text@#", "h": "bcd9e41bd9", "ko": "푸투스 성전기사단의 습격에 대비해 레이저 포대와 역장 투사기에 전력을 공급하고, 크롬링을 오버클럭하며, 로다니스 와이를 가동하라."}
+{"k": "Quests#quest[A Call to Arms]/step[Defend Grit Gate]@Name", "h": "558cb3da27", "ko": "그릿 게이트 지키기"}
+{"k": "Quests#quest[A Call to Arms]/step[Defend Grit Gate]/text@#", "h": "b29873c4db", "ko": "침략자로부터 그릿 게이트를 지켜라."}
+{"k": "Quests#quest[The Assessment]@Name", "h": "76d3146999", "ko": "피해 평가"}
+{"k": "Quests#quest[The Assessment]/step[Speak to Otho]@Name", "h": "b2be8f6c37", "ko": "오토와 이야기하기"}
+{"k": "Quests#quest[The Assessment]/step[Speak to Otho]/text@#", "h": "82f0e33205", "ko": "오토와 이야기하여 습격으로 입은 피해를 확인하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]@Name", "h": "74fdaa3015", "ko": "팍스 클랭크 씨 아니십니까?"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]@Accomplishment", "h": "788b0a2594", "ko": "산호 길을 걸어 버섯 영재 팍스 클랭크를 설득해 큐 걸의 설계대로 전지를 제작하게 했다."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]@Hagiograph", "h": "d0d45585f2", "ko": "우주의 공허 속에서 석공 =name|은= 별벽돌로 산호 길을 쌓고 성스러운 언어로 버섯과 대화를 나누었다."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]@Gospel", "h": "ead5c5155b", "ko": "산호와 균류의 살로 빚은 이차원의 대성당에서, =name|은= 팍스 클랭크와 혼인하여 균류와의 인연을 굳건히 했다."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Get Q Girl's Blueprints for the Climber]@Name", "h": "e8d378ec1b", "ko": "큐 걸의 등반기 설계도 받기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Get Q Girl's Blueprints for the Climber]/text@#", "h": "99eaef9809", "ko": "팍스 클랭크에게 전할 등반기 설계도를 구하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Seek the Heart of the Rainbow]@Name", "h": "389430db16", "ko": "무지개의 심장 찾기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Seek the Heart of the Rainbow]/text@#", "h": "0a06cc1f2b", "ko": "수수께끼의 첫 번째 대목을 해독하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Eat the God's Flesh]@Name", "h": "1dfe3c9c6c", "ko": "신의 살 먹기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Eat the God's Flesh]/text@#", "h": "86fb047211", "ko": "수수께끼의 두 번째 대목을 해독하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Follow the Coral Path]@Name", "h": "a49fea8cb2", "ko": "산호 길 따라가기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Follow the Coral Path]/text@#", "h": "d9a2df2e44", "ko": "수수께끼의 세 번째 대목을 해독하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Convince Pax Klanq to Construct the Climber]@Name", "h": "82cb5b76bb", "ko": "등반기를 만들도록 팍스 클랭크 설득하기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Convince Pax Klanq to Construct the Climber]/text@#", "h": "6a3ccec5e9", "ko": "팍스 클랭크를 설득하여 큐 걸의 설계대로 등반기를 제작하게 하라."}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Return to Grit Gate]@Name", "h": "e4257565a8", "ko": "그릿 게이트로 돌아가기"}
+{"k": "Quests#quest[Pax Klanq, I Presume?]/step[Return to Grit Gate]/text@#", "h": "27695a1cb5", "ko": "그릿 게이트로 돌아가 바라스룸과 이야기하라."}
+{"k": "Quests#quest[Petals on the Wind]@Name", "h": "fea2651ca2", "ko": "바람에 날리는 꽃잎"}
+{"k": "Quests#quest[Petals on the Wind]@Accomplishment", "h": "cd89b9ed7f", "ko": "힌드렌 외톨이의 청을 받아 숨겨진 마을 베이 라로 향해 수수께끼를 조사했다."}
+{"k": "Quests#quest[Petals on the Wind]@Hagiograph", "h": "2989bdd131", "ko": "자비로운 =name|은= 사슴 종족 외톨이의 청을 받아들여 초원의 일에 관여하기로 했다. 술탄은 인자함으로 다스린다!"}
+{"k": "Quests#quest[Petals on the Wind]/step[Investigate Bey Lah]@Name", "h": "4a38bf8d34", "ko": "베이 라 조사하기"}
+{"k": "Quests#quest[Petals on the Wind]/step[Investigate Bey Lah]/text@#", "h": "e4c87efa18", "ko": "숨겨진 마을 베이 라로 이동하여 그곳의 문제를 조사하라."}
+{"k": "Quests#quest[Find Eskhind]@Name", "h": "c61c074bbd", "ko": "에스크힌드 찾기"}
+{"k": "Quests#quest[Find Eskhind]@Accomplishment", "h": "84cb3216ef", "ko": "속이 빈 나무 안에서 힌드렌 외톨이 에스크힌드와 자매들을 찾아냈다."}
+{"k": "Quests#quest[Find Eskhind]@Hagiograph", "h": "87975fa315", "ko": "기억하라! =name|은= 운명에서 달아난 외톨이 에스크힌드를 꾸짖었다. 그 뒤로 에스크힌드는 유순한 에스크힌드라 불렸다."}
+{"k": "Quests#quest[Find Eskhind]@Gospel", "h": "19098663b6", "ko": "=year= =month=에, 죄인으로 몰린 에스크힌드가 힌드렌의 가보 킨드리시의 위치를 두고 =name=에게 결투를 신청했다. =name|은= 승리하여 에스크힌드를 꾸짖어 베이 라로 돌려보냈다."}
+{"k": "Quests#quest[Find Eskhind]/step[Find Eskhind]@Name", "h": "c61c074bbd", "ko": "에스크힌드 찾기"}
+{"k": "Quests#quest[Find Eskhind]/step[Find Eskhind]/text@#", "h": "f75684d042", "ko": "에스크힌드를 찾아 킨드리시를 되찾아라."}
+{"k": "Quests#quest[Find Eskhind]/step[Speak to Warden Neelahind]@Name", "h": "1798675be9", "ko": "파수꾼 닐라힌드와 이야기하기"}
+{"k": "Quests#quest[Find Eskhind]/step[Speak to Warden Neelahind]/text@#", "h": "e8623abd14", "ko": "에스크힌드와 가까운 벗이었던 파수꾼 닐라힌드와 이야기하라."}
+{"k": "Quests#quest[Find Eskhind]/step[Deliver News of Eskhind]@Name", "h": "4caa460cf2", "ko": "에스크힌드의 소식 전하기"}
+{"k": "Quests#quest[Find Eskhind]/step[Deliver News of Eskhind]/text@#", "h": "6a0bb7e374", "ko": "케에게 에스크힌드의 소식을 전하라."}
+{"k": "Quests#quest[Love and Fear]@Name", "h": "e3b50fb0dd", "ko": "사랑과 공포"}
+{"k": "Quests#quest[Love and Fear]@Accomplishment", "h": "121b8f267e", "ko": "버려진 연시를 찾아 돌려주었다."}
+{"k": "Quests#quest[Love and Fear]@Hagiograph", "h": "548ae2be55", "ko": "=name=의 존재는 얼마나 감화력이 깊은가! 유순한 에스크힌드를 온전히 구원하여 그녀가 베이 라 최고의 용사에게 청혼하게 만들었으니!"}
+{"k": "Quests#quest[Love and Fear]@Gospel", "h": "00f924178a", "ko": "불타 속이 빈 나무 그루터기 안에서, =name|은= 에스크힌드 및 파수꾼 닐라힌드와 혼인하여 베이 라의 힌드렌과의 우정을 굳건히 했다."}
+{"k": "Quests#quest[Love and Fear]/step[Rescue an Imperiled Love]@Name", "h": "70a71f38b5", "ko": "위태로운 사랑 구하기"}
+{"k": "Quests#quest[Love and Fear]/step[Rescue an Imperiled Love]/text@#", "h": "7ef63be585", "ko": "연인의 운명이 돌이킬 수 없이 굳어지기 전에 개입하라."}
+{"k": "Quests#quest[Love and Fear]/step[Return the Love Sonnet]@Name", "h": "11e2051830", "ko": "사랑의 소네트 돌려주기"}
+{"k": "Quests#quest[Love and Fear]/step[Return the Love Sonnet]/text@#", "h": "7e83011288", "ko": "구겨진 종이를 쓴 이나 받을 이에게 건네라."}
+{"k": "Quests#quest[Kith and Kin]@Name", "h": "6829e60fa3", "ko": "벗과 피붙이"}
+{"k": "Quests#quest[Kith and Kin]@Accomplishment", "h": "76d1d049d7", "ko": "베이 라의 운명이 어떻게 기울든, 킨드리시 실종 사건의 수수께끼를 풀고 파수꾼 닐라힌드가 정의를 집행하도록 도왔다."}
+{"k": "Quests#quest[Kith and Kin]@Hagiograph", "h": "0b4276d86e", "ko": "성스러운 구원자여! =name|은= 시름에 잠긴 베이 라 초원의 사슴 종족에게 평화와 번영을 가져다주었다."}
+{"k": "Quests#quest[Kith and Kin]/step[Brief Warden Neelahind]@Name", "h": "f743cf7eba", "ko": "파수꾼 닐라힌드에게 보고하기"}
+{"k": "Quests#quest[Kith and Kin]/step[Brief Warden Neelahind]/text@#", "h": "445efa7d8f", "ko": "베이 라의 파수꾼에게 킨드리시 도난 사건을 둘러싼 논란을 전하라."}
+{"k": "Quests#quest[Kith and Kin]/step[Discover all the evidence]@Name", "h": "a018945801", "ko": "모든 증거 찾기"}
+{"k": "Quests#quest[Kith and Kin]/step[Discover all the evidence]/text@#", "h": "8b4b6874c2", "ko": "도둑을 찾아낼 수 있는 모든 증거를 발견하라."}
+{"k": "Quests#quest[Kith and Kin]/step[Accuse the thief]@Name", "h": "6d947d92e6", "ko": "도둑 고발하기"}
+{"k": "Quests#quest[Kith and Kin]/step[Accuse the thief]/text@#", "h": "c3f9f7ce70", "ko": "사건의 증거를 챙겨 파수꾼 닐라힌드와 이야기하고, 킨드리시를 훔친 도둑을 고발하라."}
+{"k": "Quests#quest[The Buried Watchers]@Name", "h": "3db3374bce", "ko": "묻힌 감시자들"}
+{"k": "Quests#quest[The Buried Watchers]@Accomplishment", "h": "e70af361bf", "ko": "무덤에 사는 모팡고 무리를 방문했다."}
+{"k": "Quests#quest[The Buried Watchers]@Hagiograph", "h": "30a269b5c0", "ko": "오몬포치의 먹는 자들의 무덤 깊은 곳에서, =name|은= 비밀 의식을 치르는 모팡고 일족과 우연히 마주쳤다. 일족은 술탄을 무리에 받아들이고 자신들의 비밀을 전수했다."}
+{"k": "Quests#quest[The Buried Watchers]@Gospel", "h": "efeb0c3337", "ko": "오몬포치의 먹는 자들의 무덤 깊은 곳에서, =name|은= 비밀 의식을 치르는 모팡고 일족과 우연히 마주쳤다. 일족은 =sultanTerm|을= 무리에 받아들이고 자신들의 비밀을 전수했다."}
+{"k": "Quests#quest[The Buried Watchers]/step[Visit the Mopango Settlement in the Tomb of the Eaters]@Name", "h": "8ed57740c7", "ko": "먹는 자들의 무덤에 있는 모팡고 정착지 방문하기"}
+{"k": "Quests#quest[The Buried Watchers]/step[Visit the Mopango Settlement in the Tomb of the Eaters]/text@#", "h": "851318a5e6", "ko": "북서쪽 지하묘지에 있는 우호적인 포탑 비비라를 찾아, 조톰이 보냈다고 말하라."}
+{"k": "Quests#quest[Fraying Favorites]@Name", "h": "7022027d70", "ko": "해어지는 총애"}
+{"k": "Quests#quest[Fraying Favorites]/step[Talk to Lebah]@Name", "h": "b8018dad3f", "ko": "레바와 이야기하기"}
+{"k": "Quests#quest[Fraying Favorites]/step[Talk to Lebah]/text@#", "h": "5629d4099c", "ko": "레바에게 반발 장치와 마주쳤던 일을 물어보라."}
+{"k": "Quests#quest[Fraying Favorites]/step[Recover the Repulsive Device]@Name", "h": "40e4df008d", "ko": "반발 장치 되찾기"}
+{"k": "Quests#quest[Fraying Favorites]/step[Recover the Repulsive Device]/text@#", "h": "fba447ffaf", "ko": "민중의 지하묘지에서 케이-고니논을 찾아 반발 장치를 되찾으라."}
+{"k": "Quests#quest[Fraying Favorites]/step[Speak with the Watchers]@Name", "h": "214a392c01", "ko": "감시자들과 이야기하기"}
+{"k": "Quests#quest[Fraying Favorites]/step[Speak with the Watchers]/text@#", "h": "b8fb443e67", "ko": "모팡고 감시자 다도곰, 도요바, 갸묘, 요나에게 반발 장치에 관해 물어보라."}
+{"k": "Quests#quest[Fraying Favorites]/step[Use the Repulsive Device]@Name", "h": "c865c62c37", "ko": "반발 장치 쓰기"}
+{"k": "Quests#quest[Fraying Favorites]/step[Use the Repulsive Device]/text@#", "h": "0527843099", "ko": "반발 장치를 가장 잘 활용할 방법을 선택하라."}
+{"k": "Quests#quest[Tomb of the Eaters]@Name", "h": "f39e60552a", "ko": "먹는 자들의 무덤"}
+{"k": "Quests#quest[Tomb of the Eaters]@Accomplishment", "h": "556abdb30c", "ko": "스핀들의 자기장을 무사히 해제하고 먹는 자들의 무덤에서 돌아왔다."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Recover the Mark of Death]@Name", "h": "f528ac38dc", "ko": "죽음의 표식 되찾기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Recover the Mark of Death]/text@#", "h": "4dc7e6a90b", "ko": "먹는 자들이 죽은 이에게 새기던 잃어버린 인장을 되찾으라."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Inscribe the Mark]@Name", "h": "60ae4a5f1b", "ko": "표식 새기기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Inscribe the Mark]/text@#", "h": "9522c19edc", "ko": "몸에 표식을 문신으로 새기라."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Enter the Tomb of the Eaters]@Name", "h": "c0780e1ad7", "ko": "먹는 자들의 무덤에 들어가기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Enter the Tomb of the Eaters]/text@#", "h": "77e334959e", "ko": "봉인된 무덤 안으로 들어가라."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Ascend the Tomb and Cross into Brightsheol]@Name", "h": "f2f2ec82c5", "ko": "무덤을 올라 브라이트셰올로 건너가기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Ascend the Tomb and Cross into Brightsheol]/text@#", "h": "71a8583964", "ko": "무덤을 올라 레셰프의 묘실을 찾으라. 그곳에서 브라이트셰올로 건너갈 방법을 찾아내라."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Disable the Spindle's Magnetic Field]@Name", "h": "7de56d47d3", "ko": "스핀들의 자기장 끄기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Disable the Spindle's Magnetic Field]/text@#", "h": "ca111f6490", "ko": "스핀들의 제어 장치에 접근해 자기장을 끄라."}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Return to Grit Gate]@Name", "h": "e4257565a8", "ko": "그릿 게이트로 돌아가기"}
+{"k": "Quests#quest[Tomb of the Eaters]/step[Return to Grit Gate]/text@#", "h": "27695a1cb5", "ko": "그릿 게이트로 돌아가 바라스룸과 이야기하라."}
+{"k": "Quests#quest[Landing Pads]@Name", "h": "d9ac43d5b6", "ko": "착륙장"}
+{"k": "Quests#quest[Landing Pads]/step[Consult Settlements]@Name", "h": "424ddb8c1a", "ko": "정착지들과 상의하기"}
+{"k": "Quests#quest[Landing Pads]/step[Consult Settlements]/text@#", "h": "4e2221d917", "ko": "정착지 세 곳 이상의 지도자를 설득해 슬린스에게 피난처를 제공하게 하라."}
+{"k": "Quests#quest[Landing Pads]/step[Sanctuary Candidates]@Name", "h": "22fc946d77", "ko": "피난처 후보"}
+{"k": "Quests#quest[Landing Pads]/step[Sanctuary Candidates]/text@#", "h": "eb09f59798", "ko": "이 세력들이 슬린스를 받아들이기로 동의했다."}
+{"k": "Quests#quest[Landing Pads]/step[Bid the Slynth to Choose]@Name", "h": "4e0c39288d", "ko": "슬린스에게 선택 청하기"}
+{"k": "Quests#quest[Landing Pads]/step[Bid the Slynth to Choose]/text@#", "h": "20872664f8", "ko": "타에게 슬린스를 소집해 결정을 내리라고 전하라."}
+{"k": "Quests#quest[Return to the Hydropon]@Name", "h": "8adf9216ae", "ko": "수경원으로 돌아가기"}
+{"k": "Quests#quest[Return to the Hydropon]/step[Return to the Hydropon]@Name", "h": "8adf9216ae", "ko": "수경원으로 돌아가기"}
+{"k": "Quests#quest[Return to the Hydropon]/step[Return to the Hydropon]/text@#", "h": "7a9d9a4c77", "ko": "슬린스가 새 보금자리에 도착하면 수경원에서 타와 이야기하라."}
+{"k": "Quests#quest[If, Then, Else]@Name", "h": "b01bc2c423", "ko": "만약, 그러면, 아니면"}
+{"k": "Quests#quest[If, Then, Else]@Accomplishment", "h": "9c22c06417", "ko": "생명의 나무 하바가 -달리됨의 의식을 마치고 자신의 차임 중 하나를 영원히 끊어 내도록 도왔다."}
+{"k": "Quests#quest[If, Then, Else]@Hagiograph", "h": "cabe7bc393", "ko": "덜어냄의 아름다움이로다! 가지치는 자 =name|은= 생명의 나무를 더욱 아름다운 모습으로 다듬었다."}
+{"k": "Quests#quest[If, Then, Else]@Gospel", "h": "ee6a2d7943", "ko": "생명의 나무가 품은 수많은 뜻에 따라, =name|은= 하바의 줄기 아래 빛나는 소프트로 이송석을 가져갔다. 그곳에서 비밀 의식을 치른 뒤 영원히 변모한 모습으로 지상에 돌아왔다."}
+{"k": "Quests#quest[If, Then, Else]/step[Gather Tau's Chime]@Name", "h": "47b3f0f276", "ko": "타우의 차임 거두기"}
+{"k": "Quests#quest[If, Then, Else]/step[Gather Tau's Chime]/text@#", "h": "3ccb216413", "ko": "케테르의 타우 가지에서 타우의 차임을 회수하라."}
+{"k": "Quests#quest[If, Then, Else]/step[Go to the Bottom of Taproot]@Name", "h": "de66cb581f", "ko": "곧은뿌리 밑바닥으로 가기"}
+{"k": "Quests#quest[If, Then, Else]/step[Go to the Bottom of Taproot]/text@#", "h": "7d6133cd80", "ko": "하바의 곧은뿌리를 따라 지하 40층 끝자락까지 내려가라."}
+{"k": "Quests#quest[If, Then, Else]/step[Reunite Tau with Her Chime]@Name", "h": "0e4047d676", "ko": "타우와 차임을 다시 만나게 하기"}
+{"k": "Quests#quest[If, Then, Else]/step[Reunite Tau with Her Chime]/text@#", "h": "038a11c5db", "ko": "타우의 차임을 곧은뿌리에 대어 -달리됨의 의식을 마치라."}
+{"k": "Quests#quest[If, Then, Else]/step[Return to the Keter]@Name", "h": "ffbbf2b91c", "ko": "케테르로 돌아가기"}
+{"k": "Quests#quest[If, Then, Else]/step[Return to the Keter]/text@#", "h": "65620c9d1a", "ko": "케테르로 돌아가 디브라크와 이야기하라."}
+{"k": "Quests#quest[The Golem]@Name", "h": "585f843b23", "ko": "골렘"}
+{"k": "Quests#quest[The Golem]/step[Soup]@Name", "h": "fd2fabf350", "ko": "핏빛 액체 구하기"}
+{"k": "Quests#quest[The Golem]/step[Soup]/text@#", "h": "4a2fe1bee8", "ko": "원시 수프 20드램을 팍스 클랭크에게 가져다주라."}
+{"k": "Quests#quest[The Golem]/step[Body]@Name", "h": "6362e4fac3", "ko": "몸 고르기"}
+{"k": "Quests#quest[The Golem]/step[Body]/text@#", "h": "98b3f62461", "ko": "레벨 30 이상의 추종자를 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Catalyst]@Name", "h": "7b44aeeb6d", "ko": "촉매 고르기"}
+{"k": "Quests#quest[The Golem]/step[Catalyst]/text@#", "h": "ea98b2a357", "ko": "순수한 액체 3드램을 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Atzmus]@Name", "h": "cd1ebd1de6", "ko": "아츠무스 고르기"}
+{"k": "Quests#quest[The Golem]/step[Atzmus]/text@#", "h": "921bc61d3a", "ko": "생물의 사지를 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Armament]@Name", "h": "6f3e71d6e9", "ko": "무장 고르기"}
+{"k": "Quests#quest[The Golem]/step[Armament]/text@#", "h": "f5a2760d84", "ko": "제타크롬 무기 하나를 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Incantation]@Name", "h": "fd2c698478", "ko": "주문 고르기"}
+{"k": "Quests#quest[The Golem]/step[Incantation]/text@#", "h": "812ccdc191", "ko": "연대기의 기록 하나를 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Hamsa]@Name", "h": "e49903b069", "ko": "함사 고르기"}
+{"k": "Quests#quest[The Golem]/step[Hamsa]/text@#", "h": "0623a246e2", "ko": "무게가 5파운드 이하인 물건을 제공하라."}
+{"k": "Quests#quest[The Golem]/step[Power]@Name", "h": "47155d6cee", "ko": "승천 동력원 구하기"}
+{"k": "Quests#quest[The Golem]/step[Power]/text@#", "h": "e6b37dd6e2", "ko": "중성자 유체 3드램을 제공하거나 다른 동력원을 찾으라."}
+{"k": "Quests#quest[We Are Starfreight]@Name", "h": "1b7fa572a6", "ko": "우리는 별의 화물"}
+{"k": "Quests#quest[We Are Starfreight]/step[Barathrum]@Name", "h": "9cef989102", "ko": "승천 준비하기"}
+{"k": "Quests#quest[We Are Starfreight]/step[Barathrum]/text@#", "h": "ae66ed99b4", "ko": "바라스룸을 골렘에 태우라."}
+{"k": "Quests#quest[We Are Starfreight]/step[Ascend]@Name", "h": "013de34566", "ko": "승천하기"}
+{"k": "Quests#quest[We Are Starfreight]/step[Ascend]/text@#", "h": "42b027dd01", "ko": "스핀들의 상승 장치를 가동하라."}
+{"k": "Quests#quest[Reclamation]@Name", "h": "8f6ed42a87", "ko": "탈환"}
+{"k": "Quests#quest[Reclamation]/property[MessageLeaving]@#", "h": "54e676fa25", "ko": "\n      전장을 떠나면 성전기사단이 전열을 가다듬을 시간을 주어 바라스룸 문하의 사상자가 늘어날 수 있습니다. 계속하겠습니까?\n      "}
+{"k": "Quests#quest[Reclamation]/property[MessageArrival]@#", "h": "e25ce8807f", "ko": "\n      {{m|우우우우우우우우우우우우크!}}\n\t\t\t\n\t\t\t네필림의 사무치는 세계의 신음이 울려 퍼지고, 전기가 감도는 대기 속에서 몸이 욱신거린다!\n\t\t\t\n\t\t\t그 존재가 도착했다, {{R|=direction=}}.\n      "}
+{"k": "Quests#quest[Reclamation]/property[MessageArrivalSuper]@#", "h": "083a0ff8d7", "ko": "\n      {{m|크크크이크크크이크크크이크크크이크크크!}}\n\n      폭발하는 별의 분출물이 불타는 띠를 이루며 쏟아져 내리고, 태초 우주의 형언할 수 없는 신음이 몸을 무로 지워 버릴 듯 짓누른다!\n\n      =name|이= 강림한다, {{R|=direction=}}.\n      "}
+{"k": "Quests#quest[Reclamation]/step[Warleader1]@Name", "h": "5f58f92551", "ko": "=name= 물리치기"}
+{"k": "Quests#quest[Reclamation]/step[Warleader1]/text@#", "h": "a1ea0c34b4", "ko": "오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라."}
+{"k": "Quests#quest[Reclamation]/step[Warleader2]@Name", "h": "5f58f92551", "ko": "=name= 물리치기"}
+{"k": "Quests#quest[Reclamation]/step[Warleader2]/text@#", "h": "a1ea0c34b4", "ko": "오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라."}
+{"k": "Quests#quest[Reclamation]/step[Warleader3]@Name", "h": "5f58f92551", "ko": "=name= 물리치기"}
+{"k": "Quests#quest[Reclamation]/step[Warleader3]/text@#", "h": "a1ea0c34b4", "ko": "오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라."}
+{"k": "Quests#quest[Reclamation]/step[Warleader4]@Name", "h": "5f58f92551", "ko": "=name= 물리치기"}
+{"k": "Quests#quest[Reclamation]/step[Warleader4]/text@#", "h": "a1ea0c34b4", "ko": "오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라."}
+{"k": "Quests#quest[Reclamation]/step[Nephal]@Name", "h": "8f17d0c1b9", "ko": "웅크려 다가오는 짐승"}
+{"k": "Quests#quest[Reclamation]/step[Nephal]/text@#", "h": "b119a49d24", "ko": "=name=의 위협을 제거하라."}
+{"k": "Quests#quest[What's Eating the Watervine?]@Gospel", "h": "fd126aae92", "ko": "피로 물든 붉은 바위 전투에서 =name|은= 조파 마을 사람들을 해방하고자 기르시링과 개코원숭이 연합군에 맞서 싸웠다. 마을 사람들은 =name|을= 기리며 =spice:history.gospels.Celebration.LateSultanate.!random=."}
+{"k": "Quests#quest[Fetch Argyve a Knickknack]@Gospel", "h": "d877716337", "ko": "=spice:elements.entity@elements[random].weddingConditions.!random=, =name|은= 아르기브와 혼인하여 땜장이 길드와의 우의를 굳건히 다졌다."}
+{"k": "Quests#quest[Fetch Argyve Another Knickknack]@Gospel", "h": "f058b5ef75", "ko": "=spice:elements.entity@elements[random].weddingConditions.!random=, =name|은= 아르기브와 두 번째로 혼인하여 땜장이 길드와의 우의를 굳건히 다졌다."}
+{"k": "Quests#quest[The Earl of Omonporch]@Gospel", "h": "0e99f08221", "ko": "=year=년에 =name|은= 부패한 행정관 아스포델을 오몬포치의 백작이자 대신으로 임명했다. 그곳에서 아스포델은 =name=의 이름으로 =spice:elements.entity@elements[random].practices.!random|을= 시행하도록 명했다."}
+{"k": "Quests#quest[Petals on the Wind]@Gospel", "h": "de584e4f77", "ko": "초원이 드리운 =spice:time.partsOfDay.!random|담기:r0==spice:commonPhrases.strange.!random= 하늘 아래 =spice.ko:r0= 무렵, 베이 라의 힌드렌은 지평선에서 거대한 거울 같은 형상을 보았다. 다름 아닌 =name=의 모습이었다. =name|이= 당도하자 힌드렌은 기념비를 세워 기리고, 그때부터 거울의 켄드렌이라 불렀다."}
+{"k": "Quests#quest[Kith and Kin]@Gospel", "h": "dbf4522499", "ko": "도둑과 이들에게 힘을 실어 주는 권력자에 맞서, =name|은= 베이 라 마을에서 조사를 이끌었다. =name=의 =spice:elements.entity@elements[random].adjectives.!random= 기지 덕분에, 파수꾼 닐라힌드는 올바르게 정의를 집행할 수 있었다."}

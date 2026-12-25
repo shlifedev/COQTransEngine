@@ -1,0 +1,256 @@
+{"k": "InventoryActions#inventoryAction[CompanionAttackTarget]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Apply]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ApplyImportant]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ApplyDefault]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateRecoilerTeleporter]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Eat]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[EatSus]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Ascend]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[AscendCable]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Descend]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[DescendCable]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateForceProjector]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[DeactivateForceProjector]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Detonate]/display@#", "h": "359adf608f", "ko": "폭발했다"}
+{"k": "InventoryActions#inventoryAction[ActivateAnimateObject]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[Defibrillate]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[DeactivateHologramBracelet]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateHologramBracelet]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ToggleForceEmitterDeactivate]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ToggleForceEmitterActivate]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[RifleThroughGarbage]/display@#", "h": "efade50ee3", "ko": "소총"}
+{"k": "InventoryActions#inventoryAction[ActivateGenocideCurio]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateMechanicalWings]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivatePassiveFactionDeed]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[DeactivateTemplarPhylactery]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTemplarPhylactery]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivatePortableWall]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateSpiralBorer]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateSkyshroud]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateSummoningCurio]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleprojector]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[DeactivateStopsvalinn]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateStopsvalinn]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporter]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporterPair]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporterPairCooldown]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ActivateTimeCube]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[AutoCollectLiquidOn]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[AutoCollectLiquidOff]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[CommandDropObject]/display@#", "h": "aa20c3bf5e", "ko": "방울"}
+{"k": "InventoryActions#inventoryAction[Mod]/preferToHighlight@#", "h": "e9539a8e94", "ko": "땜질"}
+{"k": "InventoryActions#inventoryAction[CleanItem]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[PowerSwitchOff]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[PowerSwitchOn]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[RemotePowerSwitchOff]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[RemotePowerSwitchOn]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[ArmMine]/key@#", "h": "86f7e437fa", "ko": "a"}
+{"k": "InventoryActions#inventoryAction[LayMineBomb]/display@#", "h": "65c10dc354", "ko": "세트"}
+{"k": "InventoryActions#inventoryAction[LayMine]/display@#", "h": "b455d3853f", "ko": "낳았다"}
+{"k": "InventoryActions#inventoryAction[ActivatePassiveFactionDeed]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[DeactivateTemplarPhylactery]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateTemplarPhylactery]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivatePortableWall]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateSpiralBorer]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateSkyshroud]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateSummoningCurio]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleprojector]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[Disassemble]/display@#", "h": "a782a9eb27", "ko": "분해"}
+{"k": "InventoryActions#inventoryAction[DisassembleAll]/display@#", "h": "0019836fb2", "ko": "모두 분해"}
+{"k": "InventoryActions#inventoryAction[Repair]/display@#", "h": "e8a7d6f2bc", "ko": "수리"}
+{"k": "InventoryActions#inventoryAction[RepairOnActor]/display@#", "h": "e8a7d6f2bc", "ko": "수리"}
+{"k": "InventoryActions#inventoryAction[PressIron]/display@#", "h": "cd09e18a9b", "ko": "다림질"}
+{"k": "InventoryActions#inventoryAction[DeactivateStopsvalinn]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateStopsvalinn]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[Tattoo]/display@#", "h": "002bbeba93", "ko": "문신 새기기"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporter]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporterPair]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateTeleporterPairCooldown]/display@#", "h": "6b30b080c6", "ko": "활성화 [재사용 대기시간 {{C|=turns=}}턴]"}
+{"k": "InventoryActions#inventoryAction[ConfigureTemperatureController]/display@#", "h": "1d38cff4bc", "ko": "목표 온도 설정"}
+{"k": "InventoryActions#inventoryAction[SmokeThurible]/display@#", "h": "0532db2192", "ko": "향 피우기"}
+{"k": "InventoryActions#inventoryAction[ActivateTimeCube]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[TorchLight]/display@#", "h": "dfccc06f14", "ko": "불 붙이기"}
+{"k": "InventoryActions#inventoryAction[TorchExtinguish]/display@#", "h": "cb68f2799b", "ko": "불 끄기"}
+{"k": "InventoryActions#inventoryAction[FillSlotted]/display@#", "h": "b1b78f2ac1", "ko": "=subject.basename|strip= 채우기"}
+{"k": "InventoryActions#inventoryAction[Unseal]/display@#", "h": "9b16671b9d", "ko": "밀봉 해제"}
+{"k": "InventoryActions#inventoryAction[Seal]/display@#", "h": "0f0ed7eb40", "ko": "밀봉"}
+{"k": "InventoryActions#inventoryAction[FillFrom]/display@#", "h": "7aec9744ba", "ko": "채우기"}
+{"k": "InventoryActions#inventoryAction[Drain]/display@#", "h": "2780acf0b9", "ko": "비우기"}
+{"k": "InventoryActions#inventoryAction[Drink]/display@#", "h": "7ca7a4abcc", "ko": "마시기"}
+{"k": "InventoryActions#inventoryAction[Pour]/display@#", "h": "03c988f582", "ko": "붓기"}
+{"k": "InventoryActions#inventoryAction[AutoCollectLiquidOn]/display@#", "h": "0781556495", "ko": "액체 자동 모으기"}
+{"k": "InventoryActions#inventoryAction[AutoCollectLiquidOff]/display@#", "h": "d36086e177", "ko": "액체 자동 모으기 중지"}
+{"k": "InventoryActions#inventoryAction[CollectLiquid]/display@#", "h": "6d0decaacd", "ko": "액체 모으기"}
+{"k": "InventoryActions#inventoryAction[CleanWithLiquid]/display@#", "h": "e5520b67d6", "ko": "모든 소지품 닦기 [1드램]"}
+{"k": "InventoryActions#inventoryAction[CommandChangeGrip]/display@#", "h": "c6c26b25a2", "ko": "쥐는 법 바꾸기"}
+{"k": "InventoryActions#inventoryAction[LoadMagazineAmmo]/display@#", "h": "5dbc716c46", "ko": "장전"}
+{"k": "InventoryActions#inventoryAction[UnloadMagazineAmmo]/display@#", "h": "7b7c59e935", "ko": "장전 해제"}
+{"k": "InventoryActions#inventoryAction[Psychometry]/display@#", "h": "292eedb237", "ko": "사이코메트리로 역사 읽기"}
+{"k": "InventoryActions#inventoryAction[DrinkCharge]/display@#", "h": "18dfb84967", "ko": "전하 마시기"}
+{"k": "InventoryActions#inventoryAction[Unequip]/display@#", "h": "db99845855", "ko": "장착 해제"}
+{"k": "InventoryActions#inventoryAction[LoadoutOn]/display@#", "h": "bfa99f33c6", "ko": "현재 장비 세트에 추가"}
+{"k": "InventoryActions#inventoryAction[LoadoutOff]/display@#", "h": "4ebeb966c4", "ko": "현재 장비 세트에서 제외"}
+{"k": "InventoryActions#inventoryAction[LoadoutCreate]/display@#", "h": "d707ccf9bd", "ko": "장비 세트 만들기"}
+{"k": "InventoryActions#inventoryAction[UnequipSwap]/display@#", "h": "55b556cb44", "ko": "교체"}
+{"k": "InventoryActions#inventoryAction[CommandTakeObject]/display@#", "h": "783923e57b", "ko": "줍기"}
+{"k": "InventoryActions#inventoryAction[CommandDropAllObject]/display@#", "h": "efae40a2ea", "ko": "모두 떨어뜨리기"}
+{"k": "InventoryActions#inventoryAction[CommandAutoEquipObject]/display@#", "h": "80ff05fa73", "ko": "장착 (자동)"}
+{"k": "InventoryActions#inventoryAction[CommandEquipObject]/display@#", "h": "8ebfa4a99b", "ko": "장착 (수동)"}
+{"k": "InventoryActions#inventoryAction[FightFire]/display@#", "h": "015e8c70cb", "ko": "불 끄기"}
+{"k": "InventoryActions#inventoryAction[Attack]/display@#", "h": "a6d81694b1", "ko": "공격"}
+{"k": "InventoryActions#inventoryAction[Mod]/display@#", "h": "69afdf599f", "ko": "땜질로 개조"}
+{"k": "InventoryActions#inventoryAction[AddNotes]/display@#", "h": "3e250ddbe4", "ko": "메모 추가"}
+{"k": "InventoryActions#inventoryAction[MarkUnimportant]/display@#", "h": "47290be904", "ko": "중요 표시 해제"}
+{"k": "InventoryActions#inventoryAction[MarkImportant]/display@#", "h": "f841bf2998", "ko": "중요 표시"}
+{"k": "InventoryActions#inventoryAction[RemoveNotes]/display@#", "h": "727e7f54eb", "ko": "메모 삭제"}
+{"k": "InventoryActions#inventoryAction[CleanItem]/display@#", "h": "6a1cec45ea", "ko": "닦기"}
+{"k": "InventoryActions#inventoryAction[ShowInternals]/display@#", "h": "9fa337b171", "ko": "내부 정보 보기 {{K|[디버그]}}"}
+{"k": "InventoryActions#inventoryAction[RechargeCapacitor]/display@#", "h": "7f67bc70f4", "ko": "충전"}
+{"k": "InventoryActions#inventoryAction[RechargeEnergyCell]/display@#", "h": "7f67bc70f4", "ko": "충전"}
+{"k": "InventoryActions#inventoryAction[RechargeEnergyCellSlotted]/display@#", "h": "dc0728e120", "ko": "=subject.basename|strip= 충전"}
+{"k": "InventoryActions#inventoryAction[ReplaceSocketCell]/display@#", "h": "931c84c6ca", "ko": "전지 교체"}
+{"k": "InventoryActions#inventoryAction[ReplaceSocketCell]/preferToHighlight@#", "h": "5f435eb302", "ko": "전지"}
+{"k": "InventoryActions#inventoryAction[ReplaceSocketCellEmpty]/display@#", "h": "4198f63c83", "ko": "전지 장착"}
+{"k": "InventoryActions#inventoryAction[ReplaceSocketCellEmpty]/preferToHighlight@#", "h": "5f435eb302", "ko": "전지"}
+{"k": "InventoryActions#inventoryAction[PowerSwitchOff]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[PowerSwitchOn]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[RemotePowerSwitchOff]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[RemotePowerSwitchOn]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[WindUp]/display@#", "h": "e70091e7cd", "ko": "태엽 감기"}
+{"k": "InventoryActions#inventoryAction[Cook]/display@#", "h": "f3ba4d993e", "ko": "요리"}
+{"k": "InventoryActions#inventoryAction[ExtinguishCampfire]/display@#", "h": "cb68f2799b", "ko": "불 끄기"}
+{"k": "InventoryActions#inventoryAction[CookWhipUp]/display@#", "h": "498e1a8294", "ko": "간단히 식사 만들기"}
+{"k": "InventoryActions#inventoryAction[CookChooseIngredients]/display@#", "h": "efe91a1cd7", "ko": "재료를 골라 요리하기"}
+{"k": "InventoryActions#inventoryAction[CookFromRecipe]/display@#", "h": "9d7331f8ea", "ko": "요리법대로 요리하기"}
+{"k": "InventoryActions#inventoryAction[CookPreserve]/display@#", "h": "dee8b8e265", "ko": "신선한 음식을 저장식으로 만들기"}
+{"k": "InventoryActions#inventoryAction[CookPreserveExotic]/display@#", "h": "bac967a77e", "ko": "진귀한 음식을 저장식으로 만들기"}
+{"k": "InventoryActions#inventoryAction[CookStopBleeding]/display@#", "h": "74f162c8b4", "ko": "출혈 멈추기"}
+{"k": "InventoryActions#inventoryAction[CookTreatPoison]/display@#", "h": "fe73b58cb5", "ko": "중독 치료하기"}
+{"k": "InventoryActions#inventoryAction[CookTreatIllness]/display@#", "h": "8073eeb0ee", "ko": "앓음 치료하기"}
+{"k": "InventoryActions#inventoryAction[CookTreatDiseaseOnset]/display@#", "h": "4ea52b021a", "ko": "초기 질병 치료"}
+{"k": "InventoryActions#inventoryAction[ToggleScrapOff]/display@#", "h": "eaac32c385", "ko": "고철 취급 해제"}
+{"k": "InventoryActions#inventoryAction[ToggleScrapOff]/preferToHighlight@#", "h": "c0bed61c5a", "ko": "고철"}
+{"k": "InventoryActions#inventoryAction[ToggleScrapOn]/display@#", "h": "63559a0df1", "ko": "고철로 취급"}
+{"k": "InventoryActions#inventoryAction[ToggleScrapOn]/preferToHighlight@#", "h": "c0bed61c5a", "ko": "고철"}
+{"k": "InventoryActions#inventoryAction[DisarmMine]/display@#", "h": "3a1ae712a9", "ko": "해제"}
+{"k": "InventoryActions#inventoryAction[ArmMine]/display@#", "h": "ed945d6b99", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[PluckPolyp]/display@#", "h": "07542ad08b", "ko": "따기"}
+{"k": "InventoryActions#inventoryAction[Sacrifice]/display@#", "h": "b3106c7b1a", "ko": "제물로 바치기"}
+{"k": "InventoryActions#inventoryAction[FlipSwitch]/display@#", "h": "40f924d802", "ko": "젖히기"}
+{"k": "InventoryActions#inventoryAction[VehicleControl]/display@#", "h": "2aeede80be", "ko": "조종"}
+{"k": "InventoryActions#inventoryAction[ReleaseVehicle]/display@#", "h": "de3ac21778", "ko": "내리기"}
+{"k": "InventoryActions#inventoryAction[RecallVehicle]/display@#", "h": "4b9d39b2c3", "ko": "=vehicleTerm= 호출"}
+{"k": "InventoryActions#inventoryAction[RepairVehicle]/display@#", "h": "8c631bb59a", "ko": "=vehicleTerm= 수리"}
+{"k": "InventoryActions#inventoryAction[ActivateGolemMound]/display@#", "h": "5ea2d81a89", "ko": "접속"}
+{"k": "InventoryActions#inventoryAction[CompanionEnterVehicle]/display@#", "h": "5f9419665c", "ko": "추종자 탑승 지시"}
+{"k": "InventoryActions#inventoryAction[CommandSingleSeatEject]/display@#", "h": "5b73c175c6", "ko": "사출"}
+{"k": "InventoryActions#inventoryAction[StarshipLaunch]/display@#", "h": "f7c91fefc9", "ko": "발사"}
+{"k": "InventoryActions#inventoryAction[TelekineticPull]/display@#", "h": "7c9f858c6b", "ko": "염력으로 끌어당기기"}
+{"k": "InventoryActions#inventoryAction[TelekineticPullOne]/display@#", "h": "b5e5baf31b", "ko": "염력으로 하나 끌어당기기"}
+{"k": "InventoryActions#inventoryAction[TelekineticPullAndTake]/display@#", "h": "84dc2f7d9f", "ko": "염력으로 끌어당겨 줍기"}
+{"k": "InventoryActions#inventoryAction[TelekineticPullAndTake]/preferToHighlight@#", "h": "53bd7d992e", "ko": "줍기"}
+{"k": "InventoryActions#inventoryAction[TelekineticPullAndTakeOne]/display@#", "h": "d13784ca08", "ko": "염력으로 하나 끌어당겨 줍기"}
+{"k": "InventoryActions#inventoryAction[TelekineticPullAndTakeOne]/preferToHighlight@#", "h": "53bd7d992e", "ko": "줍기"}
+{"k": "InventoryActions#inventoryAction[TelekineticHurl]/display@#", "h": "4bc035e0c9", "ko": "염력으로 내던지기"}
+{"k": "InventoryActions#inventoryAction[TelekineticHurlOne]/display@#", "h": "71573b4b5c", "ko": "염력으로 하나 내던지기"}
+{"k": "InventoryActions#inventoryAction[TelekineticMove]/display@#", "h": "1b3e03c210", "ko": "염력으로 옮기기"}
+{"k": "InventoryActions#inventoryAction[TelekineticMoveOne]/display@#", "h": "7774e6fcaa", "ko": "염력으로 하나 옮기기"}
+{"k": "InventoryActions#inventoryAction[ToggleAllowAutogetStart]/display@#", "h": "8d15a3001e", "ko": "자동 줍기 시작"}
+{"k": "InventoryActions#inventoryAction[ToggleAllowAutogetStart]/preferToHighlight@#", "h": "2b020927d3", "ko": "시작"}
+{"k": "InventoryActions#inventoryAction[ToggleAllowAutogetStop]/display@#", "h": "06d496a601", "ko": "자동 줍기 중지"}
+{"k": "InventoryActions#inventoryAction[ToggleAllowAutogetStop]/preferToHighlight@#", "h": "1b480158e1", "ko": "중지"}
+{"k": "InventoryActions#inventoryAction[InterfaceWithGritGateMainframe]/display@#", "h": "5ea2d81a89", "ko": "접속"}
+{"k": "InventoryActions#inventoryAction[InterfaceWithBecomingNook]/display@#", "h": "5ea2d81a89", "ko": "접속"}
+{"k": "InventoryActions#inventoryAction[InterfaceWithTerminal]/display@#", "h": "5ea2d81a89", "ko": "접속"}
+{"k": "InventoryActions#inventoryAction[WakeSleeper]/display@#", "h": "07edc5e242", "ko": "깨우기"}
+{"k": "InventoryActions#inventoryAction[DismissProselyte]/display@#", "h": "2f029c7f77", "ko": "동행 해제"}
+{"k": "InventoryActions#inventoryAction[DismissServitor]/display@#", "h": "2f029c7f77", "ko": "동행 해제"}
+{"k": "InventoryActions#inventoryAction[CompanionStopFlying]/display@#", "h": "731b675a7b", "ko": "비행 중단 지시"}
+{"k": "InventoryActions#inventoryAction[Read]/display@#", "h": "a7afddb682", "ko": "읽기"}
+{"k": "InventoryActions#inventoryAction[ReadUnread]/display@#", "h": "a7afddb682", "ko": "읽기"}
+{"k": "InventoryActions#inventoryAction[CancelLifeDrain]/display@#", "h": "eb79d81bbe", "ko": "생명력 흡수 취소"}
+{"k": "InventoryActions#inventoryAction[CompanionAttackTarget]/display@#", "h": "61e5f3f9b0", "ko": "대상 공격 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionAttackTarget]/preferToHighlight@#", "h": "a6d81694b1", "ko": "공격"}
+{"k": "InventoryActions#inventoryAction[CompanionToggleEngagementAggressive]/display@#", "h": "fab0d9ad9b", "ko": "공격적 교전 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionToggleEngagementAggressive]/preferToHighlight@#", "h": "7d7289b5de", "ko": "교전"}
+{"k": "InventoryActions#inventoryAction[CompanionToggleEngagementDefensive]/display@#", "h": "a4a1ffa66d", "ko": "방어적 교전 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionToggleEngagementDefensive]/preferToHighlight@#", "h": "7d7289b5de", "ko": "교전"}
+{"k": "InventoryActions#inventoryAction[CompanionCome]/display@#", "h": "6f9dd39ba2", "ko": "따라오기 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionCome]/preferToHighlight@#", "h": "d88d473b37", "ko": "따라오기"}
+{"k": "InventoryActions#inventoryAction[CompanionGiveItems]/display@#", "h": "b0beef2b0a", "ko": "아이템 주기"}
+{"k": "InventoryActions#inventoryAction[CompanionMoveTo]/display@#", "h": "067b14365a", "ko": "이동 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionChangeFollowDistance]/display@#", "h": "9497a7ac51", "ko": "따라오는 거리 변경 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionStay]/display@#", "h": "746cf5c5ba", "ko": "제자리 대기 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionAbilityUse]/display@#", "h": "a0c7a48b83", "ko": "능력 사용 지시"}
+{"k": "InventoryActions#inventoryAction[CompanionRename]/display@#", "h": "04a26d6f4a", "ko": "이름 변경"}
+{"k": "InventoryActions#inventoryAction[Untarget]/display@#", "h": "ee27647566", "ko": "표적 해제"}
+{"k": "InventoryActions#inventoryAction[Target]/display@#", "h": "0e8a3ad980", "ko": "표적 지정"}
+{"k": "InventoryActions#inventoryAction[ShowEffects]/display@#", "h": "248e56eaa4", "ko": "효과 보기"}
+{"k": "InventoryActions#inventoryAction[Apply]/display@#", "h": "69f45da168", "ko": "사용"}
+{"k": "InventoryActions#inventoryAction[ApplyTo]/display@#", "h": "26b52a0561", "ko": "대상에게 사용"}
+{"k": "InventoryActions#inventoryAction[ApplyEat]/display@#", "h": "d89455758e", "ko": "먹기"}
+{"k": "InventoryActions#inventoryAction[ApplyToEat]/display@#", "h": "1e28e79fdf", "ko": "먹이기"}
+{"k": "InventoryActions#inventoryAction[ApplyImportant]/display@#", "h": "69f45da168", "ko": "사용"}
+{"k": "InventoryActions#inventoryAction[ApplyDefault]/display@#", "h": "69f45da168", "ko": "사용"}
+{"k": "InventoryActions#inventoryAction[DebugShowAttitude]/display@#", "h": "07c1befd27", "ko": "태도 보기 {{K|[디버그]}}"}
+{"k": "InventoryActions#inventoryAction[DebugEnableThinkOutLoud]/display@#", "h": "e45c2ff1e2", "ko": "생각 출력 켜기 {{K|[디버그]}}"}
+{"k": "InventoryActions#inventoryAction[DebugDisableThinkOutLoud]/display@#", "h": "7df7afa824", "ko": "생각 출력 끄기 {{K|[디버그]}}"}
+{"k": "InventoryActions#inventoryAction[Chat]/display@#", "h": "7ecde348ff", "ko": "대화"}
+{"k": "InventoryActions#inventoryAction[Destroy]/display@#", "h": "56d22c1614", "ko": "{{R|파괴}}"}
+{"k": "InventoryActions#inventoryAction[ResupplyForCloning]/display@#", "h": "5f00d15a7b", "ko": "재보급 [복제 물약 1드램]"}
+{"k": "InventoryActions#inventoryAction[CmdCustomAbilityAdd]/display@#", "h": "0f57090346", "ko": "사용자 지정 능력 추가"}
+{"k": "InventoryActions#inventoryAction[CmdCustomAbilityEdit]/display@#", "h": "7120d600f7", "ko": "사용자 지정 능력 편집"}
+{"k": "InventoryActions#inventoryAction[BeStoodUp]/display@#", "h": "7da7e8a606", "ko": "일으켜 세우기"}
+{"k": "InventoryActions#inventoryAction[Pet]/display@#", "h": "1b034c38be", "ko": "쓰다듬기"}
+{"k": "InventoryActions#inventoryAction[Supply]/display@#", "h": "076df7153a", "ko": "보급"}
+{"k": "InventoryActions#inventoryAction[Butcher]/display@#", "h": "9263aacd1a", "ko": "도축"}
+{"k": "InventoryActions#inventoryAction[LoadTonics]/display@#", "h": "b7011eeef9", "ko": "강장제 장전"}
+{"k": "InventoryActions#inventoryAction[EjectTonics]/display@#", "h": "a37f4aad21", "ko": "강장제 배출"}
+{"k": "InventoryActions#inventoryAction[LoadTonic]/display@#", "h": "35703acff6", "ko": "의료 보조 모듈에 장전"}
+{"k": "InventoryActions#inventoryAction[ImprintRecoiler]/display@#", "h": "db25ed629e", "ko": "각인"}
+{"k": "InventoryActions#inventoryAction[ActivateRecoilerTeleporter]/display@#", "h": "2c1e2b1daf", "ko": "작동"}
+{"k": "InventoryActions#inventoryAction[Look]/display@#", "h": "e09315fa02", "ko": "살펴보기"}
+{"k": "InventoryActions#inventoryAction[ReadStory]/display@#", "h": "6935812bdf", "ko": "이야기 떠올리기"}
+{"k": "InventoryActions#inventoryAction[EnterInterior]/display@#", "h": "3674951ec2", "ko": "들어가기"}
+{"k": "InventoryActions#inventoryAction[ExitInterior]/display@#", "h": "de3ac21778", "ko": "나가기"}
+{"k": "InventoryActions#inventoryAction[Examine]/display@#", "h": "8fcd29b788", "ko": "조사"}
+{"k": "InventoryActions#inventoryAction[Eat]/display@#", "h": "d89455758e", "ko": "먹기"}
+{"k": "InventoryActions#inventoryAction[EatSus]/display@#", "h": "d89455758e", "ko": "먹기"}
+{"k": "InventoryActions#inventoryAction[Ascend]/display@#", "h": "b8fad891d4", "ko": "올라가기"}
+{"k": "InventoryActions#inventoryAction[AscendCable]/display@#", "h": "b8fad891d4", "ko": "올라가기"}
+{"k": "InventoryActions#inventoryAction[Descend]/display@#", "h": "d363f3ea1a", "ko": "내려가기"}
+{"k": "InventoryActions#inventoryAction[DescendCable]/display@#", "h": "d363f3ea1a", "ko": "내려가기"}
+{"k": "InventoryActions#inventoryAction[SleepOnBed]/display@#", "h": "c3ca5f7873", "ko": "잠자기"}
+{"k": "InventoryActions#inventoryAction[StandUpFromChair]/display@#", "h": "569ebdc2fb", "ko": "일어서기"}
+{"k": "InventoryActions#inventoryAction[SitOnChair]/display@#", "h": "abdcde66d6", "ko": "앉기"}
+{"k": "InventoryActions#inventoryAction[Close]/display@#", "h": "da38860cb8", "ko": "닫기"}
+{"k": "InventoryActions#inventoryAction[Open]/display@#", "h": "5fc7e38bff", "ko": "열기"}
+{"k": "InventoryActions#inventoryAction[OpenCasual]/display@#", "h": "5fc7e38bff", "ko": "열기"}
+{"k": "InventoryActions#inventoryAction[ExitEnclosing]/display@#", "h": "de3ac21778", "ko": "나가기"}
+{"k": "InventoryActions#inventoryAction[EnterEnclosing]/display@#", "h": "3674951ec2", "ko": "들어가기"}
+{"k": "InventoryActions#inventoryAction[ActivateForceProjector]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[DeactivateForceProjector]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[Pray]/display@#", "h": "77973d4492", "ko": "기도"}
+{"k": "InventoryActions#inventoryAction[Desecrate]/display@#", "h": "900269ca80", "ko": "모독"}
+{"k": "InventoryActions#inventoryAction[ActivateAjiConch]/display@#", "h": "a6ffe720c9", "ko": "불기"}
+{"k": "InventoryActions#inventoryAction[ActivateAnimateObject]/display@#", "h": "2c1e2b1daf", "ko": "작동"}
+{"k": "InventoryActions#inventoryAction[Defibrillate]/display@#", "h": "2c1e2b1daf", "ko": "작동"}
+{"k": "InventoryActions#inventoryAction[RaiseBanner]/display@#", "h": "657db1e0df", "ko": "게양"}
+{"k": "InventoryActions#inventoryAction[BubbleLevel]/display@#", "h": "40f924d802", "ko": "뒤집기"}
+{"k": "InventoryActions#inventoryAction[LightCampfire]/display@#", "h": "dfccc06f14", "ko": "불 붙이기"}
+{"k": "InventoryActions#inventoryAction[DrawWithCrayons]/display@#", "h": "76a4e12c21", "ko": "그리기"}
+{"k": "InventoryActions#inventoryAction[BuildFromDataDisk]/display@#", "h": "80754af91b", "ko": "제작"}
+{"k": "InventoryActions#inventoryAction[LearnFromDataDisk]/display@#", "h": "7dca5d4cdd", "ko": "배우기"}
+{"k": "InventoryActions#inventoryAction[DeactivateHologramBracelet]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateHologramBracelet]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[DeployInfrastructure]/display@#", "h": "1ef2f8cad2", "ko": "=deployNoun= 설치"}
+{"k": "InventoryActions#inventoryAction[FlipBeam]/display@#", "h": "40f924d802", "ko": "뒤집기"}
+{"k": "InventoryActions#inventoryAction[Engrave]/display@#", "h": "754bcb9327", "ko": "새기기"}
+{"k": "InventoryActions#inventoryAction[ActivateFactionDeed]/display@#", "h": "d5ea73c1e0", "ko": "본문 얽기"}
+{"k": "InventoryActions#inventoryAction[ToggleForceEmitterDeactivate]/display@#", "h": "5d310091f5", "ko": "비활성화"}
+{"k": "InventoryActions#inventoryAction[ToggleForceEmitterActivate]/display@#", "h": "2c1e2b1daf", "ko": "활성화"}
+{"k": "InventoryActions#inventoryAction[ActivateGenocideCurio]/display@#", "h": "2c1e2b1daf", "ko": "작동"}
+{"k": "InventoryActions#inventoryAction[BlowGrandfatherHorn]/display@#", "h": "a6ffe720c9", "ko": "불기"}
+{"k": "InventoryActions#inventoryAction[Harvest]/display@#", "h": "2721c74f6d", "ko": "수확"}
+{"k": "InventoryActions#inventoryAction[SmokeHookah]/display@#", "h": "5cb1e6240f", "ko": "피우기"}
+{"k": "InventoryActions#inventoryAction[ActivateMechanicalWings]/display@#", "h": "2c1e2b1daf", "ko": "작동"}

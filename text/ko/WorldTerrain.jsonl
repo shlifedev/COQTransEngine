@@ -1,0 +1,159 @@
+{"k": "WorldTerrain#object[TerrainDesertCanyon]/part[Render]@DisplayName", "h": "45b9c47ea3", "ko": "사막 협곡"}
+{"k": "WorldTerrain#object[TerrainDesertCanyon]/part[Description]@Short", "h": "5f7dc7970b", "ko": "아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다."}
+{"k": "WorldTerrain#object[TerrainDesertCanyon2]/part[Render]@DisplayName", "h": "45b9c47ea3", "ko": "사막 협곡"}
+{"k": "WorldTerrain#object[TerrainDesertCanyon2]/part[Description]@Short", "h": "5f7dc7970b", "ko": "아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다."}
+{"k": "WorldTerrain#object[TerrainDesertCanyon3]/part[Render]@DisplayName", "h": "45b9c47ea3", "ko": "사막 협곡"}
+{"k": "WorldTerrain#object[TerrainDesertCanyon3]/part[Description]@Short", "h": "5f7dc7970b", "ko": "아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다."}
+{"k": "WorldTerrain#object[TerrainDesertCanyon4]/part[Render]@DisplayName", "h": "45b9c47ea3", "ko": "사막 협곡"}
+{"k": "WorldTerrain#object[TerrainDesertCanyon4]/part[Description]@Short", "h": "5f7dc7970b", "ko": "아주 오래전에는 강 자체가 굶주려, 셰일과 석회암을 게걸스럽게 파먹은 뒤 대소금바다에서 배불리 쉬었다. 이제 그 갈라진 상처는 진홍빛과 소금으로 썩어 문드러졌다."}
+{"k": "WorldTerrain#object[TerrainSaltmarsh]/part[Render]@DisplayName", "h": "be7e40438c", "ko": "염습지"}
+{"k": "WorldTerrain#object[TerrainSaltmarsh]/part[Description]@Short", "h": "6ca9286205", "ko": "고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다."}
+{"k": "WorldTerrain#object[TerrainSaltmarsh2]/part[Render]@DisplayName", "h": "be7e40438c", "ko": "염습지"}
+{"k": "WorldTerrain#object[TerrainSaltmarsh2]/part[Description]@Short", "h": "6ca9286205", "ko": "고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다."}
+{"k": "WorldTerrain#object[TerrainWatervine]/part[Render]@DisplayName", "h": "be7e40438c", "ko": "염습지"}
+{"k": "WorldTerrain#object[TerrainWatervine]/part[Description]@Short", "h": "6ca9286205", "ko": "고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 아름다움을 겨룬다. 그러나 소금 태양 아래에서는 소금풀 그늘로 오그라들고 만다."}
+{"k": "WorldTerrain#object[TerrainSaltdunes]/part[Render]@DisplayName", "h": "8f1a23492f", "ko": "소금 사구"}
+{"k": "WorldTerrain#object[TerrainSaltdunes]/part[Description]@Short", "h": "7c1a35d05a", "ko": "상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다."}
+{"k": "WorldTerrain#object[TerrainSaltdunes2]/part[Render]@DisplayName", "h": "8f1a23492f", "ko": "소금 사구"}
+{"k": "WorldTerrain#object[TerrainSaltdunes2]/part[Description]@Short", "h": "7c1a35d05a", "ko": "상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다."}
+{"k": "WorldTerrain#object[TerrainTremblezone]/part[Render]@DisplayName", "h": "8f1a23492f", "ko": "소금 사구"}
+{"k": "WorldTerrain#object[TerrainTremblezone]/part[Description]@Short", "h": "7c1a35d05a", "ko": "상아빛 바다의 모래언덕은 제자리에 얼어붙은 파도와 같다. 보석 같은 태양에 물집이 잡힌 대지가 수축해 갈라진 자리마다 소금에 금이 가 있다. 지평선이 하늘과 광활한 대소금사막, 모그라이의 평원을 하나로 녹여 섞는다."}
+{"k": "WorldTerrain#object[TerrainFlowerfields]/part[Render]@DisplayName", "h": "189b902a39", "ko": "꽃밭"}
+{"k": "WorldTerrain#object[TerrainFlowerfields]/part[Description]@Short", "h": "171b9f9b78", "ko": "프리즘 실가닥이 소금에 절은 부패 사이의 틈새를 잠식한다. 이곳에 초원이 있다고 그녀는 말한다."}
+{"k": "WorldTerrain#object[TerrainJungle]/part[Render]@DisplayName", "h": "cfd47b3bb9", "ko": "밀림"}
+{"k": "WorldTerrain#object[TerrainJungle]/part[Description]@Short", "h": "dacf61d437", "ko": "땋인 뿌리와 띠 모양 엽상체가 평평한 부엽토에 입체감을 부여한다. 버려진 잎 하나가 무언가의 보금자리가 된다."}
+{"k": "WorldTerrain#object[TerrainDeepJungle]/part[Render]@DisplayName", "h": "834ae19565", "ko": "깊은 밀림"}
+{"k": "WorldTerrain#object[TerrainDeepJungle]/part[Description]@Short", "h": "7f5b7f8d60", "ko": "무성한 초목이 미로처럼 빽빽한 뿌리로 부엽토를 메우고, 높은 화관 같은 수관이 마지막 빛줄기마저 질식시킨다."}
+{"k": "WorldTerrain#object[TerrainFungalBase]/part[Render]@DisplayName", "h": "6cd72db626", "ko": "무지개 숲"}
+{"k": "WorldTerrain#object[TerrainFungalBase]/part[Description]@Short", "h": "0a087c25a9", "ko": "만화경 같은 균류 갓 위로 포자가 소용돌이치며 춤춘다. 용암빛이 드리운 원시 수프의 강물이 생기를 재촉하는 선율을 꿀렁이며 노래한다."}
+{"k": "WorldTerrain#object[TerrainFungalBase]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainFungalBase]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainMoonStair]/part[Render]@DisplayName", "h": "07d19e7017", "ko": "달의 계단"}
+{"k": "WorldTerrain#object[TerrainMoonStair]/part[Description]@Short", "h": "94d0e6d970", "ko": "육각 기둥이 검은 대리석 지층에서 터져 나오고, 그 모서리는 따뜻한 정전기 이슬이 되어 결맞음을 잃는다. 계단은 낮은 주파수로 가르랑거린다."}
+{"k": "WorldTerrain#object[TerrainMoonStair]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainMoonStair]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainCraters]/part[Render]@DisplayName", "h": "18c4aaf296", "ko": "분화구 지대"}
+{"k": "WorldTerrain#object[RandomCrater]/part[Render]@DisplayName", "h": "18c4aaf296", "ko": "분화구 지대"}
+{"k": "WorldTerrain#object[TerrainHills]/part[Render]@DisplayName", "h": "b0566c3db4", "ko": "언덕"}
+{"k": "WorldTerrain#object[TerrainHills]/part[Description]@Short", "h": "8b62e45136", "ko": "시간에 따른 돌의 파형 그래프에 튀어 오른 작은 점이다."}
+{"k": "WorldTerrain#object[TerrainMountains]/part[Render]@DisplayName", "h": "1f7dbf5d83", "ko": "산맥"}
+{"k": "WorldTerrain#object[TerrainMountains]/part[Description]@Short", "h": "37c712bf0e", "ko": "시간에 따른 돌의 파형 그래프에서, 한때 세계의 지각판들이 서로를 괴롭히며 전쟁을 벌이던 자리에 고요한 평화가 내려앉았다."}
+{"k": "WorldTerrain#object[TerrainBananaGrove]/part[Render]@DisplayName", "h": "e5a3ad0305", "ko": "바나나 숲"}
+{"k": "WorldTerrain#object[TerrainBananaGrove]/part[Description]@Short", "h": "510c619c8c", "ko": "숲의 백만 갈래로 얽힌 손가락이 부드러운 풍요 속에 일렁인다. 푸르른 엽상체가 산악의 아늑한 구석에서 스핀들의 기슭을 감싸 안는다."}
+{"k": "WorldTerrain#object[TerrainWater]/part[Render]@DisplayName", "h": "6d5a45920a", "ko": "물"}
+{"k": "WorldTerrain#object[TerrainWater]/part[Description]@Short", "h": "de9b1be49d", "ko": "물"}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/part[Render]@DisplayName", "h": "8edbab672d", "ko": "스비 강"}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/part[Description]@Short", "h": "c0c1f70649", "ko": "스비 강은 소금 덮인 봉우리를 넘어 밀려오며 덩굴이 땋인 부엽토로 흘러넘친다. 강둑에는 거인들의 크롬 시체가 그늘을 드리운다."}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/part[Render]@DisplayName", "h": "f8cf6e9e3d", "ko": "오팔 강"}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/part[Description]@Short", "h": "064b5c2c80", "ko": "스핀들이 수면 위에 물의 초상처럼 반짝인다. 강물은 으스러진 화강암을 산길을 넘어 실어 나르며 잎이 무성한 하구로 흘러든다."}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainOpalDuskwaters]/part[Render]@DisplayName", "h": "6ff527498d", "ko": "오팔의 어스름 물"}
+{"k": "WorldTerrain#object[TerrainOpalDuskwaters]/part[Description]@Short", "h": "54cba312a0", "ko": "나뭇가지의 짙은 그늘이 오팔 강의 물에서 온기를 짜내어 그늘진 웅덩이만 남긴다."}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/part[Render]@DisplayName", "h": "1be8b60992", "ko": "욘스 강"}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/part[Description]@Short", "h": "6812fc0449", "ko": "욘스 강은 기이한 동쪽의 산괴를 가르고 이름 없는 물을 쿼드로 이끌어 들인다. 물고기 닮은 것들이 강바닥의 현무암 조각을 뜯어 먹는다."}
+{"k": "WorldTerrain#object[TerrainMountainStream]/part[Render]@DisplayName", "h": "26bd21d037", "ko": "산골 시내"}
+{"k": "WorldTerrain#object[TerrainMountainStream]/part[Description]@Short", "h": "bdb55f1ad4", "ko": "아득한 과거에 갈라진 오래된 고산 골짜기가 서늘한 염수로 채워져 있다."}
+{"k": "WorldTerrain#object[TerrainLakeHinnom]/part[Render]@DisplayName", "h": "46da39eae7", "ko": "힌놈 호수"}
+{"k": "WorldTerrain#object[TerrainLakeHinnom]/part[Description]@Short", "h": "268fcfaf59", "ko": "산호 손가락이 해면 바닥에서 돋아나 번성한 조류를 뚫고 솟아 있으며, 그곳에 흰 에시가 수백 마리씩 떼 지어 모인다."}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/part[Render]@DisplayName", "h": "80196f801f", "ko": "팔라듐 산호초"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/part[Description]@Short", "h": "ceedc098f4", "ko": "빛나는 폴립의 아콜로지가 오래된 납땜 격자 위로 아치를 이루며 뻗어 있고, 다채로운 생명이 그곳에 깃들어 산다."}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRuins]/part[Render]@DisplayName", "h": "d0b5d17516", "ko": "폐허"}
+{"k": "WorldTerrain#object[TerrainRuins]/part[Description]@Short", "h": "06a33f511b", "ko": "이곳에서는 아득한 과거 키클롭스의 선반에서 빚어져 덩굴에 휘감긴, 수수께끼 같은 먹는 자들의 작품이 무너져 내린다. 셰일의 손아귀 위로 솟아오른 크롬 첨탑과 흉벽이 그 아래에 숨은 미궁을 암시한다."}
+{"k": "WorldTerrain#object[TerrainBaroqueRuins]/part[Render]@DisplayName", "h": "a42c237fc4", "ko": "바로크 폐허"}
+{"k": "WorldTerrain#object[TerrainBaroqueRuins]/part[Description]@Short", "h": "fbe8c0c463", "ko": "무성하게 번진 녹음이 먹는 자들의 가장 화려한 작품이 별처럼 퍼진 터 위로 수관을 드리운다. 밀림은 구석구석 찢겨 있고, 그 틈으로 크리스틸 난간과 별난초 첨두창이 모습을 내민다."}
+{"k": "WorldTerrain#object[TerrainJoppa]/part[Render]@DisplayName", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "WorldTerrain#object[TerrainJoppa]/part[Description]@Short", "h": "6807b9baef", "ko": "청록빛 겨 속의 개미처럼, 농부들이 소금 반짝이는 대지에서 마지막 남은 맑은 수분 한 방울까지 짜낸다."}
+{"k": "WorldTerrain#object[TerrainJoppaRuins]/part[Render]@DisplayName", "h": "be7e40438c", "ko": "염습지"}
+{"k": "WorldTerrain#object[TerrainJoppaRuins]/part[Description]@Short", "h": "6ca9286205", "ko": "고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 겨룬다. 하지만 소금 태양 아래에서는 염수초의 그늘 속으로 움츠러든다."}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/part[Render]@DisplayName", "h": "4a86080d67", "ko": "스핀들"}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/part[Description]@Short", "h": "8e7a6b3283", "ko": "이곳은 마야 청색의 끝없는 바늘인 스핀들이 무덤으로 치장된 대지를 찢고 솟아올라 창공을 꿰뚫는 성지다."}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainOmonporch]/part[Render]@DisplayName", "h": "cef126d363", "ko": "오몬포치"}
+{"k": "WorldTerrain#object[TerrainOmonporch]/part[Description]@Short", "h": "b144e75a43", "ko": "숨 막히는 나무의 짙은 그늘 사이로 장례 기념물의 백 개 아치길과 부벽이 날아오르듯 솟아, 대지의 먹는 자들의 지하묘를 덮는 대리석 아케이드를 내려다본다."}
+{"k": "WorldTerrain#object[TerrainKyakukya]/part[Render]@DisplayName", "h": "b0cde2512b", "ko": "캬쿠캬"}
+{"k": "WorldTerrain#object[TerrainKyakukya]/part[Description]@Short", "h": "0520ca4c59", "ko": "유인원 신을 숭배하는 이들과 그들의 거대 버섯 거처가 있는 밀림 마을이다."}
+{"k": "WorldTerrain#object[TerrainRedRock]/part[Render]@DisplayName", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "WorldTerrain#object[TerrainRedRock]/part[Description]@Short", "h": "c863f41d6f", "ko": "소금기 밴 바위 벼랑에서 자연스레 붉어진 돌 노두가 불쑥 솟아 있다."}
+{"k": "WorldTerrain#object[TerrainJoppaRedrockChannel]/part[Render]@DisplayName", "h": "be7e40438c", "ko": "염습지"}
+{"k": "WorldTerrain#object[TerrainJoppaRedrockChannel]/part[Description]@Short", "h": "6ca9286205", "ko": "고인 웅덩이에서는 빛나는 백합이 밤하늘의 별 띠와 겨룬다. 하지만 소금 태양 아래에서는 염수초의 그늘 속으로 움츠러든다."}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/part[Render]@DisplayName", "h": "18e7e5c642", "ko": "엿새 장대"}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/part[Description]@Short", "h": "6200e0c7fe", "ko": "엿새 장대가 사구 위로 석화된 크라켄 시체처럼 솟아올라 텅 빈 평원을 짓누른다."}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainEynRogel]/part[Render]@DisplayName", "h": "be2e8e0bf5", "ko": "에인 로겔"}
+{"k": "WorldTerrain#object[TerrainEynRogel]/part[Description]@Short", "h": "be2e8e0bf5", "ko": "에인 로겔"}
+{"k": "WorldTerrain#object[TerrainGritGate]/part[Render]@DisplayName", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "WorldTerrain#object[TerrainGritGate]/part[Description]@Short", "h": "891cf3e679", "ko": "해독할 수 없는 백 가지 언어의 룬이 새겨진 거대한 대문의 상부가 여전히 우뚝 서 있다. 크롬 말뚝 아래로는 넓은 통로가 열려 밀림의 부엽토로 이어진다."}
+{"k": "WorldTerrain#object[TerrainRustWell]/part[Render]@DisplayName", "h": "ba2a35c014", "ko": "녹슨 우물"}
+{"k": "WorldTerrain#object[TerrainRustWell]/part[Description]@Short", "h": "39a6c5914d", "ko": "붉은 쿼드칡 덩굴이 땅에 뚫린 크롬 우물을 격자 지지대로 삼아 휘감고 있다."}
+{"k": "WorldTerrain#object[TerrainRustWell]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainGolgotha]/part[Render]@DisplayName", "h": "0ef59b168d", "ko": "골고타"}
+{"k": "WorldTerrain#object[TerrainGolgotha]/part[Description]@Short", "h": "50e175b236", "ko": "썩어 가는 밀림 속에 크롬의 묘지인 골고타의 녹 동굴 입구들이 가려져 있다."}
+{"k": "WorldTerrain#object[TerrainBethesdaSusa]/part[Render]@DisplayName", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "WorldTerrain#object[TerrainBethesdaSusa]/part[Description]@Short", "h": "ddfaffd96e", "ko": "영겁 동안 뒤틀린 돌이 벳사이다의 소굴, 각 없는 건축물을 안장하듯 봉인하고 있다."}
+{"k": "WorldTerrain#object[TerrainAsphaltMines]/part[Render]@DisplayName", "h": "152f7c6ba4", "ko": "아스팔트 광산"}
+{"k": "WorldTerrain#object[TerrainAsphaltMines]/part[Description]@Short", "h": "f1c8ae9408", "ko": "고대 부족들이 불가해한 목적으로 검은 피를 빨아 올리던 이 버려진 광산을 잔해가 에워싸고 있다."}
+{"k": "WorldTerrain#object[TerrainAsphaltMines]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainRustedArchway]/part[Render]@DisplayName", "h": "b3145bc0ea", "ko": "녹슨 아치길"}
+{"k": "WorldTerrain#object[TerrainRustedArchway]/part[Description]@Short", "h": "df77ed0cd4", "ko": "녹의 호가 하늘을 물들이며, 한때 크롬을 두른 거인들이 걷던 길을 둥글게 감싼다."}
+{"k": "WorldTerrain#object[TerrainEynRoj]/part[Render]@DisplayName", "h": "3bc9f757e9", "ko": "에인 로즈"}
+{"k": "WorldTerrain#object[TerrainEynRoj]/part[Description]@Short", "h": "0d0027e2ac", "ko": "대리석 숲터 깊숙이 생명의 나무, 하바의 갈라진 줄기가 자리한다. 떨어진 잎사귀가 거울 융단처럼 깔려 있고, 꿈 굴뚝새가 심령의 송가를 지저귄다."}
+{"k": "WorldTerrain#object[TerrainEynRoj]/tag[IndefiniteArticle]@Value", "h": "0b2e4fc96e", "ko": ""}
+{"k": "WorldTerrain#object[TerrainEynRoj]/tag[DefiniteArticle]@Value", "h": "0b2e4fc96e", "ko": ""}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/part[Render]@DisplayName", "h": "e02ee0e250", "ko": "이드 자유령"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/part[Description]@Short", "h": "3e6f349e3a", "ko": "해면 바닥에 놓인 염색된 배관 위상 구조가 서정적인 공동체의 길잡이 별이 된다."}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/tag[IndefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/tag[DefiniteArticle]@Value", "h": "bbccdf2efb", "ko": ""}
+{"k": "WorldTerrain#object[TerrainBrightsheol]/part[Render]@DisplayName", "h": "939c4db39d", "ko": "브라이트셰올"}
+{"k": "WorldTerrain#object[TerrainTzimtzlum]/part[Render]@DisplayName", "h": "ffb0f896a4", "ko": "침츨룸"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainJoppa]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainJoppa]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainTheSpindle]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainOmonporch]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainOmonporch]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainKyakukya]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainKyakukya]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainRedRock]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainRedRock]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainSixDayStilt]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainEynRogel]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainEynRogel]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainGritGate]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainGritGate]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainGolgotha]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainGolgotha]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainBethesdaSusa]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainBethesdaSusa]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainRustedArchway]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainEynRoj]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainEynRoj]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef 3l]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[Terrain]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainFungalBase]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainFungalBase]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainMoonStair]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainMoonStair]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainBananaGrove]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainRiverSvy]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainRiverOpal]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainOpalDuskwaters]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainRiverYonth]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainMountainStream]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainLakeHinnom]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
+{"k": "WorldTerrain#object[TerrainLakeHinnom]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "WorldTerrain#object[TerrainPalladiumReef]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="PhysicalObject" Load="Merge">
+    <part Name="Description" Short="흉측한 표본이다." />
+  </object>
+  <object Name="Water" Load="Merge">
+    <part Name="Render" DisplayName="웅덩이" />
+    <part Name="LiquidVolume" NamePreposition="" />
+    <part Name="Description" Short="액체 웅덩이다." />
+  </object>
+  <object Name="Gas" Load="Merge">
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="PoisonGas" Load="Merge">
+    <part Name="Render" DisplayName="독가스" />
+    <part Name="Description" Short="유독한 가스 기둥이 공기에 달라붙어 있다. 밀려난 산소를 걸러내지 못하는 젖은 피 생물의 폐를 짓누르며 채운다." />
+    <tag Name="GasGenerationName" Value="독가스 생성" />
+    <tag Name="LevelEffectDescription" Value="독 내성 굴림 난이도와 피해" />
+  </object>
+  <object Name="MiasmaticAsh" Load="Merge">
+    <part Name="Render" DisplayName="뼛재" />
+    <part Name="Description" Short="뼈 조각이 미세하게 흩어져 짙은 숯 안개를 이룬다. 그 안에서 빛이 길을 잃는다." />
+    <tag Name="GasGenerationName" Value="뼛재 생성" />
+    <tag Name="LevelEffectDescription" Value="질식 내성 굴림 난이도와 피해" />
+  </object>
+  <object Name="Plasma" Load="Merge">
+    <part Name="Render" DisplayName="플라스마" />
+    <part Name="Description" Short="에메랄드빛과 네온빛 레이스 띠가 파직거리는 공기를 가르며 뻗어 나가 사나운 작은 꽃송이로 피어난다." />
+    <tag Name="GasGenerationName" Value="플라스마 방출" />
+    <tag Name="LevelEffectDescription" Value="피해와 플라스마 부착 지속 시간" />
+  </object>
+  <object Name="Steam" Load="Merge">
+    <part Name="Render" DisplayName="증기" />
+    <tag Name="GasGenerationName" Value="증기 생성" />
+  </object>
+  <object Name="SteamGas" Load="Merge">
+    <part Name="Render" DisplayName="펄펄 끓는 증기" />
+    <part Name="Description" Short="뜨거운 안개 입자가 공기 중으로 흩어지기 시작하며 부풀어 오른다." />
+    <tag Name="GasGenerationName" Value="증기 가스 생성" />
+  </object>
+  <object Name="CryoGas" Load="Merge">
+    <part Name="Render" DisplayName="극저온 안개" />
+    <part Name="Description" Short="기계로 차갑게 식힌 물이 감압되어 얼어붙는 안개로 변했다. 생명의 작용을 정지 상태로 묶어 두기 위함이다." />
+    <tag Name="GasGenerationName" Value="극저온 안개 생성" />
+  </object>
+  <object Name="StableCryoGas" Load="Merge">
+    <part Name="Render" DisplayName="극저온 안개" />
+    <tag Name="GasGenerationName" Value="안정 극저온 안개 생성" />
+  </object>
+  <object Name="AcidGas" Load="Merge">
+    <part Name="Render" DisplayName="부식 가스" />
+    <part Name="Description" Short="지금 이 순간에도 기화한 산성 안개 구름이 응결하여, 뒤덮은 표면 위에 내려앉아 부드러운 가장자리로 스며들기 시작한다." />
+    <tag Name="GasGenerationName" Value="부식 가스 생성" />
+    <tag Name="LevelEffectDescription" Value="피해" />
+  </object>
+  <object Name="StunGas" Load="Merge">
+    <part Name="Render" DisplayName="기절 가스" />
+    <part Name="Description" Short="니켈 이슬이 공기에 달라붙어 떠도는 물질의 찰나 같은 분자들을 붙잡아 멈춰 세운다." />
+    <tag Name="GasGenerationName" Value="기절 가스 생성" />
+  </object>
+  <object Name="SleepGas" Load="Merge">
+    <part Name="Render" DisplayName="수면 가스" />
+    <part Name="Description" Short="독기가 주변 존재의 폐를 가라앉히고 꿈꾸는 골짜기로 이끈다. 몸이 고요히 쉰다." />
+    <tag Name="GasGenerationName" Value="수면 가스 생성" />
+    <tag Name="LevelEffectDescription" Value="수면 내성 굴림 난이도" />
+  </object>
+  <object Name="ConfusionGas" Load="Merge">
+    <part Name="Render" DisplayName="혼란 가스" />
+    <part Name="Description" Short="코발트 가스가 코로 스며들어 정신을 뒤헝클어 놓는다." />
+    <tag Name="GasGenerationName" Value="혼란 가스 생성" />
+    <tag Name="LevelEffectDescription" Value="혼란 내성 굴림 난이도" />
+  </object>
+  <object Name="Miasma" Load="Merge">
+    <part Name="Render" DisplayName="독기" />
+    <part Name="Description" Short="혀와 손톱과 비장이 한데 엉겨 붙은 뒤 열에 갈기갈기 찢겨, 공중에 떠도는 오물 티끌이 되었다." />
+    <tag Name="GasGenerationName" Value="독기 생성" />
+    <tag Name="LevelEffectDescription" Value="질병 내성 굴림 난이도" />
+  </object>
+  <object Name="NormalityGas" Load="Merge">
+    <part Name="Render" DisplayName="정상성 가스" />
+    <part Name="Description" Short="가스 분자들이 이 차원의 지맥을 따라 배열되어 기체 그물을 이룬다. 직교 궤적에 놓인 물체는 그물에 걸려 본래의 차원으로 되돌려 보내진다." />
+    <tag Name="GasGenerationName" Value="정상성 가스 생성" />
+    <tag Name="LevelEffectDescription" Value="성계 속박과 이차원의 존재에게 주는 피해" />
+  </object>
+  <object Name="DefoliantGas" Load="Merge">
+    <part Name="Render" DisplayName="고엽제" />
+    <part Name="Description" Short="황금 여명이라 불리는 합성 안개가 용기에서 피어올라 잎사귀를 가루로 부수고, 지나간 자리에 탁 트인 지평선을 남긴다." />
+    <tag Name="GasGenerationName" Value="고엽제 생성" />
+    <tag Name="LevelEffectDescription" Value="피해" />
+  </object>
+  <object Name="FungicideGas" Load="Merge">
+    <part Name="Render" DisplayName="살균제" />
+    <part Name="Description" Short="자홍빛 안개가 종속영양생물 위로 젖은 막을 뿌려, 죽은 동물과 식물을 흡수하지 못하게 가로막는다." />
+    <tag Name="GasGenerationName" Value="살균제 생성" />
+    <tag Name="LevelEffectDescription" Value="피해" />
+  </object>
+  <object Name="GlitterGas" Load="Merge">
+    <part Name="Render" DisplayName="반짝이 가루" />
+    <part Name="Description" Short="부순 유리와 곤충 조각, 폴리에스터 막으로 된 미세한 육각형들이 별먼지 속 이온화 헬륨처럼 공중에서 반짝인다." />
+    <tag Name="GasGenerationName" Value="반짝이 가루 생성" />
+  </object>
+  <object Name="FungalSporeGasLuminous" Load="Merge">
+    <part Name="Render" DisplayName="균류 포자" />
+    <part Name="Description" Short="빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다." />
+  </object>
+  <object Name="FungalSporeGasPuff" Load="Merge">
+    <part Name="Render" DisplayName="균류 포자" />
+    <part Name="Description" Short="빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다." />
+  </object>
+  <object Name="FungalSporeGasWax" Load="Merge">
+    <part Name="Render" DisplayName="균류 포자" />
+    <part Name="Description" Short="빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다." />
+  </object>
+  <object Name="FungalSporeGasMumbles" Load="Merge">
+    <part Name="Render" DisplayName="균류 포자" />
+    <part Name="Description" Short="빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다." />
+  </object>
+  <object Name="Shimmering Heat" Load="Merge">
+    <part Name="Render" DisplayName="아지랑이" />
+    <part Name="Description" Short="뜨거운 공기가 소용돌이 위로 치솟아 타오르는 볕 아래 이글거린다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Frigid Mist" Load="Merge">
+    <part Name="Render" DisplayName="얼어붙는 안개" />
+    <part Name="Description" Short="공기가 소용돌이 아래에서 갈라지며 과냉각된 습기를 반짝이는 먼지로 흩날린다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Space-Time Anomaly" Load="Merge">
+    <part Name="Render" DisplayName="시공간 와류" />
+    <part Name="Description" Short="아득한 시공간의 빛나는 상이 플라톤 입체 프리즘의 면에서 투영되고, 음파는 점근선을 향해 찢겨 나간다. 지맥이 이곳에서 매듭지어져 국소성이라는 환상이 구겨지며 무너진다." />
+  </object>
+  <object Name="Wormhole" Load="Merge">
+    <part Name="Render" DisplayName="아른거리는 구" />
+    <part Name="Description" Short="아득한 시공간의 빛나는 상이 플라톤 입체 프리즘의 면에서 투영되고, 음파는 점근선을 향해 찢겨 나간다. 지맥이 이곳에서 매듭지어져 국소성이라는 환상이 구겨지며 무너진다." />
+  </object>
+  <object Name="InteriorVoid" Load="Merge">
+    <part Name="Render" DisplayName="빈 공간" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Kindleflame" Load="Merge">
+    <part Name="Render" DisplayName="지핀 불꽃" />
+    <part Name="Description" Short="호박빛으로 타오르는 불꽃이 심령 심지 아래에 떠 있다." />
+  </object>
+  <object Name="RealityStabilizationField" Load="Merge">
+    <part Name="Render" DisplayName="{{normal|정상성 역장}}" />
+    <part Name="Description" Short="그림자 진 선분들이 이 차원의 지맥을 따라 배열되어 기하학적 그물을 이룬다. 직교 궤적에 놓인 물체는 그물에 걸려 본래의 차원으로 되돌려 보내진다." />
+  </object>
+</objects>

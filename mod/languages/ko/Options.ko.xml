@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<options Lang="ko" Encoding="utf-8">
+  <option ID="OptionMasterVolume" DisplayText="전체 음량" Category="소리" />
+  <option ID="OptionSound" DisplayText="효과음" Category="소리" />
+  <option ID="OptionSoundVolume" DisplayText="효과음 음량" Category="소리" />
+  <option ID="OptionMusic" DisplayText="음악" Category="소리" />
+  <option ID="OptionMusicVolume" DisplayText="음악 음량" Category="소리" />
+  <option ID="OptionAmbient" DisplayText="환경음" Category="소리" />
+  <option ID="OptionAmbientVolume" DisplayText="환경음 음량" Category="소리" />
+  <option ID="OptionUseInterfaceSounds" DisplayText="인터페이스 소리" Category="소리" />
+  <option ID="OptionInterfaceVolume" DisplayText="인터페이스 음량" Category="소리" />
+  <option ID="OptionUseCombatSounds" DisplayText="전투 소리" Category="소리" />
+  <option ID="OptionCombatVolume" DisplayText="전투 음량" Category="소리" />
+  <option ID="OptionPlayFireSounds" DisplayText="불 파직거리는 소리" Category="소리" />
+  <option ID="OptionDisplayBrightness" DisplayText="밝기" Category="화면" />
+  <option ID="OptionDisplayContrast" DisplayText="대비" Category="화면" />
+  <option ID="OptionDisplayFullscreen" DisplayText="전체 화면" Category="화면" />
+  <option ID="OptionDisplayResolution" DisplayText="전체 화면 해상도" Category="화면" />
+  <option ID="OptionDisplayFramerate" DisplayText="프레임률" Category="화면" Values="10|10,20|20,30|30,40|40,50|50,60|60,120|120,Unlimited|무제한,VSync|수직 동기화" />
+  <option ID="OptionUseTiles" DisplayText="타일 그래픽 사용" Category="화면" />
+  <option ID="OptionDisplayVignette" DisplayText="비네트 효과 표시" Category="화면" />
+  <option ID="OptionDisplayScanlines" DisplayText="스캔라인 표시" Category="화면" />
+  <option ID="OptionUseOverlayCombatEffects" DisplayText="전투 애니메이션 표시" Category="화면" />
+  <option ID="OptionUseOverlayDamageText" DisplayText="떠오르는 피해 수치 표시" Category="화면" />
+  <option ID="OptionUseParticleVFX" DisplayText="최신 시각 효과 표시" Category="화면" />
+  <option ID="OptionUseTextParticleVFX" DisplayText="아스키 시각 효과 표시" Category="화면" />
+  <option ID="OptionDisableFloorTextures" DisplayText="바닥 텍스처 끄기" Category="화면" />
+  <option ID="OptionDisableBloodsplatter" DisplayText="피 얼룩 끄기" Category="화면" />
+  <option ID="OptionDisableSmoke" DisplayText="연기 효과 끄기" Category="화면" />
+  <option ID="OptionDisableImposters" DisplayText="현대식 타일 기반 그래픽 효과 끄기" Category="화면" />
+  <option ID="OptionMainMenuBackground" DisplayText="메인 메뉴 배경 그림" Category="화면" Values="Modern|모던,Classic|클래식" />
+  <option ID="OptionImposterChars" DisplayText="임포스터 텍스트 타일" Category="화면" />
+  <option ID="OptionsKeybindings" DisplayText="조작 키 설정" Category="조작" SearchKeywords="조작 키 지정" />
+  <option ID="OptionKeyRepeatDelay" DisplayText="키 반복 지연" ConsoleDisplayText="버튼 반복 지연" Category="조작" />
+  <option ID="OptionKeyRepeatRate" DisplayText="키 반복 속도" ConsoleDisplayText="버튼 반복 속도" Category="조작" />
+  <option ID="OptionMouseInput" DisplayText="마우스 입력 허용" Category="조작" />
+  <option ID="OptionMouseMovement" DisplayText="마우스 이동 허용" Category="조작" />
+  <option ID="OptionMouseScrollWheel" DisplayText="스크롤 휠로 확대/축소 허용" Category="조작" />
+  <option ID="OptionCapInputBuffer" DisplayText="입력 버퍼를 명령 2개로 제한" Category="조작" />
+  <option ID="OptionDisableFullscreenColorEffects" DisplayText="전체 화면 색상 효과 끄기 (색각 이상용)" Category="접근성" />
+  <option ID="OptionAlphanumericBits" DisplayText="비트를 점 대신 영숫자로 표시 (색각 이상용)" Category="접근성" />
+  <option ID="OptionDisableTextAnimationEffects" DisplayText="대부분의 타일 기반 깜박임 효과 끄기" Category="접근성" />
+  <option ID="OptionDisableAllIdleTileAnimations" DisplayText="모든 대기 상태 타일 애니메이션 끄기" Category="접근성" />
+  <option ID="OptionDisableTextWarpEffects" DisplayText="타일 기반 화면 왜곡 효과 끄기" Category="접근성" />
+  <option ID="OptionDisableFullscreenWarpEffects" DisplayText="전체 화면 왜곡 효과 끄기" Category="접근성" />
+  <option ID="OptionBrighterGreyWeights" DisplayText="무게를 더 밝은 회색으로 표시" Category="접근성" />
+  <option ID="OptionModernUI" DisplayText="신형 인터페이스 사용" Category="인터페이스" />
+  <option ID="OptionPrereleaseStageScale" DisplayText="인터페이스 배율" Category="인터페이스" Values="auto|자동,auto x1.25|자동 x1.25,auto x1.5|자동 x1.5,.5|.5,.75|.75,1.0|1.0,1.25|1.25,1.5|1.5,2|2" />
+  <option ID="OptionModernCharacterSheet" DisplayText="신형 인터페이스 캐릭터 시트 사용" Category="인터페이스" />
+  <option ID="OptionCharacterSheetAdditionalScale" DisplayText="캐릭터 시트 배율(%)" Category="인터페이스" />
+  <option ID="OptionPlayScale" DisplayText="플레이 영역 배율" Category="인터페이스" SearchKeywords="맞춤 채우기 픽셀 완벽" Values="Fit|맞춤,Cover|채움,Pixel Perfect|픽셀 퍼펙트">
+    <helptext>
+        인터페이스가 차지하지 않는 영역에서 플레이 영역의 배율을 조절한다.
+
+        {{W|맞춤}}: 플레이 영역 전체를 화면에 맞춘다. 여백이 생길 수 있다.
+        {{W|채우기}}: 플레이 영역이 화면을 가득 채우게 한다. 여백을 최소화한다.
+        {{W|픽셀 완벽}}: 플레이 영역을 픽셀 아트의 정수 배율로 맞춘다. 선명도를 극대화한다.
+      </helptext>
+  </option>
+  <option ID="OptionTileScale" DisplayText="픽셀 완벽 타일 그래픽 배율" Category="인터페이스" Values="1|1,2|2,3|3,4|4,5|5,6|6,7|7,8|8" />
+  <option ID="OptionAbilityBarMode" DisplayText="능력 단축 막대 모드" Category="인터페이스" Values="Full|전체,Compact|간략" />
+  <option ID="OptionOverlayMinimap" DisplayText="미니맵 표시" Category="인터페이스" />
+  <option ID="OptionOverlayNearbyObjects" DisplayText="주변 물체 목록 표시" Category="인터페이스" />
+  <option ID="OptionOverlayNearbyObjectsLocal" DisplayText="주변 물체 목록: 현재 칸의 내용만 표시" Category="인터페이스" />
+  <option ID="OptionOverlayNearbyObjectsPools" DisplayText="주변 물체 목록: 액체 웅덩이 표시" Category="인터페이스" />
+  <option ID="OptionOverlayNearbyObjectsPlants" DisplayText="주변 물체 목록: 식물 표시" Category="인터페이스" />
+  <option ID="OptionOverlayNearbyObjectsTakeable" DisplayText="주변 물체 목록: 가져갈 수 있는 물체만 표시" Category="인터페이스" />
+  <option ID="OptionMessageLineLogScale" DisplayText="메시지 로그 글꼴 크기(포인트)" Category="인터페이스" />
+  <option ID="OptionDockMovable" DisplayText="메시지 로그 및 미니맵 고정" Category="인터페이스" Values="Unset|미지정,Right|오른쪽,Left|왼쪽,Flip|반전" />
+  <option ID="OptionDockOpacity" DisplayText="고정 창 배경 불투명도" Category="인터페이스" />
+  <option ID="OptionMouseCursor" DisplayText="마우스 커서 모양" Category="인터페이스" Values="System|시스템,Default|기본,Alternate|대체" />
+  <option ID="OptionMouseAutoHideCursorEnabled" DisplayText="사용하지 않을 때 마우스 커서 자동 숨기기" Category="인터페이스" />
+  <option ID="OptionControllerFont" DisplayText="게임패드 버튼 모양" Category="인터페이스" Values="Auto|자동,KBM|키보드/마우스,XBox|XBox,PS|PS,XBox Filled|XBox 채움,PS Filled|PS 채움,Switch|Switch" />
+  <option ID="OptionFloatingKeyboard" DisplayText="지원 기기에서 입력용 오버레이 키보드 표시" Category="인터페이스" />
+  <option ID="OptionZoomSensitivity" DisplayText="확대/축소 감도" Category="인터페이스" />
+  <option ID="OptionTooltipDelay" DisplayText="툴팁 지연 시간(밀리초)" Category="인터페이스" />
+  <option ID="Option@HPColor" DisplayText="체력 상태에 따라 캐릭터 기호 색상 표시" Category="인터페이스" />
+  <option ID="Option@AlwaysHPColor" DisplayText="체력 상태 외의 캐릭터 기호 색상 변경 효과 모두 무시" Category="인터페이스" />
+  <option ID="Option@MutationColor" DisplayText="변이에 따른 캐릭터 기호 색상 변경 허용" Category="인터페이스" />
+  <option ID="OptionDisplayMousableZoneTransitionBorder" DisplayText="마우스로 클릭할 수 있는 구역 이동 화살표 표시" Category="인터페이스" />
+  <option ID="OptionShiftHidesSidebar" DisplayText="시프트 키를 누르면 사이드바 숨기기" Category="인터페이스" />
+  <option ID="OptionShiftShowsMoreAbilities" DisplayText="Shift 키를 누르고 있으면 두 번째 능력 묶음 표시" Category="인터페이스" />
+  <option ID="OptionAllowFramelessZoomOut" DisplayText="최대로 축소했을 때 메인 게임 화면의 인터페이스 틀 제거" Category="인터페이스" />
+  <option ID="OptionHighlightStairs" DisplayText="계단 항상 강조 표시" Category="인터페이스" />
+  <option ID="OptionLogTurnSeparator" DisplayText="전투 중 매 턴이 끝날 때 구분선 추가" Category="인터페이스" />
+  <option ID="OptionIndentBodyParts" DisplayText="장비 화면에서 연결 구조에 따라 신체 부위 들여쓰기" Category="인터페이스" />
+  <option ID="OptionShowDetailedWeaponStats" DisplayText="무기 이름에 상세 관통과 피해 표시" Category="인터페이스" />
+  <option ID="OptionTakeallCorpses" DisplayText="'모두 가져가기' 명령 사용 시 시체 포함" Category="인터페이스" />
+  <option ID="OptionDropAll" DisplayText="인벤토리 물건에 '모두 떨어뜨리기' 상호작용 활성화" Category="인터페이스" />
+  <option ID="OptionNavigateInventoryAndEquipmentWithPagination" DisplayText="이동 키 대신 좌우 페이지 넘기기로 인벤토리와 장비 창 이동" Category="인터페이스" />
+  <option ID="OptionPressingRightInInventoryEquips" DisplayText="장비 화면에서 오른쪽/왼쪽 키로 선택한 물건 장착/해제" Category="인터페이스" />
+  <option ID="OptionExpandHighlightedInventoryAndEquipmentPane" DisplayText="선택한 장비 또는 인벤토리 창 확장" Category="인터페이스" />
+  <option ID="OptionStatusScreenSize" DisplayText="캐릭터 시트 크기" Category="인터페이스" Values="Standard|표준,Full Height|전체 높이,Full|전체" />
+  <option ID="OptionTutorialComplete" DisplayText="게임 모드 목록 맨 뒤로 튜토리얼 옮기기" Category="인터페이스" />
+  <option ID="OptionShowCollectionBadges" DisplayText="메인 메뉴에 수집가 인장 표시" Category="인터페이스" />
+  <option ID="OptionEnableEquipmentSets" DisplayText="장비 세트 활성화 (실험 기능)" Category="인터페이스" SearchKeywords="장착 장비 로드아웃 프리셋 세트 실험">
+    <helptext>
+    이름을 붙인 장비 세트를 만들고 빠르게 교체할 수 있는 UI 기능이다.
+    {{C|이 기능은 실험 단계다.}}
+    </helptext>
+  </option>
+  <option ID="OptionShowSidebarAbilities" DisplayText="사이드바에 능력 아이콘 표시" Category="구형 인터페이스" />
+  <option ID="OptionShowCurrentCellPopup" DisplayText="현재 칸의 내용을 팝업으로 표시" Category="구형 인터페이스" />
+  <option ID="OptionShowMonsterHPHearts" DisplayText="대상의 남은 체력에 따라 타격 하트 색상 표시" Category="구형 인터페이스" />
+  <option ID="OptionShowNumberOfItems" DisplayText="인벤토리 갈래별 물건 개수 표시" Category="구형 인터페이스" />
+  <option ID="OptionLocationIntseadOfName" DisplayText="사이드바에 이름 대신 위치 표시" Category="구형 인터페이스" />
+  <option ID="OptionMapDirectionsToKeypad" DisplayText="방향키를 항상 숫자 키패드에 지정" Category="구형 인터페이스" />
+  <option ID="OptionMapShiftDirectionToPage" DisplayText="시프트+방향키를 메뉴 페이지 넘기기에 지정 (숫자 키패드에는 적용되지 않음)" Category="구형 인터페이스" />
+  <option ID="OptionPushAZHotkeys" DisplayText="A-Z 단축키를 항상 구형 인터페이스로 전달" Category="구형 인터페이스" />
+  <option ID="OptionAutoexploreMode" DisplayText="자동 탐험 모드" Category="자동화" Values="Standard|표준,Performance|성능" />
+  <option ID="OptionAutoSip" DisplayText="목이 마를 때 맑은 물 자동으로 마시기" Category="자동화" />
+  <option ID="OptionAutoSipLevel" DisplayText="자동 음용 갈증 기준" Category="자동화" Values="Dehydrated|탈수,Parched|목이 탐,Thirsty|목마름,Quenched|해갈됨,Tumescent|물로 부풂" />
+  <option ID="OptionAutoTorch" DisplayText="횃불 자동으로 켜고 끄기" Category="자동화" />
+  <option ID="OptionAutoDisassembleScrap" DisplayText="고철 자동 분해" Category="자동화" />
+  <option ID="OptionAutoexploreIgnoreEasyEnemies" DisplayText="적대적인 생물 무시 난이도 기준" Category="자동화" Values="None|없음,Easy|쉬움,Average|보통,Tough|어려움,Very Tough|매우 어려움,Impossible|불가능" />
+  <option ID="OptionAutoexploreIgnoreDistantEnemies" DisplayText="적대적인 생물 무시 거리 기준" Category="자동화" Values="None|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
+  <option ID="OptionAutoexploreAttackIgnoredAdjacentEnemies" DisplayText="자동 탐험 중 무시한 적대적인 생물과 인접하면 공격하기" Category="자동화" />
+  <option ID="OptionInterruptHeldMovement" DisplayText="주변에 적대적인 생물이 있으면 연속 이동 중단" Category="자동화" />
+  <option ID="OptionInterruptHeldMovementOnZoneTransition" DisplayText="미탐험 구역에 진입하면 연속 이동 중단" Category="자동화" />
+  <option ID="OptionUseTextAutowalkThreatIndicator" DisplayText="깜빡이는 빨간 상자 대신 글자로 자동 행동 중단 표시" Category="자동화" />
+  <option ID="OptionAutoexploreChests" DisplayText="자동 탐험 중 보관함 탐색" Category="자동화" />
+  <option ID="OptionDigOnMove" DisplayText="채굴 도구를 든 채 벽으로 이동하면 자동으로 파내기" Category="자동화" />
+  <option ID="OptionAutosaveInterval" DisplayText="다른 구역으로 이동할 때 자동 저장" Category="자동화" Values="|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
+  <option ID="OptionAutoexploreRate" DisplayText="초당 최대 자동 이동 칸 수 및 자동 공격 행동 수" Category="자동화" SearchKeywords="자동 행동 자동 탐험 프레임 속도" Values="1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,60|60,|∞" />
+  <option ID="OptionAutogetAmmo" DisplayText="탄약 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetPrimitiveAmmo" DisplayText="원시 탄약 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetNuggets" DisplayText="구리, 은, 금 덩이 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetTradeGoods" DisplayText="교역품 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetFood" DisplayText="음식 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetFreshWater" DisplayText="맑은 물 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetDroppedLiquid" DisplayText="버린 용기에서 액체 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetSpecialItems" DisplayText="특수 물건 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetArtifacts" DisplayText="유물 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetScrap" DisplayText="고철 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetBooks" DisplayText="책 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetZeroWeight" DisplayText="무게가 없는 물건 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetIfHostiles" DisplayText="주변에 적대적인 생물이 있어도 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutogetFromNearby" DisplayText="인접한 칸에서 자동 줍기" Category="자동 줍기" />
+  <option ID="OptionAutomationAdvancedOptions" DisplayText="메뉴에 고급 자동 줍기 옵션 표시" Category="자동 줍기" SearchKeywords="자동 행동 자동 탐험 프레임레이트 옵션" />
+  <option ID="OptionAskForWorldmap" DisplayText="세계 지도로 이동하기 전에 확인 창 표시" Category="확인 창" />
+  <option ID="OptionAskAutostair" DisplayText="계단으로 자동 이동하기 전에 확인 창 표시" Category="확인 창" />
+  <option ID="OptionConfirmSwimming" DisplayText="수영하기 전에 확인 창 표시" Category="확인 창" />
+  <option ID="OptionConfirmDangerousLiquid" DisplayText="위험한 액체를 마시거나 그 안으로 이동하기 전에 확인 창 표시" Category="확인 창" />
+  <option ID="OptionAskForOneItem" DisplayText="바닥에서 물건을 주울 때 하나만 있어도 목록 표시" Category="확인 창" />
+  <option ID="OptionPromptFavoriteRecipe" DisplayText="새 요리법을 즐겨찾기에 추가할지 묻기" Category="확인 창" />
+  <option ID="OptionDisplayHPWarning" DisplayText="낮은 체력 경고 기준" Category="확인 창" Values="20%|20%,40%|40%,60%|60%,80%|80%,100%|100%,No Warning|경고 없음" />
+  <option ID="OptionDismemberAsPopup" DisplayText="내가 상대의 사지를 자르거나 참수할 때 팝업 표시" Category="확인 창" />
+  <option ID="OptionAbilityCooldownWarningAsMessage" DisplayText="능력 재사용 대기 알림을 팝업 대신 메시지 로그로 표시" Category="확인 창" />
+  <option ID="OptionShowScavengeItemAsMessage" DisplayText="수집한 물건을 팝업 대신 메시지 로그로 표시" Category="확인 창" />
+  <option ID="OptionPopupJournalNote" DisplayText="일지에 정보를 기록할 때 팝업 표시" Category="확인 창" />
+  <option ID="OptionDisplayLedLevelUp" DisplayText="동료의 상세 레벨 업 메시지 표시" Category="확인 창" />
+  <option ID="OptionDefaultDeathToViewFinalMessages" DisplayText="역할극 모드 사망 확인 창의 기본 선택을 '체크포인트 다시 불러오기' 대신 '마지막 메시지 보기'로 설정" Category="확인 창" />
+  <option ID="OptionEnableMods" DisplayText="모드 활성화" Category="모드" />
+  <option ID="OptionAllowCSMods" DisplayText="스크립트 모드 허용 (스크립트 모드에는 악성 코드가 포함될 수 있음!)" Category="모드" />
+  <option ID="OptionOutputModAssembly" DisplayText="컴파일된 모드 어셈블리를 디스크에 저장" Category="모드" />
+  <option ID="OptionHarmonyDebug" DisplayText="하모니 디버그 출력 활성화" Category="모드" />
+  <option ID="OptionCheckMemory" DisplayText="메모리 사용량 확인 및 과다 사용 시 경고 표시" Category="성능" />
+  <option ID="OptionCacheEarly" DisplayText="구역을 캐시로 조기 비우기 (저메모리 환경용)" Category="성능" />
+  <option ID="OptionCollectEarly" DisplayText="구역을 비울 때마다 가비지 수집 실행 (저메모리 환경용)" Category="성능" />
+  <option ID="OptionDisableFloorTextureObjects" DisplayText="바닥 텍스처 오브젝트 생성 안 함" Category="성능" />
+  <option ID="OptionThrottleAnimation" DisplayText="애니메이션 속도 제한 (저사양 CPU 환경용)" Category="성능" />
+  <option ID="OptionDrawStepImmediately" DisplayText="이동 직후 프레임 즉시 렌더링 (저사양 CPU 환경용)" Category="성능" />
+  <option ID="OptionShowAdvancedOptions" DisplayText="고급 옵션 표시" Category="프로그램 설정" />
+  <option ID="OptionMusicBackground" DisplayText="백그라운드에서도 쿼드의 동굴 활성 상태 유지" Category="프로그램 설정" />
+  <option ID="OptionSessionBackups" DisplayText="순환 백업 저장 파일 수" Category="프로그램 설정" Values="None|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40">
+    <helptext>
+      메인 메뉴에서 저장 파일을 불러오면, 불러온 저장 파일의 순환 백업이 이 개수만큼 데이터 폴더의 로컬 세션 폴더에 유지된다.
+      </helptext>
+  </option>
+  <option ID="OptionAnalytics" DisplayText="익명 게임플레이 통계 전송" Category="프로그램 설정" />
+  <option ID="OptionDisableSteamInputWarning" DisplayText="입력 경고 비활성화" Category="프로그램 설정" />
+  <option ID="OptionTraceScopeTextBuilder" DisplayText="Text Builder 범위 추적 활성화" Category="디버그">
+    <helptext>
+      대부분의 텍스트 빌더는 풀링된 자원을 올바르게 반환하기 위해 보통 자원 해제 문이나 선언으로 폐기해야 한다.
+텍스트 빌더를 폐기하지 않으면 오류가 출력되며, 이 옵션을 켜면 폐기가 누락된 위치의 스택 추적이 오류에 포함된다.
+      </helptext>
+  </option>
+  <option ID="OptionTraceScopeGameObject" DisplayText="Game Object 범위 추적 활성화" Category="디버그" />
+  <option ID="OptionTraceScopeLevel" DisplayText="범위 추적 수준" Category="디버그">
+    <helptext>
+      추적 수준이 높을수록 오브젝트의 수명 주기 동안 더 많은 이벤트를 기록하지만, 메모리와 성능에도 더 큰 영향을 미친다.
+      </helptext>
+  </option>
+  <option ID="OptionDisablePermadeath" DisplayText="고전 모드에서 사망해도 저장 파일 삭제 안 함" Category="디버그" />
+  <option ID="OptionAllowSaveLoad" DisplayText="저장 및 불러오기 활성화" Category="디버그" />
+  <option ID="OptionAllowReallydie" DisplayText="사망 시 확인 창 표시" Category="디버그" />
+  <option ID="OptionEnableSeed" DisplayText="세계 시드 활성화 (실험 기능)" Category="디버그" />
+  <option ID="OptionEnablePrereleaseContent" DisplayText="미완성 및 미지원 콘텐츠 활성화" Category="디버그" />
+  <option ID="OptionDisableDefectLimit" DisplayText="생물이 여러 결함을 지니도록 허용" Category="디버그" />
+  <option ID="OptionEnableColorTextInput" DisplayText="글자 입력용 색상 메뉴 활성화" Category="디버그" />
+  <option ID="OptionDisableAchievements" DisplayText="도전 과제 비활성화" Category="디버그" />
+  <option ID="OptionShowQuickstart" DisplayText="캐릭터 만들기 중 빠른 시작 옵션 표시" Category="디버그" />
+  <option ID="OptionDisablePlayerbrain" DisplayText="플레이어가 조종하는 캐릭터의 두뇌 탈취 비활성화" Category="디버그" />
+  <option ID="OptionDisableZoneCaching2" DisplayText="구역 캐싱 비활성화" Category="디버그" />
+  <option ID="OptionDisableZoneThawRestrict" DisplayText="구역 해동 제한 비활성화" Category="디버그">
+    <helptext>
+      현재 게임에서의 상태와 상관없이 데이터베이스에서 구역 해동을 시도한다.
+      예를 들어 예지 환상을 되돌린 뒤 그 구역을 해동할 수 있다.
+      </helptext>
+  </option>
+  <option ID="OptionDisableTryLimit" DisplayText="구역 생성 시도 제한 비활성화" Category="디버그" />
+  <option ID="OptionEnableWishRegionNames" DisplayText="소원 지원용 구역 이름 미리 생성" Category="디버그" />
+  <option ID="OptionGivesRepShowsCurrentRep" DisplayText="생물을 살펴볼 때 소속 세력 평판 표시" Category="디버그" />
+  <option ID="OptionDebugShowConversationNode" DisplayText="대화 중 원본 대화 및 노드 이름 표시" Category="디버그" />
+  <option ID="OptionDebugShowFullZoneDuringBuild" DisplayText="구역 생성 중 전체 구역 ID 표시" Category="디버그" />
+  <option ID="OptionDebugDamagePenetrations" DisplayText="피해 관통 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugSavingThrows" DisplayText="내성 굴림 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugGetLostChance" DisplayText="길 잃음 확률 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugStatShift" DisplayText="능력치 변동 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugEncounterChance" DisplayText="조우 확률 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugTravelSpeed" DisplayText="이동 속도 디버그 텍스트 표시" Category="디버그" />
+  <option ID="OptionDebugInternals" DisplayText="객체에 디버그 정보 표시" Category="디버그" />
+  <option ID="OptionDebugAttitude" DisplayText="객체에 태도 정보 표시" Category="디버그" />
+  <option ID="OptionShowOverlandEncounters" DisplayText="세계 지도에 특수 조우 표시" Category="디버그" />
+  <option ID="OptionShowOverlandRegions" DisplayText="세계 지도에 생태계 표시" Category="디버그" />
+  <option ID="OptionDrawPopulationHintMaps" DisplayText="구역 생성 시 개체 배치 힌트 지도 표시" Category="디버그" />
+  <option ID="OptionDrawInfluenceMaps" DisplayText="구역 생성 시 개체 배치 지역 표시" Category="디버그" />
+  <option ID="OptionDrawPathfinder" DisplayText="생물 경로 탐색 표시" Category="디버그" />
+  <option ID="OptionDrawPathfinderHalt" DisplayText="경로 탐색 표시 중 키 입력 대기" Category="디버그" />
+  <option ID="OptionDrawNavigationWeightMaps" DisplayText="단계마다 탐색 가중치 지도 표시" Category="디버그" />
+  <option ID="OptionDrawCASystems" DisplayText="지도 생성에 쓰이는 세포 자동자 표시" Category="디버그" />
+  <option ID="OptionShowReachable" DisplayText="구역 생성 시 도달 가능성 지도 표시" Category="디버그" />
+  <option ID="OptionDrawZoneSemantics" DisplayText="구역 생성 시 의미 태그 정보 표시" Category="디버그" />
+  <option ID="OptionDrawFloodVis" DisplayText="시야 범람 채우기 표시" Category="디버그" />
+  <option ID="OptionDrawFloodAud" DisplayText="청각 범람 채우기 표시" Category="디버그" />
+  <option ID="OptionDrawFloodOlf" DisplayText="후각 범람 채우기 표시" Category="디버그" />
+  <option ID="OptionDrawFloodExplore" DisplayText="자동 탐험 범람 채우기 표시" Category="디버그" />
+  <option ID="OptionDrawArcs" DisplayText="최근 몇 턴의 전기 아크 기록 표시" Category="디버그" />
+  <option ID="OptionWriteSoundsToLog" DisplayText="재생된 소리 파일 이름을 메시지 로그에 기록" Category="디버그" />
+  <option ID="OptionDisableSoundPreload" DisplayText="소리 미리 불러오기 비활성화" Category="디버그" />
+  <option ID="OptionInventoryConsistencyCheck" DisplayText="소지품 일관성 검사 수행" Category="디버그" />
+  <option ID="OptionShowErrorPopups" DisplayText="오류 팝업 표시" Category="디버그" />
+  <option ID="OptionDisableBindConflictChecking" DisplayText="조작 재할당 시 충돌 검사 비활성화" Category="디버그" />
+  <option ID="OptionBugDeckKeyboardShift" DisplayText="스팀 덱 시프트 키 버그 우회 기능 활성화" Category="디버그" />
+  <option ID="OptionDebugTranslations" DisplayText="디버그 (번역) 옵션 표시" Category="디버그">
+    <helptext>문자열과 번역을 위한 디버그 옵션 모음이다.</helptext>
+  </option>
+  <option ID="OptionStripUIColorText" DisplayText="인터페이스 글자에서 색상 서식 제거" Category="디버그 (번역)">
+    <helptext>모든 UI 문자열에서 색상 서식을 제거한다.</helptext>
+  </option>
+  <option ID="OptionDebugStringTable" DisplayText="번역문 대신 문자열 테이블 ID 표시" Category="디버그 (번역)">
+    <helptext>번역문 대신 번역 문자열에 S: T: 힌트를 추가로 표시한다.</helptext>
+  </option>
+  <option ID="OptionDebugStringTableMisses" DisplayText="문자열 테이블 조회 누락을 Player.log에 오류로 기록" Category="디버그 (번역)" />
+  <option ID="OptionDebugStringTableLoadingChecks" DisplayText="strings XML 추가 불러오기 검사 활성화" Category="디버그 (번역)">
+    <helptext>strings XML을 불러올 때 현재 Strings-example.xml에 없는 문자열이 있으면 경고를 기록한다.</helptext>
+  </option>
+  <option ID="OptionDebugExampleLanguage" DisplayText="예제 언어 선택 활성화" Category="디버그 (번역)">
+    <helptext>언어 선택 창에서 Examples 언어 파일을 선택할 수 있게 한다.</helptext>
+  </option>
+</options>

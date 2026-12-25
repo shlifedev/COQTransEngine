@@ -1,0 +1,85 @@
+{"k": "PhysicalPhenomena#object[PhysicalObject]/part[Description]@Short", "h": "179709de46", "ko": "흉측한 표본이다."}
+{"k": "PhysicalPhenomena#object[Water]/part[Render]@DisplayName", "h": "51a4b13bc7", "ko": "웅덩이"}
+{"k": "PhysicalPhenomena#object[Water]/part[LiquidVolume]@NamePreposition", "h": "de04fa0e29", "ko": ""}
+{"k": "PhysicalPhenomena#object[Water]/part[Description]@Short", "h": "4bb0dd430b", "ko": "액체 웅덩이다."}
+{"k": "PhysicalPhenomena#object[PoisonGas]/part[Render]@DisplayName", "h": "c4f40240d2", "ko": "독가스"}
+{"k": "PhysicalPhenomena#object[PoisonGas]/part[Description]@Short", "h": "d01d8a15fd", "ko": "유독한 가스 기둥이 공기에 달라붙어 있다. 밀려난 산소를 걸러내지 못하는 젖은 피 생물의 폐를 짓누르며 채운다."}
+{"k": "PhysicalPhenomena#object[PoisonGas]/tag[GasGenerationName]@Value", "h": "23ca701c6c", "ko": "독가스 생성"}
+{"k": "PhysicalPhenomena#object[PoisonGas]/tag[LevelEffectDescription]@Value", "h": "8166da3d75", "ko": "독 내성 굴림 난이도와 피해"}
+{"k": "PhysicalPhenomena#object[MiasmaticAsh]/part[Render]@DisplayName", "h": "c9b3df7ce9", "ko": "뼛재"}
+{"k": "PhysicalPhenomena#object[MiasmaticAsh]/part[Description]@Short", "h": "214ba9ef6b", "ko": "뼈 조각이 미세하게 흩어져 짙은 숯 안개를 이룬다. 그 안에서 빛이 길을 잃는다."}
+{"k": "PhysicalPhenomena#object[MiasmaticAsh]/tag[GasGenerationName]@Value", "h": "0ad63de8d1", "ko": "뼛재 생성"}
+{"k": "PhysicalPhenomena#object[MiasmaticAsh]/tag[LevelEffectDescription]@Value", "h": "5ba02f2bc8", "ko": "질식 내성 굴림 난이도와 피해"}
+{"k": "PhysicalPhenomena#object[Plasma]/part[Render]@DisplayName", "h": "14e8d83960", "ko": "플라스마"}
+{"k": "PhysicalPhenomena#object[Plasma]/part[Description]@Short", "h": "e3feaf0ed8", "ko": "에메랄드빛과 네온빛 레이스 띠가 파직거리는 공기를 가르며 뻗어 나가 사나운 작은 꽃송이로 피어난다."}
+{"k": "PhysicalPhenomena#object[Plasma]/tag[GasGenerationName]@Value", "h": "7331dd2ad7", "ko": "플라스마 방출"}
+{"k": "PhysicalPhenomena#object[Plasma]/tag[LevelEffectDescription]@Value", "h": "035e77171f", "ko": "피해와 플라스마 부착 지속 시간"}
+{"k": "PhysicalPhenomena#object[Steam]/part[Render]@DisplayName", "h": "bf2903b55e", "ko": "증기"}
+{"k": "PhysicalPhenomena#object[Steam]/tag[GasGenerationName]@Value", "h": "7a6f4d05ff", "ko": "증기 생성"}
+{"k": "PhysicalPhenomena#object[SteamGas]/part[Render]@DisplayName", "h": "578a5eb2d0", "ko": "펄펄 끓는 증기"}
+{"k": "PhysicalPhenomena#object[SteamGas]/part[Description]@Short", "h": "cc6543efa6", "ko": "뜨거운 안개 입자가 공기 중으로 흩어지기 시작하며 부풀어 오른다."}
+{"k": "PhysicalPhenomena#object[SteamGas]/tag[GasGenerationName]@Value", "h": "79c0af0479", "ko": "증기 가스 생성"}
+{"k": "PhysicalPhenomena#object[CryoGas]/part[Render]@DisplayName", "h": "74143d7def", "ko": "극저온 안개"}
+{"k": "PhysicalPhenomena#object[CryoGas]/part[Description]@Short", "h": "d488714ff6", "ko": "기계로 차갑게 식힌 물이 감압되어 얼어붙는 안개로 변했다. 생명의 작용을 정지 상태로 묶어 두기 위함이다."}
+{"k": "PhysicalPhenomena#object[CryoGas]/tag[GasGenerationName]@Value", "h": "ae82ea2c50", "ko": "극저온 안개 생성"}
+{"k": "PhysicalPhenomena#object[StableCryoGas]/part[Render]@DisplayName", "h": "74143d7def", "ko": "극저온 안개"}
+{"k": "PhysicalPhenomena#object[StableCryoGas]/tag[GasGenerationName]@Value", "h": "92cb76a780", "ko": "안정 극저온 안개 생성"}
+{"k": "PhysicalPhenomena#object[AcidGas]/part[Render]@DisplayName", "h": "39af1d5195", "ko": "부식 가스"}
+{"k": "PhysicalPhenomena#object[AcidGas]/part[Description]@Short", "h": "15e441830b", "ko": "지금 이 순간에도 기화한 산성 안개 구름이 응결하여, 뒤덮은 표면 위에 내려앉아 부드러운 가장자리로 스며들기 시작한다."}
+{"k": "PhysicalPhenomena#object[AcidGas]/tag[GasGenerationName]@Value", "h": "94629bee38", "ko": "부식 가스 생성"}
+{"k": "PhysicalPhenomena#object[AcidGas]/tag[LevelEffectDescription]@Value", "h": "5419830900", "ko": "피해"}
+{"k": "PhysicalPhenomena#object[StunGas]/part[Render]@DisplayName", "h": "a125b26caa", "ko": "기절 가스"}
+{"k": "PhysicalPhenomena#object[StunGas]/part[Description]@Short", "h": "d181937fde", "ko": "니켈 이슬이 공기에 달라붙어 떠도는 물질의 찰나 같은 분자들을 붙잡아 멈춰 세운다."}
+{"k": "PhysicalPhenomena#object[StunGas]/tag[GasGenerationName]@Value", "h": "6e037969e6", "ko": "기절 가스 생성"}
+{"k": "PhysicalPhenomena#object[SleepGas]/part[Render]@DisplayName", "h": "0c41ec6a21", "ko": "수면 가스"}
+{"k": "PhysicalPhenomena#object[SleepGas]/part[Description]@Short", "h": "f5a5743ee5", "ko": "독기가 주변 존재의 폐를 가라앉히고 꿈꾸는 골짜기로 이끈다. 몸이 고요히 쉰다."}
+{"k": "PhysicalPhenomena#object[SleepGas]/tag[GasGenerationName]@Value", "h": "a9797f1d66", "ko": "수면 가스 생성"}
+{"k": "PhysicalPhenomena#object[SleepGas]/tag[LevelEffectDescription]@Value", "h": "ef2f36f101", "ko": "수면 내성 굴림 난이도"}
+{"k": "PhysicalPhenomena#object[ConfusionGas]/part[Render]@DisplayName", "h": "4f255d1f95", "ko": "혼란 가스"}
+{"k": "PhysicalPhenomena#object[ConfusionGas]/part[Description]@Short", "h": "4f6c16c233", "ko": "코발트 가스가 코로 스며들어 정신을 뒤헝클어 놓는다."}
+{"k": "PhysicalPhenomena#object[ConfusionGas]/tag[GasGenerationName]@Value", "h": "6b076264d7", "ko": "혼란 가스 생성"}
+{"k": "PhysicalPhenomena#object[ConfusionGas]/tag[LevelEffectDescription]@Value", "h": "4d3f41c780", "ko": "혼란 내성 굴림 난이도"}
+{"k": "PhysicalPhenomena#object[Miasma]/part[Render]@DisplayName", "h": "9de6fc4ea5", "ko": "독기"}
+{"k": "PhysicalPhenomena#object[Miasma]/part[Description]@Short", "h": "c828110043", "ko": "혀와 손톱과 비장이 한데 엉겨 붙은 뒤 열에 갈기갈기 찢겨, 공중에 떠도는 오물 티끌이 되었다."}
+{"k": "PhysicalPhenomena#object[Miasma]/tag[GasGenerationName]@Value", "h": "bd86fded76", "ko": "독기 생성"}
+{"k": "PhysicalPhenomena#object[Miasma]/tag[LevelEffectDescription]@Value", "h": "b15640fe21", "ko": "질병 내성 굴림 난이도"}
+{"k": "PhysicalPhenomena#object[NormalityGas]/part[Render]@DisplayName", "h": "44e45b8052", "ko": "정상성 가스"}
+{"k": "PhysicalPhenomena#object[NormalityGas]/part[Description]@Short", "h": "bbe9f69dc9", "ko": "가스 분자들이 이 차원의 지맥을 따라 배열되어 기체 그물을 이룬다. 직교 궤적에 놓인 물체는 그물에 걸려 본래의 차원으로 되돌려 보내진다."}
+{"k": "PhysicalPhenomena#object[NormalityGas]/tag[GasGenerationName]@Value", "h": "f21b092d76", "ko": "정상성 가스 생성"}
+{"k": "PhysicalPhenomena#object[NormalityGas]/tag[LevelEffectDescription]@Value", "h": "fef230fb98", "ko": "성계 속박과 이차원의 존재에게 주는 피해"}
+{"k": "PhysicalPhenomena#object[DefoliantGas]/part[Render]@DisplayName", "h": "19f77ecd57", "ko": "고엽제"}
+{"k": "PhysicalPhenomena#object[DefoliantGas]/part[Description]@Short", "h": "e3cd6b87d2", "ko": "황금 여명이라 불리는 합성 안개가 용기에서 피어올라 잎사귀를 가루로 부수고, 지나간 자리에 탁 트인 지평선을 남긴다."}
+{"k": "PhysicalPhenomena#object[DefoliantGas]/tag[GasGenerationName]@Value", "h": "07a61d31a8", "ko": "고엽제 생성"}
+{"k": "PhysicalPhenomena#object[DefoliantGas]/tag[LevelEffectDescription]@Value", "h": "5419830900", "ko": "피해"}
+{"k": "PhysicalPhenomena#object[FungicideGas]/part[Render]@DisplayName", "h": "4430f6e5e7", "ko": "살균제"}
+{"k": "PhysicalPhenomena#object[FungicideGas]/part[Description]@Short", "h": "fa93caf2a3", "ko": "자홍빛 안개가 종속영양생물 위로 젖은 막을 뿌려, 죽은 동물과 식물을 흡수하지 못하게 가로막는다."}
+{"k": "PhysicalPhenomena#object[FungicideGas]/tag[GasGenerationName]@Value", "h": "c723c1375e", "ko": "살균제 생성"}
+{"k": "PhysicalPhenomena#object[FungicideGas]/tag[LevelEffectDescription]@Value", "h": "5419830900", "ko": "피해"}
+{"k": "PhysicalPhenomena#object[GlitterGas]/part[Render]@DisplayName", "h": "110d86dbc7", "ko": "반짝이 가루"}
+{"k": "PhysicalPhenomena#object[GlitterGas]/part[Description]@Short", "h": "915eb13d9d", "ko": "부순 유리와 곤충 조각, 폴리에스터 막으로 된 미세한 육각형들이 별먼지 속 이온화 헬륨처럼 공중에서 반짝인다."}
+{"k": "PhysicalPhenomena#object[GlitterGas]/tag[GasGenerationName]@Value", "h": "644e35d598", "ko": "반짝이 가루 생성"}
+{"k": "PhysicalPhenomena#object[FungalSporeGasLuminous]/part[Render]@DisplayName", "h": "a05762ec95", "ko": "균류 포자"}
+{"k": "PhysicalPhenomena#object[FungalSporeGasLuminous]/part[Description]@Short", "h": "812a8b9bf8", "ko": "빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다."}
+{"k": "PhysicalPhenomena#object[FungalSporeGasPuff]/part[Render]@DisplayName", "h": "a05762ec95", "ko": "균류 포자"}
+{"k": "PhysicalPhenomena#object[FungalSporeGasPuff]/part[Description]@Short", "h": "812a8b9bf8", "ko": "빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다."}
+{"k": "PhysicalPhenomena#object[FungalSporeGasWax]/part[Render]@DisplayName", "h": "a05762ec95", "ko": "균류 포자"}
+{"k": "PhysicalPhenomena#object[FungalSporeGasWax]/part[Description]@Short", "h": "812a8b9bf8", "ko": "빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다."}
+{"k": "PhysicalPhenomena#object[FungalSporeGasMumbles]/part[Render]@DisplayName", "h": "a05762ec95", "ko": "균류 포자"}
+{"k": "PhysicalPhenomena#object[FungalSporeGasMumbles]/part[Description]@Short", "h": "812a8b9bf8", "ko": "빙글빙글 도는 곰팡이 티끌 안개가 공기를 뿌옇게 흐려 놓는다."}
+{"k": "PhysicalPhenomena#object[Shimmering Heat]/part[Render]@DisplayName", "h": "20aff09ef0", "ko": "아지랑이"}
+{"k": "PhysicalPhenomena#object[Shimmering Heat]/part[Description]@Short", "h": "718c360179", "ko": "뜨거운 공기가 소용돌이 위로 치솟아 타오르는 볕 아래 이글거린다."}
+{"k": "PhysicalPhenomena#object[Frigid Mist]/part[Render]@DisplayName", "h": "5f46d8cf4e", "ko": "얼어붙는 안개"}
+{"k": "PhysicalPhenomena#object[Frigid Mist]/part[Description]@Short", "h": "6f279ef220", "ko": "공기가 소용돌이 아래에서 갈라지며 과냉각된 습기를 반짝이는 먼지로 흩날린다."}
+{"k": "PhysicalPhenomena#object[Space-Time Anomaly]/part[Render]@DisplayName", "h": "d93c0907fe", "ko": "시공간 와류"}
+{"k": "PhysicalPhenomena#object[Space-Time Anomaly]/part[Description]@Short", "h": "cf23eb94f3", "ko": "아득한 시공간의 빛나는 상이 플라톤 입체 프리즘의 면에서 투영되고, 음파는 점근선을 향해 찢겨 나간다. 지맥이 이곳에서 매듭지어져 국소성이라는 환상이 구겨지며 무너진다."}
+{"k": "PhysicalPhenomena#object[Wormhole]/part[Render]@DisplayName", "h": "b09d83b97a", "ko": "아른거리는 구"}
+{"k": "PhysicalPhenomena#object[Wormhole]/part[Description]@Short", "h": "cf23eb94f3", "ko": "아득한 시공간의 빛나는 상이 플라톤 입체 프리즘의 면에서 투영되고, 음파는 점근선을 향해 찢겨 나간다. 지맥이 이곳에서 매듭지어져 국소성이라는 환상이 구겨지며 무너진다."}
+{"k": "PhysicalPhenomena#object[InteriorVoid]/part[Render]@DisplayName", "h": "92921f2004", "ko": "빈 공간"}
+{"k": "PhysicalPhenomena#object[Kindleflame]/part[Render]@DisplayName", "h": "7fa4bbab55", "ko": "지핀 불꽃"}
+{"k": "PhysicalPhenomena#object[Kindleflame]/part[Description]@Short", "h": "9b488cb6c4", "ko": "호박빛으로 타오르는 불꽃이 심령 심지 아래에 떠 있다."}
+{"k": "PhysicalPhenomena#object[RealityStabilizationField]/part[Render]@DisplayName", "h": "2287a3c1d4", "ko": "{{normal|정상성 역장}}"}
+{"k": "PhysicalPhenomena#object[RealityStabilizationField]/part[Description]@Short", "h": "829420f6c8", "ko": "그림자 진 선분들이 이 차원의 지맥을 따라 배열되어 기하학적 그물을 이룬다. 직교 궤적에 놓인 물체는 그물에 걸려 본래의 차원으로 되돌려 보내진다."}
+{"k": "PhysicalPhenomena#object[Gas]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "PhysicalPhenomena#object[Shimmering Heat]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "PhysicalPhenomena#object[Frigid Mist]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "PhysicalPhenomena#object[InteriorVoid]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}

@@ -1,0 +1,503 @@
+{"k": "Worlds#world[ThinWorld]@DisplayName", "h": "1c4f6b4a45", "ko": "얇은 세계"}
+{"k": "Worlds#world[Tzimtzlum]@DisplayName", "h": "ffb0f896a4", "ko": "침츨룸"}
+{"k": "Worlds#world[Interior]@DisplayName", "h": "8deed4efac", "ko": "내부"}
+{"k": "Worlds#world[Interior]/cell[Golem]/zone@Name", "h": "37d2f28b39", "ko": "조종실"}
+{"k": "Worlds#world[Interior]/cell[Golem]/zone@NameContext", "h": "413d831ecf", "ko": "골렘"}
+{"k": "Worlds#world[Interior]/cell[TempleMechaMkI]/zone@Name", "h": "37d2f28b39", "ko": "조종실"}
+{"k": "Worlds#world[Interior]/cell[TempleMechaMkI]/zone@NameContext", "h": "2022463d06", "ko": "성전 메카 1형"}
+{"k": "Worlds#world[Interior]/cell[TempleMechaMkII]/zone@Name", "h": "37d2f28b39", "ko": "조종실"}
+{"k": "Worlds#world[Interior]/cell[TempleMechaMkII]/zone@NameContext", "h": "39d39de62c", "ko": "성전 메카 2형"}
+{"k": "Worlds#world[Interior]/cell[Mover]/zone@Name", "h": "0679f68381", "ko": "아트리움"}
+{"k": "Worlds#world[Interior]/cell[Mover]/zone@NameContext", "h": "ad859dc166", "ko": "이동차"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarship]/zone@Name", "h": "850ba88dbb", "ko": "엑소더스"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarship]/zone@NameContext", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarCarousel]/zone@Name", "h": "9d88c53f03", "ko": "브크브틀 3"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarCarousel]/zone@NameContext", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[Interior]/cell[Coda]/zone@Name", "h": "9a4760902a", "ko": "코다"}
+{"k": "Worlds#world[JoppaWorld]@DisplayName", "h": "039178f0d0", "ko": "쿼드"}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@Name", "h": "c813dec3ae", "ko": "탁 트인 하늘"}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@Name~2", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@Name~3", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@Name~4", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[DefaultJoppaCell]/zone@Name~5", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[WaterCell]/zone@Name", "h": "fadb414405", "ko": "소금 강 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[WaterCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[WaterCell]/zone@Name~2", "h": "99ae2ece79", "ko": "소금 강"}
+{"k": "Worlds#world[JoppaWorld]/cell[WaterCell]/zone@Name~3", "h": "f1e25702de", "ko": "지하 강"}
+{"k": "Worlds#world[JoppaWorld]/cell[LakeHinnomCell]/zone@Name", "h": "1ba64f9c75", "ko": "힌놈 호수 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[LakeHinnomCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[LakeHinnomCell]/zone@Name~2", "h": "46da39eae7", "ko": "힌놈 호수"}
+{"k": "Worlds#world[JoppaWorld]/cell[LakeHinnomCell]/zone@Name~3", "h": "06ceca36a0", "ko": "힌놈 호수 밑 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[PalladiumReefCell]/zone@Name", "h": "b5b0d15f35", "ko": "팔라듐 산호초 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[PalladiumReefCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[PalladiumReefCell]/zone@Name~2", "h": "80196f801f", "ko": "팔라듐 산호초"}
+{"k": "Worlds#world[JoppaWorld]/cell[PalladiumReefCell]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[PalladiumReefCell]/zone@Name~3", "h": "809975c15c", "ko": "지하 산호초"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@Name", "h": "484fb3c4b4", "ko": "이드 자유령 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@NameContext", "h": "9d7f334e9f", "ko": "이드 자유령"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@Name~3", "h": "e02ee0e250", "ko": "이드 자유령"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@IndefiniteArticle~3", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@Name~4", "h": "809975c15c", "ko": "지하 산호초"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@Name~5", "h": "e02ee0e250", "ko": "이드 자유령"}
+{"k": "Worlds#world[JoppaWorld]/cell[MoonStairCell]/zone@Name", "h": "8c5421ef55", "ko": "달의 계단 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[MoonStairCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[MoonStairCell]/zone@Name~2", "h": "07d19e7017", "ko": "달의 계단"}
+{"k": "Worlds#world[JoppaWorld]/cell[MoonStairCell]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[MoonStairCell]/zone@Name~3", "h": "e002e7de52", "ko": "지하 계단"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name", "h": "9502631d75", "ko": "에인 로즈 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name~2", "h": "3bc9f757e9", "ko": "에인 로즈"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name~3", "h": "376fe31673", "ko": "결정질 뿌리"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name~4", "h": "376fe31673", "ko": "결정질 뿌리"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name~5", "h": "376fe31673", "ko": "결정질 뿌리"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@Name~6", "h": "376fe31673", "ko": "결정질 뿌리"}
+{"k": "Worlds#world[JoppaWorld]/cell[FlowerfieldCell]/zone@Name", "h": "03d8db01e2", "ko": "꽃밭 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[FlowerfieldCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[FlowerfieldCell]/zone@Name~2", "h": "189b902a39", "ko": "꽃밭"}
+{"k": "Worlds#world[JoppaWorld]/cell[FlowerfieldCell]/zone@Name~3", "h": "3ee63276ed", "ko": "꽃밭 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[WatervineCell]/zone@Name", "h": "748acdab06", "ko": "염습지 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[WatervineCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[WatervineCell]/zone@Name~2", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[WatervineCell]/zone@Name~3", "h": "cafd068b50", "ko": "염습지 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltMarsh]/zone@Name", "h": "748acdab06", "ko": "염습지 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltMarsh]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltMarsh]/zone@Name~2", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[Jungle]/zone@Name", "h": "1f0e4261be", "ko": "밀림 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Jungle]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Jungle]/zone@Name~2", "h": "cfd47b3bb9", "ko": "밀림"}
+{"k": "Worlds#world[JoppaWorld]/cell[Jungle]/zone@Name~3", "h": "ba944a7877", "ko": "밀림 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[DeepJungle]/zone@Name", "h": "edd5641eeb", "ko": "깊은 밀림 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[DeepJungle]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[DeepJungle]/zone@Name~2", "h": "834ae19565", "ko": "깊은 밀림"}
+{"k": "Worlds#world[JoppaWorld]/cell[DeepJungle]/zone@Name~3", "h": "77978d9e6e", "ko": "깊은 밀림 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@Name", "h": "8f51a1aed8", "ko": "무지개 숲 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@Name~2", "h": "6cd72db626", "ko": "무지개 숲"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@NameContext", "h": "ee8f0d2321", "ko": "무지개 숲"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@Name", "h": "8f51a1aed8", "ko": "무지개 숲 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@Name~2", "h": "6cd72db626", "ko": "무지개 숲"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@NameContext", "h": "ee8f0d2321", "ko": "무지개 숲"}
+{"k": "Worlds#world[JoppaWorld]/cell[DesertCanyon]/zone@Name", "h": "58f20cdda6", "ko": "사막 협곡 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[DesertCanyon]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[DesertCanyon]/zone@Name~2", "h": "67f141f4f9", "ko": "사막 협곡"}
+{"k": "Worlds#world[JoppaWorld]/cell[DesertCanyon]/zone@Name~3", "h": "c2dc86e7b9", "ko": "사막 협곡 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[Hills]/zone@Name", "h": "4f954e903d", "ko": "언덕 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Hills]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Hills]/zone@Name~2", "h": "b0566c3db4", "ko": "언덕"}
+{"k": "Worlds#world[JoppaWorld]/cell[Hills]/zone@Name~3", "h": "00b7a64a21", "ko": "언덕 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[Mountains]/zone@Name", "h": "10f23103c2", "ko": "산맥 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Mountains]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Mountains]/zone@Name~2", "h": "1f7dbf5d83", "ko": "산맥"}
+{"k": "Worlds#world[JoppaWorld]/cell[Mountains]/zone@Name~3", "h": "89bae965c9", "ko": "산맥 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltDesertCell]/zone@Name", "h": "d750715e94", "ko": "소금 사막 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltDesertCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltDesertCell]/zone@Name~2", "h": "34f8ad0364", "ko": "소금 사막"}
+{"k": "Worlds#world[JoppaWorld]/cell[SaltDesertCell]/zone@Name~3", "h": "7f7d44793d", "ko": "소금 사막 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[SixDayStilt]/zone@Name", "h": "8267a4ebc9", "ko": "장대 들 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[SixDayStilt]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[SixDayStilt]/zone@NameContext", "h": "5303694695", "ko": "장대 들"}
+{"k": "Worlds#world[JoppaWorld]/cell[SixDayStilt]/zone@Name~2", "h": "18e7e5c642", "ko": "엿새 장대"}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@Name", "h": "52e9eb8fcf", "ko": "캬쿠캬 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@NameContext", "h": "b0cde2512b", "ko": "캬쿠캬"}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@Name~3", "h": "b0cde2512b", "ko": "캬쿠캬"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name", "h": "c4e95f8c70", "ko": "조파 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@NameContext", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~3", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~4", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~5", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~6", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~7", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@Name~8", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name", "h": "c4e95f8c70", "ko": "조파 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@NameContext", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~3", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~4", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~5", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~6", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~7", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@Name~8", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@Name", "h": "6c63faf586", "ko": "녹슨 우물 지대 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@Name~2", "h": "43c520fc9c", "ko": "녹슨 우물"}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@Name~3", "h": "43c520fc9c", "ko": "녹슨 우물"}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@Name~4", "h": "43c520fc9c", "ko": "녹슨 우물"}
+{"k": "Worlds#world[JoppaWorld]/cell[Rustwell]/zone@Name~5", "h": "43c520fc9c", "ko": "녹슨 우물"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name", "h": "ab3c87a5e2", "ko": "그릿 게이트 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~2", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~3", "h": "0eae3a9365", "ko": "아래쪽 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~3", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~4", "h": "0eae3a9365", "ko": "아래쪽 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~4", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~5", "h": "0eae3a9365", "ko": "아래쪽 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~5", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~6", "h": "d11c9db3b7", "ko": "입구 층"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~6", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~7", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~8", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~9", "h": "3245dc8e59", "ko": "바라스룸의 서재"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~7", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@Name~10", "h": "0eae3a9365", "ko": "아래쪽 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@NameContext~8", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name", "h": "5f4760b615", "ko": "골고타 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@NameContext", "h": "0ef59b168d", "ko": "골고타"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@NameContext~2", "h": "0ef59b168d", "ko": "골고타"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~2", "h": "73ca75ab9b", "ko": "쓰레기 투하로"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@NameContext~3", "h": "0ef59b168d", "ko": "골고타"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~3", "h": "a09656c51f", "ko": "배설강"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@NameContext~4", "h": "0ef59b168d", "ko": "골고타"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~4", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~5", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~6", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@Name~7", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[rusted archway]/zone@Name", "h": "a4d197ad06", "ko": "녹슨 아치길 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[rusted archway]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[rusted archway]/zone@NameContext", "h": "e9f3309300", "ko": "녹슨 아치길"}
+{"k": "Worlds#world[JoppaWorld]/cell[rusted archway]/zone@NameContext~2", "h": "e9f3309300", "ko": "녹슨 아치길"}
+{"k": "Worlds#world[JoppaWorld]/cell[rusted archway]/zone@NameContext~3", "h": "e9f3309300", "ko": "녹슨 아치길"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name", "h": "087dfd7ed3", "ko": "아스팔트 광산 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~2", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~2", "h": "1522a63bae", "ko": "위쪽 수직갱"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~3", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~3", "h": "80fa2f5bbc", "ko": "중간 수직갱"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~4", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~4", "h": "80fa2f5bbc", "ko": "중간 수직갱"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~5", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~5", "h": "dcfb802fa8", "ko": "깊은 수직갱"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~6", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~6", "h": "fb2528d232", "ko": "어둠밑"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~7", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~7", "h": "8781c399ac", "ko": "뼈의 도시"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~8", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~8", "h": "0e876b9c31", "ko": "대해"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~9", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~9", "h": "f3cbb7644b", "ko": "우르의 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~10", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~10", "h": "02691e9787", "ko": "출렁이는 광막"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~11", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@Name~11", "h": "02691e9787", "ko": "출렁이는 광막"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@NameContext~12", "h": "f4bf2352d4", "ko": "아스팔트 광산"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name", "h": "90b1c19591", "ko": "베데스다 수사 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~3", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~4", "h": "033b628ba0", "ko": "굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~2", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~5", "h": "96c3768d88", "ko": "강 통로"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~3", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~6", "h": "04dc9237ea", "ko": "무너진 선창"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~4", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~7", "h": "96c3768d88", "ko": "강 통로"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~5", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~8", "h": "4d04648027", "ko": "치유의 못"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~6", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~9", "h": "4d04648027", "ko": "치유의 못"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~7", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~10", "h": "4d04648027", "ko": "치유의 못"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~8", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~11", "h": "97074e1806", "ko": "버려진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~9", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~12", "h": "d6f070f407", "ko": "무너진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~10", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~13", "h": "d6f070f407", "ko": "무너진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~11", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~14", "h": "d6f070f407", "ko": "무너진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~12", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~15", "h": "97074e1806", "ko": "버려진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~13", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~16", "h": "97074e1806", "ko": "버려진 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~14", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~17", "h": "2056cc2a60", "ko": "사이버네틱스 병동"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~15", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~18", "h": "b9f99d5450", "ko": "냉동 구역"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~16", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~19", "h": "b9f99d5450", "ko": "냉동 구역"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~17", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~20", "h": "b6cd6b098d", "ko": "바위 사원"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@NameContext~18", "h": "9ac5ee6280", "ko": "베데스다 수사"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~21", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~22", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@Name~23", "h": "b188f86f67", "ko": "지하 동굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[BananaGrove]/zone@Name", "h": "3a64339e1f", "ko": "바나나 숲 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[BananaGrove]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[BananaGrove]/zone@Name~2", "h": "e5a3ad0305", "ko": "바나나 숲"}
+{"k": "Worlds#world[JoppaWorld]/cell[BananaGrove]/zone@Name~3", "h": "b8e24213dd", "ko": "바나나 숲 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name", "h": "ed380d118f", "ko": "스핀들 주변 하늘"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~2", "h": "0a9081a4d8", "ko": "민중의 지하묘지"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~3", "h": "8be0af3423", "ko": "구조 늑재"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~2", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~4", "h": "4dfcfc9534", "ko": "대현관"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~3", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~5", "h": "4dfcfc9534", "ko": "대현관"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~4", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~6", "h": "4dfcfc9534", "ko": "대현관"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~5", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~7", "h": "4dfcfc9534", "ko": "대현관"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~6", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~8", "h": "168d85f067", "ko": "연결 복도"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~7", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~9", "h": "168d85f067", "ko": "연결 복도"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~8", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~10", "h": "2456fadf0b", "ko": "봉안소: 지주와 환전상"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~9", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~11", "h": "7133090e3d", "ko": "화장장"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~10", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~12", "h": "7133090e3d", "ko": "화장장"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~11", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~13", "h": "30ede5d73f", "ko": "화장장 기계실"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~12", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~14", "h": "c7c144e0a7", "ko": "아래 묘실: 전사와 스승"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~13", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~15", "h": "02a09fb298", "ko": "스핀들 수로"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~16", "h": "ebc287b008", "ko": "위 묘실: 사제와 왕족"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~14", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~17", "h": "02a09fb298", "ko": "스핀들 수로"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle~3", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~18", "h": "8be0af3423", "ko": "구조 늑재"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~15", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~19", "h": "0fd1bc661d", "ko": "문턱의 길"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~16", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~17", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~18", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~19", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~20", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~21", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~22", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~23", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~24", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~25", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~26", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~27", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~28", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~29", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~30", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~31", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~32", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~33", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~34", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~35", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~36", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~37", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~38", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~39", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~40", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~41", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~42", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~43", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~44", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~45", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~46", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~47", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~48", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~49", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~50", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~51", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~55", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~52", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~56", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~53", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~57", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~54", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~58", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~55", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~59", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~56", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~60", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~57", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~61", "h": "dab3f78193", "ko": "미완성 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@NameContext~58", "h": "7339a3803c", "ko": "먹는 자들의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~62", "h": "02a09fb298", "ko": "스핀들 수로"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle~4", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~63", "h": "8d96acb054", "ko": "승천의 방"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~64", "h": "938bbae1f7", "ko": "밧줄 격실"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle~5", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~65", "h": "ed380d118f", "ko": "스핀들 주변 하늘"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@IndefiniteArticle~6", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name", "h": "2082625346", "ko": "오몬포치 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name~2", "h": "2082625346", "ko": "오몬포치 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@NameContext", "h": "cef126d363", "ko": "오몬포치"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name~3", "h": "b8e24213dd", "ko": "바나나 숲 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name~4", "h": "b6cbf41c50", "ko": "쌍문으로 가는 회랑"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@NameContext~2", "h": "cef126d363", "ko": "오몬포치"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name~5", "h": "644fd0b4a8", "ko": "술탄들의 안뜰"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@NameContext~3", "h": "cef126d363", "ko": "오몬포치"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@Name~6", "h": "6af422b240", "ko": "에즈라"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@Name", "h": "ec8a8db118", "ko": "붉은 바위 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@Name~2", "h": "1bc80ab6c5", "ko": "외곽"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@IndefiniteArticle~2", "h": "eb87581285", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@Name~3", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext~2", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext~3", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext~4", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext~5", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@NameContext~6", "h": "4c82e51706", "ko": "붉은 바위"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRedrockChannel]/zone@Name", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRedrockChannel]/zone@Name~2", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRedrockChannel]/zone@Name~3", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRedrockChannel]/zone@Name~4", "h": "0a61a590de", "ko": "물에 잠긴 굴"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name", "h": "fa9373517b", "ko": "폐허 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name~2", "h": "d0b5d17516", "ko": "폐허"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name~3", "h": "3b707a2d31", "ko": "폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name~4", "h": "3b707a2d31", "ko": "폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name~5", "h": "3b707a2d31", "ko": "폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[RuinsCell]/zone@Name~6", "h": "3b707a2d31", "ko": "폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@Name", "h": "911be7ef7c", "ko": "바로크 폐허 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@Name~2", "h": "a42c237fc4", "ko": "바로크 폐허"}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@Name~3", "h": "929c656d10", "ko": "바로크 폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@Name~4", "h": "929c656d10", "ko": "바로크 폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[BaroqueRuinsCell]/zone@Name~5", "h": "929c656d10", "ko": "바로크 폐허 지하"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name", "h": "748acdab06", "ko": "염습지 상공"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name~2", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name~3", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name~4", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name~5", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaTutorialArea]/zone@Name~6", "h": "be7e40438c", "ko": "염습지"}
+{"k": "Worlds#world[NorthSheva]@DisplayName", "h": "367f65f550", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[DefaultNorthShevaCell]/zone@Name", "h": "395d629959", "ko": "높은 궤도"}
+{"k": "Worlds#world[NorthSheva]/cell[ArrivariumCell]/zone@Name", "h": "bb9e3e103a", "ko": "도착의 전당"}
+{"k": "Worlds#world[NorthSheva]/cell[ArrivariumCell]/zone@NameContext", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@Name", "h": "380bf2a5b1", "ko": "대지의 문"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@NameContext", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@Name~2", "h": "2413bb2ee8", "ko": "검은 벽"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@NameContext~2", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@Name~3", "h": "2413bb2ee8", "ko": "검은 벽"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@NameContext~3", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[EarthGateCell]/zone@IndefiniteArticle~3", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@Name", "h": "db09565309", "ko": "얕은 계단"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@NameContext", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@Name~2", "h": "db09565309", "ko": "얕은 계단"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@NameContext~2", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@Name~3", "h": "d27c22e389", "ko": "에이돌론의 다리"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@NameContext~3", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@Name~4", "h": "23630815ea", "ko": "티파레트 곶"}
+{"k": "Worlds#world[NorthSheva]/cell[TifaretCell]/zone@NameContext~4", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@Name", "h": "cc34b1ea12", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@NameContext", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@IndefiniteArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@Name~2", "h": "cc34b1ea12", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@NameContext~2", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkStopCell]/zone@IndefiniteArticle~2", "h": "bbccdf2efb", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@Name", "h": "1b4ba3ee50", "ko": "방호 아치"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@NameContext", "h": "e4bf81b687", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@Name~2", "h": "1b4ba3ee50", "ko": "방호 아치"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@NameContext~2", "h": "e4bf81b687", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@Name~3", "h": "1b4ba3ee50", "ko": "방호 아치"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkArchCell]/zone@NameContext~3", "h": "e4bf81b687", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkSiachCell]/zone@Name", "h": "45f25c6583", "ko": "대시아흐"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkSiachCell]/zone@NameContext", "h": "e4bf81b687", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkSiachCell]/zone@Name~2", "h": "b2160031cb", "ko": "나무로 깎은 방"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkSiachCell]/zone@NameContext~2", "h": "e4bf81b687", "ko": "북방 방주"}
+{"k": "Worlds#world[NorthSheva]/cell[ArkSiachCell]/zone@IndefiniteArticle", "h": "86f7e437fa", "ko": ""}
+{"k": "Worlds#world[NorthSheva]/cell[QuayStopCell]/zone@Name", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayStopCell]/zone@NameContext", "h": "e0d1908537", "ko": "북셰바"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCellSurface]/zone@Name", "h": "eb5d21dd7c", "ko": "북쪽 계류장"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCellSurface]/zone@NameContext", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCell]/zone@Name", "h": "eb5d21dd7c", "ko": "북쪽 계류장"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCell]/zone@NameContext", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCell]/zone@Name~2", "h": "eb5d21dd7c", "ko": "북쪽 계류장"}
+{"k": "Worlds#world[NorthSheva]/cell[QuayCell]/zone@NameContext~2", "h": "ed056ec615", "ko": "별뱃사람의 부두"}
+{"k": "Worlds#world[NorthSheva]/cell[StarOrchidTempleCell]/zone@Name", "h": "7a3616aee3", "ko": "별난초 사원"}
+{"k": "Worlds#world[NorthSheva]/cell[StarOrchidTempleCell]/zone@Name~2", "h": "7a3616aee3", "ko": "별난초 사원"}
+{"k": "Worlds#world[NorthSheva]/cell[StarOrchidTempleCell]/zone@Name~3", "h": "7a3616aee3", "ko": "별난초 사원"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarship]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[Interior]/cell[ShevaStarCarousel]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[YdFreeholdCell]/zone@ProperName~2", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@ProperName~2", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@ProperName~3", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@ProperName~4", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Worlds#world[JoppaWorld]/cell[EynRojCell]/zone@ProperName~5", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Fungal Outskirts]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[SixDayStilt]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Kyakukya]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Joppa]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[JoppaRuins]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@ProperName~2", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Gritgate]/zone@ProperName~3", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Golgotha]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName~2", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName~3", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName~4", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName~5", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Asphalt Mines]/zone@ProperName~6", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@ProperName~2", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@ProperName~3", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Bethesda Susa]/zone@ProperName~4", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~20", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~21", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~22", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~23", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~24", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~25", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~26", "h": "4637c2449c", "ko": "=sultan:1=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~27", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~28", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~29", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~30", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~31", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~32", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~33", "h": "4f76480d38", "ko": "=sultan:2=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~34", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~35", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~36", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~37", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~38", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~39", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~40", "h": "378177bbd8", "ko": "=sultan:3=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~41", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~42", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~43", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~44", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~45", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~46", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~47", "h": "87d2dd92cb", "ko": "=sultan:4=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~48", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~49", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~50", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~51", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~52", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~53", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[TheSpindle]/zone@Name~54", "h": "8213b0e2d6", "ko": "=sultan:5=의 무덤"}
+{"k": "Worlds#world[JoppaWorld]/cell[Omonporch]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}
+{"k": "Worlds#world[JoppaWorld]/cell[Redrock]/zone@ProperName", "h": "5ffe533b83", "ko": "true"}

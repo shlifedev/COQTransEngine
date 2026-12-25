@@ -1,0 +1,476 @@
+{"k": "ActivatedAbilities#ability[CommandAmputateLimb]/description@#", "h": "c81e632cd7", "ko": "자신의 사지 하나 또는 감염된 동료의 사지를 절단한다."}
+{"k": "ActivatedAbilities#ability[CommandEndBurrowing]/description@#", "h": "57a2624605", "ko": "굴에서 나온다."}
+{"k": "ActivatedAbilities#ability[CommandEndDomination]/description@#", "h": "51aa7e96d7", "ko": "이 생물의 지배를 푼다."}
+{"k": "ActivatedAbilities#ability[ShadeOilPhase]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandEndSubmerged]/description@#", "h": "cadfaeb304", "ko": "숨은 곳에서 나온다."}
+{"k": "ActivatedAbilities#ability[ActivateFabricateFromSelf]/description/statline[BatchSize]@DisplayName", "h": "672f784922", "ko": "1회 생산량"}
+{"k": "ActivatedAbilities#ability[ActivateFabricateFromSelf]/description/statline[HitpointsPer]@DisplayName", "h": "fbf811355f", "ko": "1회당 체력"}
+{"k": "ActivatedAbilities#ability[ActivateFabricateFromSelf]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandPlaceMine]/description/statline[MineTimer]@DisplayName", "h": "9d9cec22f3", "ko": "타이머"}
+{"k": "ActivatedAbilities#ability[CommandPlaceMine]/description/statline[MineTimer]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandPlaceMine]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandRunOver]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandRunOver]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandRunOver]/description/statline[Knockdown]@DisplayName", "h": "565da695bc", "ko": "넘어짐 내성 굴림"}
+{"k": "ActivatedAbilities#ability[CommandRunOver]/description/statline[Daze]@DisplayName", "h": "dea7d2c033", "ko": "멍함 내성 굴림"}
+{"k": "ActivatedAbilities#ability[CommandClone]/description@#", "h": "4cc9850a88", "ko": "유기 생물을 복제한다."}
+{"k": "ActivatedAbilities#ability[CommandTinkerTurret]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandEngulf]/description@#", "h": "efa35f7a87", "ko": "인접한 생물을 집어삼켜 산 채로 소화하며, 그 이상의 효과를 일으킬 수도 있다."}
+{"k": "ActivatedAbilities#ability[CommandToggleAnchorSpikes]/description@#", "h": "de7054fc66", "ko": "물리적 수단으로 강제 이동되지 않는다."}
+{"k": "ActivatedAbilities#ability[CommandToggleAnomalyFumigator]/description@#", "h": "f6351f68cd", "ko": "매 턴 정상성 가스 구름을 내뿜는다."}
+{"k": "ActivatedAbilities#ability[CommandCathedraBlackOpal]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description/statline[DamageRound1]@DisplayName", "h": "0ff89a7c99", "ko": "1턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description/statline[DamageRound2]@DisplayName", "h": "0e7c518256", "ko": "2턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description/statline[DamageRound3]@DisplayName", "h": "68fda0a87a", "ko": "3턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCathedraSapphire]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandCathedraSapphire]/description/statline[DamageIncrement]@DisplayName", "h": "610ab82c81", "ko": "단계당 피해"}
+{"k": "ActivatedAbilities#ability[CommandCathedraSapphire]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCathedraWhiteOpal]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandCathedraWhiteOpal]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandToggleFireSuppressionSystem]/description@#", "h": "393fb68fb6", "ko": "불붙음 상태일 때 매 턴 난연 겔을 자동으로 분사한다."}
+{"k": "ActivatedAbilities#ability[CommandRecomposite]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandInflateAxons]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandEmergencyRecomposite]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandToggleMedassistModule]/description/statline[Loadout]@DisplayName", "h": "9e7fd7ddae", "ko": "장전물"}
+{"k": "ActivatedAbilities#ability[CommandToggleCyberNightVision]/description@#", "h": "f76b856ba1", "ko": "어둠 속에서도 볼 수 있다."}
+{"k": "ActivatedAbilities#ability[CommandToggleNocturnalApex]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerImprinting]/description/statline[Location]@DisplayName", "h": "75ea6a189a", "ko": "현재 위치"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerImprinting]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerTeleporter]/description/statline[Location]@DisplayName", "h": "75ea6a189a", "ko": "현재 위치"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerTeleporter]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTogglePhaseHarmonicModulator]/description@#", "h": "d34956bb64", "ko": "동위상과 이위상 물체 및 생물 모두와 상호작용할 수 있다."}
+{"k": "ActivatedAbilities#ability[AlterHolographicVisage]/description@#", "h": "65c2551b14", "ko": "얼굴을 바꾸어 선택한 세력의 평판을 +200 얻는다."}
+{"k": "ActivatedAbilities#ability[CommandStasisEntangler]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTogglePhaseAdaptiveScope]/description@#", "h": "e52ce8cab9", "ko": "원거리 무기를 쏘거나 물건을 투척할 때, 투사체가 위상을 바꿔 장애물을 통과해 대상에 도달한다."}
+{"k": "ActivatedAbilities#ability[CommandFabricateForceKnife]/description@#", "h": "4564409565", "ko": "1d8 피해를 주고, 관통력이 대상의 방어도와 같으며, 투척 사거리 +6인 역장 칼을 제작한다."}
+{"k": "ActivatedAbilities#ability[ProjectStasisField]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandActivateTetheredRecoilerTeleporter]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandActivateTetheredRecoilerTeleporter]/description/statline[Destination]@DisplayName", "h": "d42713493c", "ko": "목적지"}
+{"k": "ActivatedAbilities#ability[CommandActivateTetheredRecoilerTeleporter]/description/statline[TetherStatus]@DisplayName", "h": "3b7b3a0089", "ko": "연결 상태"}
+{"k": "ActivatedAbilities#ability[ActivateAjiConch]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandRecoil]/description@#", "h": "19dffef042", "ko": "입력된 위치로 순간이동한다."}
+{"k": "ActivatedAbilities#ability[ToggleHologramEmitter]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandQuickenMind]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[ActivateTeleprojector]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[ActivateTeleprojector]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[ActivatePaxInfection]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[ActivateSkyshroud]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[ActivateSkyshroud]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBeguileCreature]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBurgeoning]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandBurgeoning]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandBurgeoning]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandClairvoyance]/description/statline[VisionRadius]@DisplayName", "h": "ed39719d18", "ko": "시야 반경"}
+{"k": "ActivatedAbilities#ability[CommandClairvoyance]/description/statline[VisionDuration]@DisplayName", "h": "41a5ab68fd", "ko": "시야 지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandClairvoyance]/description/statline[VisionDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandClairvoyance]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandConfuse]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandConfuse]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandConfuse]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandConfuse]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[DamageRound1]@DisplayName", "h": "0ff89a7c99", "ko": "1턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[DamageRound2]@DisplayName", "h": "0e7c518256", "ko": "2턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[DamageRound3]@DisplayName", "h": "68fda0a87a", "ko": "3턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDisintegration]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandDisintegration]/description/statline[DamageNonStructural]@DisplayName", "h": "7aa862d909", "ko": "비구조물 피해"}
+{"k": "ActivatedAbilities#ability[CommandDisintegration]/description/statline[DamageStructural]@DisplayName", "h": "19e35e6f9b", "ko": "구조물 피해"}
+{"k": "ActivatedAbilities#ability[CommandDisintegration]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDominateCreature]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandDominateCreature]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandForceBubble]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandForceBubble]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandForceWall]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandForceWall]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandKindle]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandKindle]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandLeyShift]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandLifeDrain]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandLifeDrain]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandLase]/description/statline[LaserDamageInc]@DisplayName", "h": "b10c5cf870", "ko": "레이저 피해 증가분"}
+{"k": "ActivatedAbilities#ability[CommandLase]/description/statline[LaserPen]@DisplayName", "h": "e443753e46", "ko": "레이저 관통"}
+{"k": "ActivatedAbilities#ability[CommandAmbientLight]/description/p/stat[AmbientRegrowthDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandMassMind]/description/statline[CooldownNoWillpower]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandMentalMirror]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandPrecognition]/description/statline[Duration]@DisplayName", "h": "ab352fdcad", "ko": "사용과 되돌림 사이 지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandPrecognition]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[DamageRound1]@DisplayName", "h": "0ff89a7c99", "ko": "1턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[DamageRound2]@DisplayName", "h": "0e7c518256", "ko": "2턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[DamageRound3]@DisplayName", "h": "68fda0a87a", "ko": "3턴 피해"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSpaceTimeVortex]/description/switch[BonusDuration]/default/statline[BonusDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandSpaceTimeVortex]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandStunningForce]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandStunningForce]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandStunningForce]/description/statline[DamageIncrement]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "ActivatedAbilities#ability[CommandStunningForce]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSunderMind]/description/statline[DamageIncrement]@DisplayName", "h": "610ab82c81", "ko": "피해 증가분"}
+{"k": "ActivatedAbilities#ability[CommandSunderMind]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandSunderMind]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTeleport]/description/statline[UncertaintyRadius]@DisplayName", "h": "60cd7d5d2b", "ko": "불확실성 반경"}
+{"k": "ActivatedAbilities#ability[CommandTeleport]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandLeaderTeleport]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTeleportOther]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTemporalFugue]/description/statline[Copies]@DisplayName", "h": "58d744ee4c", "ko": "분신 수"}
+{"k": "ActivatedAbilities#ability[CommandTemporalFugue]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandTemporalFugue]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandQuantumFugue]/description/statline[Copies]@DisplayName", "h": "58d744ee4c", "ko": "분신 수"}
+{"k": "ActivatedAbilities#ability[CommandQuantumFugue]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandQuantumFugue]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTimeDilation]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandTimeDilation]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceStrength]/description/statline[Bonus]@DisplayName", "h": "16f61808a6", "ko": "힘 보너스"}
+{"k": "ActivatedAbilities#ability[CommandWillForceStrength]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceStrength]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceAgility]/description/statline[Bonus]@DisplayName", "h": "6d7ae8180d", "ko": "민첩 보너스"}
+{"k": "ActivatedAbilities#ability[CommandWillForceAgility]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceAgility]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceToughness]/description/statline[Bonus]@DisplayName", "h": "7f7ad7897e", "ko": "건강 보너스"}
+{"k": "ActivatedAbilities#ability[CommandWillForceToughness]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandWillForceToughness]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSpitAcid]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandSpitAcid]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandSpitAcid]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBelchUrchins]/description/statline[Amount]@DisplayName", "h": "77fad160b2", "ko": "성게 수"}
+{"k": "ActivatedAbilities#ability[CommandBelchUrchins]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandBelchUrchins]/description/statline[Radius]@DisplayName", "h": "e5aaeaac2e", "ko": "효과 반경"}
+{"k": "ActivatedAbilities#ability[CommandBelchUrchins]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBurrow]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDecarbonizer]/description/statline[BeamDistance]@DisplayName", "h": "db4cb623d2", "ko": "광선 사거리"}
+{"k": "ActivatedAbilities#ability[CommandDecarbonizer]/description/statline[BeamDistance]@Unit", "h": "0803df4ff1", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandDecarbonizer]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandScintillate]/description/statline[ConfusionRank]@DisplayName", "h": "2c5eab247e", "ko": "혼란 등급"}
+{"k": "ActivatedAbilities#ability[CommandScintillate]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFearAura]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandStoneGaze]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandStoneGaze]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCrungleGaze]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandCrungleGaze]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandIrisdualBeam]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandInfiltrate]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandMagneticPulse]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandMassiveCharge]/description/statline[Distance]@DisplayName", "h": "2718013383", "ko": "돌진 거리"}
+{"k": "ActivatedAbilities#ability[CommandMassiveCharge]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSlog]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandSlog]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandSlog]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSpinWeb]/description/statline[SpinDuration]@Unit", "h": "5677c3d8c2", "ko": "이동 행동"}
+{"k": "ActivatedAbilities#ability[CommandSpinWeb]/description/statline[SpinDuration]@DisplayName", "h": "5c0c752729", "ko": "거미줄 치는 시간"}
+{"k": "ActivatedAbilities#ability[CommandSpinWeb]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSpinSimpleWeb]/description/statline[SpinDuration]@Unit", "h": "5677c3d8c2", "ko": "이동 행동"}
+{"k": "ActivatedAbilities#ability[CommandSpinSimpleWeb]/description/statline[SpinDuration]@DisplayName", "h": "5c0c752729", "ko": "거미줄 치는 시간"}
+{"k": "ActivatedAbilities#ability[CommandSpinSimpleWeb]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandStickyTongue]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandStickyTongue]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandWaveformWorm]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandWaveformWorm]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandWaveformWorm]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description/statline[ConeLength]@DisplayName", "h": "d7177b7ac2", "ko": "부채꼴 길이"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description/statline[ConeLength]@Unit", "h": "fad7abc866", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description/statline[ConeAngle]@DisplayName", "h": "0a445ed9d7", "ko": "부채꼴 각도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description/statline[ConeAngle]@Unit", "h": "7955b936c4", "ko": "도"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandReleaseAdrenaline]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDigUp]/description@#", "h": "c61418ce9e", "ko": "위로 통로를 판다."}
+{"k": "ActivatedAbilities#ability[CommandDigDown]/description@#", "h": "1f637fb96f", "ko": "아래로 통로를 판다."}
+{"k": "ActivatedAbilities#ability[CommandToggleBurrowingClaws]/description/statline[WallPenetration]@DisplayName", "h": "db6e20cf5c", "ko": "벽 상대 발톱 관통"}
+{"k": "ActivatedAbilities#ability[CommandTightenCarapace]/description@#", "h": "d0a4247334", "ko": "제자리에 가만히 있는 동안 "}
+{"k": "ActivatedAbilities#ability[CommandDischarge]/description/statline[CurrentCharge]@DisplayName", "h": "b6b0b3d713", "ko": "현재 전하량"}
+{"k": "ActivatedAbilities#ability[CommandElectromagneticPulse]/description/statline[Duration]@DisplayName", "h": "b1017ff4ca", "ko": "무력화 지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandElectromagneticPulse]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFlamingRay]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandFlamingRay]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFrostWebs]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandFrostWebs]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandFrostWebs]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandSleepGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandNormalityGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandAcidGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandPlasma]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandDefoliantGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandPoisonGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandFungicideGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandConfusionGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandGlitterGas]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSpitLiquid]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandSpitLiquid]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandSpitLiquid]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandMetamorphosis]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandEndMetamorphosis]/description@#", "h": "60d81c4bf7", "ko": "이 생물로의 변신을 푼다."}
+{"k": "ActivatedAbilities#ability[CommandTogglePhase]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandTogglePhase]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandBask]/description/statline[BonusRegen]@DisplayName", "h": "1e31125504", "ko": "자연 치유 속도 보너스"}
+{"k": "ActivatedAbilities#ability[CommandBask]/description/statline[BonusQuickness]@DisplayName", "h": "8a83c73f34", "ko": "신속 보너스"}
+{"k": "ActivatedAbilities#ability[CommandSpitSlime]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandSpitSlime]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandSpitSlime]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSting]/description/statline[StingerPen]@DisplayName", "h": "c916d971f7", "ko": "독침 관통"}
+{"k": "ActivatedAbilities#ability[CommandSting]/description/statline[StingerDamage]@DisplayName", "h": "007627dfe2", "ko": "독침 피해"}
+{"k": "ActivatedAbilities#ability[CommandSting]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandRepellingForce]/description/statline[Area]@DisplayName", "h": "2745debaa6", "ko": "범위"}
+{"k": "ActivatedAbilities#ability[CommandRepellingForce]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFreezingRay]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandFreezingRay]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFreezeBreath]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandFreezeBreath]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDig]/description@#", "h": "65dc169009", "ko": "현재 위치에서 목표 위치까지 자동으로 판다."}
+{"k": "ActivatedAbilities#ability[CommandToggleRunning]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandAcrobaticsJump]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandAxeBerserk]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDismember]/description/statline[BleedDamage]@DisplayName", "h": "f227391621", "ko": "출혈 피해"}
+{"k": "ActivatedAbilities#ability[CommandDismember]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandAxeHookAndDrag]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandButcherToggle]/description@#", "h": "44a38d322e", "ko": "시체 위를 지나갈 때 도축한다."}
+{"k": "ActivatedAbilities#ability[CommandHarvestToggle]/description@#", "h": "fcf7942f5c", "ko": "식물 위를 지나갈 때 수확한다."}
+{"k": "ActivatedAbilities#ability[CommandFloorSmash]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandFloorSmash]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandFloorSmash]/description/statline[AdditionalDirectHitDamage]@DisplayName", "h": "4c6f206b84", "ko": "직격 추가 피해"}
+{"k": "ActivatedAbilities#ability[CommandFloorSmash]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSnapjawHowl]/description/statline[Radius]@DisplayName", "h": "83990ebdc7", "ko": "효과 반경"}
+{"k": "ActivatedAbilities#ability[CommandSnapjawHowl]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandSnapjawHowl]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSubmerge]/description@#", "h": "5b692d32d2", "ko": "물속으로 잠수한다."}
+{"k": "ActivatedAbilities#ability[CommandConk]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandCudgelSlam]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSmashUp]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandFlurry]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSingleWeaponFighting]/description@#", "h": "2ca0ad3607", "ko": "한 무기를 깊이 다루는 대신 보조 손 공격을 하지 않는다."}
+{"k": "ActivatedAbilities#ability[CommandHeavyWeaponsSweep]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDeathblow]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandLunge]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandSwipe]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionBerate]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionBerate]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionBerate]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandIntimidate]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionMenacingStare]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionMenacingStare]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandProselytize]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandRebukeRobot]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandToggleAkimbo]/description@#", "h": "4836a2eb4d", "ko": "총을 여럿 들고 원거리 공격을 할 때마다 각 총으로 한 발씩 쏜다."}
+{"k": "ActivatedAbilities#ability[CommandPistolEmptyTheClips]/description/statline[Duration]@DisplayName", "h": "1370004da7", "ko": "지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandPistolEmptyTheClips]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDisciplineMeditate]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandShieldWall]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandShieldSlam]/description/statline[Damage]@DisplayName", "h": "7bf6d1d3a5", "ko": "피해"}
+{"k": "ActivatedAbilities#ability[CommandShieldSlam]/description/statline[KnockdownSave]@DisplayName", "h": "565da695bc", "ko": "넘어짐 내성 굴림"}
+{"k": "ActivatedAbilities#ability[CommandShieldSlam]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandHobble]/description/statline[HobbleEffect]@DisplayName", "h": "4cae3e3fa3", "ko": "발목 베기 효과"}
+{"k": "ActivatedAbilities#ability[CommandHobble]/description/statline[HobbleDuration]@DisplayName", "h": "1c315ec8c4", "ko": "발목 베기 지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandHobble]/description/statline[HobbleDuration]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandHobble]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandToggleRejoinder]/description@#", "h": "5ee154d632", "ko": "한 턴에 한 번, 상대의 근접 공격이 빗나가면 40% 확률로 들고 있는 단검으로 덤 공격을 한다."}
+{"k": "ActivatedAbilities#ability[CommandShank]/description/statline[PrimaryHandCooldown]@DisplayName", "h": "5cb0e46c19", "ko": "주 손 재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandShank]/description/statline[PrimaryHandCooldown]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandShank]/description/statline[OffhandCooldown]@DisplayName", "h": "e4eb27620b", "ko": "보조 손 재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandShank]/description/statline[OffhandCooldown]@Unit", "h": "f0590a6dd3", "ko": "턴"}
+{"k": "ActivatedAbilities#ability[CommandMeleeCharge]/description/statline[Range]@Unit", "h": "0803df4ff1", "ko": "칸"}
+{"k": "ActivatedAbilities#ability[CommandMeleeCharge]/description/statline[Range]@DisplayName", "h": "a16c5bbe4b", "ko": "사거리"}
+{"k": "ActivatedAbilities#ability[CommandMeleeCharge]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandTacticsJuke]/description/statline[Cooldown]@DisplayName", "h": "98fd67d93f", "ko": "재사용 대기시간"}
+{"k": "ActivatedAbilities#ability[CommandDeployTurret]/description@#", "h": "4d217025aa", "ko": "원거리 무기를 고정 포탑으로 설치하고 탄약을 공급한다."}
+{"k": "ActivatedAbilities#ability[CommandLayMine]/description@#", "h": "9ae3e87708", "ko": "수류탄을 지뢰로 설치한다."}
+{"k": "ActivatedAbilities#ability[CommandLayMineTimed]/description@#", "h": "5fe4588411", "ko": "수류탄을 시한 폭탄으로 설치한다."}
+{"k": "ActivatedAbilities#ability[CommandRechargeObject]/description@#", "h": "560525e38f", "ko": "땜질 비트로 에너지 전지나 축전기를 충전한다."}
+{"k": "ActivatedAbilities#ability[CommandReleaseVehicle]/description@#", "h": "8e894b2bbe", "ko": "타고 있는 탈것의 조종석에서 나온다."}
+{"k": "ActivatedAbilities#ability[CommandSeatEject]/description@#", "h": "4ca1d657f8", "ko": "타고 있는 탈것에서 자리에 앉은 동료들과 함께 강제로 사출된다."}
+{"k": "ActivatedAbilities#ability[CommandSpaceTimeVortex]/description/switch[BonusDuration]/default/statline[BonusDuration]@DisplayName", "h": "2ea4b70af7", "ko": "추가 지속 시간"}
+{"k": "ActivatedAbilities#ability[CommandToggleProvideCharge]/description@#", "h": "e4a92121e2", "ko": "내장 전력을 갖춘 장착 장치에 전력을 공급한다."}
+{"k": "ActivatedAbilities#ability[CommandBask]/description/p/stat[DurationDay]@Unit", "h": "a2620cbc10", "ko": "일"}
+{"k": "ActivatedAbilities#ability[CommandDismember]/description/statline[BleedDamage]@Unit", "h": "d4a606c70e", "ko": "/ 턴"}
+{"k": "ActivatedAbilities#ability[CommandPrecognition]/description@*", "h": "963cfe706e", "ko": "<p>가까운 미래를 들여다본다.</p>\n<br />\n<p>이 능력을 발동한 뒤, 나중에 발동 시점으로 되돌아갈 수 있다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration between use and reversion\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPrecognitionRevert]/description@*", "h": "9f9f5e3bfd", "ko": "<p>진행 중인 예지 환영을 시작 시점으로 되돌린다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandPsychometryMenu]/description@*", "h": "f1483bc42b", "ko": "<p>유물에 손을 대어 역사를 읽고, 쓰임새와 제작법을 알아낸다.</p>\n<br />\n<p>복잡도 <stat Name=\"IdentifyComplexity\" />등급까지의 유물을 어김없이 감정한다.</p>\n<p>감정한 유물 중 복잡도 <stat Name=\"ConstructComplexity\" />등급까지의 제작법을 익힌다.</p>\n<br />\n<p>사이코메트리를 사용하려면 유물과 상호작용한 뒤 '사이코메트리로 역사 읽기'를 선택한다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandPyrokinesis]/description@*", "h": "80b1a52868", "ko": "<p>가까운 구역을 염력으로 달구어, 3턴 동안 피해를 입히고 불을 붙인다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageRound1\" DisplayName=\"Round 1 damage\" />\n<statline Name=\"DamageRound2\" DisplayName=\"Round 2 damage\" />\n<statline Name=\"DamageRound3\" DisplayName=\"Round 3 damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSpaceTimeVortex]/description@*", "h": "f3c8d18ab2", "ko": "<p>시공간을 갈라, 우주의 직물이 찢어진 틈으로 주변에 있는 것을 휩쓸어 내던진다.</p>\n<br />\n<p>지나가는 길의 모든 것을 집어삼키는 와류를 소환한다.</p>\n<p>와류에 들어가 쿼드의 무작위 위치로 순간이동할 수 있다.</p>\n<switch Name=\"BonusDuration\">\n<case Value=\"0\" />\n<default><br /><statline Name=\"BonusDuration\" DisplayName=\"Bonus duration\" Unit=\"round\" /></default>\n</switch>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandStunningForce]/description@*", "h": "e5441dfd03", "ko": "<p>가까운 구역에 충격파를 불러일으킨다. 생물은 폭발 중심에서 밀려나 기절하며, 최대 3단계의 분쇄 피해를 입는다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageIncrement\" DisplayName=\"Damage increment\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSunderMind]/description@*", "h": "a35258422e", "ko": "<p>적의 정신을 갈라놓아 고통에 휘청이게 한다.</p>\n<br />\n<p>최대 10턴 동안 상대와 심령 전투를 벌여 매 턴 피해를 입힌다.</p>\n<p>턴을 넘기는 것 외에 다른 행동을 하면 연결이 끊어진다.</p>\n<p>매 턴 MA를 상대로 정신 공격을 가한다.</p>\n<p>10번째 턴이 끝나면 그때까지 입힌 총 피해만큼 추가 피해를 입힌다.</p>\n<br />\n<statline Name=\"DamageIncrement\" DisplayName=\"Damage increment\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTelepathy]/description@*", "h": "e77a5a9b6f", "ko": "<p>심령 에테르로 타인과 소통할 수 있다.</p>\n<br />\n<p>시야 안의 누구와도 대화할 수 있다.</p>\n<p>동료에게 명령을 내리는 데 드는 시간이 크게 줄어든다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandTeleport]/description@*", "h": "1ee3f41eca", "ko": "<p>가까운 곳으로 순간이동한다.</p>\n<br />\n<p>지정한 구역 안의 무작위 위치로 순간이동한다.</p>\n<statline Name=\"UncertaintyRadius\" DisplayName=\"Uncertainty radius\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandLeaderTeleport]/description@*", "h": "c8ccfc2c87", "ko": "<p>지도자 근처로 순간이동한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTeleportOther]/description@*", "h": "6bde9d2fae", "ko": "<p>인접한 생물을 가까운 무작위 위치로 순간이동시킨다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTemporalFugue]/description@*", "h": "2b08512fa7", "ko": "<p>시간을 빠르게 오가며 자신의 복제체를 여럿 만들어 낸다.</p>\n<br />\n<statline Name=\"Copies\" DisplayName=\"Copies\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandQuantumFugue]/description@*", "h": "6f3227322f", "ko": "<p>시간을 빠르게 오가며 자신의 복제체를 여럿 만들어 낸다.</p>\n<br />\n<p>효과가 끝나면 가장 건강한 복제체의 몸에 깃든다.</p>\n<statline Name=\"Copies\" DisplayName=\"Copies\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTimeDilation]/description@*", "h": "38dd703faa", "ko": "<p>몸 주위의 시간을 왜곡해 적을 느리게 만든다.</p>\n<br />\n<p><stat Name=\"Range\" />칸 이내의 생물은 가까울수록 더 느려진다.</p>\n<p>거리 1: 생물의 신속 <stat Name=\"QuicknessPenalty1\" />% 감소</p>\n<p>거리 4: 생물의 신속 <stat Name=\"QuicknessPenalty4\" />% 감소</p>\n<p>거리 7: 생물의 신속 <stat Name=\"QuicknessPenalty7\" />% 감소</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandWillForceStrength]/description@*", "h": "894f463a7a", "ko": "<p>오직 의지의 힘만으로 기이한 육체적 위업을 해낸다.</p>\n<br />\n<p>자아 보너스의 두 배만큼 힘 능력치를 높인다.</p>\n<br />\n<statline Name=\"Bonus\" DisplayName=\"Strength bonus\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandWillForceAgility]/description@*", "h": "cf7a48ea04", "ko": "<p>오직 의지의 힘만으로 기이한 육체적 위업을 해낸다.</p>\n<br />\n<p>자아 보너스의 두 배만큼 민첩 능력치를 높인다.</p>\n<br />\n<statline Name=\"Bonus\" DisplayName=\"Agility bonus\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandStickyTongue]/description@*", "h": "bd2dd46abb", "ko": "<p>1턴 동안 준비한 뒤, 가장 가까운 생물을 혀로 끌어당긴다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandWaveformWorm]/description@*", "h": "0fdd875c65", "ko": "<p>한 방향으로 질주하며 경로에 있는 생물에게 피해를 준다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_ConfusionBreather]/description@*", "h": "e831914da9", "ko": "<p>혼란 가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_CorrosiveBreather]/description@*", "h": "24475cfb89", "ko": "<p>부식 가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_FireBreather]/description@*", "h": "e9bcba6946", "ko": "<p>불을 내뿜는다.</p>\n<br />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_IceBreather]/description@*", "h": "4080f8e5ad", "ko": "<p>얼음을 내뿜는다.</p>\n<br />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_NormalityBreather]/description@*", "h": "813596459b", "ko": "<p>정상성 가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_PoisonBreather]/description@*", "h": "3920acd3cc", "ko": "<p>독가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_SleepBreather]/description@*", "h": "53422e2ebe", "ko": "<p>수면 가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBreathe_StunBreather]/description@*", "h": "1dc3f7f828", "ko": "<p>기절 가스를 내뿜는다.</p>\n<br />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" Unit=\"tile\" />\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" Unit=\"degree\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandReleaseAdrenaline]/description@*", "h": "1b24c92b96", "ko": "<p><stat Name=\"Duration\" /> 동안 몸속 아드레날린 분비를 늘린다.</p>\n<p>아드레날린이 흐르는 동안 신속이 +<stat Name=\"QuicknessBonus\" /> 오르고, 다른 신체 변이는 등급이 +<stat Name=\"MutationBonus\" /> 오른다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleBurrowingClaws]/description@*", "h": "aba5cca52a", "ko": "<p>땅을 파고들 수 있는 삽 모양의 발톱이 돋아 있다.</p>\n<br />\n<statline Name=\"WallPenetration\" DisplayName=\"Claw penetration vs. walls\" />\n<p>발톱으로 관통 타격을 4번 가하면 벽을 부순다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandTightenCarapace]/description@*", "h": "e6fe7d5b72", "ko": "<stat Name=\"CarapaceName\" Filters=\"을\" /> 단단히 조여, 움직이지 않는 동안 DV -2 페널티를 받는 대신 AV 보너스를 2배로 늘릴 수 있다."}
+{"k": "ActivatedAbilities#ability[CommandDischarge]/description@*", "h": "bc5bbc9c6f", "ko": "<p>축적한 전하를 모두 방출해 전하 <stat Name=\"DischargeChunk\" />마다 1d4 피해를 준다.</p>\n<p>방전 시 인접한 대상으로 전류가 튀어 줄어든 피해를 줄 수 있으며, 전하 <stat Name=\"DischargeChunk\" />마다 최대 대상 하나까지 뻗어 나간다.</p>\n<p>발동하려면 전하가 <stat Name=\"DischargeChunk\" /> 이상 필요하다.</p>\n<statline Name=\"CurrentCharge\" DisplayName=\"Current charge\" />"}
+{"k": "ActivatedAbilities#ability[CommandElectromagneticPulse]/description@*", "h": "744299f2f9", "ko": "<p>전자기 펄스를 일으켜 주변 유물과 기계를 무력화한다.</p>\n<br />\n<p>범위: 자신 중심 <stat Name=\"Area\" /></p>\n<statline Name=\"Duration\" DisplayName=\"Disabled duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFlamingRay]/description@*", "h": "da0b8efd15", "ko": "<p><stat Name=\"EmitText\" /></p>\n<br />\n<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 화염 광선을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandWillForceToughness]/description@*", "h": "293e6dbe2b", "ko": "<p>순전한 의지의 힘만으로 기이한 신체적 위업을 이룬다.</p>\n<br />\n<p>건강 능력치를 자아 보너스의 두 배만큼 높인다.</p>\n<br />\n<statline Name=\"Bonus\" DisplayName=\"Toughness bonus\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSpitAcid]/description@*", "h": "cbf4b50372", "ko": "<p>부식성 산을 뱉어 웅덩이를 만든다.</p>\n<br />\n<p>일대를 산성 점액으로 뒤덮는다.</p>\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBelchUrchins]/description@*", "h": "c816af53ae", "ko": "<p>주변 일대에 온갖 성게를 게워낸다.</p>\n<br />\n<statline Name=\"Amount\" DisplayName=\"Number of urchins\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Radius\" DisplayName=\"Radius\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBurrow]/description@*", "h": "f982c748bf", "ko": "<p>굴을 파서 땅속으로 이동할 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandDecarbonizer]/description@*", "h": "5618c2c49d", "ko": "<p>살아 있는 물질에서 탄소를 추출한다.</p>\n<br />\n<p>3턴 동안 예열한 뒤 대상의 사지를 절단하는 광선을 쏜다.</p>\n<br />\n<statline Name=\"BeamDistance\" DisplayName=\"Beam distance\" Unit=\"space\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandScintillate]/description@*", "h": "711b7102b8", "ko": "<p>주변의 적대적인 생물을 <stat Name=\"ConfusionRank\" />등급 혼란에 빠뜨린다.</p>\n<br />\n<p>번쩍이는 동안에는 행동할 수 없다.</p>\n<br />\n<statline Name=\"ConfusionRank\" DisplayName=\"Confusion rank\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFearAura]/description@*", "h": "eb68e5a7a2", "ko": "<p>주변 생물에게 겁을 준다.</p>\n<br />\n<p>인접한 생물이 공포에 질려 달아나게 한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandStoneGaze]/description@*", "h": "24ebf0d8b0", "ko": "<p>눈길이 닿는 것을 돌로 바꾼다.</p>\n<br />\n<p><stat Name=\"Delay\" />턴 동안 준비한 뒤 대상을 돌로 바꾸는 광선을 쏜다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCrungleGaze]/description@*", "h": "e5fcabbabc", "ko": "<p>눈길로 깨어 꾸는 꿈을 불러일으킨다.</p>\n<br />\n<p>3턴 동안 준비한 뒤 대상을 깨어 꾸는 꿈으로 보내는 광선을 쏜다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandIrisdualBeam]/description@*", "h": "ca5fb9c45a", "ko": "<p>빛과 물질의 스펙트럼에 걸쳐 힘의 광선을 허물 벗듯 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 매 턴 무작위 적에게 광선 <stat Name=\"Beams\" />줄기를 발사한다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandInfiltrate]/description@*", "h": "b2446354bd", "ko": "<p>가까운 곳으로 순간이동하며 반경 <stat Name=\"TeleportRadius\" /> 이내의 모두를 함께 데려간다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandMagneticPulse]/description@*", "h": "cf3c1755dd", "ko": "<p>1턴 동안 예열한 뒤 반경 <stat Name=\"Radius\" />의 파동을 방출해 생물이 장착한 장비를 포함한 금속 물체를 자신 쪽으로 끌어당기려 한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandMassiveCharge]/description@*", "h": "fcbe2a45e2", "ko": "<p>1턴 동안 준비한 뒤 파괴적인 돌진으로 앞길의 벽을 부수고 생물을 밀쳐낸다.</p>\n<br />\n<statline Name=\"Distance\" DisplayName=\"Charge distance\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSlog]/description@*", "h": "ad8c13f495", "ko": "<p>서 있는 칸의 액체를 주변 일대에 뿜어 웅덩이를 만든다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<p>상대를 넘어뜨릴 확률: 힘 / 민첩 대 캐릭터 레벨</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSpinWeb]/description@*", "h": "53e13c299b", "ko": "<p>끈적한 비단 거미줄을 자아낸다.</p>\n<br />\n<p>실을 자아내는 동안 이동할 때마다 지나간 자리에 거미줄을 남긴다.</p>\n<br />\n<statline Name=\"SpinDuration\" Unit=\"move action\" DisplayName=\"SpinDuration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSpinSimpleWeb]/description@*", "h": "53e13c299b", "ko": "<p>끈적한 비단 거미줄을 자아낸다.</p>\n<br />\n<p>실을 자아내는 동안 이동할 때마다 지나간 자리에 거미줄을 남긴다.</p>\n<br />\n<statline Name=\"SpinDuration\" Unit=\"move action\" DisplayName=\"SpinDuration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFrostWebs]/description@*", "h": "9a57257bf3", "ko": "<p>근처 구역을 서리 거미줄로 채운다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandSleepGas]/description@*", "h": "7a145b825a", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 수면 가스를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandNormalityGas]/description@*", "h": "e723cab5f5", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 정상성 가스를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandAcidGas]/description@*", "h": "d689b00bb2", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 부식 가스를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandPlasma]/description@*", "h": "c5e9f65ec2", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 플라스마를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandDefoliantGas]/description@*", "h": "685256df97", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 고엽제를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandPoisonGas]/description@*", "h": "db1679f9db", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 독가스를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandFungicideGas]/description@*", "h": "9015cc96be", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 살균제를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandConfusionGas]/description@*", "h": "3e82da3815", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 혼란 가스를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[GasGenerationCommandGlitterGas]/description@*", "h": "b740cc9096", "ko": "<p>주변에 <stat Name=\"GasName\" Filters=\"을\" /> 뿜어낸다.</p>\n<br />\n<p><stat Name=\"Duration\" /> 동안 반짝이 가루를 뿜어낸다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSpitLiquid]/description@*", "h": "f04daf2be4", "ko": "<p><stat Name=\"Liquid\" /> 웅덩이를 뱉어낸다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandMetamorphosis]/description@*", "h": "533589e7d5", "ko": "<p>손을 댄 어떤 생물의 모습이든 취한다.</p>\n<br />\n<p>레벨 <stat Name=\"MaxLevel\" /> 이하인 생물의 모습만 취할 수 있다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTogglePhase]/description@*", "h": "2395163e09", "ko": "<p>잠시 동안 위상을 벗어나 고체 물체를 통과할 수 있다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBask]/description@*", "h": "55d475086b", "ko": "<p>식사 대신 햇볕을 쬐며 자양분 가득한 햇살을 흡수한다.</p>\n<br />\n<p><stat Name=\"DurationDay\" Unit=\"day\" /> 동안 특별한 '소화 중' 효과를 얻는다.</p>\n<br />\n<statline Name=\"BonusRegen\" DisplayName=\"Bonus to natural healing rate\" />\n<statline Name=\"BonusQuickness\" DisplayName=\"Quickness bonus\" />"}
+{"k": "ActivatedAbilities#ability[CommandQuillFling]/description@*", "h": "6474f5256d", "ko": "<p><stat Name=\"Quills\" />의 10%를 주변으로 일제히 쏘아낸다.</p>\n<p><stat Name=\"Quills\" Filters=\"을\" /> 매 턴 약 <stat Name=\"RegenRate\" />개씩 재생한다.</p>\n<p><stat Name=\"Quills\" Filters=\"이\" /> 절반 미만으로 떨어지면 AV를 <stat Name=\"AVPenalty\" /> 잃는다.</p>\n<br />\n<p><gametext>=quill= 관통:</gametext> <stat Name=\"QuillPen\" /></p>\n<p><gametext>=quill= 피해:</gametext> <stat Name=\"QuillDamage\" /></p>"}
+{"k": "ActivatedAbilities#ability[CommandSpitSlime]/description@*", "h": "68be06916b", "ko": "<p>끈적한 점액을 만들어내어 대상에게 뱉을 수 있다.</p>\n<br />\n<p>일정 구역을 점액으로 뒤덮는다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFlyToggle]/description@*", "h": "8999214afc", "ko": "<p>지상 지형 위를 지나가며, 지상 생물의 근접 공격을 받지 않는다.</p>\n<br />\n<p>매 턴 <stat Name=\"CrashChance\" />% 확률로 땅으로 추락한다.</p>\n<br />\n<p>지상에서만 날 수 있다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandSwoopAttack]/description@*", "h": "f50b1cf5b3", "ko": "<p>급강하해 지상의 대상을 공격하며, 공격에 1턴, 다시 공중으로 오르는 데 1턴을 쓴다.</p>\n<br />\n<p><stat Name=\"SwoopCrashChance\" />% 확률로 땅으로 추락한다(공격이 방패에 막히면 두 배).</p>"}
+{"k": "ActivatedAbilities#ability[ShadeOilPhase]/description@*", "h": "2b8e884b08", "ko": "<p>잠시 동안 위상을 벗어나 단단한 물체를 통과할 수 있다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />"}
+{"k": "ActivatedAbilities#ability[ActivateFabricateFromSelf]/description@*", "h": "f906db88a1", "ko": "<switch Name=\"BatchSize\">\n<case Value=\"1\"><p><gametext>=fabricateSource=에서 =sample.name:single:asIfKnown|을= =fabricateVerb=.</gametext></p></case>\n<default><p><gametext>=fabricateSource=에서 =sample.name:single:asIfKnown|을= =fabricateVerb=.</gametext></p></default>\n</switch>\n<br />\n<statline Name=\"BatchSize\" DisplayName=\"Batch size\" />\n<statline Name=\"HitpointsPer\" DisplayName=\"Hitpoints per batch\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPlaceMine]/description@*", "h": "bda30d711a", "ko": "<p><stat Name=\"MineDisplayName\" /> 지뢰를 설치한다.</p>\n<br />\n<statline Name=\"MineTimer\" DisplayName=\"Timer\" Unit=\"round\" HideValue=\"-1\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandRunOver]/description@*", "h": "0cec0349b6", "ko": "<p>일직선으로 돌진해 앞길의 생물을 깔아뭉갠다.</p>\n<br />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Knockdown\" DisplayName=\"Knockdown save\" />\n<statline Name=\"Daze\" DisplayName=\"Daze save\" />"}
+{"k": "ActivatedAbilities#ability[CommandTinkerTurret]/description@*", "h": "31db5d7da5", "ko": "<p>인접한 칸에 <stat Name=\"TurretName\" Filters=\"을\" /> 땜질해 만든다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCathedraBlackOpal]/description@*", "h": "a85135827b", "ko": "<p>시공간을 갈라 쿼드의 무작위 장소로 순간이동한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCathedraRuby]/description@*", "h": "40c3d3b66f", "ko": "<p>주위에 화염 조작 영역을 생성해 3턴 동안 피해를 주고 불을 붙인다.</p>\n<br />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageRound1\" DisplayName=\"Round 1 damage\" />\n<statline Name=\"DamageRound2\" DisplayName=\"Round 2 damage\" />\n<statline Name=\"DamageRound3\" DisplayName=\"Round 3 damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCathedraSapphire]/description@*", "h": "7d1ba40f4e", "ko": "<p>주위에 충격파를 불러일으킨다. 생물은 폭발 중심에서 밀려나고 기절하며, 최대 3회분의 분쇄 피해를 입는다.</p>\n<br />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageIncrement\" DisplayName=\"Damage increment\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCathedraWhiteOpal]/description@*", "h": "53be87c121", "ko": "<p>주위에 반짝이 가루를 터뜨려 흩뿌린다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandRecomposite]/description@*", "h": "e5feb5bf14", "ko": "<p>지도 위 탐험한 칸 어디로든 순간이동한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandInflateAxons]/description@*", "h": "c0c63e5995", "ko": "<p><stat Name=\"QuicknessDuration\" />턴 동안 신속 +<stat Name=\"QuicknessBonus\" Filters=\"을\" /> 얻은 뒤, 10턴 동안 굼뜸 상태가 된다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandEmergencyRecomposite]/description@*", "h": "a9d922776a", "ko": "<p>지도 위 탐험한 무작위 칸으로 순간이동한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleMedassistModule]/description@*", "h": "9905373d93", "ko": "<p>최대 8개까지 장전한 주사기를 적절한 때에 자동으로 투여한다.</p>\n<br />\n<statline Name=\"Loadout\" DisplayName=\"Loadout\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleNocturnalApex]/description@*", "h": "e2e6feee7f", "ko": "<p><stat Name=\"Duration\" />턴 동안 민첩 +<stat Name=\"AgilityBonus\" />, 이동 속도 +<stat Name=\"MovespeedBonus\" Filters=\"을\" /> 얻는다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBeguileCreature]/description@*", "h": "8de07bed85", "ko": "<p>인접한 생물을 홀려 충직하게 섬기게 한다.</p>\n<br />\n<p>정신이 있는 생물 대상 정신 공격.</p>\n<p>공격 굴림: <stat Name=\"Attack\" /> 대 방어자의 MA + 레벨</p>\n<p>홀린 생물은 추가 체력을 <stat Name=\"BonusHP\" /> 얻는다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandBurgeoning]/description@*", "h": "dfe9655161", "ko": "<p>가까운 구역에 식물이 갑작스레 자라나게 해 적을 방해한다.</p>\n<br />\n<p>변이 등급에 따라 자라나는 식물이 달라진다.</p>\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandClairvoyance]/description@*", "h": "a4a0ab575a", "ko": "<p>가까운 구역의 시야를 잠시 확보한다.</p>\n<br />\n<statline Name=\"VisionRadius\" DisplayName=\"Vision radius\" />\n<statline Name=\"VisionDuration\" DisplayName=\"Vision duration\" Unit=\"round\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandConfuse]/description@*", "h": "2427837478", "ko": "<p>주변 적을 혼란에 빠뜨린다.</p>\n<br />\n<p>영향을 받은 생물은 반쯤 무작위로 행동하며, 정신 능력에 <stat Name=\"Penalty\" /> 페널티를 받는다.</p>\n<statline Name=\"ConeAngle\" DisplayName=\"Cone angle\" />\n<statline Name=\"ConeLength\" DisplayName=\"Cone length\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCryokinesis]/description@*", "h": "a10e123dbf", "ko": "<p>정신력으로 가까운 구역을 차갑게 식혀 3턴 동안 피해를 주고 그 안의 모든 것을 얼린다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageRound1\" DisplayName=\"Round 1 damage\" />\n<statline Name=\"DamageRound2\" DisplayName=\"Round 2 damage\" />\n<statline Name=\"DamageRound3\" DisplayName=\"Round 3 damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandDisintegration]/description@*", "h": "29005f544e", "ko": "<p>주변의 물질을 분해한다.</p>\n<br />\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"DamageNonStructural\" DisplayName=\"Damage to non-structural objects\" />\n<statline Name=\"DamageStructural\" DisplayName=\"Damage to structural objects\" />\n<p>이 능력을 사용한 뒤 3턴 동안 탈진 상태가 된다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandDominateCreature]/description@*", "h": "9ddf62843d", "ko": "<p>인접한 생물의 정신을 옥죄어 행동을 조종하며, 그동안 자신의 몸은 잠든 채로 남는다.</p>\n<br />\n<p>정신이 있는 생물 대상 정신 공격.</p>\n<p>공격 굴림: <stat Name=\"Attack\" /> 대 방어자의 MA + 레벨</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandForceBubble]/description@*", "h": "1a443e465d", "ko": "<p>주위에 역장을 생성한다.</p>\n<br />\n<p>자신을 중심으로 3x3 크기의 역장을 만든다.</p>\n<p>역장 너머로 원거리 무기를 발사할 수 있다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandForceWall]/description@*", "h": "53b5939688", "ko": "<p>적으로부터 몸을 지켜 주는 역장의 벽을 생성한다.</p>\n<br />\n<p>움직이지 않는 역장 9칸을 이어서 만든다.</p>\n<p>역장 너머로 원거리 무기를 발사할 수 있다.</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandKindle]/description@*", "h": "51c44c7157", "ko": "<p>정신력으로 작은 불을 지핀다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandLeyShift]/description@*", "h": "20dca2043a", "ko": "<p>현재 지역의 시공간을 어긋나게 한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandLifeDrain]/description@*", "h": "a21eae3a2a", "ko": "<p>가까운 유기 생물과 이어져 생명력을 빨아들인다.</p>\n<br />\n<p>정신이 있는 생물 대상 정신 공격.</p>\n<p>매 턴 <stat Name=\"HP\" Filters=\"을\" /> 흡수한다.</p>\n<p>대상은 매 턴 정신 내성 굴림으로 피해에 저항할 수 있다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandLase]/description@*", "h": "8dd3627723", "ko": "<p>주변광을 모아 레이저 광선으로 발사한다.</p>\n<p>주변광의 반경이 일시적으로 1 줄어든다.</p>\n<br />\n<statline Name=\"LaserDamageInc\" DisplayName=\"Laser damage increment\" />\n<statline Name=\"LaserPen\" DisplayName=\"Laser penetration\" />"}
+{"k": "ActivatedAbilities#ability[CommandAmbientLight]/description@*", "h": "f1de38377a", "ko": "<p>반경 <stat Name=\"Radius\" /> 이내에 주변광을 만들어 낸다.</p>\n<p>이 빛을 모아 레이저 광선으로 발사할 수 있으며, 이때 반경이 일시적으로 1 줄어든다.</p>\n<br />\n<p>주변광 충전 속도: <stat Name=\"AmbientRegrowthDuration\" Unit=\"round\" />마다 1</p>"}
+{"k": "ActivatedAbilities#ability[CommandMassMind]/description@*", "h": "18b50a623c", "ko": "<p>모든 정신 변이의 재사용 대기시간을 초기화한다.</p>\n<p>사용할 때마다 심령 침입자의 이목을 조금씩 더 끈다.</p>\n<br />\n<statline Name=\"CooldownNoWillpower\" DisplayName=\"Cooldown\" />\n<p>재사용 대기시간은 의지의 영향을 받지 않는다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandMentalMirror]/description@*", "h": "72f8ab6065", "ko": "<p>정신 거울의 재사용 대기시간이 아닐 때 정신 공격을 받으면 MA를 +<stat Name=\"BonusMA\" /> 얻는다. 이때 공격이 MA를 관통하지 못하면 공격자에게 그대로 반사된다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerImprinting]/description@*", "h": "eb9a248d16", "ko": "<p>되돌아올 위치를 내장 귀환기에 각인한다.</p>\n<br />\n<statline Name=\"Location\" DisplayName=\"Current location\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandActivateOnboardRecoilerTeleporter]/description@*", "h": "45e4a70ef7", "ko": "<p>입력된 위치로 순간이동해 돌아간다.</p>\n<br />\n<statline Name=\"Location\" DisplayName=\"Current location\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTogglePenetratingRadar]/description@*", "h": "0eed6f2fe2", "ko": "<p>주위 반경 <stat Name=\"Radius\" /> 내의 완전한 시야를 얻으며, 역장과 시공간 이상 현상만이 시야를 가로막는다.</p>\n<br />"}
+{"k": "ActivatedAbilities#ability[CommandStasisEntangler]/description@*", "h": "0626768df2", "ko": "<p>시야 안의 생물 하나를 고른다. 다른 모든 생물은 <stat Name=\"Duration\" /> 동안 정지장에 갇힌다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ProjectStasisField]/description@*", "h": "376f2b24c9", "ko": "<p><stat Name=\"Duration\" /> 동안 지속되는 정지장을 최대 <stat Name=\"Coverage\" />칸 생성한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandActivateTetheredRecoilerTeleporter]/description@*", "h": "f11874b2c6", "ko": "<p>연결된 위치로 순간이동한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />\n<statline Name=\"Destination\" DisplayName=\"Destination\" />\n<statline Name=\"TetherStatus\" DisplayName=\"Tether status\" />"}
+{"k": "ActivatedAbilities#ability[ActivateAjiConch]/description@*", "h": "be9e394d35", "ko": "<p>소라고둥을 불어 무작위 가스를 원뿔 모양으로 내뿜는다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ToggleHologramEmitter]/description@*", "h": "18898ccdc7", "ko": "<p>자신을 본뜬 홀로그램 미끼 <gametext>=maxDecoys=</gametext>개를 생성한다.</p>\n<br />\n<p>미끼는 자신과 대칭으로 움직이며 적의 주의를 끈다.</p>\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<p>턴당 전하 소모량: <stat Name=\"ChargeDraw\" /></p>"}
+{"k": "ActivatedAbilities#ability[ToggleForceEmitter]/description@*", "h": "41c2d56f72", "ko": "<p>주위에 역장을 생성한다.</p>\n<br />\n<p>자신을 중심으로 3x3 크기의 역장을 생성한다.</p>\n<p>역장 너머로 원거리 무기를 발사할 수 있다.</p>\n<p>턴당 전하 소모량: 높음</p>"}
+{"k": "ActivatedAbilities#ability[CommandQuickenMind]/description@*", "h": "34268f6805", "ko": "<p>창조적 에너지로 정신이 기민해진다.</p>\n<br />\n<switch Name=\"AbilityAmount\">\n<case Value=\"1\"><p>무작위 능력 하나의 재사용 대기시간을 초기화한다.</p></case>\n<default><p>모든 능력의 재사용 대기시간을 초기화한다.</p></default>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ActivateTeleprojector]/description@*", "h": "8cdf391ad4", "ko": "<p>인접한 로봇에 정신을 투사해 행동을 조종하며, 그동안 본래 몸은 휴면 상태에 놓인다.</p>\n<br />\n<p>로봇 대상 기술 공격</p>\n<p>공격 굴림: <stat Name=\"Attack\" /> 대 방어자의 MA + 레벨</p>\n<p>발동 시 전하 소모량: 높음</p>\n<p>턴당 전하 소모량: 낮음</p>\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ConfigureTemperatureController]/description@*", "h": "6995707be7", "ko": "<p>목표 온도를 설정하면 그 온도에 도달할 때까지 매 턴 가열되거나 냉각된다.</p>\n<br />\n<p>턴당 온도 변화: 약 <stat Name=\"TemperatureChange\" />%</p>\n<p>턴당 전하 소모량: 온도 변화 x<gametext>=chargeuse:0.??=</gametext></p>"}
+{"k": "ActivatedAbilities#ability[ActivatePaxInfection]/description@*", "h": "d2314d7b68", "ko": "<p>포자를 뿜어 클랭크를 퍼뜨린다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ActivateSkyshroud]/description@*", "h": "486aa16f94", "ko": "<p>불길과 연기를 뿜으며 내달리기 시작한다.</p>\n<br />\n<p>내달림 중에는 어느 방향으로든 이동할 때마다 가장 가까운 적이나 장애물을 향해 내달려 공격한다.</p>\n<br />\n<p>3칸 내달릴 때마다 내달림 공격의 명중과 관통 굴림에 각각 +2 보너스를 얻는다.</p>\n<br />\n<p>20칸을 내달려도 적이나 장애물을 만나지 못하면 이동을 멈춘다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[ActivateStopsvalinn]/description@*", "h": "48f63439ca", "ko": "<p>로봇의 이동을 방해하는 역장의 벽을 생성한다.</p>\n<br />\n<p>연속된 3칸 크기의 이동식 역장을 생성한다.</p>\n<p>로봇 이동 내성 굴림: 의지 18</p>\n<p>턴당 전하 소모량: 높음</p>"}
+{"k": "ActivatedAbilities#ability[CommandChangeGrip]/description@*", "h": "4371275f91", "ko": "<p>무기를 쥐는 방식을 바꿔 다른 종류의 무기로 다룬다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandSting]/description@*", "h": "72f5f34330", "ko": "<p>독침으로 상대를 찌른다. 반드시 명중하고 관통하며 <stat Name=\"VenomType\" /> 독을 주입한다.</p>\n<br />\n<statline Name=\"StingerPen\" DisplayName=\"Stinger penetration\" />\n<statline Name=\"StingerDamage\" DisplayName=\"Stinger damage\" />\n<switch Name=\"VenomType\">\n<case Value=\"paralyzing\"><p>독은 상대를 <stat Name=\"Duration\" /> 동안 마비시킨다.</p></case>\n<case Value=\"confusing\"><p>독은 상대를 <stat Name=\"Duration\" /> 동안 혼란에 빠뜨린다.</p></case>\n<case Value=\"poisonous\"><p>독은 상대를 <stat Name=\"Duration\" /> 동안 중독시킨다.</p></case>\n</switch>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandRepellingForce]/description@*", "h": "bf730ba3c5", "ko": "<p>주변에 반발 역장을 일으켜 적을 뒤로 날려 보낸다.</p>\n<br />\n<p>생물은 폭발 중심에서 바깥으로 밀려난다.</p>\n<statline Name=\"Area\" DisplayName=\"Area\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFreezingRay]/description@*", "h": "ad2ad13494", "ko": "<p><stat Name=\"EmitText\" /></p>\n<br />\n<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 서리 광선을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPowerSwitch]/description@*", "h": "65cc3bb266", "ko": "<stat Name=\"ItemDescription\" />"}
+{"k": "ActivatedAbilities#ability[CommandFreezeBreath]/description@*", "h": "ad2ad13494", "ko": "<p><stat Name=\"EmitText\" /></p>\n<br />\n<p>고른 방향으로 <stat Name=\"Range\" />칸 길이의 서리 광선을 내뿜는다.</p>\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleRunning]/description@*", "h": "72b6b95586", "ko": "<p><switch Name=\"PowerSkate\"><case Value=\"true\">불타는 배기가스를 남기며 </case><default>짧은 시간 동안 </default></switch>빠르게 이동한다.</p>\n<br />\n<p>이동 속도가 <switch Name=\"Multipler\"><case Value=\"100\">2배가 되며,</case><case Value=\"200\">3배가 되며,</case><default><stat Name=\"Multiplier\" />% 증가하며,</default></switch> 효과는 <switch Name=\"PowerSkate\"><case Value=\"true\">연료가 바닥날 때까지</case><default><stat Name=\"Duration\" /> 동안</default></switch> 지속된다.</p>\n<switch Name=\"DV\"><case Value=\"0\" /><default><p>DV <stat Name=\"DV\" /></p></default></switch>\n<p>근접 전투 명중 -10</p>\n<switch Name=\"MissileAccuracy\">\n<case Value=\"Pistol\"><p>권총을 제외한 원거리 무기 명중률 감소</p></case>\n<case Value=\"\"><p>원거리 무기 명중률 감소</p></case>\n</switch>\n<p>이동이나 대기 외의 물리적 행동을 하면 전력 질주가 일찍 끝난다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleTrashRifling]/description@*", "h": "6132708759", "ko": "<p>쓰레기를 뒤져 <switch Name=\"RiflingSkills\">\n<case Value=\"TrashDivining\"><stat Name=\"Chance\" />% 확률로 단서를 짜맞춰 무작위 비밀을 알아낸다</case>\n<case Value=\"Scavenger\">일정 확률로 더미에서 고철을 골라낸다</case>\n<case Value=\"Scavenger,TrashDivining\">일정 확률로 더미에서 고철을 골라내고, <stat Name=\"Chance\" />% 확률로 단서를 짜맞춰 무작위 비밀을 알아낸다</case>\n</switch>.</p>"}
+{"k": "ActivatedAbilities#ability[CommandAcrobaticsJump]/description@*", "h": "2632da4d9b", "ko": "<switch Name=\"IsRangeIncreased\">\n<case Value=\"true\"><p>사거리 <stat Name=\"MinimumRange\" />-<stat Name=\"Range\" />칸 범위의 빈 칸으로 <switch Name=\"Rocket\"><case Value=\"true\">로켓 </case></switch>도약한다.</p></case>\n<default><p><stat Name=\"Range\" />칸 떨어진 빈 칸으로 <switch Name=\"Rocket\"><case Value=\"true\">로켓 </case></switch>도약한다.</p></default>\n</switch>\n<switch Name=\"CanJumpOverCreatures\">\n<case Value=\"true\"><p>생물을 뛰어넘을 수 있다.</p></case>\n<default><p>생물을 뛰어넘을 수 없다.</p></default>\n</switch>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandAxeBerserk]/description@*", "h": "2633bf7bef", "ko": "<p>피의 광란에 빠져 <stat Name=\"Duration\" /> 동안 도끼 공격으로 사지를 절단할 확률이 100%가 된다.</p>\n<p>사지 절단이 재사용 대기시간 중이면 사용할 수 없으며, 광분을 사용하면 사지 절단도 재사용 대기시간에 들어간다.</p>\n<p>도끼를 들고 있어야 발동할 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandToggleDecapitate]/description@*", "h": "dc67b4967d", "ko": "<p>절단할 수 있는 사지 목록에 머리가 추가된다.</p>\n<p>생물의 유일한 머리를 베어 내면 즉사시킨다.</p>\n<p>머리가 여러 개인 생물은 심한 출혈 상태가 된다(턴당 피해 2-3, 건강 35 내성 굴림).</p>"}
+{"k": "ActivatedAbilities#ability[CommandDismember]/description@*", "h": "d7a0de3c35", "ko": "<p>도끼로 상대를 공격한다. 명중하고 관통하면 상대의 사지 하나를 무작위로 절단하고 출혈 상태에 빠뜨린다.</p>\n<br />\n<statline Name=\"BleedDamage\" DisplayName=\"Bleed damage\" Unit=\"per round\" />\n<p>출혈 내성 굴림: <gametext>=statistics[Toughness].title=</gametext> <stat Name=\"BleedSave\" /></p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandAxeHookAndDrag]/description@*", "h": "905b391702", "ko": "<p>도끼날 뒤꿈치로 상대의 사지를 붙잡는다.</p>\n<p>성공하면 이동할 때마다 상대를 함께 끌고 가며 도끼로 덤 공격을 가한다.</p>\n<p>상대는 강제 이동에 저항할 기회를 얻고, 자신의 턴이 시작할 때 풀려날 기회도 얻는다.</p>\n<br />\n<p>지속 시간: 9턴 또는 상대의 사지가 절단될 때까지</p>\n<p>강제 이동 저항 / 풀려나기 내성 굴림: <gametext>=statistics[Strength].title=</gametext> <stat Name=\"ResistSave\" /></p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFloorSmash]/description@*", "h": "716f6742dc", "ko": "<p>3턴 동안 준비한 뒤 풀크리트 판을 지면으로 날려 피해를 주고 목표 칸에 구덩이를 만든다. 인접한 칸에도 일정 확률로 구덩이가 추가로 생긴다.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"AdditionalDirectHitDamage\" DisplayName=\"Additional direct hit damage\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSnapjawHowl]/description@*", "h": "fb6bb137be", "ko": "<p>울부짖어 주변 스냅조를 광란에 빠뜨린다.</p>\n<br />\n<statline Name=\"Radius\" DisplayName=\"Radius of effect\" />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandConk]/description@*", "h": "445262c343", "ko": "<p>곤봉으로 인접한 상대를 공격한다. 명중하면 3-4턴 동안 반드시 멍함 상태에 빠뜨린다.</p>\n<p>멍함 상태인 상대를 다시 멍하게 만들면 기절시킨다.</p>\n<p>이 능력으로 기절한 상대를 공격하면 대신 30-40턴 동안 실신시킨다(실신한 상대는 피해를 입으면 멍함 상태로 깨어난다).</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandCudgelSlam]/description@*", "h": "2a5ffcb8c4", "ko": "<p>곤봉으로 인접한 상대를 공격하며 관통 굴림에 +1을 더한다.</p>\n<p>명중하면 상대를 뒤로 최대 <stat Name=\"Distance\" />칸까지 밀어친다. 밀려난 상대는 다른 생물도 함께 밀어내며, AV가 힘 수정치의 5배 미만인 벽을 부수고 지나간다.</p>\n<p>밀려난 상대는 1턴 동안 기절하며, 밀려난 칸마다 기절 시간이 1턴씩 늘어난다.</p>\n<p>벽을 뚫고 지나가거나 벽에 부딪힌 상대는 벽 하나마다 추가 무기 피해를 입는다.</p>\n<p>거대한 상대는 밀려나지 않지만 1턴 동안 기절한다.</p>\n<p>벽이나 문의 AV가 힘 수정치의 5배 미만이면 파괴한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSmashUp]/description@*", "h": "0ae63f5f28", "ko": "<p><stat Name=\"Duration\" /> 동안 곤봉 공격으로 대상을 혼미하게 할 확률이 100%가 되며 밀어치기의 재사용 대기시간이 없다.</p>\n<p>밀어치기가 재사용 대기 중이면 사용할 수 없으며, 때려 부수기를 사용하면 밀어치기가 재사용 대기 상태가 된다.</p>\n<p>곤봉을 들고 있어야 발동할 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandFlurry]/description@*", "h": "bef4b8dfa3", "ko": "<p>변이나 과학 기술로 얻은 추가 사지를 포함해 무기를 든 모든 사지로 공격한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandHeavyWeaponsSweep]/description@*", "h": "e2a05db3e4", "ko": "<p>중화기로 <stat Name=\"ConeWidth\" />도 부채꼴 범위를 훑으며 <stat Name=\"Shots\" />발 사격한다. 매 사격 전에 중화기가 재장전된다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandAggressiveStance]/description@*", "h": "7ded308a61", "ko": "<p>주 손에 장검을 들고 있는 동안 관통 굴림 +<stat Name=\"PenBonus\" /> 보너스를 얻지만 명중 -<stat Name=\"HitPenalty\" /> 페널티를 받는다.</p>\n<br />\n<p>자세는 다른 기술에도 영향을 줄 수 있다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandDefensiveStance]/description@*", "h": "580440b57b", "ko": "<p>주 손에 장검을 들고 있는 동안 DV +<stat Name=\"DVBonus\" /> 보너스를 얻는다.</p>\n<br />\n<p>자세는 다른 기술에도 영향을 줄 수 있다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandDeathblow]/description@*", "h": "d34ab63c68", "ko": "<p>다음 <stat Name=\"Duration\" /> 동안 찌르기와 휘둘러 베기의 재사용 대기시간이 없다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandDuelingStance]/description@*", "h": "2219021df8", "ko": "<p>주 손에 장검을 들고 있는 동안 명중 +<stat Name=\"HitBonus\" /> 보너스를 얻는다.</p>\n<br />\n<p>자세는 다른 기술에도 영향을 줄 수 있다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandLunge]/description@*", "h": "82d79e6686", "ko": "<p>{{W|공격 자세}}: 빈 칸을 가로질러 상대에게 돌진해 관통 굴림 +2 보너스로 공격한다. 반드시 빈 칸을 가로질러야 한다.</p>\n<br />\n<p>{{W|방어 자세}}: 상대를 공격한 다음 뒤로 2칸 물러난다.</p>\n<br />\n<p>{{W|결투 자세}}: 관통 굴림 +1 보너스로 상대를 공격한다. 이 공격은 반드시 명중하며 최소 한 번 관통한다.</p>\n<br />\n<p>주 손에 장검을 들고 있어야 찌르기를 사용할 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandSwipe]/description@*", "h": "518da86c94", "ko": "<p>{{W|공격 자세}}: 인접한 모든 상대를 공격한다.</p>\n<br />\n<p>{{W|방어 자세}}: 인접한 모든 생물을 뒤로 1칸 밀쳐내고 상대를 넘어뜨리려 한다. (힘 / 민첩 내성 굴림, 난이도 30)</p>\n<br />\n<p>{{W|결투 자세}}: 상대를 공격하고 무장 해제를 시도한다(힘 내성 굴림, 난이도 25 + 민첩 수정치). 이 공격은 반드시 명중하며 최소 한 번 관통한다.</p>\n<br />\n<p>주 손에 장검을 들고 있어야 휘둘러 베기를 사용할 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionBerate]/description@*", "h": "cffb8d0f59", "ko": "<p>가까운 생물에게 수치심을 안겨 DV, 명중, 자아, 의지에 -4, 신속에 -10% 페널티를 준다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandIntimidate]/description@*", "h": "1ab81140e2", "ko": "<p>인접한 적대적인 생물을 공포에 질리게 해 <stat Name=\"Duration\" /> 동안 달아나게 한다.</p>\n<br />\n<p>정신이 있는 생물 대상 정신 공격.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPersuasionMenacingStare]/description@*", "h": "8aca58c3f3", "ko": "<p>상대를 매섭게 노려보아 공포에 질려 달아나게 한다.</p>\n<br />\n<p>정신이 있는 생물 대상 정신 공격.</p>\n<br />\n<statline Name=\"Range\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandProselytize]/description@*", "h": "83848ea212", "ko": "<p>지성 있는 생물을 설득해 동료로 삼는다.</p>\n<br />\n<p>자아 + 캐릭터 레벨 공격 (상대: MA + 캐릭터 레벨)</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandRebukeRobot]/description@*", "h": "46490bd6fe", "ko": "<p>로봇을 책망해 멀리 떠나게 하거나 동료로 삼는다.</p>\n<br />\n<p>로봇 대상 자아 기반 공격.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPistolEmptyTheClips]/description@*", "h": "0dcb8dbdfc", "ko": "<p>권총 사격에 한 턴 대신 반 턴만 걸린다.</p>\n<br />\n<statline Name=\"Duration\" DisplayName=\"Duration\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandMarkTarget]/description@*", "h": "f6053e4ecb", "ko": "<p>한 턴을 들여 대상을 겨누고 표적으로 삼는다.</p>\n<br />\n<p>활이나 소총으로 표적을 쏠 때마다 명중률 계산에서 민첩이 2 더 높은 것으로 간주한다.</p>\n<br />\n<p>한 번에 한 대상만 표적으로 삼을 수 있다.</p>\n<br />\n<p>대상이 시야에서 벗어나면 표적이 해제된다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandDisciplineMeditate]/description@*", "h": "a044a6553f", "ko": "<p>명상 중에는 세 배 빠르게 재생하고, 해로운 상태 효과도 세 배 빠르게 풀린다.</p>\n<br />\n<p>명상 중에 할 수 있는 행동은 대기뿐이다.</p>\n<br />\n<p>한 턴에 <stat Name=\"DamageThreshold\" Filters=\"을\" /> 넘는 피해를 입으면 명상을 멈춘다.</p>\n<br />\n<p>10턴 이상 휴식하면 자동으로 명상을 시작한다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandShieldWall]/description@*", "h": "c837c66042", "ko": "<p>다음 3턴 동안 들어오는 모든 근접 공격을 자동으로 막는다.</p>\n<br />\n<p>버클러로는 사용할 수 없다.</p>\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandShieldSlam]/description@*", "h": "199626acf0", "ko": "<p>방패로 상대를 넘어뜨리고 피해를 입힌다.</p>\n<br />\n<p>방패를 장비한 채 상대에게 돌진할 때마다 방패 치기 공격을 추가로 가한다.</p>\n<br />\n<statline Name=\"Damage\" DisplayName=\"Damage\" />\n<statline Name=\"KnockdownSave\" DisplayName=\"Knockdown save\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandHobble]/description@*", "h": "53fe971d78", "ko": "<p>주 손의 단검으로 상대 방어구의 약점을 노려 공격한다. 적중하면 정확히 한 번 관통하고 발목을 벤다.</p>\n<br />\n<statline Name=\"HobbleEffect\" DisplayName=\"Hobble effect\" />\n<statline Name=\"HobbleDuration\" DisplayName=\"Hobble duration\" Unit=\"round\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandShank]/description@*", "h": "572641b946", "ko": "<p>주 손(우선)이나 보조 손의 단검으로 근접 공격을 한다. 적중하면 상대에게 걸린 해로운 상태 효과 하나마다 관통 굴림에 +2를 얻는다.</p>\n<br />\n<statline Name=\"PrimaryHandCooldown\" DisplayName=\"Primary hand cooldown\" Unit=\"round\" />\n<statline Name=\"OffhandCooldown\" DisplayName=\"Offhand cooldown\" Unit=\"round\" />"}
+{"k": "ActivatedAbilities#ability[CommandSurvivalCamp]/description@*", "h": "8935cea43b", "ko": "<p>음식을 요리하고 보존할 모닥불을 피운다.</p>\n<br />\n<p>전투 중에는 야영할 수 없다.</p>"}
+{"k": "ActivatedAbilities#ability[CommandMeleeCharge]/description@*", "h": "1fed3843cd", "ko": "<p>앞으로 돌진하며 관통 굴림에 +1을 더해 근접 공격을 한다.</p>\n<br />\n<statline Name=\"Range\" Unit=\"space\" DisplayName=\"Range\" />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandTacticsJuke]/description@*", "h": "1b632ce555", "ko": "<p>행동 비용 없이 한 칸 이동하며, 그 칸에 생물이 있으면 서로 자리를 바꾼다.</p>\n<br />\n<p>적대적인 생물과도 자리를 바꿀 수 있다.</p>\n<br />\n<statline Name=\"Cooldown\" DisplayName=\"Cooldown\" />"}
+{"k": "ActivatedAbilities#ability[CommandPickLoadout]/description@*", "h": "a2e2029ba4", "ko": "<p>장착할 장비 세트를 고르거나 장비 세트를 관리한다.</p>\n<br />\n<p>장비 세트를 사용하면 여러 장비를 한꺼번에 빠르게 장착하고, 다른 세트로도 빠르게 전환할 수 있다.</p>\n<br />\n<p>장비 화면에서 장비 세트를 만들고 세트에 장비를 추가할 수 있다.</p>"}

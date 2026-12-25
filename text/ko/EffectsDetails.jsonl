@@ -1,0 +1,70 @@
+{"k": "EffectsDetails#template[Effect.GeometricHeal.Details]/p/stat[Duration]@Unit", "h": "b09c738b59", "ko": "턴"}
+{"k": "EffectsDetails#template[Effect.MemberOfPsychicBattle.Details]/p/stat[Turns]@Unit", "h": "b09c738b59", "ko": "턴"}
+{"k": "EffectsDetails#template[Effect.AdrenalControl2Boosted.Details]/p/stat[MutationBonus]@Unit", "h": "9f0d66272a", "ko": "등급"}
+{"k": "EffectsDetails#template[Effect.Beguiled.Details]@*", "h": "470dffd3e7", "ko": "<p>다른 생명체에게 홀려 뒤를 따른다.</p>\n<switch Name=\"HitpointBonus\">\n<case Value=\"0\" />\n<default><p>체력 <stat Name=\"HitpointBonus\" Filters=\"signed\" /></p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.Berserk.Details]@*", "h": "4f0e81e1b8", "ko": "<p>도끼로 공격하면 100% 확률로 사지를 절단한다.</p>"}
+{"k": "EffectsDetails#template[Effect.Blaze_Tonic.Details]@*", "h": "3195cc44cf", "ko": "<p>열 저항 +100</p>\n<p>얼어붙지 않는다.</p>\n<p>가하는 열 피해 +25%</p>\n<p>냉기 저항 -50</p>\n<switch Name=\"IsTrueKin\">\n<case Value=\"true\"><p>신속 +20</p></case>\n<default><p>신속 +10</p></default>\n</switch>\n<p>외부 열원으로는 온도가 오르지 않는다.</p>\n<p>계속 움직이지 않으면 불이 붙고 강장제 효과가 사라진다.</p>"}
+{"k": "EffectsDetails#template[Effect.Blind.Details]@*", "h": "51f4e159e9", "ko": "<p>앞을 볼 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.BlinkingTicSickness.Details]@*", "h": "0fabeaaf7b", "ko": "<p>전투 중 매 턴 낮은 확률로 근처의 무작위 위치로 순간이동한다.</p>"}
+{"k": "EffectsDetails#template[Effect.BoostStatistic.Details]@*", "h": "0073400e13", "ko": "<p><gametext>=stat.title=</gametext> <stat Name=\"Bonus\" Filters=\"signed\" /></p>"}
+{"k": "EffectsDetails#template[Effect.BoostedImmunity.Details]@*", "h": "8675656f02", "ko": "<saveline Name=\"DiseaseOnsetSave\" Type=\"Disease Onset\" />"}
+{"k": "EffectsDetails#template[Effect.Broken.Details]@*", "h": "eb43f27972", "ko": "<p>장착하거나 사용할 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.Budding.Details]@*", "h": "dddab8e229", "ko": "<p>곧 복제체를 만들어 낸다.</p>"}
+{"k": "EffectsDetails#template[Effect.Burning.Details]@*", "h": "5a20981f6a", "ko": "<p>턴마다 <stat Name=\"BurningDamage\" />의 피해를 입는다.</p>"}
+{"k": "EffectsDetails#template[Effect.Burrowed.Details]@*", "h": "6b76cfcb86", "ko": "<p>땅속을 이동하고 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.CoatedInPlasma.Details]@*", "h": "fed4e0ee20", "ko": "<p>열 저항 -100</p>\n<p>냉기 저항 -100</p>\n<p>전기 저항 -100</p>\n<p>온도가 저절로 주변 온도로 돌아오지 않는다.</p>\n<p>두드리거나 굴러서 불을 끄는 효과가 평소의 25%에 그친다.</p>\n<p>묻은 액체를 제거한다.</p>"}
+{"k": "EffectsDetails#template[Effect.Confused.Details]@*", "h": "b6f3a083ca", "ko": "<p>반쯤 무작위로 행동한다.</p>\n<p>DV <stat Name=\"DVChange\" Filters=\"signed\" /></p>\n<p>MA <stat Name=\"MAChange\" Filters=\"signed\" /></p>\n<switch Name=\"MentalChange\">\n<case Value=\"0\" />\n<default>\n<p>모든 정신 능력치 <stat Name=\"MentalChange\" Filters=\"signed\" /></p>\n</default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.ContainedAcidEating.Details]@*", "h": "8a4ae822ae", "ko": "<switch Name=\"HasValidVolume\">\n<case Value=\"true\">\n<p>산에 녹고 있다.</p>\n<p>턴마다 <stat Name=\"MinDamage\" />-<stat Name=\"MaxDamage\" />의 피해를 입는다.</p>\n</case>\n<default><p>피해를 입지 않는다.</p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.CorpseTethered.Details]@*", "h": "88df4d6414", "ko": "<p>현재 안식의 종이 울릴 때 일어나는 순간이동으로부터 안전한 칸에 머물고 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.Crackling.Details]@*", "h": "7cd5b80962", "ko": "<p>전자기적으로 불안정하다.</p>"}
+{"k": "EffectsDetails#template[Effect.AdrenalControl2Boosted.Details]@*", "h": "29e6ce57e4", "ko": "<p>신속 +<stat Name=\"QuicknessBonus\" /></p>\n<p>신체 변이 +<stat Name=\"MutationBonus\" Unit=\"rank\" /></p>"}
+{"k": "EffectsDetails#template[Effect.AnemoneEffect.Details]@*", "h": "9ab7c1f96d", "ko": "<switch Name=\"DamageBonus\">\n<case Value=\"0\" />\n<default><p>매 턴 추가 출혈 피해 <stat Name=\"DamageBonus\" /></p></default>\n</switch>\n<saveline Name=\"BleedingSave\" HideValue=\"0\" />"}
+{"k": "EffectsDetails#template[Effect.AshPoison.Details]@*", "h": "7e4f72a388", "ko": "<p>매 턴 피해 <stat Name=\"Damage\" /></p>"}
+{"k": "EffectsDetails#template[Effect.Asleep.Details]@*", "h": "6d0aff438e", "ko": "<switch Name=\"UsesSleepMode\">\n<case Value=\"true\"><p>절전 모드 중이다.</p></case>\n<default><p>의식을 잃은 상태다.</p></default>\n</switch>\n<p>DV -12</p>\n<p>공격자는 관통 굴림에 +4를 얻는다.</p>\n<switch Name=\"UsesSleepMode\">\n<case Value=\"true\"><p>피해를 입으면 멍함 상태로 정상 작동을 재개한다.</p></case>\n<default><p>피해를 입으면 멍함 상태로 깨어난다.</p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.AxonsDeflated.Details]@*", "h": "fc2832d7f6", "ko": "<p>신속 <stat Name=\"QuicknessPenalty\" Filters=\"signed\" /></p>"}
+{"k": "EffectsDetails#template[Effect.AxonsInflated.Details]@*", "h": "761355efbe", "ko": "<p>신속 <stat Name=\"QuicknessBonus\" Filters=\"signed\" /></p>\n<p>곧 굼뜸 상태가 된다.</p>"}
+{"k": "EffectsDetails#template[Effect.BasiliskPoison.Details]@*", "h": "dd2e4b26e6", "ko": "<p>14-18턴 동안 매 턴 이동 속도 -1d6</p>\n<p>[합계: 이동 속도 <stat Name=\"MovementDebuff\" Filters=\"signed\" />]</p>"}
+{"k": "EffectsDetails#template[Effect.Interdicted.Details]@*", "h": "858990d40e", "ko": "<p>이동 속도 -10</p>"}
+{"k": "EffectsDetails#template[Effect.IrisdualCallow.Details]@*", "h": "ba1f7f87f2", "ko": "<switch Name=\"AVShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[AV].title=</gametext> <stat Name=\"AVShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"DVShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[DV].title=</gametext> <stat Name=\"DVShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"MAShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[MA].title=</gametext> <stat Name=\"MAShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"SpeedShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[Speed].title=</gametext> <stat Name=\"SpeedShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"HeatResistanceShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[HeatResistance].title=</gametext> <stat Name=\"HeatResistanceShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"ColdResistanceShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[ColdResistance].title=</gametext> <stat Name=\"ColdResistanceShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"ElectricResistanceShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[ElectricResistance].title=</gametext> <stat Name=\"ElectricResistanceShift\" Filters=\"signed\" /></p></default>\n</switch>\n<switch Name=\"AcidResistanceShift\">\n<case Value=\"0\" />\n<default><p><gametext>=statistics[AcidResistance].title=</gametext> <stat Name=\"AcidResistanceShift\" Filters=\"signed\" /></p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.Ironshank.Details]@*", "h": "639bbed14e", "ko": "<p>다리뼈가 관절에서 굳어 붙고 있다.</p>\n<p>이동 속도 <stat Name=\"MoveSpeedChange\" Filters=\"signed\" /></p>\n<p>AV <stat Name=\"AVChange\" Filters=\"signed\" /></p>\n<p>이동 속도 페널티가 -80에 이를 때까지 이동 속도는 계속 떨어지고 AV는 계속 오른다.</p>"}
+{"k": "EffectsDetails#template[Effect.IronshankOnset.Details]@*", "h": "0157a52efe", "ko": "<p>다리 관절이 쑤신다.</p>"}
+{"k": "EffectsDetails#template[Effect.Lovesick.Details]@*", "h": "7f4d7ef50f", "ko": "<p>지능 -6</p>\n<p>의지 -6</p>\n<p>이동 속도 -5</p>"}
+{"k": "EffectsDetails#template[Effect.MemberOfPsychicBattle.Details]@*", "h": "c3c5accce7", "ko": "<p>적과 심령전을 벌이고 있다. (<stat Name=\"Turns\" Unit=\"turn\" /> 남음)</p>\n<switch Name=\"BloodyNose\"><case Value=\"true\"><p>코피를 흘리고 있다.</p></case></switch>"}
+{"k": "EffectsDetails#template[Effect.Metamorphed.Details]@*", "h": "2ca7e21569", "ko": "<p>다른 생물의 모습으로 변해 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.Monochrome.Details]@*", "h": "440fcfb8e6", "ko": "<p>단 한 가지 색의 명암만 보인다.</p>"}
+{"k": "EffectsDetails#template[Effect.MonochromeOnset.Details]@*", "h": "6851bce135", "ko": "<p>시야가 흐릿하다.</p>"}
+{"k": "EffectsDetails#template[Effect.Phased.Details]@*", "h": "02d1a94791", "ko": "<p>위상 이탈 상태가 아닌 생물이나 물체와는 물리적으로 상호작용할 수 없다.</p>\n<p>고체를 통과할 수 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.Rebuked.Details]@*", "h": "89f8c165ce", "ko": "<p>다른 생물에게 책망받아 복종하고 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.WakingDream.Details]@*", "h": "855b0669dc", "ko": "<p>이 생물로 레벨을 올리면 기분 좋게 깨어난다.</p>\n<p>죽거나 캐릭터를 포기하면 불안하게 깨어난다.</p>"}
+{"k": "EffectsDetails#template[Effect.Cudgel_SmashingUp.Details]@*", "h": "126f3770da", "ko": "<p>밀어치기는 재사용 대기시간이 없다.</p>\n<p>곤봉으로 공격하면 100% 확률로 상대를 멍하게 만든다.</p>"}
+{"k": "EffectsDetails#template[Effect.Dashing.Details]@*", "h": "b7b59a642b", "ko": "<p>어느 방향으로든 이동하면 가장 가까운 장애물까지 내달린다.</p>"}
+{"k": "EffectsDetails#template[Effect.Dazed.Details]@*", "h": "8e0a5a04f5", "ko": "<p>민첩 -4</p>\n<p>지능 -4</p>\n<p>이동 속도 -10</p>"}
+{"k": "EffectsDetails#template[Effect.Disguised.Details]@*", "h": "edbd6fb2f5", "ko": "<switch Name=\"Appearance\">\n<case Value=\"\"><p>다른 생물의 모습을 하고 있다.</p></case>\n<default><p><stat Name=\"Appearance\" />의 모습을 하고 있다.</p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.Disoriented.Details]@*", "h": "42a3492926", "ko": "<p>DV <stat Name=\"DVChange\" Filters=\"signed\" /></p>\n<p>MA <stat Name=\"MAChange\" Filters=\"signed\" /></p>"}
+{"k": "EffectsDetails#template[Effect.Dominated.Details]@*", "h": "b7d05b3b7b", "ko": "<p>다른 이의 지배를 받고 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.Dominating.Details]@*", "h": "26401d3fe6", "ko": "<p>이 생물은 반응이 없다.</p>\n<p>DV가 0이 된다.</p>"}
+{"k": "EffectsDetails#template[Effect.Ecstatic.Details]@*", "h": "75e1533ea2", "ko": "<p>신속 +10</p>"}
+{"k": "EffectsDetails#template[Effect.ElectromagneticPulsed.Details]@*", "h": "e798b65f77", "ko": "<p>로봇이면 비활성화된다.</p>\n<p>유물이면 활성화할 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.Emboldened.Details]@*", "h": "0073400e13", "ko": "<p><gametext>=stat.title=</gametext> <stat Name=\"Bonus\" Filters=\"signed\" /></p>"}
+{"k": "EffectsDetails#template[Effect.EmptyTheClips.Details]@*", "h": "8aaa582abc", "ko": "<p>권총을 두 배 빠르게 발사한다.</p>"}
+{"k": "EffectsDetails#template[Effect.Exhausted.Details]@*", "h": "870ac51b94", "ko": "<p>행동할 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.Famished.Details]@*", "h": "7372a51dfc", "ko": "<switch Name=\"IsWilted\">\n<case Value=\"true\">\n<p>신속 -5</p>\n<p>자연 치유 속도 -10%</p>\n</case>\n<default><p>신속 -10</p></default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.Flagging.Details]@*", "h": "ea9f514cbd", "ko": "<p>곧 잠든다.</p>"}
+{"k": "EffectsDetails#template[Effect.Flying.Details]@*", "h": "f2927d57ee", "ko": "<p>비행 중이 아닌 생물에게 근접 공격을 받지 않는다.</p>\n<p>지형의 영향을 받지 않는다.</p>"}
+{"k": "EffectsDetails#template[Effect.Distracted.Details]@*", "h": "091978c6c8", "ko": "<p><gametext>미끼를 표적으로 삼고 있다.</gametext></p>"}
+{"k": "EffectsDetails#template[Effect.Frozen.Details]@*", "h": "789e33f4b5", "ko": "<p>물리적 행동을 할 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.FungalSporeInfection.Details]@*", "h": "653f7bd517", "ko": "<p>피부가 벗겨지고 가렵다. 그 자리에 무언가 자라고 있는 걸까?</p>"}
+{"k": "EffectsDetails#template[Effect.FungalVisionary.Details]@*", "h": "f3066919be", "ko": "<p>신속 -60</p>\n<p>반걸음 비켜선 차원을 들여다볼 수 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.GeometricHeal.Details]@*", "h": "16938927fa", "ko": "<p><stat Name=\"Duration\" Unit=\"turn\" />에 걸쳐 체력을 <stat Name=\"TotalHeal\" /> 회복한다.</p>"}
+{"k": "EffectsDetails#template[Effect.Glotrot.Details]@*", "h": "c3c2a7cae4", "ko": "<switch Name=\"TongueRotting\">\n<case Value=\"true\">\n<p>혀가 썩어 들어가고 있다.</p>\n<p>먹거나 마시면 출혈 상태가 된다.</p>\n</case>\n<default>\n<p>혀가 썩어 없어졌다.</p>\n<p>말할 수 없다.</p>\n</default>\n</switch>"}
+{"k": "EffectsDetails#template[Effect.GlotrotOnset.Details]@*", "h": "ed19e5932f", "ko": "<p>목이 따갑고 혀가 부었다.</p>"}
+{"k": "EffectsDetails#template[Effect.Greased.Details]@*", "h": "9ce6792167", "ko": "<p>거미줄에 걸리지 않고 지나갈 수 있다.</p>"}
+{"k": "EffectsDetails#template[Effect.Hampered.Details]@*", "h": "b7bec57eb9", "ko": "<p>중화기 장착으로 이동 속도 <stat Name=\"MoveSpeedChange\" Filters=\"signed\" /></p>"}
+{"k": "EffectsDetails#template[Effect.Healing.Details]@*", "h": "921a56dbc9", "ko": "<p>턴마다 HP를 5% 회복한다.</p>\n<p>다른 행동을 하거나 피해를 입으면 치유가 멈춘다.</p>"}
+{"k": "EffectsDetails#template[Effect.Hobbled.Details]@*", "h": "90013254e4", "ko": "<p>이동 속도 -50%</p>"}
+{"k": "EffectsDetails#template[Effect.Hooked.Details]@*", "h": "d67a4ac36b", "ko": "<p>끌려가고 있다.</p>\n<p>먼저 벗어나지 않으면 움직일 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.Ill.Details]@*", "h": "74d7b62ead", "ko": "<p>체력이 자연 회복되지 않는다.</p>\n<p>외부 치유 효과가 절반으로 줄어든다.</p>"}
+{"k": "EffectsDetails#template[Effect.Immobilized.Details]@*", "h": "fa9a69f25a", "ko": "<p>움직이거나 일어설 수 없다.</p>"}
+{"k": "EffectsDetails#template[Effect.Incommunicado.Details]@*", "h": "853d338b0f", "ko": "<p>지도자와 다시 합류할 방법을 모른다.</p>"}
+{"k": "EffectsDetails#template[Effect.Inspired.Details]@*", "h": "b0a92ebf9b", "ko": "<p>다음에 재료를 골라 식사를 요리할 때 즉석에서 생성된 효과 세 가지 중 하나를 선택해 적용할 수 있다. 선택한 효과를 내는 요리법을 만든다.</p>"}
+{"k": "EffectsDetails#template[Effect.Frenzied.Details]@*", "h": "d0b4730153", "ko": "<switch Name=\"QuicknessBonus\">\n<case Value=\"0\" />\n<default><p>신속 <stat Name=\"QuicknessBonus\" Filters=\"signed\" /></p></default>\n</switch>\n<p>주변 대상을 공격할 가능성이 높아진다.</p>\n<switch Name=\"PreferBleedingTarget\">\n<case Value=\"true\"><p>출혈 중인 생물을 우선 공격한다.</p></case>\n<default />\n</switch>\n<switch Name=\"BerserkOnDealDamage\">\n<case Value=\"true\"><p><gametext>다음에 전투에서 피해를 입히면 광분 상태가 된다.</gametext></p></case>\n<default />\n</switch>"}

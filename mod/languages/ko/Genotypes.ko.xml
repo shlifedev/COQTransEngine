@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<genotypes Lang="ko" Encoding="utf-8">
+  <genotype Name="Mutated Human" DisplayName="변이 인간">
+    <stat Name="Strength" ChargenDescription="{{W|힘}}은 근접 공격이 상대의 방어구를 관통하는 정도, 근접 공격의 피해량, 강제 이동에 버티는 능력, 운반 한도를 결정한다." />
+    <stat Name="Agility" ChargenDescription="{{W|민첩}}은 근접 무기와 원거리 무기의 명중률, 공격을 피하는 능력을 결정한다." />
+    <stat Name="Toughness" ChargenDescription="{{W|건강}}은 체력, 자연 치유 속도, 독과 질병에 버티는 능력을 결정한다." />
+    <stat Name="Intelligence" ChargenDescription="{{W|지능}}은 기술 점수와 유물을 조사하는 능력을 결정한다." />
+    <stat Name="Willpower" ChargenDescription="{{W|의지}}는 사용 능력의 재사용 대기시간을 줄이고, 정신 공격에 버티는 능력을 결정하며, 자연 치유 속도를 바꾼다." />
+    <stat Name="Ego" ChargenDescription="{{W|자아}}는 정신 변이의 위력, 상인과 흥정하는 능력, 다른 생물의 의지를 지배하는 능력을 결정한다." />
+  </genotype>
+  <genotype Name="True Kin" DisplayName="순혈인">
+    <stat Name="Strength" ChargenDescription="{{W|힘}}은 근접 공격이 상대의 방어구를 관통하는 정도, 근접 공격의 피해량, 강제 이동에 버티는 능력, 운반 한도를 결정한다." />
+    <stat Name="Agility" ChargenDescription="{{W|민첩}}은 근접 무기와 원거리 무기의 명중률, 공격을 피하는 능력을 결정한다." />
+    <stat Name="Toughness" ChargenDescription="{{W|건강}}은 체력, 자연 치유 속도, 독과 질병에 버티는 능력을 결정한다." />
+    <stat Name="Intelligence" ChargenDescription="{{W|지능}}은 기술 점수와 유물을 조사하는 능력을 결정한다." />
+    <stat Name="Willpower" ChargenDescription="{{W|의지}}는 사용 능력의 재사용 대기시간을 줄이고, 정신 공격에 버티는 능력을 결정하며, 자연 치유 속도를 바꾼다." />
+    <stat Name="Ego" ChargenDescription="{{W|자아}}는 상인과 흥정하는 능력, 다른 생물의 의지를 지배하는 능력을 결정한다." />
+  </genotype>
+</genotypes>

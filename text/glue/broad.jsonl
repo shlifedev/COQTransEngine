@@ -1,0 +1,198 @@
+{"at": "popup", "en": "=a= {{R|Error}}", "k": "Glue#MetricsManager.cs:LogModError/1@popup", "src": ["MetricsManager.cs:346"]}
+{"at": "label", "en": "{{G|RANK =n#=/10}}", "k": "Glue#Qud.UI/CharacterStatusScreen.cs:HandleHighlightMutation/1@label", "src": ["Qud.UI/CharacterStatusScreen.cs:301"]}
+{"at": "label", "en": "{{K|build =a=}}", "k": "Glue#Qud.UI/MainMenu.cs:Show/1@label", "src": ["Qud.UI/MainMenu.cs:200"]}
+{"at": "log", "en": "=a= (missing)", "k": "Glue#SoundManager.cs:_PlaySound/1@log", "src": ["SoundManager.cs:470", "SoundManager.cs:548"]}
+{"at": "log", "en": "=a= (invalid)", "k": "Glue#SoundManager.cs:_PlaySound/2@log", "src": ["SoundManager.cs:480", "SoundManager.cs:558"]}
+{"at": "label", "en": "Managing - =a=", "k": "Glue#SteamWorkshopUploaderView.cs:SetModInfo/1@label", "src": ["SteamWorkshopUploaderView.cs:121"]}
+{"at": "label", "en": "{{W|=a=}}-exit", "k": "Glue#XRL.UI/AbilityManager.cs:Show/2@label", "src": ["XRL.UI/AbilityManager.cs:206"]}
+{"at": "label", "en": "{{W|=a=}}-unbind", "k": "Glue#XRL.UI/AbilityManager.cs:Show/6@label", "src": ["XRL.UI/AbilityManager.cs:323"]}
+{"at": "label", "en": "{{keybind|=a=}} - Trade", "k": "Glue#XRL.UI/ConversationUI.cs:RenderBox/1@label", "src": ["XRL.UI/ConversationUI.cs:258"]}
+{"at": "label", "en": "=a=Installing =b=.............", "k": "Glue#XRL.UI/CyberneticsInstallResult.cs:CyberneticsInstallResult/1@label", "src": ["XRL.UI/CyberneticsInstallResult.cs:27"]}
+{"at": "label", "en": "=a=Uninstalling =b=...........", "k": "Glue#XRL.UI/CyberneticsRemoveResult.cs:CyberneticsRemoveResult/1@label", "src": ["XRL.UI/CyberneticsRemoveResult.cs:13"]}
+{"at": "label", "en": "Credits: =a=", "k": "Glue#XRL.UI/CyberneticsScreen.cs:BeforeRender/2@label", "src": ["XRL.UI/CyberneticsScreen.cs:14"]}
+{"at": "label", "en": "{{W|=a=}} - Delete", "k": "Glue#XRL.UI/JournalScreen.cs:Show/7@label", "src": ["XRL.UI/JournalScreen.cs:567"]}
+{"at": "label", "en": "HP: =a=", "k": "Glue#XRL.UI/Sidebar.cs:Render/2@label", "src": ["XRL.UI/Sidebar.cs:1106", "XRL.UI/StatusScreen.cs:370"]}
+{"at": "label", "en": "Dom: =a=", "k": "Glue#XRL.UI/Sidebar.cs:Render/4@label", "src": ["XRL.UI/Sidebar.cs:1169"]}
+{"at": "label", "en": "&YST&y: &C=a=", "k": "Glue#XRL.UI/Sidebar.cs:Render/5@label", "src": ["XRL.UI/Sidebar.cs:1187"]}
+{"at": "label", "en": "&WAG&y: &C=a=", "k": "Glue#XRL.UI/Sidebar.cs:Render/6@label", "src": ["XRL.UI/Sidebar.cs:1191"]}
+{"at": "label", "en": "[{{C|=a=}}sp] {{W|=b=}}", "k": "Glue#XRL.UI/SkillsAndPowersScreen.cs:Show/1@label", "src": ["XRL.UI/SkillsAndPowersScreen.cs:338"]}
+{"at": "label", "en": "[{{R|=a=}}sp] {{W|=b=}}", "k": "Glue#XRL.UI/SkillsAndPowersScreen.cs:Show/2@label", "src": ["XRL.UI/SkillsAndPowersScreen.cs:342"]}
+{"at": "label", "en": "[{{C|=a=}}sp] {{w|=b=}}", "k": "Glue#XRL.UI/SkillsAndPowersScreen.cs:Show/3@label", "src": ["XRL.UI/SkillsAndPowersScreen.cs:347"]}
+{"at": "label", "en": "[{{R|=a=}}sp] {{w|=b=}}", "k": "Glue#XRL.UI/SkillsAndPowersScreen.cs:Show/4@label", "src": ["XRL.UI/SkillsAndPowersScreen.cs:351"]}
+{"at": "label", "en": "[{{W|=a=}}] Raise", "k": "Glue#XRL.UI/StatusScreen.cs:Show/5@label", "src": ["XRL.UI/StatusScreen.cs:122", "XRL.UI/StatusScreen.cs:164"]}
+{"at": "label", "en": "HP: {{C|=a=}} / {{C|=b=}}", "k": "Glue#XRL.UI/StatusScreen.cs:Show/31@label", "src": ["XRL.UI/StatusScreen.cs:370"]}
+{"at": "label", "en": "Level: {{C|=n#=}}", "k": "Glue#XRL.UI/StatusScreen.cs:Show/33@label", "src": ["XRL.UI/StatusScreen.cs:373"]}
+{"at": "popup", "en": "Choose =a=.", "k": "Glue#XRL.UI/StatusScreen.cs:BuyRandomMutation/1@popup", "src": ["XRL.UI/StatusScreen.cs:699"]}
+{"at": "log", "en": "=a= =v:chirp=.", "k": "Glue#XRL.World.AI.GoalHandlers/Kill.cs:TryMissileWeapon/1@log", "src": ["XRL.World.AI.GoalHandlers/Kill.cs:378"]}
+{"at": "log", "en": "=a= =v:place= =b=.", "k": "Glue#XRL.World.AI.GoalHandlers/LayMineGoal.cs:TakeAction/1@log", "src": ["XRL.World.AI.GoalHandlers/LayMineGoal.cs:75", "XRL.World.AI.GoalHandlers/PlaceTurretGoal.cs:58"]}
+{"at": "name", "en": "Fly (=a=)", "k": "Glue#XRL.World.Capabilities/Flight.cs:AbilitySetup/1@name", "src": ["XRL.World.Capabilities/Flight.cs:136"]}
+{"at": "popup", "en": "Rename =a=.", "k": "Glue#XRL.World.Capabilities/ItemNaming.cs:NameItem/1@popup", "src": ["XRL.World.Capabilities/ItemNaming.cs:443"]}
+{"at": "popup", "en": "=a= =v:take= =b=.", "k": "Glue#XRL.World.Conversations.Parts/TakeItem.cs:Execute/3@popup", "src": ["XRL.World.Conversations.Parts/TakeItem.cs:148"]}
+{"at": "log", "en": "from =a=.", "k": "Glue#XRL.World.Effects/Bleeding.cs:ProcessBleeding/1@log", "src": ["XRL.World.Effects/Bleeding.cs:259", "XRL.World.Parts/DamageContents.cs:60"]}
+{"at": "log", "en": "=a= =v:begin= =b=!", "k": "Glue#XRL.World.Effects/Bleeding.cs:StartMessage/3@log", "src": ["XRL.World.Effects/Bleeding.cs:325", "XRL.World.Effects/HolographicBleeding.cs:42"]}
+{"at": "popup", "en": "=a= =v:begin= =b=!", "k": "Glue#XRL.World.Effects/Bleeding.cs:StartMessage/4@popup", "src": ["XRL.World.Effects/Bleeding.cs:325", "XRL.World.Effects/HolographicBleeding.cs:42"]}
+{"at": "log", "en": "=a= =v:stop= =b=.", "k": "Glue#XRL.World.Effects/Bleeding.cs:StopMessage/3@log", "src": ["XRL.World.Effects/Bleeding.cs:337"]}
+{"at": "popup", "en": "=a= =v:stop= =b=.", "k": "Glue#XRL.World.Effects/Bleeding.cs:StopMessage/4@popup", "src": ["XRL.World.Effects/Bleeding.cs:337"]}
+{"at": "desc", "en": "-=n#= DV", "k": "Glue#XRL.World.Effects/FuriouslyConfused.cs:GetDetails/2@desc", "src": ["XRL.World.Effects/FuriouslyConfused.cs:48", "XRL.World.Effects/Shaken.cs:47"]}
+{"at": "desc", "en": "-=n#= MA", "k": "Glue#XRL.World.Effects/FuriouslyConfused.cs:GetDetails/3@desc", "src": ["XRL.World.Effects/FuriouslyConfused.cs:48", "XRL.World.Effects/ShatterMentalArmor.cs:82"]}
+{"at": "desc", "en": "=n#= DV.", "k": "Glue#XRL.World.Effects/ICamouflageEffect.cs:GetDetails/1@desc", "src": ["XRL.World.Effects/ICamouflageEffect.cs:108"]}
+{"at": "desc", "en": "=n#= Quickness", "k": "Glue#XRL.World.Effects/ITimeDilated.cs:GetDetails/1@desc", "src": ["XRL.World.Effects/ITimeDilated.cs:65", "XRL.World.Effects/Shamed.cs:60", "XRL.World.Effects/Stressed.cs:38"]}
+{"at": "log", "en": "=a==b==c= =v:release= you.", "k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/1@log", "src": ["XRL.World.Effects/LatchedOnto.cs:192"]}
+{"at": "log", "en": "=a==b==c= =v:release= =d==e=.", "k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/2@log", "src": ["XRL.World.Effects/LatchedOnto.cs:196"]}
+{"at": "desc", "en": "=n#= DV", "k": "Glue#XRL.World.Effects/Paralyzed.cs:GetDetails/2@desc", "src": ["XRL.World.Effects/Paralyzed.cs:74", "XRL.World.Effects/Shamed.cs:60", "XRL.World.Effects/Stun.cs:53"]}
+{"at": "name", "en": "{{C|piloting =a=}}", "k": "Glue#XRL.World.Effects/Piloting.cs:Piloting/2@name", "src": ["XRL.World.Effects/Piloting.cs:33"]}
+{"at": "log", "en": "=a= =v:reappear=.", "k": "Glue#XRL.World.Effects/ResummonGloaming.cs:HandleEvent/1@log", "src": ["XRL.World.Effects/ResummonGloaming.cs:53"]}
+{"at": "float", "en": "*=a= rusted*", "k": "Glue#XRL.World.Effects/Rusted.cs:Apply/6@float", "src": ["XRL.World.Effects/Rusted.cs:70"]}
+{"at": "log", "en": "=a= =v:rust=.", "k": "Glue#XRL.World.Effects/Rusted.cs:Apply/7@log", "src": ["XRL.World.Effects/Rusted.cs:72"]}
+{"at": "popup", "en": "=a= =v:rust=.", "k": "Glue#XRL.World.Effects/Rusted.cs:Apply/8@popup", "src": ["XRL.World.Effects/Rusted.cs:72"]}
+{"at": "desc", "en": "=n#= Willpower", "k": "Glue#XRL.World.Effects/Shamed.cs:GetDetails/3@desc", "src": ["XRL.World.Effects/Shamed.cs:60", "XRL.World.Parts.Mutation/HeightenedWillpower.cs:63"]}
+{"at": "desc", "en": "=n#= Ego", "k": "Glue#XRL.World.Effects/Shamed.cs:GetDetails/4@desc", "src": ["XRL.World.Effects/Shamed.cs:60", "XRL.World.Parts.Mutation/HeightenedEgo.cs:69", "XRL.World.Parts.Mutation/HeightenedIntelligence.cs:74", "XRL.World.Parts/MeleeWeapon.cs:182"]}
+{"at": "desc", "en": "=n#=% Quickness", "k": "Glue#XRL.World.Effects/Shamed.cs:GetDetails/6@desc", "src": ["XRL.World.Effects/Shamed.cs:60"]}
+{"at": "desc", "en": "-=n#= AV", "k": "Glue#XRL.World.Effects/ShatterArmor.cs:GetDetails/1@desc", "src": ["XRL.World.Effects/ShatterArmor.cs:78", "XRL.World.Effects/ShatteredArmor.cs:98"]}
+{"at": "float", "en": "*=a= cracked*", "k": "Glue#XRL.World.Effects/ShatteredArmor.cs:Apply/1@float", "src": ["XRL.World.Effects/ShatteredArmor.cs:152"]}
+{"at": "log", "en": "from =a=!", "k": "Glue#XRL.World.Effects/Sitting.cs:HandleEvent/2@log", "src": ["XRL.World.Effects/Sitting.cs:208", "XRL.World.Parts/Enclosing.cs:648", "XRL.World.Parts/Engulfing.cs:386", "XRL.World.Parts/ModFlaming.cs:127", "XRL.World.Parts/ModFreezing.cs:151", "XRL.World.Parts/ModRelicFreezing.cs:117"]}
+{"at": "name", "en": "=a= in =b=", "k": "Glue#XRL.World.Effects/Stuck.cs:CheckDependsOn/2@name", "src": ["XRL.World.Effects/Stuck.cs:331"]}
+{"at": "name", "en": "stuck =a=", "k": "Glue#XRL.World.Effects/Stuck.cs:CheckDependsOn/3@name", "src": ["XRL.World.Effects/Stuck.cs:331"]}
+{"at": "desc", "en": "=a= in =b=", "k": "Glue#XRL.World.Effects/Stuck.cs:GetStateDescription/2@desc", "src": ["XRL.World.Effects/Stuck.cs:353", "XRL.World.Effects/Stuck.cs:391"]}
+{"at": "desc", "en": "stuck =a=", "k": "Glue#XRL.World.Effects/Stuck.cs:GetStateDescription/3@desc", "src": ["XRL.World.Effects/Stuck.cs:353"]}
+{"at": "log", "en": "=a= =v:are= =b=!", "k": "Glue#XRL.World.Effects/Stuck.cs:Apply/1@log", "src": ["XRL.World.Effects/Stuck.cs:413"]}
+{"at": "log", "en": "=a= =v:submerge=.", "k": "Glue#XRL.World.Effects/Submerged.cs:Apply/1@log", "src": ["XRL.World.Effects/Submerged.cs:54"]}
+{"at": "desc", "en": "=n#= Toughness", "k": "Glue#XRL.World.Effects/ToughnessBoosted.cs:GetDetails/1@desc", "src": ["XRL.World.Effects/ToughnessBoosted.cs:54", "XRL.World.Effects/ToughnessDrained.cs:39"]}
+{"at": "desc", "en": "=n#= Intelligence", "k": "Glue#XRL.World.Parts.Mutation/HeightenedIntelligence.cs:GetLevelText/1@desc", "src": ["XRL.World.Parts.Mutation/HeightenedIntelligence.cs:74"]}
+{"at": "log", "en": "=a=  at =b=!", "k": "Glue#XRL.World.Parts.Skill/Tactics_DeathFromAbove.cs:PerformDeathFromAbove/12@log", "src": ["XRL.World.Parts.Skill/Tactics_DeathFromAbove.cs:221"]}
+{"at": "log", "en": "=a= =v:deploy= =b=.", "k": "Glue#XRL.World.Parts.Skill/Tinkering_DeployTurret.cs:FireEvent/4@log", "src": ["XRL.World.Parts.Skill/Tinkering_DeployTurret.cs:103"]}
+{"at": "log", "en": "=a= =v:set= =b=.", "k": "Glue#XRL.World.Parts.Skill/Tinkering_LayMine.cs:AttemptLayMine/6@log", "src": ["XRL.World.Parts.Skill/Tinkering_LayMine.cs:228", "XRL.World.Parts/Tinkering_Mine.cs:606"]}
+{"at": "log", "en": "=a= =v:lay= =b=.", "k": "Glue#XRL.World.Parts.Skill/Tinkering_LayMine.cs:AttemptLayMine/7@log", "src": ["XRL.World.Parts.Skill/Tinkering_LayMine.cs:228", "XRL.World.Parts/Tinkering_Mine.cs:606"]}
+{"at": "popup", "en": "=a= =v:are= =b=.", "k": "Glue#XRL.World.Parts/AutomatedExternalDefibrillator.cs:AttemptDefibrillate/2@popup", "src": ["XRL.World.Parts/AutomatedExternalDefibrillator.cs:143", "XRL.World.Parts/CyberneticsPrecisionForceLathe.cs:119", "XRL.World.Parts/CyberneticsStasisArena.cs:115", "XRL.World.Parts/CyberneticsStasisEntangler.cs:116", "XRL.World.Parts/CyberneticsTerminal2.cs:95"]}
+{"at": "popup", "en": "Until =a=", "k": "Glue#XRL.World.Parts/Bed.cs:AttemptSleep/1@popup", "src": ["XRL.World.Parts/Bed.cs:342", "XRL.World.Parts/Bed.cs:343", "XRL.World.Parts/Bed.cs:344"]}
+{"at": "log", "en": "=a= thinks: '=b='", "k": "Glue#XRL.World.Parts/Brain.cs:Think/1@log", "src": ["XRL.World.Parts/Brain.cs:1494"]}
+{"at": "desc", "en": "Fighting {{r|=a=}}", "k": "Glue#XRL.World.Parts/Brain.cs:HandleEvent/7@desc", "src": ["XRL.World.Parts/Brain.cs:2417"]}
+{"at": "name", "en": "{{y|(capacitor: =a=)}}", "k": "Glue#XRL.World.Parts/Capacitor.cs:HandleEvent/3@name", "src": ["XRL.World.Parts/Capacitor.cs:232"]}
+{"at": "log", "en": "=a= =v:explode=!", "k": "Glue#XRL.World.Parts/Capacitor.cs:HandleEvent/4@log", "src": ["XRL.World.Parts/Capacitor.cs:344", "XRL.World.Parts/ElementalJelly.cs:263", "XRL.World.Parts/ElementalJelly.cs:352", "XRL.World.Parts/FusionReactor.cs:130", "XRL.World.Parts/Panhumor.cs:186", "XRL.World.Parts/Panhumor.cs:275"]}
+{"at": "desc", "en": "=a= =v:bear= =b=", "k": "Glue#XRL.World.Parts/Chat.cs:HandleEvent/1@desc", "src": ["XRL.World.Parts/Chat.cs:102", "XRL.World.Parts/Chat.cs:124", "XRL.World.Parts/Chat.cs:144"]}
+{"at": "desc", "en": "=a= =v:say=, '=b='", "k": "Glue#XRL.World.Parts/Chat.cs:HandleEvent/2@desc", "src": ["XRL.World.Parts/Chat.cs:107", "XRL.World.Parts/Chat.cs:144"]}
+{"at": "desc", "en": "=a= =v:read=, '=b='", "k": "Glue#XRL.World.Parts/Chat.cs:HandleEvent/4@desc", "src": ["XRL.World.Parts/Chat.cs:130", "XRL.World.Parts/Chat.cs:144"]}
+{"at": "desc", "en": "=a= =v:say=, '=b='.", "k": "Glue#XRL.World.Parts/Chat.cs:HandleEvent/6@desc", "src": ["XRL.World.Parts/Chat.cs:144"]}
+{"at": "desc", "en": "=a= =v:read=, '=b='.", "k": "Glue#XRL.World.Parts/Chat.cs:HandleEvent/8@desc", "src": ["XRL.World.Parts/Chat.cs:144"]}
+{"at": "log", "en": "=a= =v:say=, '{{|=b=}}'.", "k": "Glue#XRL.World.Parts/Chat.cs:PerformChat/1@log", "src": ["XRL.World.Parts/Chat.cs:196", "XRL.World.Parts/Chat.cs:211"]}
+{"at": "name", "en": "{{y|(circuitry: =a=)}}", "k": "Glue#XRL.World.Parts/Circuitry.cs:HandleEvent/1@name", "src": ["XRL.World.Parts/Circuitry.cs:333"]}
+{"at": "name", "en": "{{y|(clockwork: =a=)}}", "k": "Glue#XRL.World.Parts/Clockwork.cs:HandleEvent/3@name", "src": ["XRL.World.Parts/Clockwork.cs:306"]}
+{"at": "log", "en": "=a= =v:destabilize=.", "k": "Glue#XRL.World.Parts/CloneOnHit.cs:FireEvent/1@log", "src": ["XRL.World.Parts/CloneOnHit.cs:38"]}
+{"at": "log", "en": "{{R|=a= =v:consume= =b=[ =c=:direction]!}}", "k": "Glue#XRL.World.Parts/Consumer.cs:Message/1@log", "src": ["XRL.World.Parts/Consumer.cs:19", "XRL.World.Parts/Consumer.cs:91"]}
+{"at": "log", "en": "=a= =v:filch= =b=!", "k": "Glue#XRL.World.Parts/CryptFerretBehavior.cs:FireEvent/1@log", "src": ["XRL.World.Parts/CryptFerretBehavior.cs:144"]}
+{"at": "log", "en": "=a= =v:stir=.", "k": "Glue#XRL.World.Parts/CryptSitterBehavior.cs:Alert/1@log", "src": ["XRL.World.Parts/CryptSitterBehavior.cs:94"]}
+{"at": "log", "en": "=a= =v:sleep=.", "k": "Glue#XRL.World.Parts/CryptSitterBehavior.cs:Unalert/1@log", "src": ["XRL.World.Parts/CryptSitterBehavior.cs:102"]}
+{"at": "log", "en": "=a= =v:teleport=.", "k": "Glue#XRL.World.Parts/CyberneticsHighFidelityMatterRecompositer.cs:HandleEvent/3@log", "src": ["XRL.World.Parts/CyberneticsHighFidelityMatterRecompositer.cs:239", "XRL.World.Parts/CyberneticsMatterRecompositer.cs:124"]}
+{"at": "log", "en": "=a= =v:appear=.", "k": "Glue#XRL.World.Parts/CyberneticsStasisEntangler.cs:DeployToCells/1@log", "src": ["XRL.World.Parts/CyberneticsStasisEntangler.cs:202"]}
+{"at": "desc", "en": "{{rules|Requires:}} =a=", "k": "Glue#XRL.World.Parts/DataDisk.cs:HandleEvent/1@desc", "src": ["XRL.World.Parts/DataDisk.cs:193"]}
+{"at": "log", "en": "=a= =v:drop= =b=.", "k": "Glue#XRL.World.Parts/DropOnDamage.cs:FireEvent/1@log", "src": ["XRL.World.Parts/DropOnDamage.cs:107"]}
+{"at": "log", "en": "from =a's= =b=.", "k": "Glue#XRL.World.Parts/ElementalDamage.cs:FireEvent/1@log", "src": ["XRL.World.Parts/ElementalDamage.cs:201"]}
+{"at": "log", "en": "=a= =v:enter= =b=.", "k": "Glue#XRL.World.Parts/Enclosing.cs:EnterEnclosure/7@log", "src": ["XRL.World.Parts/Enclosing.cs:801"]}
+{"at": "popup", "en": "=a= =v:enter= =b=.", "k": "Glue#XRL.World.Parts/Enclosing.cs:EnterEnclosure/8@popup", "src": ["XRL.World.Parts/Enclosing.cs:801"]}
+{"at": "name", "en": "{{y|[=n#= cells]}}", "k": "Glue#XRL.World.Parts/EnergyCellRack.cs:HandleEvent/3@name", "src": ["XRL.World.Parts/EnergyCellRack.cs:184"]}
+{"at": "name", "en": "{{y|(flywheel: =a=)}}", "k": "Glue#XRL.World.Parts/Flywheel.cs:HandleEvent/3@name", "src": ["XRL.World.Parts/Flywheel.cs:322"]}
+{"at": "log", "en": "=a= =v:preserve= .", "k": "Glue#XRL.World.Parts/FoodProcessor.cs:ProcessFoodItem/1@log", "src": ["XRL.World.Parts/FoodProcessor.cs:39"]}
+{"at": "label", "en": "=a= dissipated.", "k": "Glue#XRL.World.Parts/Gas.cs:Dissipate/2@label", "src": ["XRL.World.Parts/Gas.cs:328"]}
+{"at": "log", "en": "from =a's= {{=b=|=c=}}!", "k": "Glue#XRL.World.Parts/GasDamaging.cs:ApplyDamagingGasWithResult/1@log", "src": ["XRL.World.Parts/GasDamaging.cs:519"]}
+{"at": "log", "en": "from =a's= =b=!", "k": "Glue#XRL.World.Parts/GasDamaging.cs:ApplyDamagingGasWithResult/3@log", "src": ["XRL.World.Parts/GasDamaging.cs:519"]}
+{"at": "log", "en": "=a= =v:disappear=.", "k": "Glue#XRL.World.Parts/Hidden.cs:HideInternal/1@log", "src": ["XRL.World.Parts/Hidden.cs:233"]}
+{"at": "log", "en": "=a= =v:strike=!", "k": "Glue#XRL.World.Parts/HolographicIvory.cs:HandleEvent/1@log", "src": ["XRL.World.Parts/HolographicIvory.cs:130"]}
+{"at": "log", "en": "{{R|=a= =v:strike=[ =b=:direction]!}}", "k": "Glue#XRL.World.Parts/Impaler.cs:Message/1@log", "src": ["XRL.World.Parts/Impaler.cs:18", "XRL.World.Parts/Impaler.cs:120"]}
+{"at": "log", "en": "=a= =v:put= =b= =c= =d= =e=.", "k": "Glue#XRL.World.Parts/Inventory.cs:FireEvent/1@log", "src": ["XRL.World.Parts/Inventory.cs:1594"]}
+{"at": "log", "en": "=a= =v:put= =b= =c= =d=.", "k": "Glue#XRL.World.Parts/Inventory.cs:FireEvent/2@log", "src": ["XRL.World.Parts/Inventory.cs:1594"]}
+{"at": "log", "en": "=a= =v:dim=.", "k": "Glue#XRL.World.Parts/LightDimmer.cs:Tick/1@log", "src": ["XRL.World.Parts/LightDimmer.cs:41"]}
+{"at": "log", "en": "=a= =v:brighten=.", "k": "Glue#XRL.World.Parts/LightDimmer.cs:Tick/2@log", "src": ["XRL.World.Parts/LightDimmer.cs:47"]}
+{"at": "label", "en": "=a= froze.", "k": "Glue#XRL.World.Parts/LiquidVolume.cs:HandleEvent/2@label", "src": ["XRL.World.Parts/LiquidVolume.cs:4025"]}
+{"at": "log", "en": "=a= =v:mill= .", "k": "Glue#XRL.World.Parts/Mill.cs:ProcessItem/1@log", "src": ["XRL.World.Parts/Mill.cs:97"]}
+{"at": "log", "en": "into=a=.", "k": "Glue#XRL.World.Parts/Mill.cs:ProcessItem/3@log", "src": ["XRL.World.Parts/Mill.cs:119"]}
+{"at": "label", "en": "[{{W|=a=}}] Menu", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:ShowPicker/25@label", "src": ["XRL.World.Parts/MissileWeapon.cs:770"]}
+{"at": "log", "en": "=a= =v:reflect= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:CalculateBulletTrajectory/1@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1480"]}
+{"at": "log", "en": "=a= =v:refract= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:CalculateBulletTrajectory/2@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1480"]}
+{"at": "log", "en": "=a= =v:fail= to penetrate =b's= armor with =c's= =d==e=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/6@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1783"]}
+{"at": "popup", "en": "=a= =v:fail= to penetrate =b's= armor with =c's= =d==e=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/8@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:1783"]}
+{"at": "log", "en": "=a= =v:fail= to penetrate your armor with =b's= =c==d=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/14@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1794"]}
+{"at": "popup", "en": "=a= =v:fail= to penetrate your armor with =b's= =c==d=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/16@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:1794"]}
+{"at": "log", "en": "=a= =v:wound= =b=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/25@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1866", "XRL.World.Parts/MissileWeapon.cs:1870"]}
+{"at": "log", "en": "=a= =v:disorient= =b=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/28@log", "src": ["XRL.World.Parts/MissileWeapon.cs:1878", "XRL.World.Parts/MissileWeapon.cs:1882"]}
+{"at": "log", "en": "=a= critically =v:hit= =b= with =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/34@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2018", "XRL.World.Parts/MissileWeapon.cs:2113", "XRL.World.Parts/MissileWeapon.cs:2122", "XRL.World.Parts/MissileWeapon.cs:2166"]}
+{"at": "log", "en": "=a= =v:hit= =b= with =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/35@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2018", "XRL.World.Parts/MissileWeapon.cs:2113", "XRL.World.Parts/MissileWeapon.cs:2122", "XRL.World.Parts/MissileWeapon.cs:2166"]}
+{"at": "popup", "en": "=a= critically =v:hit= =b= with =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/36@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2018", "XRL.World.Parts/MissileWeapon.cs:2113", "XRL.World.Parts/MissileWeapon.cs:2122", "XRL.World.Parts/MissileWeapon.cs:2166"]}
+{"at": "popup", "en": "=a= =v:hit= =b= with =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/37@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2018", "XRL.World.Parts/MissileWeapon.cs:2113", "XRL.World.Parts/MissileWeapon.cs:2122", "XRL.World.Parts/MissileWeapon.cs:2166"]}
+{"at": "log", "en": "Something hits =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/38@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2022"]}
+{"at": "popup", "en": "Something hits =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/39@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2022"]}
+{"at": "log", "en": "You critically hit =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/40@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2027", "XRL.World.Parts/MissileWeapon.cs:2175"]}
+{"at": "log", "en": "You hit =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/41@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2027", "XRL.World.Parts/MissileWeapon.cs:2175"]}
+{"at": "popup", "en": "You critically hit =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/42@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2027", "XRL.World.Parts/MissileWeapon.cs:2175"]}
+{"at": "popup", "en": "You hit =a= with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/43@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2027", "XRL.World.Parts/MissileWeapon.cs:2175"]}
+{"at": "log", "en": "=a= critically =v:hit= you with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/58@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2069", "XRL.World.Parts/MissileWeapon.cs:2078", "XRL.World.Parts/MissileWeapon.cs:2214"]}
+{"at": "log", "en": "=a= =v:hit= you with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/59@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2069", "XRL.World.Parts/MissileWeapon.cs:2078", "XRL.World.Parts/MissileWeapon.cs:2214"]}
+{"at": "popup", "en": "=a= critically =v:hit= you with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/60@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2069", "XRL.World.Parts/MissileWeapon.cs:2078", "XRL.World.Parts/MissileWeapon.cs:2214"]}
+{"at": "popup", "en": "=a= =v:hit= you with =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/61@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2069", "XRL.World.Parts/MissileWeapon.cs:2078", "XRL.World.Parts/MissileWeapon.cs:2214"]}
+{"at": "log", "en": "=a= critically =v:hit= you =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/70@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2082", "XRL.World.Parts/MissileWeapon.cs:2218", "XRL.World.Parts/MissileWeapon.cs:2227"]}
+{"at": "log", "en": "=a= =v:hit= you =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/71@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2082", "XRL.World.Parts/MissileWeapon.cs:2218", "XRL.World.Parts/MissileWeapon.cs:2227"]}
+{"at": "popup", "en": "=a= critically =v:hit= you =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/72@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2082", "XRL.World.Parts/MissileWeapon.cs:2218", "XRL.World.Parts/MissileWeapon.cs:2227"]}
+{"at": "popup", "en": "=a= =v:hit= you =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/73@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2082", "XRL.World.Parts/MissileWeapon.cs:2218", "XRL.World.Parts/MissileWeapon.cs:2227"]}
+{"at": "log", "en": "=a= critically =v:hit= =b= =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/94@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2117", "XRL.World.Parts/MissileWeapon.cs:2126", "XRL.World.Parts/MissileWeapon.cs:2170", "XRL.World.Parts/MissileWeapon.cs:2262", "XRL.World.Parts/MissileWeapon.cs:2271"]}
+{"at": "log", "en": "=a= =v:hit= =b= =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/95@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2117", "XRL.World.Parts/MissileWeapon.cs:2126", "XRL.World.Parts/MissileWeapon.cs:2170", "XRL.World.Parts/MissileWeapon.cs:2262", "XRL.World.Parts/MissileWeapon.cs:2271"]}
+{"at": "popup", "en": "=a= critically =v:hit= =b= =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/96@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2117", "XRL.World.Parts/MissileWeapon.cs:2126", "XRL.World.Parts/MissileWeapon.cs:2170", "XRL.World.Parts/MissileWeapon.cs:2262", "XRL.World.Parts/MissileWeapon.cs:2271"]}
+{"at": "popup", "en": "=a= =v:hit= =b= =c==d=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/97@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2117", "XRL.World.Parts/MissileWeapon.cs:2126", "XRL.World.Parts/MissileWeapon.cs:2170", "XRL.World.Parts/MissileWeapon.cs:2262", "XRL.World.Parts/MissileWeapon.cs:2271"]}
+{"at": "log", "en": "=a= critically =v:hit= =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/182@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2258", "XRL.World.Parts/MissileWeapon.cs:2267"]}
+{"at": "log", "en": "=a= =v:hit= =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/183@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2258", "XRL.World.Parts/MissileWeapon.cs:2267"]}
+{"at": "popup", "en": "=a= critically =v:hit= =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/184@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2258", "XRL.World.Parts/MissileWeapon.cs:2267"]}
+{"at": "popup", "en": "=a= =v:hit= =b==c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/185@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2258", "XRL.World.Parts/MissileWeapon.cs:2267"]}
+{"at": "log", "en": "=a= =v:emit= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/1@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2539", "XRL.World.Parts/MissileWeapon.cs:2569"]}
+{"at": "popup", "en": "=a= =v:emit= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/2@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2539", "XRL.World.Parts/MissileWeapon.cs:2569"]}
+{"at": "log", "en": "=a= =v:emit= =n#= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/3@log", "src": ["XRL.World.Parts/MissileWeapon.cs:2558"]}
+{"at": "popup", "en": "=a= =v:emit= =n#= =b=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/4@popup", "src": ["XRL.World.Parts/MissileWeapon.cs:2558"]}
+{"at": "log", "en": "=a= =b= past =c= =d=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/18@log", "src": ["XRL.World.Parts/MissileWeapon.cs:3371", "XRL.World.Parts/MissileWeapon.cs:3383"]}
+{"at": "log", "en": "=a= =b= past =c=!", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/21@log", "src": ["XRL.World.Parts/MissileWeapon.cs:3383"]}
+{"at": "log", "en": "=a= =b= past =c=.", "k": "Glue#XRL.World.Parts/MissileWeapon.cs:FireEvent/23@log", "src": ["XRL.World.Parts/MissileWeapon.cs:3473"]}
+{"at": "popup", "en": "=a= =v:explode=!", "k": "Glue#XRL.World.Parts/NeutronFluxContainment.cs:CheckExplosion/1@popup", "src": ["XRL.World.Parts/NeutronFluxContainment.cs:203"]}
+{"at": "log", "en": "=a= =v:teach= =b= =c=!", "k": "Glue#XRL.World.Parts/PetEbenshabat.cs:HandleEvent/1@log", "src": ["XRL.World.Parts/PetEbenshabat.cs:36"]}
+{"at": "log", "en": "=a= implodes.", "k": "Glue#XRL.World.Parts/PetEitherOr.cs:explode/1@log", "src": ["XRL.World.Parts/PetEitherOr.cs:159"]}
+{"at": "log", "en": "=a= =v:pet= =b=.", "k": "Glue#XRL.World.Parts/Pettable.cs:Pet/3@log", "src": ["XRL.World.Parts/Pettable.cs:128"]}
+{"at": "popup", "en": "=a= =v:pet= =b=.", "k": "Glue#XRL.World.Parts/Pettable.cs:Pet/4@popup", "src": ["XRL.World.Parts/Pettable.cs:128"]}
+{"at": "label", "en": "=a= exploded.", "k": "Glue#XRL.World.Parts/Physics.cs:ExplosionDamage/7@label", "src": ["XRL.World.Parts/Physics.cs:2527", "XRL.World/GameObject.cs:15851"]}
+{"at": "label", "en": "=a= killed =b=.", "k": "Glue#XRL.World.Parts/Physics.cs:CheckHP/2@label", "src": ["XRL.World.Parts/Physics.cs:4489"]}
+{"at": "log", "en": "&K=a= steps =b=", "k": "Glue#XRL.World.Parts/PlayerDanceRitual.cs:ExecuteMove/1@log", "src": ["XRL.World.Parts/PlayerDanceRitual.cs:116"]}
+{"at": "name", "en": "Deactivate =a=", "k": "Glue#XRL.World.Parts/PowerSwitch.cs:SetUpActivatedAbility/1@name", "src": ["XRL.World.Parts/PowerSwitch.cs:594", "XRL.World.Parts/PowerSwitch.cs:609", "XRL.World.Parts/PowerSwitch.cs:626"]}
+{"at": "name", "en": "Activate =a=", "k": "Glue#XRL.World.Parts/PowerSwitch.cs:SetUpActivatedAbility/2@name", "src": ["XRL.World.Parts/PowerSwitch.cs:594", "XRL.World.Parts/PowerSwitch.cs:609", "XRL.World.Parts/PowerSwitch.cs:626"]}
+{"at": "log", "en": "=a= =v:reclaim= =b=.", "k": "Glue#XRL.World.Parts/ReclamationCist.cs:PerformReclamationOf/1@log", "src": ["XRL.World.Parts/ReclamationCist.cs:58"]}
+{"at": "log", "en": "=a= =v:repair= =b=.", "k": "Glue#XRL.World.Parts/RepairBay.cs:ProcessItem/1@log", "src": ["XRL.World.Parts/RepairBay.cs:55"]}
+{"at": "log", "en": "=a= =v:open=.", "k": "Glue#XRL.World.Parts/ReshephsCrypt.cs:FireEvent/1@log", "src": ["XRL.World.Parts/ReshephsCrypt.cs:50"]}
+{"at": "log", "en": "=a= =v:stare=.", "k": "Glue#XRL.World.Parts/RunOver.cs:HandleEvent/2@log", "src": ["XRL.World.Parts/RunOver.cs:82"]}
+{"at": "log", "en": "=a= =v:charge=!", "k": "Glue#XRL.World.Parts/RunOver.cs:PerformCharge/1@log", "src": ["XRL.World.Parts/RunOver.cs:213"]}
+{"at": "name", "en": "{{R|=a=}} the", "k": "Glue#XRL.World.Parts/SmartItem.cs:HandleEvent/1@name", "src": ["XRL.World.Parts/SmartItem.cs:62"]}
+{"at": "log", "en": "=a= =v:apply= =b=.", "k": "Glue#XRL.World.Parts/SphynxSalt_Tonic_Applicator.cs:FireEvent/1@log", "src": ["XRL.World.Parts/SphynxSalt_Tonic_Applicator.cs:78", "XRL.World.Parts/Tonic.cs:199"]}
+{"at": "log", "en": "=a= =v:hiss=.", "k": "Glue#XRL.World.Parts/SpiralIron.cs:PressSpiralIron/1@log", "src": ["XRL.World.Parts/SpiralIron.cs:42"]}
+{"at": "popup", "en": "=a= =v:hiss=.", "k": "Glue#XRL.World.Parts/SpiralIron.cs:PressSpiralIron/2@popup", "src": ["XRL.World.Parts/SpiralIron.cs:42"]}
+{"at": "log", "en": "=a= =v:fall= =b= =c=.", "k": "Glue#XRL.World.Parts/StairsDown.cs:CheckPullDown/1@log", "src": ["XRL.World.Parts/StairsDown.cs:392"]}
+{"at": "log", "en": "=a= =v:consume= =b=.", "k": "Glue#XRL.World.Parts/Sweeper.cs:FireEvent/1@log", "src": ["XRL.World.Parts/Sweeper.cs:23"]}
+{"at": "log", "en": "=a= =v:snag= =b's= =c=!", "k": "Glue#XRL.World.Parts/ThiefBot.cs:FireEvent/2@log", "src": ["XRL.World.Parts/ThiefBot.cs:70"]}
+{"at": "name", "en": "{{y|[{{R|=n#= sec}}]}}", "k": "Glue#XRL.World.Parts/Tinkering_Mine.cs:HandleEvent/2@name", "src": ["XRL.World.Parts/Tinkering_Mine.cs:256"]}
+{"at": "log", "en": "=a= =v:arm= =b=.", "k": "Glue#XRL.World.Parts/Tinkering_Mine.cs:AttemptArm/1@log", "src": ["XRL.World.Parts/Tinkering_Mine.cs:556"]}
+{"at": "log", "en": "=a= =v:disarm= =b=.", "k": "Glue#XRL.World.Parts/Tinkering_Mine.cs:AttemptDisarm/3@log", "src": ["XRL.World.Parts/Tinkering_Mine.cs:720"]}
+{"at": "popup", "en": "=a= broken...", "k": "Glue#XRL.World.Parts/Tonic.cs:HandleEvent/3@popup", "src": ["XRL.World.Parts/Tonic.cs:104", "XRL.World.Parts/Tonic.cs:220"]}
+{"at": "popup", "en": "=a= rusted...", "k": "Glue#XRL.World.Parts/Tonic.cs:HandleEvent/4@popup", "src": ["XRL.World.Parts/Tonic.cs:109", "XRL.World.Parts/Tonic.cs:224"]}
+{"at": "log", "en": "=a= =v:eat= =b=.", "k": "Glue#XRL.World.Parts/Tonic.cs:HandleEvent/5@log", "src": ["XRL.World.Parts/Tonic.cs:199"]}
+{"at": "label", "en": "Apply =a=", "k": "Glue#XRL.World.Parts/Tonic.cs:HandleEvent/9@label", "src": ["XRL.World.Parts/Tonic.cs:234"]}
+{"at": "log", "en": "=a= =v:read= =b=.", "k": "Glue#XRL.World.Parts/TrainingBook.cs:HandleEvent/4@log", "src": ["XRL.World.Parts/TrainingBook.cs:99"]}
+{"at": "popup", "en": "You =a= =b=.", "k": "Glue#XRL.World.Parts/Windup.cs:HandleEvent/3@popup", "src": ["XRL.World.Parts/Windup.cs:126"]}
+{"at": "log", "en": "=a= =v:gain= =b=.", "k": "Glue#XRL.World.Units/GameObjectBaetylUnit.cs:GiveRewards/1@log", "src": ["XRL.World.Units/GameObjectBaetylUnit.cs:67"]}
+{"at": "log", "en": "=a= =v:overheat=!", "k": "Glue#XRL.World/ChargeUsedEvent.cs:Send/1@log", "src": ["XRL.World/ChargeUsedEvent.cs:95"]}
+{"at": "popup", "en": "=a= {{Y|[allowed]}}", "k": "Glue#XRL.World/GameObject.cs:ChangeCompanionAbilityUse/4@popup", "src": ["XRL.World/GameObject.cs:15584"]}
+{"at": "popup", "en": "=a= {{K|[forbidden]}}", "k": "Glue#XRL.World/GameObject.cs:ChangeCompanionAbilityUse/5@popup", "src": ["XRL.World/GameObject.cs:15584"]}
+{"at": "log", "en": "=a= =v:die=!", "k": "Glue#XRL.World/GameObject.cs:Die/2@log", "src": ["XRL.World/GameObject.cs:15759", "XRL.World/GameObject.cs:15771"]}
+{"at": "popup", "en": "=a= =v:die=!", "k": "Glue#XRL.World/GameObject.cs:Die/3@popup", "src": ["XRL.World/GameObject.cs:15759", "XRL.World/GameObject.cs:15771"]}
+{"at": "log", "en": "=a= =v:hit= =b=!", "k": "Glue#XRL.World/GameObject.cs:PerformThrow/2@log", "src": ["XRL.World/GameObject.cs:16207"]}
+{"at": "popup", "en": "You realize =a==b= =c=!", "k": "Glue#XRL.World/IExamineEvent.cs:ProcessIdentify/2@popup", "src": ["XRL.World/IExamineEvent.cs:77"]}
+{"at": "label", "en": "Fabricating =a==n#=...", "k": "Glue#XRL/PopulationManager.cs:RequireSemanticTables/1@label", "src": ["XRL/PopulationManager.cs:1205"]}
+{"at": "log", "en": "=a=[ critically:crit] =v:hit=[ for =n#= damage:damage]", "k": "Glue#XRL.World.Parts/Combat.cs:MeleeAttackWithWeaponInternal/9004@log", "src": ["XRL.World.Parts/Combat.cs:1476", "XRL.World.Parts/Combat.cs:1445", "XRL.World.Parts/Combat.cs:1450", "XRL.World.Parts/Combat.cs:1459"]}
+{"at": "desc", "en": "=n#= MA", "k": "Glue#XRL.World.Parts/Armor.cs:DescribeBonus/9105@desc", "src": ["XRL.World.Parts/Armor.cs:550", "XRL.World.Parts/Armor.cs:656"]}
+{"at": "desc", "en": "=n#= Strength", "k": "Glue#XRL.World.Parts/Armor.cs:DescribeBonus/9106@desc", "src": ["XRL.World.Parts/Armor.cs:551", "XRL.World.Parts/Armor.cs:656"]}
+{"at": "desc", "en": "=n#= Agility", "k": "Glue#XRL.World.Parts/Armor.cs:DescribeBonus/9107@desc", "src": ["XRL.World.Parts/Armor.cs:552", "XRL.World.Parts/Armor.cs:656"]}
+{"at": "name", "en": "piloting =a=", "k": "Glue#XRL.World.Effects/Piloting.cs:Piloting/9102@name", "src": ["XRL.World.Effects/Piloting.cs:33"]}
+{"at": "label", "en": " Credits: =n#= ", "k": "Glue#XRL.UI/CyberneticsScreen.cs:BeforeRender/9102@label", "src": ["XRL.UI/CyberneticsScreen.cs:14"]}
+{"at": "label", "en": "  {{K|=a=) =b= [disabled]}}[ {{Y|<{{w|=key=}}>}}:bind]", "k": "Glue#XRL.UI/AbilityManager.cs:Show/9101@label", "src": ["XRL.UI/AbilityManager.cs:246"]}
+{"at": "label", "en": "  =a=) =b= [{{W|attack}}][ {{Y|<{{w|=key=}}>}}:bind]", "k": "Glue#XRL.UI/AbilityManager.cs:Show/9107@label", "src": ["XRL.UI/AbilityManager.cs:256"]}
+{"at": "desc", "en": "=n#= AV.", "k": "Glue#XRL.World.Effects/Engulfed.cs:GetDetails/9101@desc", "src": ["XRL.World.Effects/Engulfed.cs:75"]}

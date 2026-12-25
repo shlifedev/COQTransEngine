@@ -1,0 +1,50 @@
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageReduction Inclusive|Provides =min.range#max=% of resistance to some forms of mental intrusion.@#", "h": "f5d2de087a", "ko": "일부 정신 침투에 =min.range#max=%의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageReduction All|Provides =min.range#max=% of resistance to mental intrusion.@#", "h": "17b0b58068", "ko": "정신 침투에 =min.range#max=%의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageReduction Exclusive|Provides =min.range#max=% of resistance to most forms of mental intrusion.@#", "h": "25c4ee0f2c", "ko": "대부분의 정신 침투에 =min.range#max=%의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageIncrease Inclusive|Causes =min.range: to #max=%  of vulnerability to some forms of mental intrusion.@#", "h": "ba7d2cb065", "ko": "일부 정신 침투에 =min.range:에서 #max=% 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageIncrease All|Causes =min.range: to #max=%  of vulnerability to mental intrusion.@#", "h": "b66758c8f2", "ko": "정신 침투에 =min.range:에서 #max=% 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageIncrease Exclusive|Causes =min.range: to #max=%  of vulnerability to most forms of mental intrusion.@#", "h": "df97b22c2d", "ko": "대부분의 정신 침투에 =min.range:에서 #max=% 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageRandom Inclusive|Confers =min.range: to #max=%  of resistance/vulnerability to some forms of mental intrusion.@#", "h": "7a70516443", "ko": "일부 정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageRandom All|Confers =min.range: to #max=%  of resistance/vulnerability to mental intrusion.@#", "h": "3bb5075d09", "ko": "정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix PercentageRandom Exclusive|Confers =min.range: to #max=%  of resistance/vulnerability to most forms of mental intrusion.@#", "h": "f3bec7e01b", "ko": "대부분의 정신 침투에 =min.range:에서 #max=%의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearReduction Inclusive|Provides =min.range#max= =number.isplural:points:point= of resistance to some forms of mental intrusion.@#", "h": "3c391e5590", "ko": "일부 정신 침투에 =min.range#max=포인트의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearReduction All|Provides =min.range#max= =number.isplural:points:point= of resistance to mental intrusion.@#", "h": "8a7cb981f2", "ko": "정신 침투에 =min.range#max=포인트의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearReduction Exclusive|Provides =min.range#max= =number.isplural:points:point= of resistance to most forms of mental intrusion.@#", "h": "381eb946f8", "ko": "대부분의 정신 침투에 =min.range#max=포인트의 저항이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearIncrease Inclusive|Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to some forms of mental intrusion.@#", "h": "c8dca620a1", "ko": "일부 정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearIncrease All|Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to mental intrusion.@#", "h": "dfcbaccc43", "ko": "정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearIncrease Exclusive|Causes =min.range: to #max= =number.isplural:points:point= of vulnerability to most forms of mental intrusion.@#", "h": "d91c19b22c", "ko": "대부분의 정신 침투에 =min.range:에서 #max=포인트만큼 취약해진다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearRandom Inclusive|Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to some forms of mental intrusion.@#", "h": "b6b7edda40", "ko": "일부 정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearRandom All|Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to mental intrusion.@#", "h": "19558d9853", "ko": "정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#MentalScreen RulesPostfix LinearRandom Exclusive|Confers =min.range: to #max= =number.isplural:points:point= of resistance/vulnerability to most forms of mental intrusion.@#", "h": "41821e1c12", "ko": "대부분의 정신 침투에 =min.range:에서 #max=포인트의 저항/취약성이 생긴다."}
+{"k": "StringsExtra#ModTimereaver Description|Timereaver: This weapon has =chance.a.number=% chance to stop time for two turns when =subject.they= =subject.verb:hit=.@#", "h": "8b13eac0e5", "ko": "시간 약탈: 이 무기는 명중 시 =chance.number=% 확률로 2턴 동안 시간을 멈춘다."}
+{"k": "StringsExtra#SkillOnEquip Short Description Rules Text|Grants you =skillName=.@#", "h": "ded68085c7", "ko": "=skillName|을= 얻는다."}
+{"k": "StringsExtra#ModImprovedHobble Description|Your Hobble cooldown is reduced by 5 rounds.@#", "h": "ac9110759f", "ko": "발목 베기의 재사용 대기시간이 5라운드 줄어든다."}
+{"k": "StringsExtra#InventoryItemConvertor VerbedAnObject WithList|=subject.Does#verb= =object.a.name= =preposition= =all.andList=.@#", "h": "b21d53c31f", "ko": "=subject.name|이= =object.name|을= =all.andList|로= 변환했다."}
+{"k": "StringsExtra#InventoryItemConvertor VerbedAnObject|=subject.Does#verb= =object.a.name= =preposition= =something.a.name=.@#", "h": "4175bf78ce", "ko": "=subject.name|이= =object.name|을= =something.name|로= 변환했다."}
+{"k": "StringsExtra#ModImprovedBludgeon Description|Your chance to Bludgeon is doubled.@#", "h": "60cc3c54bf", "ko": "후려치기 확률이 두 배가 된다."}
+{"k": "StringsExtra#ModImprovedBerserk Description|Your blood frenzies last twice as long.@#", "h": "b18958123c", "ko": "피의 광란이 두 배 오래 지속된다."}
+{"k": "StringsExtra#ModSirocco Description|Sirocco: Drains 1 Toughness from any organic target this weapon damages for 3-4 turns.@#", "h": "982b8a0680", "ko": "시로코: 이 무기로 피해를 입힌 유기체 대상의 건강을 3-4턴 동안 1 빼앗는다."}
+{"k": "StringsExtra#UrbanCamouflage Description|Urban camouflage: This item grants the wearer +=level= DV near trash and furniture.@#", "h": "9172bf2e50", "ko": "도시 위장: 착용하면 쓰레기와 가구 근처에서 +=level= DV를 얻는다."}
+{"k": "StringsExtra#ModWeightless Display Adjective|{{y-K sequence|weightless}}@#", "h": "6fb9f2d2cd", "ko": "{{y-K sequence|무중력}}"}
+{"k": "StringsExtra#ModWeightless Description|Weightless: This item weighs nothing.@#", "h": "f5354173ce", "ko": "무중력: 이 물건은 무게가 전혀 나가지 않는다."}
+{"k": "StringsExtra#TrembleEarthquakes|The ground shakes violently!@#", "h": "2e938d67a0", "ko": "땅이 격렬하게 흔들렸다!"}
+{"k": "StringsExtra#TrembleEarthquakes|The ground shakes violently and loose rock falls from the ceiling!@#", "h": "3c49ca3489", "ko": "땅이 격렬하게 흔들리며 천장에서 헐거운 바위가 떨어졌다!"}
+{"k": "StringsExtra#DefensiveStasisGenerator Default AppearVerb|appear@#", "h": "910f17dc52", "ko": "나타났다"}
+{"k": "StringsExtra#DefensiveStasisGenerator Appear Message|=subject.A.name= =subject.verb#appearVerb= =appearExtra==endmark=@#", "h": "8bb52ea248", "ko": "=subject.name|이= =appearExtra= 나타났다=endmark="}
+{"k": "StringsExtra#ModCamo Display Adjective|{{camouflage|camo}}@#", "h": "2a254cc8a2", "ko": "{{camouflage|위장}}"}
+{"k": "StringsExtra#ModCamo Physical Description|=subject.It.does:are= covered in mottled green, brown, gray, and black markings.@#", "h": "00c5a21b23", "ko": "녹색, 갈색, 회색, 검은색 얼룩무늬로 덮여 있다."}
+{"k": "StringsExtra#ModCamo Description|Camo: This item provides camouflage in foliage.@#", "h": "10bdf9f4f9", "ko": "위장: 착용하면 수풀 속에서 위장 효과를 얻는다."}
+{"k": "StringsExtra#ModUrbanCamo Display Adjective|{{urban camouflage|urban camo}}@#", "h": "c53bf7dd9d", "ko": "{{urban camouflage|도시 위장}}"}
+{"k": "StringsExtra#ModUrbanCamo Physical Description|=subject.It.does:are= covered in mottled gray, white and black markings.@#", "h": "fb5146eb59", "ko": "회색, 흰색, 검은색 얼룩무늬로 덮여 있다."}
+{"k": "StringsExtra#ModUrbanCamo Description|Urban camo: This item provides camouflage in urban environments.@#", "h": "8e06684ea2", "ko": "도시 위장: 착용하면 도시 환경에서 위장 효과를 얻는다."}
+{"k": "StringsExtra#FoilageCamouflage Description|Foliage camouflage: This item grants the wearer +=level= DV in foliage.@#", "h": "d5d8d021c6", "ko": "수풀 위장: 착용하면 수풀 속에서 +=level= DV를 얻는다."}
+{"k": "StringsExtra#ShadingPart ShortDescription|Severity of heating effects reduced by =amount=%. Heat damage reduced by =amount=%.@#", "h": "2084f832ae", "ko": "가열 효과가 =amount=% 약해진다. 열 피해가 =amount=% 감소한다."}
+{"k": "StringsExtra#Core Popup World Seed Copy Message|World seed copied to your clipboard.@#", "h": "b128d044a9", "ko": "세계 시드가 클립보드에 복사되었다."}
+{"k": "StringsExtra#ModTimereaver Techscanning NameForStatus|TimelikeManifoldResonator@#", "h": "424a7dd34a", "ko": "시간꼴 다양체 공명기"}
+{"k": "StringsExtra#ModImprovedHobble Techscanning NameForStatus|ImprovedHobble@#", "h": "a22de411dc", "ko": "향상된 다리 베기"}
+{"k": "StringsExtra#InventoryItemConvertor NameForStatus Techscanning|ConversionSystems@#", "h": "543c713ed2", "ko": "변환 시스템"}
+{"k": "StringsExtra#ModImprovedBludgeon Techscanning NameForStatus|ImprovedBludgeon@#", "h": "327cfc6d92", "ko": "향상된 후려치기"}
+{"k": "StringsExtra#ModImprovedBerserk Techscanning NameForStatus|ImprovedBerserk@#", "h": "4fefbcf9cb", "ko": "향상된 광폭화"}
+{"k": "StringsExtra#ModSirocco Techscanning NameForStatus|Sirocco@#", "h": "28d54f8c74", "ko": "시로코"}
+{"k": "StringsExtra#ModWeightless Techscanning NameForStatus|Weightless@#", "h": "64cf2c3855", "ko": "무중력"}
+{"k": "StringsExtra#Waldopack Techscanning NameForStatus|ServoSystems@#", "h": "1524df2ac4", "ko": "서보 시스템"}

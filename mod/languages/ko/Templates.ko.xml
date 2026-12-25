@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<templates Lang="ko" Encoding="utf-8">
+  <statDefaultUnit Name="Cooldown" Unit="턴" />
+  <statDefaultUnit Name="Duration" Unit="턴" />
+</templates>

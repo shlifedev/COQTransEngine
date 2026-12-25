@@ -1,0 +1,1866 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="GritGateCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="통신 패널" />
+    <part Name="Description" Short="금속 덧살이 양방향 스피커의 소리를 고르게 흩뿌린다. 아래쪽 모서리에는 작은 버튼이 하나 튀어나와 있다." />
+    <part Name="ChargeSink" NameForStatus="인터콤" />
+  </object>
+  <object Name="GritGateMainframeRoomCommPanel" Load="Merge">
+    <part Name="Render" DisplayName="통신 패널" />
+    <part Name="Description" Short="금속 덧살이 양방향 스피커의 소리를 고르게 흩뿌린다. 아래쪽 모서리에는 작은 버튼이 하나 튀어나와 있다." />
+    <part Name="ChargeSink" NameForStatus="인터콤" />
+  </object>
+  <object Name="Bell of Rest" Load="Merge">
+    <part Name="Render" DisplayName="안식의 종" />
+  </object>
+  <object Name="Switch" Load="Merge">
+    <part Name="Render" DisplayName="스위치" />
+  </object>
+  <object Name="DoorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="조작 스위치" />
+    <part Name="Description" Short="낙서가 갈겨진 직사각형 금속판 위로 버튼 두 개가 세로로 나란히 박혀 있다." />
+  </object>
+  <object Name="ElevatorSwitch" Load="Merge">
+    <part Name="Render" DisplayName="조작 스위치" />
+    <part Name="Description" Short="낙서가 갈겨진 직사각형 금속판 위로 버튼 두 개가 세로로 나란히 박혀 있다." />
+  </object>
+  <object Name="TempleSwitch" Load="Merge">
+    <part Name="Render" DisplayName="조작 스위치" />
+    <part Name="Description" Short="낙서가 갈겨진 직사각형 금속판 한가운데에 버튼 하나가 외롭게 박혀 있다." />
+  </object>
+  <object Name="Platform" Load="Merge">
+    <part Name="Render" DisplayName="크롬 발판" />
+    <part Name="Description" Short="검은 격자 금속 발판 위로 세월의 먼지가 풀밭처럼 깔려 있다. 아주 작은 생명체가 남긴 자국이 얼기설기 교차해 있다." />
+  </object>
+  <object Name="StiltWell" Load="Merge">
+    <part Name="Description" Short="검은 대리석 우물의 아가리 둘레에 교화 이후의 화려함을 담은 스핑크스 장면이 금빛 음각 부조로 늘어서 있다. 밝은 석맥의 무늬가 눈을 찌를 듯 선명하지만, 우물 아래로 내려갈수록 별 없는 심연 속으로 물러난다." />
+    <part Name="Render" DisplayName="성스러운 우물" />
+  </object>
+  <object Name="Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+    <part Name="Description" Short="매끈한 담청색 대리석은 홀로그램 빛이 단단한 바위로 녹아 굳은 듯 보인다. 가장자리와 모서리는 금으로 둘렀다." />
+  </object>
+  <object Name="NW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="N Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="NE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="W Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="W1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="W2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="W3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="E1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="E2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="E3 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="S1 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="S2 Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="E Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="SW Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="SE Marble Dais" Load="Merge">
+    <part Name="Render" DisplayName="대리석 단상" />
+  </object>
+  <object Name="Archway" Load="Merge">
+    <part Name="Render" DisplayName="아치길" />
+    <part Name="Description" Short="돌을 겹겹이 쌓아 올린 열린 통로다." />
+  </object>
+  <object Name="Door" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="점판암 문짝에는 세월이 남긴 손자국이 배어 있고, 경첩 윗부분에서는 녹가루가 둥글게 벗겨져 내린다. 그럼에도 이 문은 '안'과 '밖'을 가르는 고집스러운 주장을 굽히지 않는다." />
+    <tag Name="HeroNameTitleDescriptor" Value="반쯤 열린,닫힌,잠긴,한 번 두드려진,열린,세 번 두드려진,두 번 두드려진,두드릴 수 없는,두드려지지 않은,잠금 풀린" />
+    <xtagTextFragments Skin="판" PoeticFeatures="고운 쇠시리,기름칠한 경첩,손을 부르는 손잡이" />
+    <tag Name="QuestableVerb" Value="을 열기,을 닫기" />
+  </object>
+  <object Name="Windowed Door" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="이 문의 지나온 어느 순간, 안의 거주민이 호기심에 의지를 풀어내어 경계 너머를 내다볼 구멍을 냈다." />
+  </object>
+  <object Name="Striped Door" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다." />
+  </object>
+  <object Name="Wavy Door" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="코사인 톱으로 자른 금속을 정밀하게 용접해 강철 틀에 끼워 넣었다. 잠금장치 쪽 세로대에는 크롬을 덧대었다." />
+  </object>
+  <object Name="Metal Door" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있고, 한가운데에는 미닫이 판이 잘려 나 있다." />
+  </object>
+  <object Name="Double Door" Load="Merge">
+    <part Name="Description" Short="점판암 문짝 둘에는 세월이 남긴 손자국이 배어 있고, 모든 경첩 윗부분에서는 녹가루가 둥글게 벗겨져 내린다. 그럼에도 두 문은 '안'과 '밖'을 가르는 고집스러운 주장을 굽히지 않는다." />
+  </object>
+  <object Name="Double Windowed Door" Load="Merge">
+    <part Name="Description" Short="이 양문의 지나온 어느 순간, 안의 거주민이 호기심에 의지를 풀어내어 경계 너머를 내다볼 구멍을 냈다." />
+  </object>
+  <object Name="Double Striped Door N" Load="Merge">
+    <part Name="Description" Short="가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다." />
+  </object>
+  <object Name="Double Striped Door S" Load="Merge">
+    <part Name="Description" Short="가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다." />
+  </object>
+  <object Name="Double Striped Door E" Load="Merge">
+    <part Name="Description" Short="가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다." />
+  </object>
+  <object Name="Double Striped Door W" Load="Merge">
+    <part Name="Description" Short="가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다." />
+  </object>
+  <object Name="BaseDoubleWavyDoor" Load="Merge">
+    <part Name="Description" Short="코사인 톱으로 자른 금속을 정밀하게 용접해 두 짝 너비의 강철 틀에 끼워 넣었다. 잠금장치 쪽 세로대에는 크롬을 덧대었다." />
+  </object>
+  <object Name="BaseDoubleMetalDoor" Load="Merge">
+    <part Name="Description" Short="홈이 파인 금속판 두 장이 양문 출입구 아치에 꼭 맞게 끼워져 있고, 각 판의 한가운데에는 미닫이 판이 잘려 나 있다." />
+  </object>
+  <object Name="Glass Door" Load="Merge">
+    <part Name="Render" DisplayName="유리문" />
+    <part Name="Description" Short="속이 비치고 매끈하게 연마한 유리판이 미닫이 레일에 끼워져 있다." />
+  </object>
+  <object Name="Tinted Glass Door W" Load="Merge">
+    <part Name="Render" DisplayName="색유리문" />
+    <part Name="Description" Short="투명한 유리판 한 장이다." />
+  </object>
+  <object Name="Tinted Glass Door E" Load="Merge">
+    <part Name="Render" DisplayName="색유리문" />
+    <part Name="Description" Short="연마한 유리판을 어둡게 서리 낀 듯 처리해 미닫이 레일에 끼워 넣었다." />
+  </object>
+  <object Name="Security Door" Load="Merge">
+    <part Name="Render" DisplayName="보안문" />
+    <part Name="Description" Short="홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있고, 한가운데에는 미닫이 판이 움푹 들어가 자리 잡았다. 그 판에는 열쇠 카드 모양의 홈이 찍혀 있다." />
+  </object>
+  <object Name="Fused Security Door" Load="Merge">
+    <part Name="Render" DisplayName="융착된 보안문" />
+    <part Name="Description" Short="홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있다. 경첩과 레일이 녹아내려 벽 틀에 들러붙어 굳었다." />
+  </object>
+  <object Name="Troll Door" Load="Merge">
+    <part Name="Render" DisplayName="축 늘어진 금속문" />
+  </object>
+  <object Name="Troll Door 1" Load="Merge">
+    <part Name="Description" Short="구리빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다." />
+  </object>
+  <object Name="Troll Door 2" Load="Merge">
+    <part Name="Description" Short="은빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다." />
+  </object>
+  <object Name="Troll Door 3" Load="Merge">
+    <part Name="Description" Short="금빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다." />
+  </object>
+  <object Name="Door_GritGateRank1" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+  </object>
+  <object Name="Door_GritGateRank2" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+  </object>
+  <object Name="Death Gate W" Load="Merge">
+    <part Name="Render" DisplayName="죽음의 문" />
+    <part Name="Description" Short="녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 서정적인 죽음이 고부조로 새겨져 있다. 사슬로 엮은 쇠줄이 뒤집힌 피라미드를 들어 올려 석회화된 마을과 기체의 불길, 염수의 궁륭 사이를 가로지른다. 해골 하프 연주자들이 띠장식을 따라 어슬렁거리고, 처마돌림 위에서는 염소가 구리 뼈를 씹고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Death Gate E" Load="Merge">
+    <part Name="Render" DisplayName="죽음의 문" />
+    <part Name="Description" Short="녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 서정적인 죽음이 고부조로 새겨져 있다. 사슬로 엮은 쇠줄이 뒤집힌 피라미드를 들어 올려 석회화된 마을과 기체의 불길, 염수의 궁륭 사이를 가로지른다. 해골 하프 연주자들이 띠장식을 따라 어슬렁거리고, 처마돌림 위에서는 염소가 구리 뼈를 씹고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Life Gate W" Load="Merge">
+    <part Name="Render" DisplayName="생명의 문" />
+    <part Name="Description" Short="녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 생명의 연극이 고부조로 새겨져 있다. 야자 잎사귀가 피라미드를 별빛 띠가 드리운 하늘로 들어 올리고, 물이 오이노코에의 아가리 너머로 쏟아진다. 연인이 띠장식을 가로질러 함께 멍에를 메고 있으며, 처마돌림 위에서는 염소가 구리 먹이를 되새김질하고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Life Gate E" Load="Merge">
+    <part Name="Render" DisplayName="생명의 문" />
+    <part Name="Description" Short="녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 생명의 연극이 고부조로 새겨져 있다. 야자 잎사귀가 피라미드를 별빛 띠가 드리운 하늘로 들어 올리고, 물이 오이노코에의 아가리 너머로 쏟아진다. 연인이 띠장식을 가로질러 함께 멍에를 메고 있으며, 처마돌림 위에서는 염소가 구리 먹이를 되새김질하고 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Crypt Door" Load="Merge">
+    <part Name="Render" DisplayName="현판이 달린 화려한 새김 무늬 대리석문" />
+    <part Name="Description" Short="밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다." />
+  </object>
+  <object Name="Crypt Double Door N" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다." />
+  </object>
+  <object Name="Crypt Double Door S" Load="Merge">
+    <part Name="Render" DisplayName="문" />
+    <part Name="Description" Short="밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다." />
+  </object>
+  <object Name="Brightsheol Gate W" Load="Merge">
+    <part Name="Render" DisplayName="브라이트셰올로 통하는 대문" />
+  </object>
+  <object Name="Brightsheol Gate E" Load="Merge">
+    <part Name="Render" DisplayName="브라이트셰올로 통하는 대문" />
+  </object>
+  <object Name="Recoming Nook Door" Load="Merge">
+    <part Name="Render" DisplayName="현판이 달린 화려한 새김 무늬 대리석문" />
+    <part Name="Description" Short="밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다." />
+  </object>
+  <object Name="Brinestalk Gate" Load="Merge">
+    <part Name="Render" DisplayName="소금대 대문" />
+    <part Name="Description" Short="소금대를 깎아 말뚝살로 만들고, 철제 빗장이 달린 가로대에 세워 두었다." />
+  </object>
+  <object Name="Iron Gate" Load="Merge">
+    <part Name="Render" DisplayName="철제 대문" />
+    <part Name="Description" Short="철제 말뚝살이 빗장 달린 가로대에 세워져 있다." />
+  </object>
+  <object Name="PowerLine" Load="Merge">
+    <part Name="Render" DisplayName="전력선" />
+    <part Name="Description" Short="구리, 알루미늄, 유리 섬유를 둥글게 말아 전기 도관으로 만들었다." />
+  </object>
+  <object Name="HeavyPowerLine" Load="Merge">
+    <part Name="Render" DisplayName="고전압 전력선" />
+    <part Name="Description" Short="구리, 탄소, 유리 섬유를 둥글게 말아 튼튼한 전기 도관으로 만들었다." />
+  </object>
+  <object Name="GlassHydraulicPipe" Load="Merge">
+    <part Name="Render" DisplayName="유리 유압관" />
+    <part Name="Description" Short="유리를 불어 기계의 동맥으로 만들었다." />
+  </object>
+  <object Name="YdFreeholdGlassHydraulicPipe1" Load="Merge">
+    <part Name="Description" Short="유리를 불어 기계의 동맥으로 만들고, 우라늄으로 이온 착색해 형광 연두빛으로 물들였다." />
+  </object>
+  <object Name="WoodenMechanicalTransmission" Load="Merge">
+    <part Name="Render" DisplayName="목제 기계장치" />
+    <part Name="Description" Short="나무를 깎아 매끈한 원통형 축으로 다듬은 뒤, 기어박스 안에 맞춰 넣어 움직임을 끊김 없이 전달한다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="HighTechInstallation" Load="Merge">
+    <xtagTextFragments Skin="기계 장치" PoeticFeatures="우뚝한 키,기계다운 자세,박자 맞춰 울리는 배관" />
+  </object>
+  <object Name="Wooden Wind Turbine" Load="Merge">
+    <part Name="Render" DisplayName="{{w|목제}} 풍력 터빈" />
+    <part Name="Description" Short="돛천이 소금물에 절인 나무 팔에 단단히 매여 있어, 바람의 노래에 따라 돌며 중앙 축을 회전시킨다." />
+    <part Name="Circuitry" NameForStatus="기어박스" />
+    <tag Name="HeroNameTitleDescriptor" Value="순환하는,너그러운,회전하는,날개 달린" />
+    <tag Name="HeroNameTitleClientele" Value="제분업자" />
+  </object>
+  <object Name="Millstone" Load="Merge">
+    <part Name="Render" DisplayName="맷돌" />
+    <part Name="Description" Short="옛것의 껍데기가 박혀 굴빛 회색을 띠고 구멍이 송송 뚫린 석회암 원반이 세로로 맞대어 세워져 있다. 두 원반이 서로 맞물려 돌며 섬유질 곡물을 갈아 가루로 만든다." />
+    <tag Name="HeroNameTitleDescriptor" Value="제분자,분쇄자,공급자" />
+    <tag Name="HeroNameTitleClientele" Value="요리사,조리사,곡물,배고픈 자" />
+  </object>
+  <object Name="Wooden Water Wheel" Load="Merge">
+    <part Name="Render" DisplayName="{{w|목제}} 물레방아" />
+    <part Name="Description" Short="물썩음으로 검게 변한 나무 노가 졸졸 흐르는 시냇물의 힘을 받아, 바퀴를 수 세기의 느린 움직임으로 돌린다." />
+    <part Name="Circuitry" NameForStatus="기어박스" />
+    <tag Name="HeroNameTitleDescriptor" Value="순환하는,너그러운,수력의,아낌없는,헤픈,보충자,회전자" />
+    <tag Name="HeroNameTitleClientele" Value="태엽장치,기술자,제분업자" />
+  </object>
+  <object Name="Powered Orrery" Load="Merge">
+    <part Name="Render" DisplayName="동력식 혼천의" />
+    <part Name="ChargeSink" NameForStatus="서보 모터" />
+  </object>
+  <object Name="Kiln" Load="Merge">
+    <part Name="Render" DisplayName="가마" />
+    <part Name="Description" Short="윤이 나는 강철 외피가 연기 피어오르는 화덕을 감싸고 있다. 온갖 재료가 남긴 그을음 자국이 옆면에 두껍게 눌어붙어 있다." />
+    <part Name="ChargeSink" NameForStatus="가열 장치" />
+  </object>
+  <object Name="Electric Generator" Load="Merge">
+    <part Name="Render" DisplayName="전기 발전기" />
+    <part Name="Description" Short="외피에 싸인 회전자에 손크랭크로 전하를 불어넣고 태양열로 이를 보탠다. 흠집 난 금속 표면이 지면의 주파수에 맞춰 진동한다." />
+    <tag Name="HeroNameTitleDescriptor" Value="너그러운,아낌없는,초소형 별,풍족한,강력한,헤픈,보충자" />
+    <tag Name="HeroNameTitleClientele" Value="가전기기,에너지 전지,전력망,고갈된 자,접속구를 단 자,전력에 굶주린 자,땜장이" />
+  </object>
+  <object Name="Induction Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="유도식 충전소" />
+    <part Name="Description" Short="코르크 패드 아래에 유도 코일이 뿌리내려 있어, 전력이 전지 셀로 전달된다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="가우스식,유도하는,강력한,보충자,복원자" />
+    <tag Name="HeroNameTitleClientele" Value="에너지 전지,고갈된 자,레이저 뇌를 품은 자,전력에 굶주린 자,땜장이" />
+  </object>
+  <object Name="Hydraulic Irrigator" Load="Merge">
+    <part Name="Render" DisplayName="{{B|유압식}} 관개기" />
+    <part Name="Description" Short="자화된 강철이 격막을 위로 밀어 올리면, 생명의 물이 크롬 관을 타고 목마른 식물에게 뿜어져 나간다." />
+    <part Name="RadiusEventSender" NameForStatus="관개 시스템" />
+    <part Name="ChargeSink" NameForStatus="서보 모터" />
+    <tag Name="HeroNameTitleDescriptor" Value="물기 어린,너그러운,아낌없는,양육하는,풍족한,물을 가져오는 자" />
+    <tag Name="HeroNameTitleClientele" Value="농작물,농부,식물,농장" />
+  </object>
+  <object Name="Clockthing_QGirl" Load="Merge">
+    <part Name="Render" DisplayName="{{M|큐 걸}} {{Y|진자}}가 달린 바라스룸 시계" />
+    <part Name="Description" Short="큐 걸이 이 바라스룸 시계의 낡은 진동자를 흔들진자로 바꿔 달았다. 이제 시간이 관측자에게서 하루에 몇 시간씩 속여 빼앗아 가던 틈이 고작 몇 분으로 줄어들었다." />
+    <part Name="ChargeSink" NameForStatus="서보 모터" />
+  </object>
+  <object Name="Hydraulic Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="유압식 황동 거품기계" />
+    <part Name="Description" Short="발명에 매진하다 보면 이따금 형태 없는 회색 거품이 필요할 때가 있다. 적어도 언젠가는 필요해질지도 모를 일이다. 그래서 어느 땜장이가 앞일을 내다보고 황동 거품기계를 발명해 두었다. 받침에는 이렇게 새겨져 있다. '거품은 잔뜩, 정작 필요할 때 거품이 없어 겪을지 모를 슬픔은 한 줌도 없이.'" />
+    <part Name="ChargeSink" NameForStatus="거품 장치" />
+  </object>
+  <object Name="Gas Burner" Load="Merge">
+    <part Name="Render" DisplayName="가스 버너" />
+    <part Name="Description" Short="가스가 호스를 타고 밀려 나와 불꽃으로 타오른다. 이슬이 호스 마디의 톱니에 결을 더한다." />
+    <part Name="ChargeSink" NameForStatus="점화 불꽃" />
+  </object>
+  <object Name="Powered Telescope" Load="Merge">
+    <part Name="Render" DisplayName="동력식 망원경" />
+    <part Name="ChargeSink" NameForStatus="서보 모터" />
+  </object>
+  <object Name="Rock Tumbler" Load="Merge">
+    <part Name="Render" DisplayName="암석 연마기" />
+    <part Name="Description" Short="동력 회전통의 안쪽 굴곡은 고무로 덧대어져 있다. 아래 칸에는 흑단빛 카바이드 연마 가루가 한 솥 담겨 언제든 갈아낼 채비를 마쳤다." />
+    <part Name="ItemConvertor" NameForStatus="연마" />
+  </object>
+  <object Name="Lathe" Load="Merge">
+    <part Name="Render" DisplayName="선반" />
+    <part Name="Description" Short="손바퀴와 주축이 돌아가며 물질을 깎아내어 세상에 나선과 둥근 물건을 선사한다. 아래 바닥에는 금속 가루가 쌓여 있다." />
+    <part Name="ChargeSink" NameForStatus="회전" />
+  </object>
+  <object Name="Solar Power Station" Load="Merge">
+    <part Name="Render" DisplayName="{{W|태양광}} 발전소" />
+    <part Name="Description" Short="광전 소자가 소켓에 끼워진 두 초승달 모양 판 위에 배열되어 있다. 최적의 범위를 찾아 회전하며 태양 에너지를 진공 외피에 싸인 플라이휠에 전달한다." />
+    <part Name="ChargeSink" NameForStatus="운동 손실 관리기" />
+    <tag Name="HeroNameTitleDescriptor" Value="햇볕 쬐는 자,굴광성의,광기전력의,풍족한,보충자" />
+    <tag Name="HeroNameTitleClientele" Value="가전기기,축전지,전력망,고갈된 자,접속구를 단 자,땜장이" />
+  </object>
+  <object Name="Solar Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="{{W|태양광}} {{c|양수장}}" />
+    <part Name="Description" Short="크롬 원통 둘레의 기초에 깔린 광전 소자가 햇빛을 모아들이고, 그 열로 물을 관 속으로 퍼 올려 사방으로 보낸다." />
+    <part Name="ChargeSink" NameForStatus="수압 손실 관리기" />
+    <tag Name="HeroNameTitleDescriptor" Value="림프의,흐르는,보충자,햇볕 쬐는 자,굴광성의,광기전력의,풍족한" />
+    <tag Name="HeroNameTitleClientele" Value="유압장치,흐름,유체,땜장이" />
+  </object>
+  <object Name="Food Processor" Load="Merge">
+    <part Name="Render" DisplayName="음식 가공기" />
+    <part Name="Description" Short="배선이 얽힌 금속 틀이 서랍과 버너로 이루어진 수납장을 둘러싸, 굽기와 절이기, 동결건조를 할 수 있게 한다." />
+    <tag Name="HeroNameTitleDescriptor" Value="도축자,절임꾼,보존자" />
+    <tag Name="HeroNameTitleClientele" Value="요리사,배고픈 자" />
+  </object>
+  <object Name="Universal Charging Station" Load="Merge">
+    <part Name="Render" DisplayName="범용 충전소" />
+    <part Name="Description" Short="선반, 패드, 평판, 거치대가 크롬 벌집처럼 금속으로 세공되어 있다. 전력이 전지액으로 농축되어 거치된 전지에 공급된다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="보편적인,강력한,보충자,복원자" />
+    <tag Name="HeroNameTitleClientele" Value="에너지 전지,고갈된 자,레이저 뇌를 품은 자,전력에 굶주린 자,땜장이" />
+  </object>
+  <object Name="Hydraulic Turbine" Load="Merge">
+    <part Name="Render" DisplayName="{{B|유압식}} 터빈" />
+    <part Name="Description" Short="정밀하게 깎아 낸 크롬 회전자가 발전기 축을 따라 층층이 쌓여 있고, 넓은 지느러미 날개가 유체가 미는 힘을 받아 전기의 실을 자아낸다." />
+    <tag Name="HeroNameTitleDescriptor" Value="물기 어린,아낌없는,양육하는,풍족한,보충자" />
+    <tag Name="HeroNameTitleClientele" Value="전력망,펌프" />
+  </object>
+  <object Name="Hydraulic Press" Load="Merge">
+    <part Name="Render" DisplayName="유압 프레스" />
+    <part Name="Description" Short="절단 판금으로 된 가로 들보를 따라 유압 피스톤이 아래로 내리꽂힌다. 평평한 밑면에는 쓰레기 조각에 긁혀 홈이 파여 있다." />
+    <tag Name="HeroNameTitleDescriptor" Value="압축자,분쇄자,압연자,파쇄자,압착자" />
+    <tag Name="HeroNameTitleClientele" Value="땜장이,넝마주이,해체자" />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="Force Projector" Load="Merge">
+    <part Name="Render" DisplayName="역장 투사기" />
+    <part Name="Description" Short="유리와 강철 차대 안에서 역장 유체의 바다가 난류로 소용돌이친다. 발전기가 이를 고체 물질로 분쇄해 허공에 역장으로 투사한다." />
+  </object>
+  <object Name="Fluxthing" Load="Merge">
+    <part Name="Render" DisplayName="선속계" />
+    <part Name="Description" Short="플랜지 결합부 네 개가 십자를 이루고, 중앙에 파형 판독기가 자리한다. 액체와 가스가 관을 지나면 유속 수치가 네온 문자열로 떠오른다." />
+    <part Name="ChargeSink" NameForStatus="플럭스 축전기" />
+  </object>
+  <object Name="Electrothing" Load="Merge">
+    <part Name="Render" DisplayName="일렉트로디쿠스" />
+    <part Name="Description" Short="구리 구체 두 개가 불꽃 간극을 이루어, 이온화된 가스 길을 따라 전류가 흐르게 한다. 이 물건은 이쪽을 향해 탁탁 튀며 불꽃을 날린다." />
+    <part Name="ChargeSink" NameForStatus="아크 생성기" />
+  </object>
+  <object Name="Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="유니컴퓨터" />
+    <part Name="Description" Short="금속 차대 안에서 음극선이 그려 낸 주사선 위로 호박빛 문자가 흐른다. 원뿔대 모양 글쇠가 고요히 줄지어 있다." />
+    <part Name="ChargeSink" NameForStatus="프로세서" />
+  </object>
+  <object Name="Liquid-Cooled Unicomputer" Load="Merge">
+    <part Name="Render" DisplayName="수랭식 유니컴퓨터" />
+  </object>
+  <object Name="Loudspeaker" Load="Merge">
+    <part Name="Render" DisplayName="확성기" />
+    <part Name="Description" Short="자화된 내장이 전기 신호를 삼켜 파형으로 토해 내고, 진동판이 황동 격자망 위로 먼지를 숨결처럼 내뿜는다." />
+    <part Name="ChargeSink" NameForStatus="스피커" />
+  </object>
+  <object Name="Glass Furnace" Load="Merge">
+    <part Name="Render" DisplayName="유리 용광로" />
+    <part Name="Description" Short="소다회와 석회암이 뜨거운 도가니와 수로를 잇달아 흘러 원료층으로 향하고, 그곳에서 유리를 건져 정제한다." />
+    <part Name="ChargeSink" NameForStatus="제련" />
+  </object>
+  <object Name="Wire Extruder" Load="Merge">
+    <part Name="Render" DisplayName="전선 압출기" />
+    <part Name="Description" Short="번뜩이는 강철 축에 나선형 홈이 파여 있어, 원석 덩어리와 주괴에서 전선을 뽑아낸다." />
+    <part Name="ItemConvertor" NameForStatus="압출" />
+  </object>
+  <object Name="Broadcast Power Station" Load="Merge">
+    <part Name="Render" DisplayName="전파 송신 발전소" />
+    <part Name="Description" Short="금속을 엮어 전자기 비계를 세웠고, 그 안에서 변조기가 기저대역의 점토를 빚어 새 신호의 형상을 드러낸다." />
+    <tag Name="HeroNameTitleDescriptor" Value="두루 돕는,너그러운,아낌없는,풍족한,강력한,헤픈,무선 주파수의,보충자,송신하는,무선의" />
+    <tag Name="HeroNameTitleClientele" Value="가전기구,코일 감긴 자들,고갈된 자들,전력에 굶주린 자들,수신하는 자들,땜장이" />
+  </object>
+  <object Name="Fusion Power Station" Load="Merge">
+    <part Name="Render" DisplayName="{{C|핵융합}} 발전소" />
+    <part Name="Description" Short="크롬 원통의 초승달꼴 면 뒤에서 미세한 물질 조각이 서로 부딪히며, 그 열로 전력을 전력망 아래로 퍼 보낸다." />
+    <tag Name="HeroNameTitleDescriptor" Value="두루 돕는,불꽃심장,너그러운,아낌없는,미소성,풍족한,강력한,헤픈,보충자" />
+    <tag Name="HeroNameTitleClientele" Value="가전기구,에너지 전지,전력망,고갈된 자들,접속구를 단 자들,전력에 굶주린 자들,땜장이" />
+  </object>
+  <object Name="Fusion Pumping Station" Load="Merge">
+    <part Name="Render" DisplayName="{{C|핵융합}} 양수소" />
+    <part Name="Description" Short="유리 원통의 초승달꼴 면 뒤에서 미세한 물질 조각이 서로 부딪히며, 그 열로 물을 관 속으로 퍼 올려 사방으로 보낸다." />
+    <tag Name="HeroNameTitleDescriptor" Value="림프의,흐르는,보충자,미소성,융합자" />
+    <tag Name="HeroNameTitleClientele" Value="유압 장치,흐름,유체,땜장이" />
+  </object>
+  <object Name="Industrial Fan" Load="Merge">
+    <part Name="Render" DisplayName="산업용 팬" />
+    <part Name="Description" Short="날개꼴로 빚은 거대한 날개가 세월의 흉터로 이지러진 금속 고리 안에 들어 있다. 까마득한 옛날, 누군가 장대한 규모로 공기의 흐름을 다스렸다." />
+  </object>
+  <object Name="Glass Printer" Load="Merge">
+    <part Name="Render" DisplayName="유리 프린터" />
+    <part Name="Description" Short="청동빛 틀의 유리창 뒤에 유리 공예용 프로그램 제어 도구가 놓여 있다. 열가공용 화로와 취관, 냉가공용 기름통과 바퀴다." />
+    <part Name="ChargeSink" NameForStatus="유리 제작" />
+  </object>
+  <object Name="Regen Tank" Load="Merge">
+    <part Name="Render" DisplayName="재생 탱크" />
+    <part Name="Description" Short="테트라제논 유리 벽과 회복 겔이 양막의 환경을 재현해, 파충류와 새, 포유류의 배아를 온전한 생명으로 길러 낸다." />
+    <part Name="Enclosing" NameForStatus="유체 순환" />
+    <part Name="RegenTank" NameForStatus="재생 시스템" />
+    <part Name="TemperatureAdjuster" NameForStatus="온도 제어" />
+    <tag Name="HeroNameTitleDescriptor" Value="치유하는,치유자,복원자,기적의" />
+    <tag Name="HeroNameTitleClientele" Value="지친 자들,고단한 자들,다친 자들" />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="Psiamp Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="사이오닉 석관" />
+    <part Name="Description" Short="이계의 석회암으로 빚은 석관이다. 어스름한 별을 도는 표류 세계에서 캐낸 돌로, 희미한 별빛으로는 바위의 산호질에서 공허물질이 바래지 않았다. 이제 잠든 이를 물질성의 광선으로부터 차단하고 심령 에테르로 인도한다." />
+    <part Name="Enclosing" NameForStatus="정신 증폭기" />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="Base Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="대문" />
+    <part Name="Description" Short="물의 띠가 뼈처럼 희게 바랜 대리석 기둥을 고부조로 타고 오른다. 아치 테두리를 넘어 나선 고리 사이로 굽이치다 이맛돌에서 날카롭게 위로 꺾인다. 여기가 곧 저기가 된다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Ruined Ring Gate" Load="Merge">
+    <part Name="Render" DisplayName="무너진 대문" />
+    <part Name="Description" Short="고부조로 새긴 물의 띠가 부서진 대리석에서 부스러져 내린다. 한때 길손의 전진을 감싸 안던 아치 조각들은 이제 다른 어딘가의 매끄러운 등 위에 누워 있다." />
+  </object>
+  <object Name="CyberneticsTerminal2" Load="Merge">
+    <part Name="Render" DisplayName="거듭남의 벽감" />
+    <part Name="Description" Short="인간의 형상이 찍힌 뉴트로폼 사각판이 유리 아치 아래 매달려 있다. 폼의 눈높이에는 타원형 화면 위로 문양이 끝없이 순환한다. 눈부신 빛에 가려진 수술 기계가 감싸는 돔의 아래쪽에서 불쑥 뻗어 나온다." />
+  </object>
+  <object Name="ConveyorDrive" Load="Merge">
+    <part Name="Render" DisplayName="컨베이어 구동 장치" />
+    <part Name="Description" Short="밝은 크롬 기관에서 윤활유가 뚝뚝 떨어져 아이들러에 얼룩을 남긴다. 도르래 바퀴들이 기묘한 각도로 놓여 납작한 고무 벨트를 공간 너머로 휘저어 돌린다." />
+  </object>
+  <object Name="ConveyorPad" Load="Merge">
+    <part Name="Render" DisplayName="컨베이어 벨트" />
+    <part Name="Description" Short="부패한 찌꺼기가 납작하고 새까만 이중 고무의 홈에 들러붙어 있다." />
+  </object>
+  <object Name="CrematoryConveyorPad" Load="Merge">
+    <part Name="Description" Short="뼈빛 회색 재가 납작하고 새까만 이중 고무의 홈에 들러붙어 있다." />
+  </object>
+  <object Name="BeltCurtains" Load="Merge">
+    <part Name="Render" DisplayName="고무 커튼" />
+    <part Name="Description" Short="빛바랜 금속 틀 아래로 검은 고무 한 장을 유연한 가닥으로 자른 커튼이 드리워져 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Catchbasin" Load="Merge">
+    <part Name="Render" DisplayName="빗물받이" />
+    <part Name="Description" Short="질그릇이 뼈처럼 메마른 공기가 내어 주는 미세한 습기를 받아 모은다." />
+  </object>
+  <object Name="Air Well" Load="Merge">
+    <part Name="Render" DisplayName="공기 우물" />
+    <part Name="Description" Short="돌을 깎아 거친 돔 모양으로 빚고, 공기가 통하도록 일정한 간격으로 네모난 창을 냈다. 돔 안의 미세한 온도 차로 공기 속 이슬이 응결해 아래 빗물받이에 고인다." />
+    <tag Name="HeroNameTitleDescriptor" Value="물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은" />
+    <tag Name="HeroNameTitleClientele" Value="바싹 마른 이,메마른 이,소금에 절은 이,목마른 이" />
+  </object>
+  <object Name="Solar Still" Load="Merge">
+    <part Name="Render" DisplayName="태양열 증류기" />
+    <part Name="Description" Short="소금 태양의 열이 찝찔한 물을 증발시킨다. 물이 다시 응결할 때 순수한 성분과 불순한 성분이 나뉜다. 소금은 증류기에 엉겨 붙고, 민물은 수조에 모인다." />
+    <tag Name="HeroNameTitleDescriptor" Value="물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은" />
+    <tag Name="HeroNameTitleClientele" Value="바싹 마른 이,메마른 이,소금에 절은 이,목마른 이" />
+  </object>
+  <object Name="Solar Condenser" Load="Merge">
+    <part Name="Render" DisplayName="태양열 응축기" />
+    <part Name="Description" Short="크롬 플랜지가 표면적을 최대화해, 증발한 공기가 증류된 이슬로 다시 내려앉게 한다." />
+    <part Name="TemperatureAdjuster" NameForStatus="냉각 시스템" />
+    <part Name="LiquidProducer" NameForStatus="수집 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은" />
+    <tag Name="HeroNameTitleClientele" Value="바싹 마른 이,메마른 이,소금에 절은 이,목마른 이" />
+  </object>
+  <object Name="GritGateChromeBeacon" Load="Merge">
+    <part Name="Render" DisplayName="크롬링 신호 중계기" />
+    <part Name="Description" Short="유리 초승달에 부서지는 사인파가 은거지의 기계 아이들이 따르는 행동 원리를 부호화한다. 전자장이 이를 안테나로 빨아들여 에테르로 흘려 보낸다." />
+    <part Name="ZoneAdjust" NoAdjustSpecFailureDescription="NeedsSignalTemplate" NameForStatus="신호 발생기" />
+  </object>
+  <object Name="Reclamation Cist" Load="Merge">
+    <part Name="Render" DisplayName="{{r|회수 석관함}}" />
+    <part Name="Description" Short="강철과 황동, 음극관으로 짠 관 안에 정밀 기구들이 늘어서 있다. 죽은 이의 장기 물질을 빨아들여 벗과 피붙이에게 되돌려 보내는 장치다." />
+    <tag Name="HeroNameTitleDescriptor" Value="생물 순환의,진홍의,입체파의,생태적인,핏빛의" />
+    <tag Name="HeroNameTitleClientele" Value="아콜로지,단백질,재활용자,지속 가능성,배고픈 자들,순혈인들" />
+  </object>
+  <object Name="FactoryArm" Load="Merge">
+    <part Name="Render" DisplayName="회전하는 기계 팔" />
+    <part Name="Description" Short="금속 폼을 다져 도금한 거대한 생체 팔의 허상으로, 상완이두근과 상완삼두근의 머리가 번뜩인다. 거대한 관절이 회전할 때마다 힘겹게 끼익거린다." />
+  </object>
+  <object Name="GrabberArm" Load="Merge">
+    <part Name="Render" DisplayName="붙잡는 기계 팔" />
+    <part Name="Description" Short="금속 폼을 다져 도금한 거대한 생체 팔의 허상으로, 상완이두근과 상완삼두근의 머리가 번뜩인다. 황동 집게가 표적의 움직임을 단숨에 앗아간다." />
+  </object>
+  <object Name="Exit Teleporter" Load="Merge">
+    <part Name="Render" DisplayName="계단실 순간이동기" />
+    <part Name="Description" Short="황동 테가 폼 전송 패드를 두르고, 머리 위 투각 장식은 한때 익숙했던 출구 상징의 문양으로 엮여 있다." />
+  </object>
+  <object Name="Quantum Rippler" Load="Merge">
+    <part Name="Render" DisplayName="양자 물결기" />
+    <part Name="Description" Short="금도금 상자에서 만화경 같은 조각과 음색이 여러 차원에 걸쳐 화음을 이룬다." />
+  </object>
+  <object Name="NormCore" Load="Merge">
+    <part Name="Render" DisplayName="정상성 코어" />
+    <part Name="Description" Short="다이아몬드 매니폴드가 석영을 가압해 Ω 형태로 만들며, 인근 지역의 지맥을 따라 시공간을 결정화한다. 배기관에 맺힌 정상성 응축액 방울이 빛을 안쪽 차원으로 굴절시킨다." />
+    <part Name="DeploymentMaintainer" NameForStatus="역장 투사기" />
+  </object>
+  <object Name="NormCore1" Load="Merge">
+    <part Name="Render" DisplayName="정상성 코어 1형" />
+  </object>
+  <object Name="NormCore2" Load="Merge">
+    <part Name="Render" DisplayName="정상성 코어 2형" />
+  </object>
+  <object Name="NormCore3" Load="Merge">
+    <part Name="Render" DisplayName="정상성 코어 3형" />
+  </object>
+  <object Name="Full-Scale Recompositer" Load="Merge">
+    <part Name="Render" DisplayName="전면형 재구성기" />
+    <part Name="Description" Short="풀러라이트 테가 폼 착지 패드를 두르고, 머리 위 투각 장식은 한때 익숙했던 재구성과 귀환 상징의 문양으로 엮여 있다." />
+  </object>
+  <object Name="Melted Pad" Load="Merge">
+    <part Name="Render" DisplayName="무성하게 뒤덮인 폼 패드" />
+    <part Name="Description" Short="풀러라이트 테의 세공 무늬가 눈부신 흰빛으로 녹아내려 금이 간 폼 패드 위로 뚝뚝 떨어진다. 갈라진 틈에서 백합 새싹이 싹터 밀고 올라오며, 생명이 바깥으로 기어 나온다." />
+  </object>
+  <object Name="Reshaping Nook" Load="Merge">
+    <part Name="Render" DisplayName="재형성 벽감" />
+    <part Name="Description" Short="특유의 유리 아치가 이곳이 새 용도를 위해 속을 비우고 전선을 걷어 낸 거듭남의 벽감임을 드러낸다. 납땜과 성형용 발톱이 뻗어 있고, 하부 드럼에서는 바퀴가 젖은 점토를 돌려 태양 용재 발효에 쓸 수 있게 신선히 빚어 둔다." />
+    <property Name="VehicleTerm" Value="골렘" />
+  </object>
+  <object Name="Reshaping Pad" Load="Merge">
+    <part Name="Render" DisplayName="재형성 패드" />
+    <part Name="Description" Short="거친 돌 테가 폼 착지 패드를 두르고, 머리 위 투각 장식은 새로 유행하는 재형성과 귀환 상징의 문양으로 엮여 있다." />
+  </object>
+  <object Name="BaseBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+    <part Name="Description" Short="나무 널빤지를 직각으로 못질해 짰고, 종이 표지 위로 먼지가 잠들어 있다." />
+    <part Name="Container" Preposition="위에" />
+  </object>
+  <object Name="Joppa Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="NuntuBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="NuntuBookshelf2" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="Village Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="UndergroundBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="UndergroundMerchantBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="HydroponBookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="Redrock Bookshelf" Load="Merge">
+    <part Name="Render" DisplayName="목제 책장" />
+  </object>
+  <object Name="BaseBed" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="안락한,푹신한,울퉁불퉁한,단단한,호화로운,편안한,홑이불이 짧은,스프링이 없는" />
+    <tag Name="HeroNameTitleClientele" Value="고단한 이,지친 이" />
+    <xtagTextFragments Skin="이부자리" PoeticFeatures="드러누운 자태,보드라운 표면,손짓하는 평평함" />
+    <tag Name="QuestableVerb" Value="에서 자기" />
+  </object>
+  <object Name="Bed" Load="Merge">
+    <part Name="Render" DisplayName="침대" />
+    <part Name="Description" Short="천에 물덩굴 겨를 채워 산악민 방식대로 나무 널판 위에 얹어 두었다." />
+  </object>
+  <object Name="Bedroll" Load="Merge">
+    <part Name="Render" DisplayName="침낭" />
+    <part Name="Description" Short="염소 털로 만든 침대를 캔버스 끈으로 묶어 놓았다." />
+  </object>
+  <object Name="Crib" Load="Merge">
+    <part Name="Render" DisplayName="요람" />
+    <part Name="Description" Short="아이에게 나무 살은 거석과 같다. 깃털 베개는 차가운 풀밭이다. 여기가 황혼 세계의 경계다." />
+    <tag Name="HeroNameTitleDescriptor" Value="보살피는,안락한,편안한,수호자,아늑한" />
+  </object>
+  <object Name="Folding Cot" Load="Merge">
+    <part Name="Render" DisplayName="접침대" />
+    <part Name="Description" Short="물덩굴 캔버스를 나무 다리 위에 팽팽히 걸쳐 접을 수 있게 만들었다." />
+    <tag Name="QuestableVerb" Value="에서 자기" />
+  </object>
+  <object Name="Hammock" Load="Merge">
+    <part Name="Render" DisplayName="해먹" />
+    <part Name="Description" Short="소금짚을 꼬아 밧줄 격자 안장을 만들어, 오래된 참나무 두 그루 사이에 걸고 낮잠을 잘 수 있게 했다. 가운데 처진 부분의 섬유는 누운 엉덩이의 무게가 실려 유난히 헤져 있다." />
+  </object>
+  <object Name="Four-Poster Bed" Load="Merge">
+    <part Name="Render" DisplayName="네 기둥 침대" />
+    <part Name="Description" Short="나무를 정교하게 깎아 기둥으로 세우고 장식 무늬를 새겼다. 스비 강둑의 재봉사들과 흥정해 들인 누비 솜이불을 케이크처럼 겹겹이 쌓고 베개로 설탕옷을 입혔다. 돈 많은 잠꾸러기가 꿈의 골짜기로 드는 아끼는 입구다." />
+    <tag Name="HeroNameTitleDescriptor" Value="안락한,푹신한,울퉁불퉁한,단단한,호화로운,화려한,몽환적인" />
+  </object>
+  <object Name="Medical Bed" Load="Merge">
+    <part Name="Render" DisplayName="소화 침대" />
+    <part Name="Description" Short="소금 표백제처럼 하얀 플라스틱을 평온한 잠과 회복, 체액 균형의 재정렬에 맞게 곡면으로 빚었다." />
+    <tag Name="HeroNameTitleDescriptor" Value="단단한,돌봄이,조절 가능한,자선가,소화의,치유하는,복원자" />
+  </object>
+  <object Name="Waterbed" Load="Merge">
+    <part Name="Render" DisplayName="물침대" />
+    <part Name="Description" Short="나무 널판을 산악민 방식대로 직각으로 걸쳐 두었다. 다만 겨 방석 대신 미끌미끌한 물을 채운 플라스틱 매트리스가 놓여 있다. 호수의 물결을 그리워하는 뗏목꾼들이 즐겨 찾는 대안이다." />
+    <tag Name="HeroNameTitleDescriptor" Value="수압식,젖은,출렁이는,밀려들고 빠지는" />
+    <tag Name="HeroNameTitleClientele" Value="지친 이들,피곤한 이들,밀물과 썰물,선원들" />
+  </object>
+  <object Name="Bedger" Load="Merge">
+    <part Name="Render" DisplayName="침대오소리" />
+    <part Name="Description" Short="여가의 역사가들은 모든 시대를 세 시기로 나눈다. 곰 같은 생물이 진화하거나 이를 흠모할 문명이 일어서기 전의 시기, 곰이 두드러진 뒤 문명이 그 모습을 본뜬 침상을 빚어내기까지의 시기, 그리고 그 뒤로 문명이 몰락하기까지의 시기다." />
+    <part Name="Bed" NameForStatus="정형 적응 장치" />
+    <tag Name="HeroNameTitleDescriptor" Value="부드러운,아늑한,복슬복슬한,따뜻한,사랑스러운" />
+  </object>
+  <object Name="Hyperbiotic Bed" Load="Merge">
+    <part Name="Render" DisplayName="하이퍼바이오틱 침대" />
+    <part Name="Description" Short="숨겨진 미세 반응로가 입자를 충돌시켜 열을 생성하고, 지친 잠꾸러기를 회춘시키는 생체 기계 장치에 동력을 댄다." />
+    <part Name="Bed" NameForStatus="초생체 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="치료의,치유자,회복자,기적의" />
+    <tag Name="HeroNameTitleClientele" Value="지친 이들,피곤한 이들,다친 이들" />
+  </object>
+  <object Name="BaseChair" Load="Merge">
+    <tag Name="HeroNameTitleDescriptor" Value="편안한,다리 짧은,등받이 곧은,튼튼한,세 발 달린" />
+    <tag Name="HeroNameTitleClientele" Value="등,허리,피곤한 이들" />
+    <tag Name="QuestableVerb" Value="에 앉기" />
+  </object>
+  <object Name="Chair" Load="Merge">
+    <part Name="Render" DisplayName="의자" />
+    <part Name="Description" Short="나무 널빤지를 습지 주민 방식대로 직각으로 못질해 짰다." />
+  </object>
+  <object Name="Floor Cushion" Load="Merge">
+    <part Name="Render" DisplayName="바닥 방석" />
+    <part Name="Description" Short="물덩굴 겨와 빛까마귀 깃털을 채운 단추 달린 베개로, 사람들이 다리를 꼬고 앉아 쉴 수 있게 해 준다." />
+    <tag Name="HeroNameTitleDescriptor" Value="편안한,비스듬한,향락적인,부드러운,관능적인,쾌락적인" />
+  </object>
+  <object Name="Kline" Load="Merge">
+    <part Name="Render" DisplayName="클리네" />
+    <part Name="Description" Short="볕에 구워진 모그라이와 스핀들의 그늘 사이 경계인 문턱에서 열리는 연회에는, 사과주를 데워 향을 내는 일과 홀로그래피, 그리고 클리네를 직각으로 배치하는 일이 따른다." />
+    <tag Name="QuestableVerb" Value="에 앉기,에서 자기" />
+  </object>
+  <object Name="Bench" Load="Merge">
+    <part Name="Render" DisplayName="벤치" />
+    <part Name="Description" Short="나무 널빤지를 소박하게 못질해 엄정한 좌석을 만들었다." />
+  </object>
+  <object Name="Stool" Load="Merge">
+    <part Name="Render" DisplayName="스툴" />
+    <part Name="Description" Short="어느 것도 제자리에 머물지 않고 만물이 움직이며, 앉은 자는 여가의 기억이 신경증적 허수아비로 불타는 다음 순간에 대비해야 한다. 스툴은 이 진리를 묵묵히 견딘다." />
+  </object>
+  <object Name="Canvas Folding Chair" Load="Merge">
+    <part Name="Render" DisplayName="캔버스 접이식 의자" />
+    <part Name="Description" Short="관절로 이은 나무와 물덩굴로 짠 천이 엉덩이를 위한 이동식 부두를 이룬다." />
+  </object>
+  <object Name="Throne" Load="Merge">
+    <part Name="Render" DisplayName="왕좌" />
+    <part Name="Description" Short="부식 새김한 금속과 보석 장식이 세계의 축을 가리킨다." />
+    <tag Name="HeroNameTitleDescriptor" Value="왕실의,제국의,장엄한,아량 넓은,거만한,엄숙한,당당한,위엄 있는,기품 있는,웅장한,거창한,찬란한,고귀한" />
+  </object>
+  <object Name="Armchair" Load="Merge">
+    <part Name="Render" DisplayName="안락의자" />
+    <part Name="Description" Short="가죽장이가 소금 태양 아래서 주물러 빚고, 주인의 휴식을 위해 빛까마귀 깃털을 채워 넣었다." />
+    <tag Name="HeroNameTitleDescriptor" Value="호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인" />
+  </object>
+  <object Name="Medical Chair" Load="Merge">
+    <part Name="Render" DisplayName="소화 의자" />
+    <part Name="Description" Short="소금 표백제처럼 새하얀 플라스틱을 이상적인 소화와 체액의 조화를 위해 곡면으로 빚어냈다." />
+    <tag Name="HeroNameTitleDescriptor" Value="돌보미,조절식,생명의 은인,선한 사마리아인,교정용,위생적인,살균의,치료의" />
+  </object>
+  <object Name="Massage Chair" Load="Merge">
+    <part Name="Render" DisplayName="사체 반죽기" />
+    <part Name="Description" Short="오톨도톨한 고무 판을 돌리는 크랭크축이 달려 있어, 앉은 이의 뒤쪽에 뭉친 결림을 주물러 풀어 준다." />
+    <tag Name="HeroNameTitleDescriptor" Value="호화로운,퇴폐적인,향락적인,부드러운,관능적인,쾌락적인,주무르는" />
+  </object>
+  <object Name="Work Chair" Load="Merge">
+    <part Name="Render" DisplayName="바퀴 달린 의자" />
+    <part Name="Description" Short="팽팽히 당긴 검은 그물망이 척추를 곧게 세워 준다. 바퀴는 받침축 아래로 내려와 이동한다." />
+    <tag Name="HeroNameTitleDescriptor" Value="부지런한,인체공학적,생산적인,매끄럽게 구르는,등받이 곧은,편안한" />
+  </object>
+  <object Name="Ergomax Chair" Load="Merge">
+    <part Name="Render" DisplayName="인체공학 의자" />
+    <part Name="Description" Short="소금 표백제처럼 새하얀 플라스틱을 이상적인 사색을 위해 자세에 맞춰 곡면으로 빚어냈다." />
+    <part Name="Chair" NameForStatus="인체공학 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="부지런한,인체공학적,생산적인,매끄럽게 구르는,등받이 곧은,편안한,유연한,반응 좋은" />
+  </object>
+  <object Name="Chairbear" Load="Merge">
+    <part Name="Render" DisplayName="의자곰" />
+    <part Name="Description" Short="여가의 역사가들은 모든 역사를 세 시대로 나눈다. 곰을 닮은 생물이 진화하거나 이를 흠모할 문명이 일어서기 전의 시기, 곰이 두드러지게 나타난 뒤 문명이 그 모습을 본뜬 긴 의자를 빚어낼 역량을 갖추기까지의 시기, 그리고 그로부터 문명이 몰락하기까지의 시기다." />
+    <part Name="Chair" NameForStatus="인체공학 적응 장치" />
+    <tag Name="HeroNameTitleDescriptor" Value="호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인" />
+  </object>
+  <object Name="Torture Chair" Load="Merge">
+    <part Name="Render" DisplayName="고문 의자" />
+    <part Name="Description" Short="새로운 맥락 속에서 소화 의자는 섬뜩한 위압을 풍긴다. 말라붙은 피가 플라스틱 좌석을 물들이고, 도관들은 엉킨 벌레 뭉치처럼 해어져 있다." />
+    <part Name="Chair" NameForStatus="강화 심문 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="고문자,극악무도한,피 뽑는 자,도축자,잔혹한,파괴자,피를 말리는 자,꼬챙이로 꿰는 자,꿰뚫는 자" />
+    <tag Name="HeroNameTitleClientele" Value="심문관들,취조관들,가학주의자들,잔혹한 이들,참회자들,고문하는 자들" />
+  </object>
+  <object Name="Hyperbiotic Chair" Load="Merge">
+    <part Name="Render" DisplayName="하이퍼바이오틱 의자" />
+    <part Name="Description" Short="숨겨진 미세 반응로가 입자를 충돌시켜 열을 일으키고, 기대어 앉은 부상자의 생명을 되살리는 생체 기계 장치에 동력을 공급한다." />
+    <part Name="Chair" NameForStatus="초생체 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="돌보미,조절식,교정용,치료의,치유자,회복자" />
+  </object>
+  <object Name="Gravchair" Load="Merge">
+    <part Name="Render" DisplayName="{{K|중력}} 의자" />
+    <part Name="Description" Short="열 선반에서 매끈하게 다듬은 플라스틱을 주물러, 완전한 구체가 주위 시공간을 휘게 만드는 이치를 꿰뚫은 먹는 자의 직관을 떠올리게 하는 형태로 빚어냈다." />
+    <part Name="Chair" NameForStatus="반중력 시스템" />
+    <tag Name="HeroNameTitleDescriptor" Value="호화로운,퇴폐적인,편안한,게으른,향락적인,부드러운,관능적인,쾌락적인,역동적인" />
+  </object>
+  <object Name="Ornate Chair" Load="Merge">
+    <part Name="Render" DisplayName="화려한 의자" />
+    <part Name="Description" Short="방석의 푹신함은 앉아 사유하는 이에게 맞춰 가늠되었고, 첨두 아치가 장난스러운 등받이를 눌러 준다. 발톱이 구슬을 쥔 모양의 다리는 이 가구 자체에 숨은 생명이 깃들어 있음을 암시한다. 의미가 묵직이 실린 의자다." />
+    <tag Name="HeroNameTitleDescriptor" Value="편안한,퇴폐적인,쾌락적인,게으른,호화로운,비스듬한,부드러운,향락적인,관능적인" />
+  </object>
+  <object Name="Ornate Bench" Load="Merge">
+    <part Name="Render" DisplayName="화려한 벤치" />
+    <part Name="Description" Short="길드 가구 장인들이 먹는 자의 태양 아래 밝은 작업실에서 공모하듯 머리를 맞대고, 열정적인 연인 둘에게 꼭 맞는 크기로 방석을 팽팽히 씌운 뒤 직각 모서리에 보기 좋은 사슬 마름모 장식을 놓았다. 발톱이 구슬을 쥔 모양의 다리는 움직임을 암시한다." />
+  </object>
+  <object Name="Scrapasan" Load="Merge">
+    <part Name="Render" DisplayName="고철 파파산 의자" />
+    <part Name="Description" Short="주워 모은 천 조각과 솜으로 엮은 사발 모양 바구니가, 소박하고 포근한 포옹과 그 뒤를 따를 고된 탈출을 약속하듯 입을 벌리고 있다." />
+    <tag Name="HeroNameTitleDescriptor" Value="편안한,느긋한,소박한,별난,기우뚱한,울퉁불퉁한,누덕누덕한,푹신한,기묘한" />
+  </object>
+  <object Name="Starmchair" Load="Merge">
+    <part Name="Render" DisplayName="별안락의자" />
+    <part Name="Description" Short="불가사리의 팔에 식물질을 채워 단단히 굳힌 뒤, 오목한 원반 둘레에 고정해 두 발로 걷는 이에게 꼭 맞는 바닥 방석으로 빚어냈다. 중심축의 팔이 목을 곧게 세워 주며, 밑면의 가시밭이 은근한 침술 같은 자극을 준다." />
+    <part Name="Chair" NameForStatus="인체공학 적응 장치" />
+    <tag Name="HeroNameTitleDescriptor" Value="호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인" />
+  </object>
+  <object Name="Sofa" Load="Merge">
+    <part Name="Render" DisplayName="소파" />
+    <part Name="Description" Short="짙푸른 술을 촘촘하고 부드러운 격자로 엮어 물덩굴 겨와 빛까마귀 깃털을 채워 넣은 뒤, 비스듬한 나무 틀에 걸어 두었다." />
+  </object>
+  <object Name="Sofa L" Load="Merge">
+    <part Name="Render" DisplayName="소파" />
+  </object>
+  <object Name="Sofa C" Load="Merge">
+    <part Name="Render" DisplayName="소파" />
+  </object>
+  <object Name="Sofa R" Load="Merge">
+    <part Name="Render" DisplayName="소파" />
+  </object>
+  <object Name="Chest" Load="Merge">
+    <part Name="Render" DisplayName="궤짝" />
+    <part Name="Description" Short="경첩 달린 뚜껑과 걸쇠가 있는 나무 보관함이다. 표면에 긁힌 홈들은 언어가 품은 모든 확률의 배열과, 동시에 그 부재를 암시한다." />
+  </object>
+  <object Name="ChestIsner" Load="Merge">
+    <part Name="Description" Short="경첩 달린 뚜껑과 걸쇠가 있는 나무 보관함이다. 표면에 긁힌 홈들은 언어가 품은 모든 확률의 배열과, 동시에 그 부재를 암시한다. 열린 자물쇠에는 쏟아진 물방울 하나가 새겨져 있다." />
+    <part Name="Render" DisplayName="궤짝" />
+  </object>
+  <object Name="Metal Chest1" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest2" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest3" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest4" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest5" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest6" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest7" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="Metal Chest8" Load="Merge">
+    <part Name="Description" Short="빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다." />
+  </object>
+  <object Name="FossilizedRemains" Load="Merge">
+    <part Name="Render" DisplayName="화석화된 유해" />
+    <part Name="Description" Short="이빨과 껍데기, 뼈가 흙진흙에 엉겨 새까맣게 굳어 정지 상태가 되었다." />
+  </object>
+  <object Name="RustLocker" Load="Merge">
+    <part Name="Render" DisplayName="{{r|녹}}에 파먹힌 사물함" />
+    <part Name="Description" Short="공기와 비에 붉게 잠식된 오래된 철제 상자를 황동 띠가 테처럼 두르고 있다." />
+  </object>
+  <object Name="MedLocker" Load="Merge">
+    <part Name="Render" DisplayName="의료 사물함" />
+    <part Name="Description" Short="빛바랜 강철 표면에 오랜 손때가 얼룩져 있다. 뚜껑에는 붉은 십자 표식이 칠해져 있고 걸쇠로 잠겨 있다." />
+  </object>
+  <object Name="Locker" Load="Merge">
+    <part Name="Render" DisplayName="사물함" />
+    <part Name="Description" Short="세월의 흔적이 묻어나는 낡은 금속 사물함이다." />
+  </object>
+  <object Name="Scrapable Deposit Box 6" Load="Merge">
+    <part Name="Render" DisplayName="분해 가능한 보관함" />
+    <part Name="Description" Short="금속 판이 크롬 상자를 황금빛 직사각형 칸들로 구획한다. 그 안에서 유물들은 예정된 마모를 거쳐 다시 광물로 돌아갈 날을 기다리고 있다." />
+  </object>
+  <object Name="Weapon Rack" Load="Merge">
+    <part Name="Render" DisplayName="무기 거치대" />
+    <part Name="Description" Short="나무와 크롬 기둥이 무기를 평온히 쉬게 해 준다." />
+    <part Name="Container" Preposition="위에" />
+  </object>
+  <object Name="Gun Rack" Load="Merge">
+    <part Name="Render" DisplayName="총기 거치대" />
+    <part Name="Description" Short="나무와 크롬 기둥이 총기를 평온히 쉬게 해 준다." />
+  </object>
+  <object Name="Armor Rack" Load="Merge">
+    <part Name="Render" DisplayName="방어구 거치대" />
+    <part Name="Description" Short="나무와 크롬 기둥이 방어구를 평온히 쉬게 해 준다." />
+  </object>
+  <object Name="CyberneticsRack" Load="Merge">
+    <part Name="Render" DisplayName="사이버네틱스 거치대" />
+    <part Name="Description" Short="크롬 못이 격자를 이루고, 그 위에서 생체 공학 모듈이 결합을 기다리고 있다." />
+    <part Name="Container" Preposition="위에" />
+  </object>
+  <object Name="CyberneticsStationRack" Load="Merge">
+    <part Name="Render" DisplayName="사이버네틱스 거치대" />
+    <part Name="Description" Short="크롬 못이 격자를 이루고, 그 위에서 모듈이 결합을 기다리고 있다." />
+    <part Name="Container" Preposition="위에" />
+  </object>
+  <object Name="BaseWedgeChest" Load="Merge">
+    <part Name="Render" DisplayName="크레딧 금고" />
+    <part Name="Description" Short="윤이 나고 세월에도 삭지 않는 금속으로 만든 걸쇠 달린 상자다. 표면에 번호가 매겨진 직사각형 홈이 파여 있다." />
+  </object>
+  <object Name="Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="성유물함" />
+    <part Name="Description" Short="먼지 쌓인 과거의 한구석에서 이름 없는 일꾼들이 줄무늬 대리석에 유약을 입히고 금을 상감해, 어깨가 축 처진 먹는 자의 가보와 부장품을 모실 함을 만들었다." />
+  </object>
+  <object Name="SultanReliquaryW" Load="Merge">
+    <part Name="Render" DisplayName="성유물함" />
+    <part Name="Description" Short="거대한 대리석 판들이 생물이자 군주의 얼굴을 비롯한 제국의 보물을 가두는 금제 프리즘을 에워싸고 있다. 드넓은 표면 위로 금세공이 생명과 그 경계의 기하학적 수열을 그려 내고, 물은 세계를 떠받치는 여상주의 몸을 타고 쏟아져 내렸다가 다시 창공으로 말려 올라간다." />
+  </object>
+  <object Name="SultanReliquaryE" Load="Merge">
+    <part Name="Render" DisplayName="성유물함" />
+    <part Name="Description" Short="거대한 대리석 판들이 생물이자 군주의 얼굴을 비롯한 제국의 보물을 가두는 금제 프리즘을 에워싸고 있다. 드넓은 표면 위로 금세공이 생명과 그 경계의 기하학적 수열을 그려 내고, 물은 세계를 떠받치는 여상주의 몸을 타고 쏟아져 내렸다가 다시 창공으로 말려 올라간다." />
+  </object>
+  <object Name="Recoming Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="귀환 성유물함" />
+    <part Name="Description" Short="먼지 쌓인 과거의 한구석에서 이름 없는 일꾼들이 줄무늬 대리석에 유약을 입히고 자수정을 상감해, 돌아온 고위 먹는 자의 세속 장비를 모실 함을 만들었다." />
+  </object>
+  <object Name="Melted Reliquary" Load="Merge">
+    <part Name="Render" DisplayName="녹아내린 성유물함" />
+    <part Name="Description" Short="대리석의 줄무늬가 녹아 분홍빛 암석 찌꺼기로 번져 흐르고, 세월을 모르는 상자는 열린 채 놓여 있다." />
+  </object>
+  <object Name="Woven Basket" Load="Merge">
+    <part Name="Render" DisplayName="엮은 바구니" />
+    <part Name="Description" Short="습지 갈대를 날줄과 씨줄로 손수 엮어 곡식 단과 마른 물품을 담는 그릇으로 만들었다." />
+    <tag Name="QuestableVerb" Value="에 물건 넣기" />
+  </object>
+  <object Name="Multicabinet" Load="Merge">
+    <part Name="Render" DisplayName="미닫이 서랍장" />
+    <part Name="Description" Short="아연 도금 금속 서랍들이 제각각 다른 크기의 직사각형으로 수납장 안에 배열되어 있다. 수납은 프랙탈이다." />
+  </object>
+  <object Name="Brazier" Load="Merge">
+    <part Name="Render" DisplayName="청동 화로" />
+    <part Name="Description" Short="윤이 나게 닦은 청동이 뜨거운 숯불에 달궈져 의식의 빛으로 타오른다." />
+  </object>
+  <object Name="Tall Brazier" Load="Merge">
+    <part Name="Render" DisplayName="청동 화로" />
+    <part Name="Description" Short="윤이 나게 닦은 청동이 뜨거운 숯불에 달궈져 의식의 빛으로 타오른다." />
+  </object>
+  <object Name="Sconce" Load="Merge">
+    <part Name="Render" DisplayName="횃불꽂이" />
+    <part Name="Description" Short="환히 타오르는 손불이 나무와 철 사이에 걸려 있다." />
+  </object>
+  <object Name="Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="횃불꽂이" />
+    <part Name="Description" Short="환히 타오르는 손불이 나무와 철 사이에 걸려 있다." />
+  </object>
+  <object Name="Unlit Torchpost" Load="Merge">
+    <part Name="Render" DisplayName="횃불꽂이" />
+    <part Name="Description" Short="나무와 철로 만든 횃대가 빛 없이 매달려 있다." />
+  </object>
+  <object Name="Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="아크등" />
+    <part Name="Description" Short="날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다." />
+  </object>
+  <object Name="Techlight2" Load="Merge">
+    <part Name="Render" DisplayName="아크등" />
+    <part Name="Description" Short="날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다." />
+  </object>
+  <object Name="Techlight3" Load="Merge">
+    <part Name="Render" DisplayName="아크등" />
+    <part Name="Description" Short="날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다." />
+  </object>
+  <object Name="Full-Spectrum Techlight" Load="Merge">
+    <part Name="Render" DisplayName="전 스펙트럼 밝은 벽걸이등" />
+    <part Name="Description" Short="날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 전 파장의 광채가 가장자리에서 터져 나와 세상을 밝힌다." />
+  </object>
+  <object Name="Half Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="가지촛대" />
+    <part Name="Description" Short="완강한 초에서 밀랍이 눈물처럼 흘러내려 촛대 받침으로 뚝뚝 떨어지고, 청동 층계를 타고 밀랍 폭포를 이룬다." />
+  </object>
+  <object Name="Candelabra" Load="Merge">
+    <part Name="Render" DisplayName="가지촛대" />
+    <part Name="Description" Short="완강한 초에서 밀랍이 눈물처럼 흘러내려 촛대 받침으로 뚝뚝 떨어지고, 청동 층계를 타고 밀랍 폭포를 이룬다." />
+  </object>
+  <object Name="Tomb Techlight1" Load="Merge">
+    <part Name="Render" DisplayName="아크등" />
+    <part Name="Description" Short="날카로운 크롬 끝이 이 장식용 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 불붙인다." />
+  </object>
+  <object Name="Vessel" Load="Merge">
+    <tag Name="QuestableVerb" Value="에서 마시기" />
+  </object>
+  <object Name="Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+    <part Name="Description" Short="장식용 분장토를 입힌 커다란 보관용 꽃병이다. 그 양식으로 보아 협곡 주민이 집 가마에서 구워 낸 물건임을 짐작할 수 있다." />
+  </object>
+  <object Name="Vase Unhandled" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+  </object>
+  <object Name="Cider Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+  </object>
+  <object Name="Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+  </object>
+  <object Name="Wine Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+  </object>
+  <object Name="Oil Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+  </object>
+  <object Name="Bottle" Load="Merge">
+    <part Name="Render" DisplayName="유리병" />
+    <part Name="Description" Short="틀 없이 불어 만든 유리 그릇이 달의 호처럼 휘어 있다. 그 양식으로 보아 모그라이 너머 연기 뿜는 신의 바다 해안에서 비롯되었으며, 드로마드가 수출한 물건으로 보인다." />
+  </object>
+  <object Name="Wide Bottle" Load="Merge">
+    <part Name="Render" DisplayName="넓은 유리병" />
+    <part Name="Description" Short="숲이 융단처럼 깔린 산악 지대의 라기노스 전통에 따라, 유리를 넓은 몸통과 가느다란 목으로 불어 만들었다. 이 양식의 첫 장인들은 무사 숲의 두텁고 무르익은 공기 속에서 일했을까? 스핀들의 반짝이가 그들의 성형판과 취관 위에 내려앉았을까?" />
+  </object>
+  <object Name="Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="점토 물주전자" />
+    <part Name="Description" Short="유약이 흘러내린 무늬의 그릇이 아침의 부드러운 온기 속에서 물레 위에 처음 빚어졌다. 협곡 주민은 생명의 귀한 액체를 지키려 주둥이를 각별히 정성껏 다듬었다." />
+  </object>
+  <object Name="Ewer" Load="Merge">
+    <part Name="Render" DisplayName="주전자" />
+    <part Name="Description" Short="청동을 녹여 식히고 형태를 잡아 무늬를 새겨 넣어, 생명의 물을 따르도록 만들었다." />
+  </object>
+  <object Name="Jug" Load="Merge">
+    <part Name="Render" DisplayName="점토 항아리" />
+    <part Name="Description" Short="점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다." />
+  </object>
+  <object Name="Jug Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="점토 항아리" />
+    <part Name="Description" Short="점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다." />
+  </object>
+  <object Name="Jug Wide Eastern Style" Load="Merge">
+    <part Name="Render" DisplayName="점토 항아리" />
+    <part Name="Description" Short="점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다." />
+  </object>
+  <object Name="Long Jug" Load="Merge">
+    <part Name="Render" DisplayName="그릇" />
+    <part Name="Description" Short="점토를 물레 위에서 돌려 물결 모양으로 빚어 구워 내고, 유약을 입혀 전통 그릇으로 만들었다." />
+  </object>
+  <object Name="Recoming Water Jug" Load="Merge">
+    <part Name="Render" DisplayName="첫 모금의 그릇" />
+    <part Name="Description" Short="점토를 물레 위에서 돌려 물결 모양으로 빚어 구워 내고, 유약을 입혀 의식용 그릇으로 만들었다. 상형문자 둘이 나란히 새겨져 있다. '생명'과 '마심'." />
+  </object>
+  <object Name="Melted Jug" Load="Merge">
+    <part Name="Render" DisplayName="금이 간 장식 그릇" />
+    <part Name="Description" Short="유약을 입힌 채 과열된 점토가 갈라져 벌어져 있다. 두 상형문자는 알아볼 수 없게 되었다." />
+  </object>
+  <object Name="Cider Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="점토 물주전자" />
+  </object>
+  <object Name="Honey Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="점토 물주전자" />
+  </object>
+  <object Name="Wine Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="점토 물주전자" />
+  </object>
+  <object Name="Oil Pitcher" Load="Merge">
+    <part Name="Render" DisplayName="점토 물주전자" />
+  </object>
+  <object Name="Grit Gate Honey Vase" Load="Merge">
+    <part Name="Render" DisplayName="꽃병" />
+    <part Name="Description" Short="채색된 성가퀴 무늬가 이 금속 꽃병의 허리를 둘러싸고 있다." />
+  </object>
+  <object Name="Campfire" Load="Merge">
+    <part Name="Render" DisplayName="모닥불" />
+    <part Name="Description" Short="태초 대지의 따스한 인광이 나무 벽돌 격자에 가지런히 얽혀, 이제는 극미한 별로 기능한다." />
+  </object>
+  <object Name="Campfire Remains" Load="Merge">
+    <part Name="Render" DisplayName="모닥불 흔적" />
+    <part Name="Description" Short="타 버린 나무 심이 발자국 찍힌 재에 감싸여 있다." />
+  </object>
+  <object Name="Oven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <part Name="Description" Short="두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 함께 감돈다." />
+    <tag Name="QuestableVerb" Value="에서 요리하기" />
+  </object>
+  <object Name="ChefOven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <part Name="Description" Short="두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 함께 감돈다." />
+  </object>
+  <object Name="JoppaOven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <tag Name="PresetMealMessage" Value="신선한 사과 마차 먹기." />
+    <part Name="Description" Short="두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 뜨거운 별사과 잼과 구운 마츠 냄새가 함께 감돈다." />
+  </object>
+  <object Name="KyakukyaOven" Load="Merge">
+    <part Name="Render" DisplayName="진흙 화덕" />
+    <tag Name="PresetMealMessage" Value="향신료를 넣어 데운 버섯 사과주 마시기." />
+    <part Name="Description" Short="둥근 진흙 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 향신료를 넣어 데운 사과주와 소금에 절인 버섯 냄새가 함께 감돈다." />
+  </object>
+  <object Name="EzraOven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <tag Name="PresetMealMessage" Value="단잎에 싼 염소 먹기." />
+    <part Name="Description" Short="둥근 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 찐 염소고기와 달콤한 바나나 냄새가 함께 감돈다." />
+  </object>
+  <object Name="YdFreeholdOven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <tag Name="PresetMealMessage" Value="혀와 볼 먹기." />
+    <part Name="Description" Short="둥근 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 발효한 혀와 굳힌 사랑 냄새가 함께 감돈다." />
+  </object>
+  <object Name="MopangoOven" Load="Merge">
+    <part Name="Render" DisplayName="뼈 화덕" />
+    <tag Name="PresetMealMessage" Value="뼈 바브카 먹기." />
+    <part Name="Description" Short="둥근 뼈 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 부푼 페이스트리와 달콤한 바나나, 따뜻한 잠행 냄새가 함께 감돈다." />
+  </object>
+  <object Name="StiltOven" Load="Merge">
+    <part Name="Render" DisplayName="돌 화덕" />
+    <tag Name="PresetMealMessage" Value="맵고 가시 돋친 요리 먹기." />
+    <part Name="Description" Short="밝은 돌 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 뜨거운 가시열매 잼과 구운 꼬리 냄새가 함께 감돈다." />
+  </object>
+  <object Name="BeyLahOven" Load="Merge">
+    <part Name="Render" DisplayName="점토 화덕" />
+    <tag Name="PresetMealMessage" Value="마라 수프 먹기." />
+    <part Name="Description" Short="두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 라 육수와 찐 마츠 냄새가 함께 감돈다." />
+  </object>
+  <object Name="GritGateOven" Load="Merge">
+    <part Name="Render" DisplayName="전기 화덕" />
+    <tag Name="PresetMealMessage" Value="그 죽 먹기." />
+    <part Name="Description" Short="어두운 전기 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 씁쓸한 역겨밀과 끓인 플라스마 냄새가 함께 감돈다." />
+  </object>
+  <object Name="ChavvahOven" Load="Merge">
+    <part Name="Render" DisplayName="수정 화덕" />
+    <part Name="Description" Short="둥근 수정 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 식어 가는 정전기 냄새가 함께 감돈다. 기이하게도 준비된 식사 재료는 하나도 없다." />
+  </object>
+  <object Name="Table" Load="Merge">
+    <part Name="Render" DisplayName="탁자" />
+    <part Name="Description" Short="살아 있는 나무의 가지가 다시 흡수되어 줄기의 옹이로 뭉쳤다. 그리고 수백 년 뒤, 협곡 목수의 기름 먹인 톱이 수목의 기하를 흩트려 사람들이 쓸 수 있도록 평평하게 깎았다. 그 세월은 먼지가 내려앉고 연필 자국이 긁힌 이차원의 면에 주조된 채 남아 있다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <tag Name="HeroNameTitleClientele" Value="장식가,느긋한 자" />
+    <xtagTextFragments Skin="유약" PoeticFeatures="평평한 표면,정교한 솜씨,온화한 고요" />
+    <tag Name="QuestableVerb" Value="에 물건 올리기" />
+  </object>
+  <object Name="Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="금속 탁자" />
+    <tag Name="HeroNameTitleDescriptor" Value="평평한,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <part Name="Description" Short="강철에 액체 크롬을 발라 식힌 뒤, 두들겨 평평하고 쓰기 좋은 면으로 빚었다." />
+  </object>
+  <object Name="Workbench" Load="Merge">
+    <part Name="Render" DisplayName="작업대" />
+    <part Name="Description" Short="알맞게 수분을 머금은 옹이목이 대지의 무게를 직각으로 떠받친다. 홈 사이사이를 그을음 자국과 소금이 장식한다." />
+  </object>
+  <object Name="Metal Workbench" Load="Merge">
+    <part Name="Render" DisplayName="금속 작업대" />
+  </object>
+  <object Name="Desk" Load="Merge">
+    <part Name="Render" DisplayName="책상" />
+    <part Name="Description" Short="축축한 숲에서 건져 올린 나무를 판재로 깎아 셰일 다리의 자유령으로 실어 날랐다. 메마른 공기에 길든 그곳의 목수들은 기름진 목재를 반기며 저마다의 작업에 썼다." />
+  </object>
+  <object Name="Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="탁자" />
+    <part Name="Description" Short="날카로운 직사각형이 더 작은 직사각형 위 금속 기둥 끝에 균형을 잡듯 얹혀 단단한 작업 면을 이룬다. 용접 자국은 보이지 않는다." />
+  </object>
+  <object Name="Low Table" Load="Merge">
+    <part Name="Render" DisplayName="낮은 탁자" />
+    <part Name="Description" Short="절굿공이가 나무를 쪼개며 긁어 놓은 흠집이 윗면에 나 있다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <tag Name="QuestableVerb" Value="에 물건 올리기" />
+  </object>
+  <object Name="Octagonal Table" Load="Merge">
+    <part Name="Render" DisplayName="팔각 탁자" />
+    <part Name="Description" Short="그려 넣은 만다라로 장식하고 기하의 손길로 빚은 이 탁자는 대칭과 수비학을 기린다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="여덟 겹의,평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <tag Name="HeroNameTitleClientele" Value="장식가,느긋한 자" />
+    <tag Name="QuestableVerb" Value="에 물건 올리기" />
+  </object>
+  <object Name="Dresser" Load="Merge">
+    <part Name="Render" DisplayName="서랍장" />
+    <part Name="Description" Short="나무를 정밀하게 깎아 서랍으로 짜고, 의류를 보관할 수 있게 황동 가로대 위에 얹었다." />
+    <tag Name="HeroNameTitleDescriptor" Value="평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <tag Name="HeroNameTitleClientele" Value="의복,멋쟁이,유행을 따르는 자" />
+    <tag Name="QuestableVerb" Value="에 물건 넣기" />
+  </object>
+  <object Name="Book Table" Load="Merge">
+    <part Name="Render" DisplayName="책 탁자" />
+    <part Name="Description" Short="땅의 갈라진 틈에 사는 이들은 비밀 상자 양식으로 탁자를 빚는다. 그 서랍에는 속기처럼 압축된 상상력이 깃들어 있다." />
+    <part Name="Container" Preposition="위에" />
+    <tag Name="HeroNameTitleDescriptor" Value="평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는" />
+    <tag Name="HeroNameTitleClientele" Value="장식가,독서가,느긋한 자" />
+    <tag Name="QuestableVerb" Value="에 물건 올리기" />
+  </object>
+  <object Name="Ornate Table" Load="Merge">
+    <part Name="Render" DisplayName="화려한 탁자" />
+    <part Name="Description" Short="호화로운 다리의 식각한 크롬 장식은 발톱이 구슬을 쥔 모양의 발로 가늘어지며, 대리석 상판의 기하학적 흠은 줄로 갈아내어 어딘가에 아직 남아 있을지도 모를 철제 양동이에 던져 버렸다. 먹는 자들이 여기서 말을 나누고 계획을 세웠다." />
+  </object>
+  <object Name="Alchemist Table" Load="Merge">
+    <part Name="Render" DisplayName="연금술사의 탁자" />
+    <part Name="Description" Short="뜨거운 화학이 남긴 방사형 그을음 무늬로 탄 탁자 위에 작은 유리병 거치대와 증류기가 놓여 있다." />
+  </object>
+  <object Name="Grit Gate Table" Load="Merge">
+    <part Name="Render" DisplayName="작업대" />
+  </object>
+  <object Name="Grit Gate Sleek Table" Load="Merge">
+    <part Name="Render" DisplayName="작업대" />
+  </object>
+  <object Name="Grit Gate Metal Table" Load="Merge">
+    <part Name="Render" DisplayName="금속 작업대" />
+  </object>
+  <object Name="Barathrum Table" Load="Merge">
+    <part Name="Render" DisplayName="작업대" />
+  </object>
+  <object Name="Klanq Table" Load="Merge">
+    <part Name="Render" DisplayName="작업대" />
+  </object>
+  <object Name="Globe" Load="Merge">
+    <part Name="Render" DisplayName="지구의" />
+    <part Name="Description" Short="높은 부조로 돋아난 모래빛 굴곡과 옹이진 형상이 구체 모형의 사파이어빛 표면을 왕관처럼 감싼다. 축척의 병치와 바다와 육지의 비율, 이런 물건을 고안해 낸 집단적 지혜를 헤아리자면 머리가 어지러워진다." />
+  </object>
+  <object Name="Orrery" Load="Merge">
+    <part Name="Render" DisplayName="혼천의" />
+    <part Name="Description" Short="황동 톱니바퀴와 구, 고리가 정밀하게 맞물려 돌며 세계와 별의 운행을 그대로 본뜬다." />
+  </object>
+  <object Name="Clockthing" Load="Merge">
+    <part Name="Render" DisplayName="바라스룸 시계" />
+    <part Name="Description" Short="바라스룸의 발명품은 왕관 바퀴로 진행을 조절해 찰나의 똑딱임까지 시간을 기록한다. 그 쓰임새를 안 물 남작들은 하루 중 정해진 시각마다 저수지를 정밀하게 측량하려고 수십 대를 더 조립해 달라고 의뢰했다." />
+  </object>
+  <object Name="Bubblething" Load="Merge">
+    <part Name="Render" DisplayName="황동 거품기계" />
+    <part Name="Description" Short="발명에 매진하다 보면 형체 없는 회색 거품이 필요할 때가 있다. 적어도 언젠가는 필요해질지 모른다. 그리하여 어느 땜장이가 앞날을 내다보고 황동 거품기계를 발명했다. 받침에는 이렇게 새겨져 있다. '거품은 남김없이, 언젠가 거품이 필요할 때 없을지도 모른다는 슬픔은 한 점도 없이.'" />
+    <part Name="ChargeSink" NameForStatus="거품 시스템" />
+  </object>
+  <object Name="Telescope" Load="Merge">
+    <part Name="Render" DisplayName="망원경" />
+    <part Name="Description" Short="유리 초승달이 빛을 굴절시켜 허구의 각크기로 상을 그려 낸다." />
+  </object>
+  <object Name="Bust of K4K5" Load="Merge">
+    <part Name="Render" DisplayName="K4K5의 크롬 흉상" />
+    <part Name="Description" Short="신탁을 품은 듯한 텅스텐 왕의 용모가 완벽한 규격대로 주조되어 크롬 속에 얼어붙어 있다." />
+  </object>
+  <object Name="Bust of Mehmet I" Load="Merge">
+    <part Name="Render" DisplayName="메흐메트 1세의 크롬 흉상" />
+    <part Name="Description" Short="단단한 크롬을 부드러운 뺨과 둥근 이마의 틀에 부어 주조했다. 학문의 후원 왕이 성인의 반열에 올랐다." />
+  </object>
+  <object Name="Ornate Potted Plant 1" Load="Merge">
+    <part Name="Render" DisplayName="화려한 화분의 식물" />
+    <part Name="Description" Short="크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다." />
+  </object>
+  <object Name="Ornate Potted Plant 2" Load="Merge">
+    <part Name="Render" DisplayName="화려한 화분의 식물" />
+    <part Name="Description" Short="크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다." />
+  </object>
+  <object Name="Ornate Potted Plant 3" Load="Merge">
+    <part Name="Render" DisplayName="화려한 화분의 식물" />
+    <part Name="Description" Short="크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다." />
+  </object>
+  <object Name="Ornate Potted Plant 4" Load="Merge">
+    <part Name="Render" DisplayName="화려한 화분의 식물" />
+    <part Name="Description" Short="크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다." />
+  </object>
+  <object Name="Chalkboard" Load="Merge">
+    <part Name="Render" DisplayName="칠판" />
+    <part Name="Description" Short="깎아 낸 점판암 돌판 위에 바깥으로 꺼내 놓은 사유의 흐릿한 잔재가 가루처럼 내려앉아 있고, 괴물이 그 판을 높이 쳐들고 있다." />
+    <tag Name="HeroNameTitleDescriptor" Value="현명한,궤변적인,지울 수 있는,먼지 쌓인" />
+    <tag Name="HeroNameTitleClientele" Value="궤변가,땜장이,학자,제자" />
+  </object>
+  <object Name="Display Breadboard" Load="Merge">
+    <part Name="Render" DisplayName="전시용 브레드보드" />
+    <part Name="Description" Short="나뭇결이 거친 목재 틀에 담긴 플라스틱 판에 접점이 격자 모양으로 촘촘히 뚫려 있다. 축전기와 유도자가 용수철 집게에 고정되어 꽃다발 같은 전선으로 엮여 있다." />
+  </object>
+  <object Name="Sewing Machine" Load="Merge">
+    <part Name="Render" DisplayName="재봉틀" />
+    <part Name="Description" Short="긁힌 금속 C자 안쪽에서 바늘과 북실이 두 가닥 실을 꿰어 박음질할 태세를 갖춘다. 받침대 둘레에는 머리글자가 빽빽이 새겨져 있다." />
+  </object>
+  <object Name="Mannequin" Load="Merge">
+    <part Name="Render" DisplayName="마네킹" />
+    <part Name="Description" Short="나무와 유리섬유의 고치에서 두 발로 서는 형상이 모습을 드러낸다." />
+    <tag Name="HeroNameTitleDescriptor" Value="잘 빚어진,아름다운,고운,고요한,섬뜩한,생생한" />
+    <tag Name="HeroNameTitleClientele" Value="조각가,잡화상,옷장수,갑옷장이" />
+  </object>
+  <object Name="HamilcrabMannequin" Load="Merge">
+    <part Name="Render" DisplayName="거대한 마네킹" />
+    <part Name="Description" Short="나무와 유리섬유로 이루어진 거대한 고치에서 두 발로 서는 형상이 모습을 드러낸다." />
+  </object>
+  <object Name="Light Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="빛 조각상" />
+    <part Name="Description" Short="푸른 레이저 빛이 기준 광선에서 터져 나와 빛 선반으로 조각한 파면을 새로이 그려 낸다. 공기가 거친 결을 한 겹 더한다." />
+  </object>
+  <object Name="Brain Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="뇌 조각상" />
+    <part Name="Description" Short="폭신한 발포재를 뇌이랑과 뇌고랑 모양으로 빚어 뇌의 미로를 본떴다." />
+  </object>
+  <object Name="Unfinished Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="미완성 조각상" />
+    <part Name="Description" Short="대지의 젖은 물감인 점토와 광재, 크롬과 염료가 물질의 무게를 실은 미완의 발상을 축 늘어뜨린다. 망설임이나 방치 탓에 변형은 도중에 멈춰 섰다." />
+  </object>
+  <object Name="Painted Column L" Load="Merge">
+    <part Name="Render" DisplayName="채화로 꾸민 기둥" />
+    <part Name="Description" Short="윗부분에서 대리석이 나선형 소용돌이 장식으로 꽃핀다. 기둥에는 물감이 곳곳에 튀어 있다." />
+  </object>
+  <object Name="Painting" Load="Merge">
+    <part Name="Render" DisplayName="그림" />
+    <part Name="Description" Short="진주빛 기름 물감이 미색 리넨을 적시고 이젤 위로 뚝뚝 흘러내렸다. 캔버스의 평면에서 형상 하나가 밀려 나온다." />
+  </object>
+  <object Name="Mushroom Case" Load="Merge">
+    <part Name="Render" DisplayName="버섯 진열장" />
+    <part Name="Description" Short="반달 모양 유리 지붕이 지하 사육장을 덮어 안에서 번성한 시체 포식자들을 지킨다. 그들은 버섯 주름살의 아콜로지다." />
+  </object>
+  <object Name="Harp" Load="Merge">
+    <part Name="Render" DisplayName="하프" />
+    <part Name="Description" Short="누 창자 줄이 공명판 위로 층을 이루며 뻗고, 장미금이 짙은 나무의 무릎과 머리를 덮는다.&#10;틀은 반쪽 심장 모양을 이루며, 먹는 자들이 가장 좋아하던 자취가 남아 있다." />
+  </object>
+  <object Name="Rectangular Bells" Load="Merge">
+    <part Name="Render" DisplayName="직사각형 종" />
+    <part Name="Description" Short="직사각형 건반이 비스듬한 사다리 아래로 배열되어 위로 갈수록 음정이 높아진다. 틀에는 음 망치가 걸려 있다." />
+  </object>
+  <object Name="Hammered Dulcimer" Load="Merge">
+    <part Name="Render" DisplayName="해머드 덜시머" />
+    <part Name="Description" Short="누 창자 줄이 사다리꼴 몸통 위로 팽팽히 당겨져 있다. 음 숟가락은 나무집에 걸려 있다." />
+  </object>
+  <object Name="Iron Maiden" Load="Merge">
+    <part Name="Render" DisplayName="철의 처녀" />
+    <part Name="Description" Short="녹이 눌어붙은 가시가 철제 석관 내부를 따라 늘어서 있다. 이승의 형벌이 성에 차지 않았던 고안자는 영원의 고요한 잠마저 더럽히려 했다." />
+    <tag Name="HeroNameTitleDescriptor" Value="고통을 주는 자,피 뽑는 자,도축자,잔혹한 자,피 말리는 자,꿰뚫는 자,찌르는 자,고문자" />
+    <tag Name="HeroNameTitleClientele" Value="심문관,가학자,잔혹한 이들,참회자,고문자" />
+    <xtagTextFragments Skin="가시못" PoeticFeatures="우뚝한 키,위협하는 가시못,숨 막히는 에워쌈" />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="Hookah" Load="Merge">
+    <part Name="Render" DisplayName="물담배" />
+    <part Name="Description" Short="수정 물담뱃대에서 연기 피우는 줄기가 꽃처럼 뻗어 나온다." />
+    <tag Name="QuestableVerb" Value="에서 담배 피우기" />
+  </object>
+  <object Name="Cage" Load="Merge">
+    <part Name="Render" DisplayName="우리" />
+    <part Name="Description" Short="갉아먹힌 철사와 찌그러진 철로 벼려 만든 상자다." />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="Forge" Load="Merge">
+    <part Name="Render" DisplayName="대장간 화덕" />
+    <part Name="Description" Short="오래된 돌로 쌓은 관 달린 화덕 안에서 소금대가 쪼개지며 연기를 피워 올린다." />
+  </object>
+  <object Name="Anvil" Load="Merge">
+    <part Name="Render" DisplayName="돌모루" />
+    <part Name="Description" Short="거친 화강암 덩어리의 윗부분을 금속 작업에 알맞게 매끈히 다듬고, 옆면은 성형용 뿔로 둥글게 깎았다." />
+  </object>
+  <object Name="Random Statue" Load="Merge">
+    <part Name="Description" Short="이 *material* 조각상은 *creature.a**creature* 형상을 정교하게 묘사한다:&#10;" />
+  </object>
+  <object Name="Random Stone Statue" Load="Merge">
+    <part Name="Render" DisplayName="돌 조각상" />
+  </object>
+  <object Name="Random Marble Statue" Load="Merge">
+    <part Name="Render" DisplayName="대리석 조각상" />
+  </object>
+  <object Name="ImplantedEaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="이식받은 먹는 자 조각상" />
+    <part Name="Description" Short="풍화가 형상을 추상으로 매끈히 지워 버렸으나, 한때는 기계와 민중의 결합을 기리는 기념비로 서 있었다." />
+  </object>
+  <object Name="EaterStatue" Load="Merge">
+    <part Name="Render" DisplayName="먹는 자 조각상" />
+    <part Name="Description" Short="돌의 캔버스에서 윤곽이 솟구쳐 아득한 옛 시대의 인물로 흩어져 빚어진다. 머리카락, 피부, 이마, 허벅지. 그 세부가 내면에서 낯설면서도 익숙한 감각이라는 새 감정을 부화시킨다. 석화된 형상 주위를 거닐며, 이 먹는 자가 어찌하여 시공간 가닥 속에 스스로를 새겨 넣었는지 경탄한다." />
+  </object>
+  <object Name="Oboroqoru Statue" Load="Merge">
+    <part Name="Render" DisplayName="오보로코루 조각상" />
+    <part Name="Description" Short="오보로코루의 이 돌 우상은 스무 뼘 높이로 우뚝 서 있다. 이름 모를 조각가는 유인원 신이 가부좌를 틀고 앉아 세 쌍의 거대한 팔로 서로를 맞잡은 모습을 새겼다. 우상은 덩굴에 휘감겨 있으며, 관리인들은 풀숲이 오보로코루의 온화한 용모를 가리려 드는 곳만 손대고 나머지는 자연에 내맡겼다. 숲이 낳은 온갖 빛깔의 꽃 화관, 곧 하늘빛과 연두빛, 남빛과 홍옥빛이 사당 받침에 어지러이 놓여 있다. 무심해 보이는 신에게 바치는 보잘것없는 공물이다." />
+    <tag Name="WorshippedAs" Value="오보로코루" />
+  </object>
+  <object Name="Keresh Statue" Load="Merge">
+    <part Name="Render" DisplayName="사슴 조각상" />
+    <part Name="Description" Short="베이 라 외곽의 구석진 오두막에 버려진 이 거대한 혼스펠 조각상은 시든 초목 아래에서 맥없이 방치되어 있다. 땅에서 발굽 하나를 들어 올린 위엄 있는 사슴의 모습으로, 사람 같은 눈이 주위를 재단하며 못마땅해하는 기색이다. 조각상 받침의 금속 명판은 수 세기를 견디지 못해, 겨우 알아볼 수 있는 문자는 'K', 'R', 'S', 'H'뿐이다." />
+    <tag Name="WorshippedAs" Value="케레시" />
+  </object>
+  <object Name="statue of mason" Load="Merge">
+    <part Name="Render" DisplayName="니스로크 조각상" />
+    <part Name="Description" Short="별의 석공 니스로크가 강대한 양다리로 대지를 딛고 선 모습으로 조각되어 있다. 가장 좋아하는 어깨띠를 두르고 있으며, 그 주름은 금으로 정교하게 빚어져 있다." />
+    <tag Name="WorshippedAs" Value="니스로크" />
+  </object>
+  <object Name="statue of knight" Load="Merge">
+    <part Name="Render" DisplayName="벨 조각상" />
+    <part Name="Description" Short="벨 조각상은 윤이 나는 대리석으로 그 엄청난 무게를 감당하고 있다. 별빛 여명 속에서 소용돌이치는 가스 구름을 막아냈다고 전해지는 기념비적인 이지스를 휘두르고 있다." />
+    <tag Name="WorshippedAs" Value="벨" />
+  </object>
+  <object Name="statue of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="셰키나 조각상" />
+    <part Name="Description" Short="장엄한 감청색 대리석으로 셰키나를 영원히 새겨 두었다. 그 몸은 축복받은 완전함으로 깎아 다듬어졌고, 황금 관이 그를 '아버지들 중의 아버지'로 받들고 있다." />
+    <tag Name="WorshippedAs" Value="셰키나" />
+  </object>
+  <object Name="statue of wizard" Load="Merge">
+    <part Name="Render" DisplayName="다곤 조각상" />
+    <part Name="Description" Short="웅변가 다곤이 대담한 자세로 서쪽 후진을 압도하고 있다. 황금 보관이 불빛을 받아 찬란하게 빛난다." />
+    <tag Name="WorshippedAs" Value="다곤" />
+  </object>
+  <object Name="statue of athlete" Load="Merge">
+    <part Name="Render" DisplayName="카르탁스 조각상" />
+    <part Name="Description" Short="경기자 카르탁스가 한창 걸음을 내딛는 순간이 새겨져 있다. 성계 전통에 따라 윤기 나는 은빛 머리칼을 머리 뒤로 묶은 채 궁창을 가로질러 도약하는 모습이다." />
+    <tag Name="WorshippedAs" Value="카르탁스" />
+  </object>
+  <object Name="statue of scholar" Load="Merge">
+    <part Name="Render" DisplayName="레셰프 조각상" />
+    <part Name="Description" Short="'위의 이'라 불리는 레셰프가 수수께끼 같은 손가락 하나를 들어 병든 자의 상처를 치유하고 있다." />
+    <tag Name="WorshippedAs" Value="레셰프" />
+  </object>
+  <object Name="SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+    <part Name="Description" Short="" />
+    <tag Name="QuestableVerb" Value="에 기도하기,에서 신성 모독하기" />
+  </object>
+  <object Name="JoppaSultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period1SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period2SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period3SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period4SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period5SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="Period6SultanShrine" Load="Merge">
+    <part Name="Render" DisplayName="사당" />
+  </object>
+  <object Name="NephilimShrine" Load="Merge">
+    <part Name="Render" DisplayName="네필림 사당" />
+    <tag Name="QuestableVerb" Value="에 기도하기,에서 신성 모독하기" />
+  </object>
+  <object Name="AgolgotShrine" Load="Merge">
+    <part Name="Render" DisplayName="기르시 아골고트 사당" />
+    <part Name="Description" Short="괴물의 머리가 낡은 돌 속에 축 늘어져 있고, 가운데 등마루를 따라 새겨진 낭종들이 돋아나 반신이라는 근원에서 질병이 퍼져 나가는 모습을 떠올리게 한다. 여러 세대에 걸쳐 자란 이끼가 짐승의 사마귀투성이 다리 밑을 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="아골고트" />
+  </object>
+  <object Name="BethsaidaShrine" Load="Merge">
+    <part Name="Render" DisplayName="기르시 벳사이다 사당" />
+    <part Name="Description" Short="축 늘어진 어깨가 금이 간 돌 등의 골짜기를 이루고, 두 쌍의 짝지은 팔이 백 개의 마디로 맞물려 석공이 묘사한 반신의 태동을 드러낸다. 여러 세대에 걸쳐 자란 이끼가 짐승의 정맥이 불거진 다리 밑을 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="벳사이다" />
+  </object>
+  <object Name="RermadonShrine" Load="Merge">
+    <part Name="Render" DisplayName="기르시 레르마돈 사당" />
+    <part Name="Description" Short="가시 돋친 괴물 물고기가 돌로 깎은 물웅덩이에 앉아 있다. 그 아래에는 지느러미 꼬리가 보이는데, 시인들은 이 꼬리가 마콤의 관에서 거품 이는 염수를 쳐내어 힌놈 호수를 이루었다고 노래했다. 여러 세대에 걸쳐 자란 이끼가 배지느러미 밑을 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="레르마돈" />
+  </object>
+  <object Name="ShugruithShrine" Load="Merge">
+    <part Name="Render" DisplayName="굴 파는 슈그루이스 사당" />
+    <part Name="Description" Short="정으로 깎은 가시들이 구불구불한 세계포식자를 화관처럼 두르고 있다. 말기 혈거인들이 거처하게 된 대지의 동굴을 파낸 존재다. 전설 속 백아홉 개의 눈이 시간을 넘어 응시하고, 여러 세대에 걸쳐 자란 이끼가 짐승의 띠무늬 아랫배를 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="슈그루이스" />
+  </object>
+  <object Name="QasShrine" Load="Merge">
+    <part Name="Render" DisplayName="기르시 카스 사당" />
+    <part Name="Description" Short="반신이 낡은 돌로 넓게 다듬은 뒷다리 위에 무릎을 꿇고 있다. 타일처럼 맞물린 다각형들이 조각상 받침에서 쏟아져 내려, 공간과 시간, 산과 마을을 바로잡은 카스의 권능을 떠올리게 한다. 여러 세대에 걸쳐 자란 이끼가 짐승의 나무꾼 발굽 밑을 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="카스" />
+  </object>
+  <object Name="QonShrine" Load="Merge">
+    <part Name="Render" DisplayName="기르시 콘 사당" />
+    <part Name="Description" Short="신성한 백조가 돌의 우아함을 두르고 앉아 있으며, 거대한 연 꼬리가 어지러운 소용돌이로 말려 있다. 조각가가 그를 불확실성의 몽마로 여겼음을 드러내듯, 얼굴에는 텅 비어 읽을 수 없는 표정이 어려 있다. 여러 세대에 걸쳐 자란 이끼가 짐승의 솜깃 밑을 치맛자락처럼 두르고 있다." />
+    <tag Name="WorshippedAs" Value="콘" />
+  </object>
+  <object Name="RuinedNephilimShrime" Load="Merge">
+    <part Name="Render" DisplayName="무너진 사당" />
+  </object>
+  <object Name="JoppaReshephShrine" Load="Merge">
+    <part Name="Render" DisplayName="레셰프 사당" />
+    <part Name="Epithets" Primary=", 마지막 술탄" />
+    <part Name="ZoneLandmarkObject" Preposition="곁" />
+    <tag Name="WorshippedAs" Value="레셰프" />
+  </object>
+  <object Name="Eater Hologram" Load="Merge">
+    <part Name="Render" DisplayName="먹는 자 홀로그램" />
+    <part Name="Description" Short="그을린 빛이 크로뮴 판 위에서 터져 나와 아득한 과거의 인물 형상으로 산산이 빚어진다. 머리칼, 피부, 이마, 허벅지. 그 윤곽들이 마음속에 낯설면서도 익숙한 새로운 감정을 틔운다. 자리를 옮기면 보는 각도에 따라 형상의 위치도 달라져 보이며, 이 먹는 자가 어찌 스스로를 시공간의 땋은 결 속에 새겨 넣었는지 경이로움이 일어난다." />
+  </object>
+  <object Name="hologram of Shekhinah" Load="Merge">
+    <part Name="Render" DisplayName="셰키나 홀로그램" />
+    <part Name="Description" Short="영광스러운 셰키나, 은빛 아도니스이자 첫째 아버지가 찬란한 환영극 속에 자태를 취하고 있다. 늙지 않는 별들처럼 고정되고 영원한 위엄으로 자신을 기려 세운 신전을 가늠하며 흡족한 듯 고개를 갸웃한다. 카사페센스와의 합일을 기리기에 합당하게, 비천한 식물과 진흙 대지의 청록빛과 적갈빛을 버리고 감청빛 음영으로 현현을 감싸고 있다." />
+    <part Name="Chat" Says="[셰키나가 두 팔을 활짝 벌린 채 이쪽으로 돌아선다.]" />
+    <tag Name="WorshippedAs" Value="셰키나" />
+  </object>
+  <object Name="Village Monument" Load="Merge">
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Village Monument Obelisk" Load="Merge">
+    <part Name="Render" DisplayName="돌 오벨리스크" />
+    <part Name="Description" Short="돌은 가장 오래된 지혜가 꿈틀거리는 궁창을 향해 몸을 세움으로써 자신의 중요성을 주장한다." />
+  </object>
+  <object Name="Village Monument Amphora" Load="Merge">
+    <part Name="Render" DisplayName="도자기 암포라" />
+    <part Name="Description" Short="그릇의 배는 신성하다. 생명의 물을 담을 뿐 아니라, 흐르는 과거를 볼록한 현재 위로 투영하기 때문이다." />
+  </object>
+  <object Name="Village Monument Birdhouse" Load="Merge">
+    <part Name="Render" DisplayName="돌로 만든 새집" />
+    <part Name="Description" Short="작고 날개 달린 벗들을 위한 이 연회장에는 그들이 이해할 수 없는 이야기들이 새겨져 있다." />
+  </object>
+  <object Name="Village Monument Diptych" Load="Merge">
+    <part Name="Render" DisplayName="새긴 두 폭 조각판" />
+    <part Name="Description" Short="한 서사가 이 돌에 새겨진 경계와 그 형상의 환원적인 이중성 속에 갇혀 있다." />
+  </object>
+  <object Name="Village Monument Stele" Load="Merge">
+    <part Name="Render" DisplayName="돌 비석" />
+    <part Name="Description" Short="고대의 돌에 새겨진 문자가 현재로 굴절되어 들어온다." />
+  </object>
+  <object Name="Village Monument Monolith" Load="Merge">
+    <part Name="Render" DisplayName="석조 돌기둥" />
+    <part Name="Description" Short="이끼 덩어리가 조각된 바위가 불러낸 이야기 세계 속으로 스며든다." />
+  </object>
+  <object Name="Village Monument Sculpture" Load="Merge">
+    <part Name="Render" DisplayName="크롬 조각품" />
+    <part Name="Description" Short="금속세공사의 손에서 막대와 띠가 솟구쳐 나와 식으며 형상을 이루었다." />
+  </object>
+  <object Name="Village Monument Orb" Load="Merge">
+    <part Name="Render" DisplayName="거대 구체" />
+    <part Name="Description" Short="이상에 가깝게 매끈히 다듬어 황동 다리 위에 올려 둔 구체에 경의가 바쳐졌다." />
+  </object>
+  <object Name="Village Hologram 1" Load="Merge">
+    <part Name="Render" DisplayName="역사 홀로그램" />
+    <part Name="Description" Short="깜빡이는 빛의 간섭 무늬가 물결처럼 쏟아지는 모아레 장면을 이룬다." />
+  </object>
+  <object Name="Village Hologram 2" Load="Merge">
+    <part Name="Render" DisplayName="역사 홀로그램" />
+    <part Name="Description" Short="깜빡이는 빛의 간섭 무늬가 물결처럼 쏟아지는 모아레 장면을 이룬다." />
+  </object>
+  <object Name="Kyakukya Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="이것은 {{M|캬쿠캬}} 역사의 한 장면을 기리는 기념물이다.&#10;&#10;딱정벌레달 아래, 사람들이 유인원 사아드 오보로코루에게 바칠 통행 공물을 모으려 이곳에 정착했고, 그렇게 캬쿠캬가 세워졌다.&#10;" />
+  </object>
+  <object Name="Kyakukya Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="이것은 {{M|캬쿠캬}} 역사의 한 장면을 기리는 기념물이다.&#10;&#10;979년, 전설적인 백색증 유인원 눈투는 온갖 것을 때려죽이는 데 지쳐 스비 강변의 뿌리 얽힌 땅으로 여정을 떠났다. 그곳에서 캬쿠캬와 그 주민들을 만났다. 캬쿠캬 마을 사람들은 눈투에게 뛰어난 통솔력을 발휘해 마을을 이끌어 달라고 청했다.&#10;" />
+  </object>
+  <object Name="Yd Village Monument 1" Load="Merge">
+    <part Name="RulesDescription" Text="이것은 {{M|이드 자유령}} 역사의 한 장면을 기리는 기념물이다.&#10;&#10;소용돌이가 절정에 달한 뒤 수 세기가 지나, 스바르딤 고에크, 마크, 기우브는 산호초 해면 안에서 시들어 가던 중 갈갈 많은 눈을 만났다. 이들은 남은 생을 함께 보내기 위해 이드 자유령을 세웠다.&#10;" />
+  </object>
+  <object Name="Yd Village Monument 2" Load="Merge">
+    <part Name="RulesDescription" Text="이것은 {{M|이드 자유령}} 역사의 한 장면을 기리는 기념물이다.&#10;&#10;901년, 이드 자유령의 마을 사람들과 창설자들은 정착지에서 모든 형태의 위계를 폐지했다. 그리하여 자유령 공동체 삶의 두 기둥은 무정부와 진정성이 되었다.&#10;" />
+  </object>
+  <object Name="Sign" Load="Merge">
+    <part Name="Description" Short="테라코타 판에 황토와 간 철로 채색되어 있다." />
+    <part Name="Chat" Says="[알아볼 수 없는 낙서]" />
+  </object>
+  <object Name="AppleSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="별사과와 사과주" />
+  </object>
+  <object Name="AppleSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="향신료 사과주" />
+  </object>
+  <object Name="AppleSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="사과. 맛있다." />
+  </object>
+  <object Name="BookSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="책" />
+  </object>
+  <object Name="BookSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="지혜와 지식" />
+  </object>
+  <object Name="BookSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="잉크 얼룩" />
+  </object>
+  <object Name="BottleSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="달콤한 꿀" />
+  </object>
+  <object Name="BottleSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="벌꿀즙" />
+  </object>
+  <object Name="BottleSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="끈적한 꿀" />
+  </object>
+  <object Name="BootSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="장화 여기 있다!" />
+  </object>
+  <object Name="BootSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="장화와 구두" />
+  </object>
+  <object Name="BootSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="구두장이" />
+  </object>
+  <object Name="HatSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="모자와 챙모자" />
+  </object>
+  <object Name="HatSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="연약한 머리를 가려라" />
+  </object>
+  <object Name="HatSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="멋진 모자" />
+  </object>
+  <object Name="GloveSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="장갑과 벙어리장갑" />
+  </object>
+  <object Name="GloveSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="손가락 외투" />
+  </object>
+  <object Name="GloveSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="지금 장갑을 껴라" />
+  </object>
+  <object Name="CloakSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="망토와 짧은 망토" />
+  </object>
+  <object Name="CloakSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="숄, 망토옷, 그 밖에도" />
+  </object>
+  <object Name="CloakSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="멋진 망토" />
+  </object>
+  <object Name="ArmorSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="조끼와 사슬 갑옷" />
+  </object>
+  <object Name="ArmorSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="각종 방어구" />
+  </object>
+  <object Name="ArmorSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="흉갑" />
+  </object>
+  <object Name="GunSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="총과 탄약" />
+  </object>
+  <object Name="GunSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="권총, 소총, 그 밖에도" />
+  </object>
+  <object Name="GunSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="총!" />
+  </object>
+  <object Name="DiscSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="데이터 디스크" />
+  </object>
+  <object Name="DiscSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="설계도" />
+  </object>
+  <object Name="DiscSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="직접 만드는 유물" />
+  </object>
+  <object Name="LiquidSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="이국적인 액체" />
+  </object>
+  <object Name="LiquidSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="이국적인 액체" />
+  </object>
+  <object Name="LiquidSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="이국적인 액체" />
+  </object>
+  <object Name="JewelSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="보석과 장신구" />
+  </object>
+  <object Name="JewelSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="보석 박힌 물품" />
+  </object>
+  <object Name="JewelSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="보석 원석과 장신구" />
+  </object>
+  <object Name="HookahSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="박하 연기와 포도주" />
+  </object>
+  <object Name="HookahSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="물담배와 휴식" />
+  </object>
+  <object Name="HookahSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="연기 쉼터" />
+  </object>
+  <object Name="GrenadeSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="폭발물" />
+  </object>
+  <object Name="GrenadeSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="폭발구" />
+  </object>
+  <object Name="GrenadeSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="수류탄과 그 밖에도" />
+  </object>
+  <object Name="PepperSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="약제사" />
+  </object>
+  <object Name="PepperSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="약초와 강장제" />
+  </object>
+  <object Name="PepperSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="단일 약재" />
+  </object>
+  <object Name="FoodSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="식료품" />
+  </object>
+  <object Name="FoodSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="달콤하고 짭짤한 맛" />
+  </object>
+  <object Name="FoodSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="매운 음식" />
+  </object>
+  <object Name="PreserveSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="저장 처리한 음식" />
+  </object>
+  <object Name="PreserveSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="음식과 향신료" />
+  </object>
+  <object Name="PreserveSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="요리 준비" />
+  </object>
+  <object Name="PigSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="[알아볼 수 없는 낙서]" />
+  </object>
+  <object Name="WineSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="포도주" />
+  </object>
+  <object Name="WineSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="포도마녀 양조주" />
+  </object>
+  <object Name="WineSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="포도주 양조가" />
+  </object>
+  <object Name="ImplantSign1" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="사이버네틱스" />
+  </object>
+  <object Name="ImplantSign2" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="크롬 내장" />
+  </object>
+  <object Name="ImplantSign3" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="기계와 민중을 위한 장기" />
+  </object>
+  <object Name="ArgyveSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="꺼져" />
+  </object>
+  <object Name="JoppaNorthSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="묘지와 사당으로" />
+  </object>
+  <object Name="EzraSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="← 에즈라 방면" />
+  </object>
+  <object Name="TamSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="소금 잡화" />
+  </object>
+  <object Name="YurlSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="초목 연합의 고급 물품" />
+  </object>
+  <object Name="YlaSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="오몬포치 기기 수리" />
+  </object>
+  <object Name="SixshrewSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="연합 교역소" />
+  </object>
+  <object Name="JoppaMillSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="공동 방앗간" />
+  </object>
+  <object Name="YdColumbariumSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="봉안소" />
+  </object>
+  <object Name="YdLivingQuartersSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="거주 구역" />
+  </object>
+  <object Name="YdMedicalSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="요양" />
+  </object>
+  <object Name="YdKitchenSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="부엌" />
+  </object>
+  <object Name="YdLibrarySign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="도서관" />
+  </object>
+  <object Name="YdMarketSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="시장" />
+  </object>
+  <object Name="YdWorkshopSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="공방" />
+  </object>
+  <object Name="YdManyEyesSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="많은 눈" />
+  </object>
+  <object Name="YdSalonSign" Load="Merge">
+    <part Name="Render" DisplayName="표지판" />
+    <part Name="Chat" Says="살롱" />
+  </object>
+  <object Name="CryptPlaqueTutor" Load="Merge">
+    <part Name="Render" DisplayName="현판이 달린 화려한 새김 무늬 대리석 문" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Tombstone" Load="Merge">
+    <part Name="Render" DisplayName="묘비" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="ReshephsCrypt" Load="Merge">
+    <part Name="Render" DisplayName="묘실" />
+  </object>
+  <object Name="Empty Urn" Load="Merge">
+    <part Name="Render" DisplayName="유골함" />
+    <part Name="Description" Short="화장장 그릇 둘레의 고리진 줄마다 별, 트리케트라, 구각형, 초승달 등 의미를 품은 기하학적 형상들이 빈틈없이 맞물려 있다." />
+  </object>
+  <object Name="Urn" Load="Merge">
+    <part Name="Render" DisplayName="유골함" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Sarcophagus" Load="Merge">
+    <part Name="Render" DisplayName="석관" />
+    <part Name="Description" Short="지하의 광활한 심연에서 캐낸 검은 대리석을 정으로 깎아 죽은 자를 덮는 돌 담요로 빚었다." />
+    <tag Name="QuestableVerb" Value="에 들어가기" />
+  </object>
+  <object Name="SultanSarcophagusW" Load="Merge">
+    <part Name="Render" DisplayName="제국의 석관" />
+    <part Name="Description" Short="유리 초승달 속에서 네온의 새털구름이 일렁이며, 미리 빚어 둔 술탄의 형상을 관통해 빛을 쏘아 낸다. 그리하여 흐릿한 모습이 별 없는 거대한 검은 바위 침상 위에 바로 누운 채 떠 있다. 예술가는 어두운 평원 위의 번개 폭풍이나 칠흑 같은 강물 위의 백합을 떠올리게 하려 했을지도 모른다. 움직이지 않는 몸 위를 떠도는 밝고 기체 같은 정신을 나타낼 무엇인가를." />
+  </object>
+  <object Name="SultanSarcophagusE" Load="Merge">
+    <part Name="Render" DisplayName="제국의 석관" />
+    <part Name="Description" Short="유리 초승달 속에서 네온의 새털구름이 일렁이며, 미리 빚어 둔 술탄의 형상을 관통해 빛을 쏘아 낸다. 그리하여 흐릿한 모습이 별 없는 거대한 검은 바위 침상 위에 바로 누운 채 떠 있다. 예술가는 어두운 평원 위의 번개 폭풍이나 칠흑 같은 강물 위의 백합을 떠올리게 하려 했을지도 모른다. 움직이지 않는 몸 위를 떠도는 밝고 기체 같은 정신을 나타낼 무엇인가를." />
+  </object>
+  <object Name="SultanSarcophagusWPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:1=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:2=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:3=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:4=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusWPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:5=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod1" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:1=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod2" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:2=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod3" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:3=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod4" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:4=의 제국의 석관" />
+  </object>
+  <object Name="SultanSarcophagusEPeriod5" Load="Merge">
+    <part Name="Render" DisplayName="=sultan:5=의 제국의 석관" />
+  </object>
+  <object Name="Golem Mound" Load="Merge">
+    <part Name="Render" DisplayName="고철과 점토 더미" />
+    <part Name="Description" Short="젖은 점토가 바퀴와 납땜판에 달라붙어 있다. 그 위로 다이오드, 회로, 날개판 펌프, 자석들이 꽃처럼 피어 있다." />
+  </object>
+  <object Name="VehicleGolemSupportColumn" Load="Merge">
+    <part Name="Render" DisplayName="지지 보" />
+    <part Name="Description" Short="구조를 지탱하기 위해 강철 둘레에 점토를 구워 갈비뼈 우리 안에 세워 두었다." />
+  </object>
+  <object Name="VehicleGolemExit" Load="Merge">
+    <part Name="Render" DisplayName="출구 해치" />
+    <part Name="Description" Short="접이식 크롬 판 한 쌍이 기름칠된 레일 위에 맞춰져 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="VehicleGolemSeat" Load="Merge">
+    <part Name="Render" DisplayName="조종석" />
+    <part Name="Description" Short="청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 굽은 팔걸이 위로 다이얼들이 늘어서 있다. 의자 전체는 사출 모터 위에서 회전한다." />
+  </object>
+  <object Name="VehicleGolemPassengerSeat" Load="Merge">
+    <part Name="Render" DisplayName="승객석" />
+    <part Name="Description" Short="청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 오른쪽 팔걸이에는 다이얼 하나가 달려 있다. 의자 전체는 사출 모터 위에서 회전한다." />
+  </object>
+  <object Name="VehicleConsole N" Load="Merge">
+    <part Name="Render" DisplayName="조종 콘솔" />
+    <part Name="Description" Short="수프 이슬에 젖은 금속 틀 안쪽, 유리 초승달 면에 항법과 두 몸의 정렬을 위한 자료 문자가 그려져 있다. 큰 생물과 작은 생물의 3차원 모형이 수직축을 중심으로 회전하고, 정신전기 주사가 융합 상태를 표시한다." />
+  </object>
+  <object Name="VehicleConsole S" Load="Merge">
+    <part Name="Render" DisplayName="조종 콘솔" />
+  </object>
+  <object Name="MechExitHatch" Load="Merge">
+    <part Name="Render" DisplayName="출구 해치" />
+  </object>
+  <object Name="MechPilotSeat" Load="Merge">
+    <part Name="Description" Short="청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 굽은 팔걸이 위로 다이얼들이 늘어서 있다. 의자 전체는 사출 모터 위에서 회전한다." />
+  </object>
+</objects>

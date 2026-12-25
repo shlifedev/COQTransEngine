@@ -1,0 +1,14 @@
+{"k": "Strings.appendix#genotype.Mutated Human.extrainfo|Mutations@#", "h": "00a7fb7314", "ko": "변이"}
+{"k": "Strings.appendix#genotype.Mutated Human.extrainfo|Moderate starting attributes@#", "h": "d2f4834fd4", "ko": "보통 수준의 시작 능력치"}
+{"k": "Strings.appendix#genotype.Mutated Human.extrainfo|-600 reputation with {{C|the Putus Templar}}@#", "h": "4ff55d3e24", "ko": "{{C|푸투스 성전기사단}}의 평판 -600"}
+{"k": "Strings.appendix#genotype.True Kin.extrainfo|High starting attributes@#", "h": "a1bb73b26c", "ko": "높은 시작 능력치"}
+{"k": "Strings.appendix#genotype.True Kin.extrainfo|Access to cybernetics@#", "h": "1ea2202b78", "ko": "사이버네틱스 사용 가능"}
+{"k": "Strings.appendix#genotype.True Kin.extrainfo|{{C|20}} bonus skill points each level@#", "h": "b8f8d784a3", "ko": "레벨마다 기술 점수 {{C|20}}점 추가"}
+{"k": "Strings.appendix#genotype.True Kin.extrainfo|Bonus resistances based on arcology of origin@#", "h": "165065a6f1", "ko": "출신 아콜로지에 따른 저항 보너스"}
+{"k": "Strings.appendix#genotype.True Kin.extrainfo|May rebuke robots@#", "h": "951c48a01e", "ko": "로봇을 책망할 수 있음"}
+{"k": "Strings.appendix#subtype.Arconaut.extrainfo|Starts with random junk and artifacts@#", "h": "79e757822d", "ko": "무작위 고물과 유물을 지니고 시작"}
+{"k": "Strings.appendix#subtype.Nomad.extrainfo|Starts with a {{B|recycling suit}}@#", "h": "802bd49f87", "ko": "{{B|재활용복}}을 입고 시작"}
+{"k": "Strings.appendix#subtype.Tinker.extrainfo|Begins with a number of random artifacts and scrap@#", "h": "923fe87fdc", "ko": "무작위 유물과 고철 여러 개를 지니고 시작"}
+{"k": "Strings.appendix#subtype.Water Merchant.extrainfo|Allowed entrance to many settlements for purposes of trade@#", "h": "8a5aa1c71f", "ko": "교역 목적으로 여러 정착지 출입 허용"}
+{"k": "Strings.appendix#subtype.Water Merchant.extrainfo|Starts with trade goods@#", "h": "92f2855304", "ko": "교역품을 지니고 시작"}
+{"k": "Strings.appendix#subtype.Watervine Farmer.extrainfo|Starts with random cooking ingredients@#", "h": "9e604b4ea8", "ko": "무작위 요리 재료를 지니고 시작"}

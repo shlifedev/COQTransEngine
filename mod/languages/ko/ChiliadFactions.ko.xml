@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<factions Lang="ko" Encoding="utf-8">
+  <faction Name="Sludges" DisplayName="곤죽" />
+  <faction Name="Soups" DisplayName="수프">
+    <interests>
+      <interest Tags="soups" Description="수프" />
+      <interest Tags="stews" Description="스튜" />
+      <interest Tags="messes" Description="온갖 뒤죽박죽 음식" />
+    </interests>
+  </faction>
+  <faction Name="Gelatinous Polyhedra" DisplayName="젤라틴 다면체">
+    <interests>
+      <interest Tags="shapes" WillBuy="true" WillSell="false" Description="이론상의 도형과 부피" />
+    </interests>
+  </faction>
+  <faction Name="Jellies" DisplayName="젤리">
+    <interests>
+      <interest Tags="gelatin" WillBuy="false" WillSell="true" Description="젤라틴으로 만든 식사" />
+    </interests>
+  </faction>
+  <faction Name="Slimes" DisplayName="점액" />
+  <faction Name="Amoeba" DisplayName="아메바">
+    <interests>
+      <interest Tags="adhesion" WillBuy="true" WillSell="false" Description="세포 부착" />
+    </interests>
+  </faction>
+  <faction Name="Algae" DisplayName="조류(藻類)">
+    <interests>
+      <interest Tags="lakesrivers" Description="호수와 강의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Cocci" DisplayName="구균">
+    <interests>
+      <interest Tags="moistproteinrich" Description="축축하고 단백질이 풍부한 환경의 위치" />
+      <interest Tags="skinnasal" Description="피부와 콧속" />
+    </interests>
+  </faction>
+  <faction Name="Bacilli" DisplayName="간균">
+    <interests>
+      <interest Tags="moistproteinrich" Description="축축하고 단백질이 풍부한 환경의 위치" />
+      <interest Tags="sporedispersal" Description="포자 퍼뜨리기" />
+    </interests>
+  </faction>
+  <faction Name="Spirilla" DisplayName="나선균">
+    <interests>
+      <interest Tags="moistproteinrich" Description="축축하고 단백질이 풍부한 환경의 위치" />
+      <interest Tags="spirals" Description="나선" />
+    </interests>
+  </faction>
+  <faction Name="Vibrios" DisplayName="비브리오균">
+    <interests>
+      <interest Tags="moistproteinrich" Description="축축하고 단백질이 풍부한 환경의 위치" />
+      <interest Tags="coves" WillBuy="true" WillSell="false" Description="후미와 하구의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Spirochaetes" DisplayName="스피로헤타">
+    <interests>
+      <interest Tags="moistproteinrich" Description="축축하고 단백질이 풍부한 환경의 위치" />
+      <interest Tags="spirals" Description="나선" />
+    </interests>
+  </faction>
+  <faction Name="Methanogens" DisplayName="메탄 생성균">
+    <interests>
+      <interest Tags="methane" WillBuy="false" WillSell="true" Description="메탄 늪의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Thermoacidophiles" DisplayName="호열산성균" />
+  <faction Name="Halophiles" DisplayName="호염균" />
+  <faction Name="Molds" DisplayName="곰팡이">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+      <interest Tags="network" Description="그물망의 위상 구조" />
+    </interests>
+  </faction>
+  <faction Name="Mushrooms" DisplayName="버섯">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="모자장이의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Rusts" DisplayName="녹병균">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Smuts" DisplayName="깜부기균">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+      <interest Tags="plantlairs" Description="식물 소굴의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Mildews" DisplayName="흰가루곰팡이">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+      <interest Tags="moldelders" Description="곰팡이 스승의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Yeasts" DisplayName="효모">
+    <interests>
+      <interest Tags="dead" WillBuy="true" WillSell="false" Description="죽은 것들의 위치" />
+      <interest Tags="beerbreadwine" WillBuy="false" WillSell="true" Description="맥주와 빵과 포도주" />
+    </interests>
+  </faction>
+  <faction Name="Crystal" DisplayName="벌어져 반짝이는 수정 같은 것">
+    <interests>
+      <interest Tags="thingsunknown" Description="남들이 도저히 알 수 없는 것" />
+    </interests>
+  </faction>
+  <faction Name="Snailfolk" DisplayName="달팽이인">
+    <interests>
+      <interest Tags="soups" Description="수프" />
+      <interest Tags="stews" Description="스튜" />
+      <interest Tags="teas" Description="차" />
+    </interests>
+  </faction>
+  <faction Name="Walking Ibes" DisplayName="걷는 따오기">
+    <interests>
+      <interest Tags="talltrees" WillBuy="true" WillSell="false" Description="키 큰 나무의 위치" />
+      <interest Tags="music" WillBuy="false" WillSell="true" Description="음악 연주" />
+    </interests>
+  </faction>
+  <faction Name="Elephantines" DisplayName="코끼리인" />
+  <faction Name="Yanshufim" DisplayName="얀슈핌" FormatWithArticle="true">
+    <interests>
+      <interest Tags="astral" WillBuy="true" WillSell="false" Description="성계가 약해진 곳의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Foxen" DisplayName="여우족">
+    <interests>
+      <interest Tags="games" Description="운에 맡기는 놀이" />
+      <interest Tags="rivers" Description="강의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Batfolk" DisplayName="박쥐인">
+    <interests>
+      <interest Tags="caves" Description="동굴" />
+      <interest Tags="vaultedroofs" WillBuy="true" WillSell="false" Description="둥근 천장의 위치" />
+    </interests>
+  </faction>
+  <faction Name="Nephilim">
+    <interests>
+      <interest Tags="becoming" Description="분별과 목적을 지닌 존재가 되는 길" />
+      <interest Tags="managingCult" Description="숭배자를 다스리는 법" />
+    </interests>
+  </faction>
+  <faction Name="Knight Liminal" DisplayName="문턱의 기사단" FormatWithArticle="true">
+    <interests>
+      <interest Tags="limen" Description="문턱" />
+    </interests>
+  </faction>
+  <faction Name="Quetzal Council" DisplayName="케찰 평의회" FormatWithArticle="true">
+    <interests>
+      <interest Tags="self-sovereignty" Description="자기 주권" />
+      <interest Tags="plaguemitigation" Description="역병의 완화" />
+    </interests>
+  </faction>
+  <faction Name="Chiliad Mamon" DisplayName="마몬의 손주들" FormatWithArticle="true">
+    <interests>
+      <interest Tags="generationaltrauma" Description="대물림되는 상처의 아픔" />
+    </interests>
+  </faction>
+</factions>

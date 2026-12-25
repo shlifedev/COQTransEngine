@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<relics Lang="ko" Encoding="utf-8">
+  <relictypemappings>
+    <relictypemapping Name="도끼" Type="Axe" />
+    <relictypemapping Name="단검" Type="ShortBlade" />
+    <relictypemapping Name="비수" Type="ShortBlade" />
+    <relictypemapping Name="검" Type="LongBlade" />
+    <relictypemapping Name="망치" Type="Cudgel" />
+    <relictypemapping Name="메이스" Type="Cudgel" />
+    <relictypemapping Name="망치" Type="Cudgel" />
+    <relictypemapping Name="곤봉" Type="Cudgel" />
+    <relictypemapping Name="투구" Type="Head" />
+    <relictypemapping Name="투구" Type="Head" />
+    <relictypemapping Name="방어구" Type="Body" />
+    <relictypemapping Name="조끼" Type="Body" />
+    <relictypemapping Name="흉갑" Type="Body" />
+    <relictypemapping Name="가면" Type="Face" />
+    <relictypemapping Name="팔찌" Type="Arm" />
+    <relictypemapping Name="장화" Type="Feet" />
+    <relictypemapping Name="부츠" Type="Feet" />
+    <relictypemapping Name="장화" Type="Feet" />
+    <relictypemapping Name="쇠 건틀릿" Type="Hands" />
+    <relictypemapping Name="장갑 한 켤레" Type="Hands" />
+    <relictypemapping Name="장갑" Type="Hands" />
+    <relictypemapping Name="장갑" Type="Hands" />
+    <relictypemapping Name="건틀릿" Type="Hands" />
+    <relictypemapping Name="건틀릿" Type="Hands" />
+    <relictypemapping Name="떠다니는 구슬" Type="Floating" />
+    <relictypemapping Name="유물" Type="Artifact" />
+    <relictypemapping Name="별 도구" Type="Artifact" />
+    <relictypemapping Name="소총" Type="Rifle" />
+    <relictypemapping Name="장총" Type="Rifle" />
+    <relictypemapping Name="권총" Type="Pistol" />
+    <relictypemapping Name="총" Type="Pistol" />
+    <relictypemapping Name="단총" Type="Pistol" />
+    <relictypemapping Name="논문" Type="Book" />
+    <relictypemapping Name="연대기" Type="Book" />
+    <relictypemapping Name="철학서" Type="Book" />
+    <relictypemapping Name="가설서" Type="Book" />
+    <relictypemapping Name="기록서" Type="Book" />
+    <relictypemapping Name="별점" Type="Book" />
+    <relictypemapping Name="우화집" Type="Book" />
+    <relictypemapping Name="겨울의 진실" Type="Book" />
+    <relictypemapping Name="끼니" Type="Food" />
+    <relictypemapping Name="잔칫상" Type="Food" />
+    <relictypemapping Name="해골" Type="Curio" />
+    <relictypemapping Name="1면체 주사위" Type="Curio" />
+    <relictypemapping Name="2면체 주사위" Type="Curio" />
+    <relictypemapping Name="3면체 주사위" Type="Curio" />
+    <relictypemapping Name="4면체 주사위" Type="Curio" />
+    <relictypemapping Name="5면체 주사위" Type="Curio" />
+    <relictypemapping Name="6면체 주사위" Type="Curio" />
+    <relictypemapping Name="7면체 주사위" Type="Curio" />
+    <relictypemapping Name="8면체 주사위" Type="Curio" />
+    <relictypemapping Name="9면체 주사위" Type="Curio" />
+    <relictypemapping Name="10면체 주사위" Type="Curio" />
+    <relictypemapping Name="12면체 주사위" Type="Curio" />
+    <relictypemapping Name="20면체 주사위" Type="Curio" />
+    <relictypemapping Name="동전" Type="Curio" />
+    <relictypemapping Name="방패" Type="Shield" />
+  </relictypemappings>
+</relics>

@@ -1,0 +1,250 @@
+{"k": "ZoneTerrain#object[Plant]/stag[Plank]@Value", "h": "11b6815ede", "ko": "널빤지"}
+{"k": "ZoneTerrain#object[Plant]/stag[Fiber]@Value", "h": "1a942eab06", "ko": "띠"}
+{"k": "ZoneTerrain#object[Plant]/stag[FiberMaterial]@Value", "h": "cc86fbef66", "ko": "나무껍질"}
+{"k": "ZoneTerrain#object[Shimscale Mangrove Tree_blue]/part[Render]@DisplayName", "h": "5b5a9c6a77", "ko": "아른비늘 맹그로브"}
+{"k": "ZoneTerrain#object[Shimscale Mangrove Tree_blue]/part[Description]@Short", "h": "b4ad07aaef", "ko": "빛이 젖은 잎사귀 사이로 산발적으로 스며들고, 뿌리는 밀랍 열주가 미로처럼 녹아내렸다가 다시 굳은 듯하다."}
+{"k": "ZoneTerrain#object[Shimscale Mangrove Tree]/part[Render]@DisplayName", "h": "5b5a9c6a77", "ko": "아른비늘 맹그로브"}
+{"k": "ZoneTerrain#object[Shimscale Mangrove Tree]/part[Description]@Short", "h": "b4ad07aaef", "ko": "빛이 젖은 잎사귀 사이로 산발적으로 스며들고, 뿌리는 밀랍 열주가 미로처럼 녹아내렸다가 다시 굳은 듯하다."}
+{"k": "ZoneTerrain#object[Banana Tree]/part[Render]@DisplayName", "h": "370b1bbf6a", "ko": "바나나나무"}
+{"k": "ZoneTerrain#object[Banana Tree]/part[Description]@Short", "h": "4bf7120f0b", "ko": "열매 맺은 송이가 사기꾼 나무의 자루를 타고 올라간다. 드러난 알줄기 표면에 빛이 닿으면, 스핀들의 반짝임이 빛을 넓어진 숲으로 되비춘다."}
+{"k": "ZoneTerrain#object[Dogthorn Tree]/part[Render]@DisplayName", "h": "bef871c470", "ko": "개가시나무"}
+{"k": "ZoneTerrain#object[Dogthorn Tree]/part[Description]@Short", "h": "8910cb9073", "ko": "뒤엉킨 뿌리 둥지가 땅을 뚫고 쏟아져 나온다. 나무껍질은 뾰족한 가시로 쪼개져 있다. 잎사귀는 기름지고 악취가 난다."}
+{"k": "ZoneTerrain#object[Leafless Dogthorn Tree]/part[Render]@DisplayName", "h": "bef871c470", "ko": "개가시나무"}
+{"k": "ZoneTerrain#object[Leafless Dogthorn Tree]/part[Description]@Short", "h": "02e95c4625", "ko": "뒤엉킨 뿌리 둥지가 땅을 뚫고 쏟아져 나온다. 나무껍질은 뾰족한 가시로 쪼개져 있다."}
+{"k": "ZoneTerrain#object[Fracti]/part[Render]@DisplayName", "h": "de6e663d35", "ko": "프랙투스"}
+{"k": "ZoneTerrain#object[Fracti]/part[Description]@Short", "h": "6155a27c5e", "ko": "유난히 가시 돋친 페아노 덤불이다."}
+{"k": "ZoneTerrain#object[Fracti]/stag[Plank]@Value", "h": "1a942eab06", "ko": "띠"}
+{"k": "ZoneTerrain#object[Fracti]/stag[Fiber]@Value", "h": "1a942eab06", "ko": "띠"}
+{"k": "ZoneTerrain#object[Fracti]/stag[FiberMaterial]@Value", "h": "e07d0231fd", "ko": "섬유"}
+{"k": "ZoneTerrain#object[Starapple Tree]/part[Render]@DisplayName", "h": "7956a1c36f", "ko": "별사과나무"}
+{"k": "ZoneTerrain#object[Starapple Tree]/part[Description]@Short", "h": "4cad2bfc3b", "ko": "잿빛 가지에 별사과가 매달려, 바랜 풍경 속 농밀한 붉은빛의 티끌처럼 빛난다."}
+{"k": "ZoneTerrain#object[Starapple Tree Ripe]/part[Render]@DisplayName", "h": "7956a1c36f", "ko": "별사과나무"}
+{"k": "ZoneTerrain#object[Starapple Tree Ripe]/part[Description]@Short", "h": "4cad2bfc3b", "ko": "잿빛 가지에 별사과가 매달려, 바랜 풍경 속 농밀한 붉은빛의 티끌처럼 빛난다."}
+{"k": "ZoneTerrain#object[Witchwood Tree]/part[Render]@DisplayName", "h": "803a2a36bc", "ko": "마녀나무"}
+{"k": "ZoneTerrain#object[Witchwood Tree]/part[Description]@Short", "h": "b48760b88f", "ko": "사막 바람에 습기가 스미면 황금빛 엽상체가 펼쳐진다. 작은 교차 고리로 엮인 나무껍질 조각이 나무 초식동물에게 갉아먹혀 떨어져 나갔다."}
+{"k": "ZoneTerrain#object[Dreadroot]/part[Render]@DisplayName", "h": "c5e4db99ff", "ko": "공포뿌리"}
+{"k": "ZoneTerrain#object[Dreadroot]/part[Description]@Short", "h": "21650aa82b", "ko": "덩이줄기의 배가 땅을 울리는 저음으로 웅웅거리며 껍질이 벗겨지고, 새순은 불쾌한 스타카토로 맥동한다."}
+{"k": "ZoneTerrain#object[Dreadroot]/stag[Plank]@Value", "h": "96dcf3a32f", "ko": "덩어리"}
+{"k": "ZoneTerrain#object[Sunflower]/part[Render]@DisplayName", "h": "a678a63d6a", "ko": "해바라기"}
+{"k": "ZoneTerrain#object[Sunflower]/part[Description]@Short", "h": "a5ee4c68c7", "ko": "더 어둡고 소용돌이치는 꽃송이 원반의 중심에서 밝은 꽃송이들이 폭발하듯 피어난다. 어우러진 모습이 작은 태양 같다."}
+{"k": "ZoneTerrain#object[Dicalyptus Tree]/part[Render]@DisplayName", "h": "9e48f22e12", "ko": "디아칼립투스"}
+{"k": "ZoneTerrain#object[Dicalyptus Tree]/part[Description]@Short", "h": "29582dc8ec", "ko": "벌레가 갉아먹은 오두막만 한 둘레의 나무껍질이 아득한 하늘로 치솟아, 끝에서 잎 무성한 수관으로 펼쳐진다."}
+{"k": "ZoneTerrain#object[Lahbloom]/part[Render]@DisplayName", "h": "2ff0e0f3d9", "ko": "라꽃"}
+{"k": "ZoneTerrain#object[Lahbloom]/part[Description]@Short", "h": "f87f8501b3", "ko": "곤충들이 굵직한 자루 위로 늘어진 황갈색 꽃잎 네 장 주위를 맴돌며 윙윙거린다. 무언가 닿으면 꽃송이가 꿈결 같은 분노에 사로잡혀 채찍처럼 치솟는다."}
+{"k": "ZoneTerrain#object[Yuckwheat]/part[Render]@DisplayName", "h": "9eff3ed44f", "ko": "역겨밀"}
+{"k": "ZoneTerrain#object[Yuckwheat]/part[Description]@Short", "h": "b681f72cd5", "ko": "산호빛 꽃잎이 가느다란 줄기 꼭대기에서 돋아난다. 금속이나 뼈 발굽이 옆 개체들을 짓밟아 산성 섬유질을 흙 위에 흩뿌려 놓았다."}
+{"k": "ZoneTerrain#object[Yuckwheat]/stag[Fiber]@Value", "h": "3d72b32fff", "ko": "노끈"}
+{"k": "ZoneTerrain#object[Yuckwheat]/stag[FiberMaterial]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Watervine]/part[Render]@DisplayName", "h": "159fec4d5e", "ko": "물덩굴"}
+{"k": "ZoneTerrain#object[Watervine]/part[Description]@Short", "h": "4618f23d3e", "ko": "골 사이로 소금이 고인다. 잎사귀 대신 수분으로 부푼 얇은 판이 매듭처럼 엉겨 있다."}
+{"k": "ZoneTerrain#object[Watervine]/stag[Plank]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Watervine]/stag[Fiber]@Value", "h": "0397692092", "ko": "밧줄"}
+{"k": "ZoneTerrain#object[Watervine]/stag[FiberMaterial]@Value", "h": "37ef056290", "ko": "덩굴"}
+{"k": "ZoneTerrain#object[Gnawed Watervine]/part[Render]@DisplayName", "h": "d932e7ce0d", "ko": "갉아먹힌 물덩굴"}
+{"k": "ZoneTerrain#object[Gnawed Watervine]/part[Description]@Short", "h": "d2d04e36f9", "ko": "골 사이로 소금이 고인다. 잎사귀 대신 수분으로 부푼 얇은 판이 매듭처럼 엉겨 있으며, 반쯤 뜯어먹힌 듯하다."}
+{"k": "ZoneTerrain#object[Brinestalk]/part[Render]@DisplayName", "h": "e9aeb2c83d", "ko": "소금대"}
+{"k": "ZoneTerrain#object[Brinestalk]/part[Description]@Short", "h": "262377ae6f", "ko": "섬유질 소금 부패의 굵은 말뚝이 이 염수 웅덩이들의 경계를 세운다. 누구의 것도 아니다."}
+{"k": "ZoneTerrain#object[Brinestalk]/stag[Plank]@Value", "h": "d59795de8a", "ko": "다발"}
+{"k": "ZoneTerrain#object[Brinestalk]/stag[Fiber]@Value", "h": "0397692092", "ko": "밧줄"}
+{"k": "ZoneTerrain#object[Brinestalk]/stag[FiberMaterial]@Value", "h": "e07d0231fd", "ko": "섬유"}
+{"k": "ZoneTerrain#object[Swarmshade Tree_blue]/part[Render]@DisplayName", "h": "71f2a27702", "ko": "떼그늘나무"}
+{"k": "ZoneTerrain#object[Swarmshade Tree_blue]/part[Description]@Short", "h": "95cbfe1d1b", "ko": "삽날 모양 잎사귀의 성운이 마른 개울 소리와 딱정벌레의 갉작거림 속에 사각거린다."}
+{"k": "ZoneTerrain#object[Swarmshade Tree]/part[Render]@DisplayName", "h": "71f2a27702", "ko": "떼그늘나무"}
+{"k": "ZoneTerrain#object[Swarmshade Tree]/part[Description]@Short", "h": "95cbfe1d1b", "ko": "삽날 모양 잎사귀의 성운이 마른 개울 소리와 딱정벌레의 갉작거림 속에 사각거린다."}
+{"k": "ZoneTerrain#object[Ziv Bough_blue]/part[Render]@DisplayName", "h": "3f21f051ae", "ko": "지브 가지"}
+{"k": "ZoneTerrain#object[Ziv Bough_blue]/part[Description]@Short", "h": "d438d87739", "ko": "줄기 기둥이 빛의 방사 경로를 따라 나선형으로 꼬여 오르며 승리의 월계관을 피워 올린다."}
+{"k": "ZoneTerrain#object[Ziv Bough]/part[Render]@DisplayName", "h": "3f21f051ae", "ko": "지브 가지"}
+{"k": "ZoneTerrain#object[Ziv Bough]/part[Description]@Short", "h": "d438d87739", "ko": "줄기 기둥이 빛의 방사 경로를 따라 나선형으로 꼬여 오르며 승리의 월계관을 피워 올린다."}
+{"k": "ZoneTerrain#object[Star Palm]/part[Render]@DisplayName", "h": "a34c215309", "ko": "별야자"}
+{"k": "ZoneTerrain#object[Star Palm]/part[Description]@Short", "h": "993f401324", "ko": "태양에 흠뻑 취한 엽상체가 벌레 자국 남은, 녹아내린 별 모양의 줄기에 기대어 축 늘어진다."}
+{"k": "ZoneTerrain#object[Slime Grass]/part[Render]@DisplayName", "h": "6f12948682", "ko": "더껑이풀"}
+{"k": "ZoneTerrain#object[Slime Grass]/part[Description]@Short", "h": "c83c94047c", "ko": "가닥들이 거품 이는 막으로 번들거린다."}
+{"k": "ZoneTerrain#object[Slime Grass]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "ZoneTerrain#object[Slime Grass]/xtagGrammar@adjunctNoun", "h": "843b8f53d1", "ko": "포기"}
+{"k": "ZoneTerrain#object[Slime Grass]/stag[Plank]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Slime Grass]/stag[Fiber]@Value", "h": "6938ea9ca8", "ko": "끈"}
+{"k": "ZoneTerrain#object[Slime Grass]/stag[FiberMaterial]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Grave Moss]/part[Render]@DisplayName", "h": "ddfbb216ed", "ko": "무덤이끼"}
+{"k": "ZoneTerrain#object[Grave Moss]/part[Description]@Short", "h": "9d4e88fae7", "ko": "무채색이고 부서지기 쉬워 발밑에서 바스락거린다. 매트처럼 뭉쳐 자라는 모양새는 한때 이끼가 피어났고, 다시 짙은 붉은 피로 피어날 생명으로 젖은 몸의 둑을 본뜬 것이 틀림없다."}
+{"k": "ZoneTerrain#object[Grave Moss]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "ZoneTerrain#object[Stillvine]/part[Render]@DisplayName", "h": "73097feace", "ko": "고요덩굴"}
+{"k": "ZoneTerrain#object[Stillvine]/part[Description]@Short", "h": "dbb3b438dd", "ko": "유령 줄기가 그림 같은 정적 속으로 비틀려 있고, 꽃눈에 수분이 맺힌다."}
+{"k": "ZoneTerrain#object[Stillvine]/stag[Plank]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Stillvine]/stag[Fiber]@Value", "h": "0397692092", "ko": "밧줄"}
+{"k": "ZoneTerrain#object[Stillvine]/stag[FiberMaterial]@Value", "h": "37ef056290", "ko": "덩굴"}
+{"k": "ZoneTerrain#object[Nimbus Beam]/part[Render]@DisplayName", "h": "a0c7284331", "ko": "후광 들보"}
+{"k": "ZoneTerrain#object[Nimbus Beam]/part[Description]@Short", "h": "af28df4ad7", "ko": "부푼 고리를 이룬 산성 초록과 머틀 초록의 잎사귀가 하늘을 향한 나무 첨탑을 따라 둘려 있다. 꼭대기는 수관을 뚫고 솟아올라 태양 마시기 놀이에서 승리한다."}
+{"k": "ZoneTerrain#object[Nachash Tree]/part[Render]@DisplayName", "h": "5db14ffd28", "ko": "나하시 나무"}
+{"k": "ZoneTerrain#object[Nachash Tree]/part[Description]@Short", "h": "f28497fc94", "ko": "이끼로 미끈한 새순이 구부정한 줄기 꼭대기에서 암메두사처럼 똬리를 튼다. 바람이 새순을 더욱 흐트러뜨린다."}
+{"k": "ZoneTerrain#object[Urberry Bush]/part[Render]@DisplayName", "h": "9d0a73eea6", "ko": "원초딸기 덤불"}
+{"k": "ZoneTerrain#object[Urberry Bush]/part[Description]@Short", "h": "85f579efc1", "ko": "궁륭진 뿌리 격자 아래편에서 잎사귀가 완벽한 각도로 뻗어 햇빛을 거르고, 원초의 꽃눈을 부드러운 금빛 온기에 적신다."}
+{"k": "ZoneTerrain#object[n-Ary Tree]/part[Render]@DisplayName", "h": "0b0964d143", "ko": "엔항 나무"}
+{"k": "ZoneTerrain#object[n-Ary Tree]/part[Description]@Short", "h": "6c8dfd91a8", "ko": "밝은 스팽글 잎사귀가 남색 별자리처럼 반짝이고, 가지는 엔트로피 균류 사이로 갈라져 뻗는다."}
+{"k": "ZoneTerrain#object[Glitchwood Tree]/part[Render]@DisplayName", "h": "b5555ea328", "ko": "글리치나무"}
+{"k": "ZoneTerrain#object[Glitchwood Tree]/part[Description]@Short", "h": "b7cc45f8d1", "ko": "굽은 뿌리가 위로 뚫고 올라가 보송한 수관을 이룬다. 눈은 잎사귀 하나하나의 경계를 그리려 하지만, 빛의 선이 지직거리며 튀어 도함수를 잃어버린다."}
+{"k": "ZoneTerrain#object[Icosahedar]/part[Render]@DisplayName", "h": "6a28efe2a3", "ko": "이십면삼나무"}
+{"k": "ZoneTerrain#object[Icosahedar]/part[Description]@Short", "h": "6613548817", "ko": "밀랍 같은 잔가지가 대수적 덩이뿌리의 무게에 축 늘어져 있다. 하나하나가 완벽하고 규칙적이며, 각 면은 윤기 없는 플라톤의 이슬로 무광을 띤다."}
+{"k": "ZoneTerrain#object[Noisegrass]/part[Render]@DisplayName", "h": "45d7bafcd6", "ko": "잡음풀"}
+{"k": "ZoneTerrain#object[Noisegrass]/part[Description]@Short", "h": "a59ac26176", "ko": "실재하는 잠재력이 거친 물결을 타고 뿌리줄기를 가로질러 흐르다, 양자화되어 나무질 풀잎으로 굳어진다."}
+{"k": "ZoneTerrain#object[Noisegrass]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "ZoneTerrain#object[Yempuris]/part[Render]@DisplayName", "h": "66ab10532d", "ko": "옘푸리스 파이"}
+{"k": "ZoneTerrain#object[Yempuris]/part[Description]@Short", "h": "af5f0ea055", "ko": "초록빛 탁엽 방울이 생동하는 격자 성장의 고리를 이루며 늘어서 있다. 그 속도는 요술과도 같아, 진지하고 쉼 없이 앞을 향하는 식물계의 의지가 이곳에 백만 배로 응축되어 있다."}
+{"k": "ZoneTerrain#object[Yempuris]/stag[Plank]@Value", "h": "dcaf7b24e1", "ko": "엽상체"}
+{"k": "ZoneTerrain#object[Fungus]/stag[Plank]@Value", "h": "96dcf3a32f", "ko": "덩어리"}
+{"k": "ZoneTerrain#object[Godshroom]/part[Render]@DisplayName", "h": "1590079d41", "ko": "{{o|엘카틀}}"}
+{"k": "ZoneTerrain#object[Godshroom]/part[Description]@Short", "h": "f0187ee1c9", "ko": "투명하게 빛나는 산호빛 자태를 띤 이 버섯은 그 무엇과도 달리 눈길을 사로잡는다. 쿼드에는 이런 빛깔이 없기에 스스로에게 묻게 된다. 대체 어떤 찬란한 비가 이 살을 물들였을까? 무지개 숲의 흙 속에 미라처럼 묻힌 먹는 자들의 한 조각이라도 되는 걸까?"}
+{"k": "ZoneTerrain#object[Brightshroom]/part[Render]@DisplayName", "h": "63aa90046d", "ko": "환한버섯"}
+{"k": "ZoneTerrain#object[Brightshroom]/part[Description]@Short", "h": "046e7f2b60", "ko": "빛나는 균사가 부드러운 빛을 땅등불의 둥근 갓 속으로 부어 올린다."}
+{"k": "ZoneTerrain#object[Brightshroom]/stag[HardMaterial]@Value", "h": "3496ae539f", "ko": "살"}
+{"k": "ZoneTerrain#object[Spotted Shagspook]/part[Render]@DisplayName", "h": "5b28a9b593", "ko": "점박이 털유령버섯"}
+{"k": "ZoneTerrain#object[Spotted Shagspook]/part[Description]@Short", "h": "1d206110d1", "ko": "자루는 나무줄기처럼 굵고, 거대한 갓의 반점에는 가루가 내려앉아 있다. 껍질의 색소는 근처 샘버섯에서 흘러나온 액체 염료다."}
+{"k": "ZoneTerrain#object[Dandy Cap]/part[Render]@DisplayName", "h": "50934982ff", "ko": "멋쟁이갓"}
+{"k": "ZoneTerrain#object[Dandy Cap]/part[Description]@Short", "h": "e7332f4431", "ko": "자연은 가느다랗고 휘어진 자루와 아랫면에서 오그라드는 주름살에 멋쟁이갓을 물려주었다. 껍질의 색소는 근처 샘버섯에서 흘러나온 액체 염료다."}
+{"k": "ZoneTerrain#object[Arsplice Hyphae]/part[Render]@DisplayName", "h": "e0b7e88a21", "ko": "아스플라이스 균사"}
+{"k": "ZoneTerrain#object[Arsplice Hyphae]/part[Description]@Short", "h": "1622a3c91c", "ko": "풀과 산호와 균류가 땋이듯 섞인 잡종의 요정 고리가 그늘진 연결망을 따라 군데군데 솟아오르며, 복제된 버팀대를 외피로 분비한다."}
+{"k": "ZoneTerrain#object[Coral]/stag[Plank]@Value", "h": "f5f662b86e", "ko": "군체"}
+{"k": "ZoneTerrain#object[Coral]/stag[Fiber]@Value", "h": "d4b46422a9", "ko": "폴립"}
+{"k": "ZoneTerrain#object[Coral]/stag[FiberMaterial]@Value", "h": "3604bb12c3", "ko": "석회암"}
+{"k": "ZoneTerrain#object[PolypCache]/part[Render]@DisplayName", "h": "18c6d163aa", "ko": "부풀어 오른 구근"}
+{"k": "ZoneTerrain#object[PolypCache]/part[Description]@Short", "h": "3202b1f69d", "ko": "폴립 군집의 촉각에 들러붙어 부식된 버팀대에서 불쑥 튀어나온 부푼 막 덩어리가 있다. 탄소에 녹아내린 백금 점액의 밝은 즙이 그 안에서 타오른다."}
+{"k": "ZoneTerrain#object[Coral Polyp]/part[Render]@DisplayName", "h": "0cf4e70788", "ko": "산호 폴립"}
+{"k": "ZoneTerrain#object[Coral Polyp]/part[Description]@Short", "h": "d7728ff773", "ko": "해골 같은 항아리 기둥 위에서 촉각이 고리를 이루어 흔들린다. 입 반대쪽 옆면은 다른 폴립과 엮여 화석화된 아콜로지를 이룬다."}
+{"k": "ZoneTerrain#object[Coral and Palladium Strut]/part[Render]@DisplayName", "h": "72336705d5", "ko": "팔라듐 버팀대"}
+{"k": "ZoneTerrain#object[Coral and Palladium Strut]/part[Description]@Short", "h": "69d2f380bc", "ko": "활 폴립이 격자의 원통형 위상에 터를 잡고, 생명의 그물망 속에서 직교하는 이웃 구획을 짜 맞춘다."}
+{"k": "ZoneTerrain#object[Finger Coral]/part[Render]@DisplayName", "h": "d2ed577343", "ko": "손가락산호"}
+{"k": "ZoneTerrain#object[Finger Coral]/part[Description]@Short", "h": "3275104337", "ko": "연체 생물이 석회질 아콜로지 벽을 분비해 허공으로 기어오르는 첨탑처럼 세운다. 표면은 돌처럼 거칠고, 속 빈 틈에는 미소한 생명이 깃들어 있다."}
+{"k": "ZoneTerrain#object[Finger Coral]/stag[Plank]@Value", "h": "ec654d9c75", "ko": "손가락"}
+{"k": "ZoneTerrain#object[Finger Coral]/stag[Fiber]@Value", "h": "d4b46422a9", "ko": "폴립"}
+{"k": "ZoneTerrain#object[Finger Coral]/stag[FiberMaterial]@Value", "h": "3604bb12c3", "ko": "석회암"}
+{"k": "ZoneTerrain#object[Palladium Strut]/part[Render]@DisplayName", "h": "72336705d5", "ko": "팔라듐 버팀대"}
+{"k": "ZoneTerrain#object[Palladium Strut]/part[Description]@Short", "h": "cb66b00be9", "ko": "저온 압축된 외피가 직각으로 맞물린 원통 위로 점점이 얼룩져 있다. 그 틈으로 더 무른 금속의 광채가 비쳐 나온다. 한때 거대한 아콜로지 격자 전역에 물과 전기를 전도하던 은백색 팔라듐이다."}
+{"k": "ZoneTerrain#object[Sponge]/stag[Plank]@Value", "h": "da68bf3a55", "ko": "덩이"}
+{"k": "ZoneTerrain#object[Sponge]/stag[Fiber]@Value", "h": "8bec040649", "ko": "뭉치"}
+{"k": "ZoneTerrain#object[Sponge]/stag[FiberMaterial]@Value", "h": "54435a8360", "ko": "해면"}
+{"k": "ZoneTerrain#object[Tunnel Sponge]/part[Render]@DisplayName", "h": "aa2db45659", "ko": "굴해면"}
+{"k": "ZoneTerrain#object[Tunnel Sponge]/part[Description]@Short", "h": "5b9df77482", "ko": "스폰진의 다공성 골격이 뒤집힌 터널 바위언덕에서 돌처럼 각을 세운 채 삐죽이 솟아 있다."}
+{"k": "ZoneTerrain#object[Tunnel Sponge]/stag[Plank]@Value", "h": "e9c55a92e8", "ko": "통로"}
+{"k": "ZoneTerrain#object[Tunnel Sponge]/stag[Fiber]@Value", "h": "5c7d283db5", "ko": "고리"}
+{"k": "ZoneTerrain#object[Tunnel Sponge]/stag[FiberMaterial]@Value", "h": "54435a8360", "ko": "해면"}
+{"k": "ZoneTerrain#object[Bop Sponge]/part[Render]@DisplayName", "h": "5ca7c03cc8", "ko": "밥 해면"}
+{"k": "ZoneTerrain#object[Bop Sponge]/part[Description]@Short", "h": "2cab06bdd5", "ko": "여러 겹으로 포개진 젤리가 물말을 걸러 씹어 먹을 구멍이 뚫린 구상체로 빚어져 출렁인다."}
+{"k": "ZoneTerrain#object[Bop Sponge]/stag[Plank]@Value", "h": "1a942eab06", "ko": "띠"}
+{"k": "ZoneTerrain#object[Bop Sponge]/stag[Fiber]@Value", "h": "e5c0b67bf3", "ko": "뺨"}
+{"k": "ZoneTerrain#object[Bop Sponge]/stag[FiberMaterial]@Value", "h": "54435a8360", "ko": "해면"}
+{"k": "ZoneTerrain#object[Crystal]/stag[Plank]@Value", "h": "0dce55eeab", "ko": "프리즘"}
+{"k": "ZoneTerrain#object[Crystal]/stag[Fiber]@Value", "h": "400a6486e9", "ko": "파편"}
+{"k": "ZoneTerrain#object[Crystal]/stag[FiberMaterial]@Value", "h": "0880806510", "ko": "수정"}
+{"k": "ZoneTerrain#object[Psychal Rhythm Rock]/part[Render]@DisplayName", "h": "fc1116c231", "ko": "심령 박자석"}
+{"k": "ZoneTerrain#object[Psychal Rhythm Rock]/part[Description]@Short", "h": "1afe98e694", "ko": "종유석 같은 프리즘이 심령의 바다 너머 수조 존재의 압축된 사념질을 더듬거리듯 웅얼거리며 울린다."}
+{"k": "ZoneTerrain#object[Chavvah Branch]/part[Render]@DisplayName", "h": "de42edc643", "ko": "결정질 가지"}
+{"k": "ZoneTerrain#object[Chavvah Branch]/part[Description]@Short", "h": "cd9d43fbba", "ko": "백열하는 수정 미세 기둥이 촘촘한 꽃다발처럼 묶여, 장엄한 프랙탈을 그리며 하늘로 가지를 뻗는다. 기둥 사이로 달빛을 주거니 받거니 되던진다."}
+{"k": "ZoneTerrain#object[Chavvah Dense Leaves]/part[Render]@DisplayName", "h": "7df31db01c", "ko": "빽빽한 수정 잎사귀"}
+{"k": "ZoneTerrain#object[Chavvah Dense Leaves]/part[Description]@Short", "h": "39ff3e0c5f", "ko": "정전기 이슬 방울이 날카로운 수정 모서리를 보풀처럼 흐린다. 잎의 평면은 찬란히 빛나며 심령의 산들바람에 사각거린다. 전체로 보면 마음과 몸의 경계를 가로질러 뒤집히는 스팽글처럼 흘러간다."}
+{"k": "ZoneTerrain#object[Chavvah Sparse Leaves]/part[Render]@DisplayName", "h": "31789fc40e", "ko": "성긴 수정 잎사귀"}
+{"k": "ZoneTerrain#object[Chavvah Sparse Leaves]/part[Description]@Short", "h": "39ff3e0c5f", "ko": "정전기 이슬 방울이 날카로운 수정 모서리를 보풀처럼 흐린다. 잎의 평면은 찬란히 빛나며 심령의 산들바람에 사각거린다. 전체로 보면 마음과 몸의 경계를 가로질러 뒤집히는 스팽글처럼 흘러간다."}
+{"k": "ZoneTerrain#object[Chavvah Chime Left]/part[Render]@DisplayName", "h": "2a4d708906", "ko": "울림돌"}
+{"k": "ZoneTerrain#object[Chavvah Chime Right]/part[Render]@DisplayName", "h": "2a4d708906", "ko": "울림돌"}
+{"k": "ZoneTerrain#object[Chavvah Taproot Floor]/part[Render]@DisplayName", "h": "d3922bccef", "ko": "결정질 곧은뿌리"}
+{"k": "ZoneTerrain#object[Crystalline Root]/part[Render]@DisplayName", "h": "9a5b0965b3", "ko": "결정질 뿌리"}
+{"k": "ZoneTerrain#object[Crystalline Root]/part[Description]@Short", "h": "02ca862306", "ko": "섬세한 수정의 육각 섬유가 땅속을 감아 돌며, 주변의 심령 광채를 체관을 따라 지성 있는 차임까지 밀어 올린다."}
+{"k": "ZoneTerrain#object[Crystalline Radicle]/part[Render]@DisplayName", "h": "f86b2f9b09", "ko": "어린 결정질 뿌리"}
+{"k": "ZoneTerrain#object[Crystalline Radicle]/part[Description]@Short", "h": "fea66618d3", "ko": "막 돋아난 섬세한 수정의 육각 섬유가 땅속을 감아 돌며, 심령 이전의 충만함으로 떨린다. 이른 광채가 배어 나온다."}
+{"k": "ZoneTerrain#object[TauSoft]/part[Render]@DisplayName", "h": "3f9697ea37", "ko": "빛나는 소프트"}
+{"k": "ZoneTerrain#object[TauSoft]/part[Description]@Short", "h": "95aa566df2", "ko": "심장뿌리가 수정 나무의 벌어진 심령 결절에서 뒤엉켜 있다. 기체 같은 감각질의 빛으로 타오르며, 흙과 바위 속 주변 질서의 조각이 더 깊은 차원의 뒤틀림에 깨어나 살아 움직인다. 이곳은 심령의 바다에 맞닿은 기슭이다."}
+{"k": "ZoneTerrain#object[BaseStalagmite]/part[Render]@DisplayName", "h": "3fb3d4e467", "ko": "석순"}
+{"k": "ZoneTerrain#object[MiasmaticStalagmite]/part[Description]@Short", "h": "7c2d82ac1c", "ko": "유석 사지 한 무리가 동굴 바닥을 움켜쥐고, 띠무늬 방해석 줄기가 썩어 가는 허공을 찌른다. 빙글빙글 도는 꼭대기는 뼈로 빚은 증기에 감싸여 있다."}
+{"k": "ZoneTerrain#object[MiasmaticStalagmite]/part[Render]@DisplayName", "h": "6df5167e53", "ko": "잿빛 석순"}
+{"k": "ZoneTerrain#object[DirtFloor]/part[Render]@DisplayName", "h": "a7ff7ed324", "ko": "다져진 흙바닥"}
+{"k": "ZoneTerrain#object[DirtPath]/part[Render]@DisplayName", "h": "15e4b29603", "ko": "흙길"}
+{"k": "ZoneTerrain#object[DirtRoad]/part[Render]@DisplayName", "h": "15e4b29603", "ko": "흙길"}
+{"k": "ZoneTerrain#object[SaltPath]/part[Render]@DisplayName", "h": "19e8577911", "ko": "소금돌 길"}
+{"k": "ZoneTerrain#object[PaintedFlowers]/part[Render]@DisplayName", "h": "19e8577911", "ko": "소금돌 길"}
+{"k": "ZoneTerrain#object[WhiteTile]/part[Render]@DisplayName", "h": "e676479327", "ko": "흰 타일"}
+{"k": "ZoneTerrain#object[GreenTile]/part[Render]@DisplayName", "h": "afa526deca", "ko": "초록 타일"}
+{"k": "ZoneTerrain#object[RedTile]/part[Render]@DisplayName", "h": "4419979a04", "ko": "빨간 타일"}
+{"k": "ZoneTerrain#object[FungalTrailBrick]/part[Render]@DisplayName", "h": "f07bc67604", "ko": "산호 길"}
+{"k": "ZoneTerrain#object[FungalTrailBrick]/part[Description]@Short", "h": "d53b7775c1", "ko": "산호 벽돌이 다른 곳으로 향하는 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[CryptTrail]/part[Render]@DisplayName", "h": "d2a136d641", "ko": "검은 대리석 보도"}
+{"k": "ZoneTerrain#object[CryptTrail]/part[Description]@Short", "h": "9ed03511e4", "ko": "검은 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[StiltTile]/part[Render]@DisplayName", "h": "e676479327", "ko": "흰 타일"}
+{"k": "ZoneTerrain#object[Bridge]/part[Render]@DisplayName", "h": "2fa1981b4a", "ko": "다리"}
+{"k": "ZoneTerrain#object[Bridge]/part[Description]@Short", "h": "ac86c62aa2", "ko": "직사각형 벽돌이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[MetalWalkway]/part[Render]@DisplayName", "h": "5f2495002a", "ko": "금속 보도"}
+{"k": "ZoneTerrain#object[MetalWalkway]/part[Description]@Short", "h": "82527b9119", "ko": "직사각형 금속판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[BrickWalkway]/part[Render]@DisplayName", "h": "8faac56d51", "ko": "벽돌 보도"}
+{"k": "ZoneTerrain#object[BrickWalkway]/part[Description]@Short", "h": "ac86c62aa2", "ko": "직사각형 벽돌이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[MarbleWalkway]/part[Render]@DisplayName", "h": "1c9cd7aefe", "ko": "대리석 보도"}
+{"k": "ZoneTerrain#object[MarbleWalkway]/part[Description]@Short", "h": "18bf15a4bf", "ko": "대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[CyanMarbleWalkway]/part[Render]@DisplayName", "h": "1c9cd7aefe", "ko": "대리석 보도"}
+{"k": "ZoneTerrain#object[CyanMarbleWalkway]/part[Description]@Short", "h": "18bf15a4bf", "ko": "대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[BlackMarbleWalkway]/part[Render]@DisplayName", "h": "d2a136d641", "ko": "검은 대리석 보도"}
+{"k": "ZoneTerrain#object[BlackMarbleWalkway]/part[Description]@Short", "h": "9ed03511e4", "ko": "검은 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[GreyMarbleWalkway]/part[Render]@DisplayName", "h": "1c9cd7aefe", "ko": "대리석 보도"}
+{"k": "ZoneTerrain#object[GreyMarbleWalkway]/part[Description]@Short", "h": "ed574607ab", "ko": "회색 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다."}
+{"k": "ZoneTerrain#object[WoodFloor]/part[Render]@DisplayName", "h": "d536cfc977", "ko": "나무 바닥"}
+{"k": "ZoneTerrain#object[BrineBridge]/part[Render]@DisplayName", "h": "2fa1981b4a", "ko": "다리"}
+{"k": "ZoneTerrain#object[BrineBridge]/part[Description]@Short", "h": "7da53e2454", "ko": "말린 소금대로 만든 다리다."}
+{"k": "ZoneTerrain#object[SaltDune]/part[Render]@DisplayName", "h": "df331aa58d", "ko": "소금 언덕"}
+{"k": "ZoneTerrain#object[HighSaltDune]/part[Render]@DisplayName", "h": "df331aa58d", "ko": "소금 언덕"}
+{"k": "ZoneTerrain#object[Sunken Room Stairs]/part[Render]@DisplayName", "h": "c0ea93dc98", "ko": "대리석 계단"}
+{"k": "ZoneTerrain#object[Sunken Room Stairs]/part[Description]@Short", "h": "3458aa12a8", "ko": "얼룩무늬 대리석 직사각형 판이 구덩이를 드나드는 디딤돌을 이룬다."}
+{"k": "ZoneTerrain#object[Primal Grass]/part[Render]@DisplayName", "h": "e09a1c7d38", "ko": "태고의 풀"}
+{"k": "ZoneTerrain#object[Primal Grass]/stag[Plank]@Value", "h": "37fbeae683", "ko": "이엉"}
+{"k": "ZoneTerrain#object[Primal Grass]/stag[Fiber]@Value", "h": "067cb2b4d1", "ko": "잎"}
+{"k": "ZoneTerrain#object[Primal Grass]/stag[FiberMaterial]@Value", "h": "bbc29b76c5", "ko": "풀"}
+{"k": "ZoneTerrain#object[SmallHexFloor]/part[Render]@DisplayName", "h": "45c19af9cb", "ko": "기묘한 바닥"}
+{"k": "ZoneTerrain#object[FoamcreteFloor]/part[Render]@DisplayName", "h": "d4863285a4", "ko": "폼크리트 바닥"}
+{"k": "ZoneTerrain#object[Web]/part[Render]@DisplayName", "h": "ca84d1343b", "ko": "거미줄"}
+{"k": "ZoneTerrain#object[Web]/part[Description]@Short", "h": "4f7f790198", "ko": "번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다."}
+{"k": "ZoneTerrain#object[FrostWeb]/part[Render]@DisplayName", "h": "ea03c02bcf", "ko": "서리 낀 거미줄"}
+{"k": "ZoneTerrain#object[FrostWeb]/part[Description]@Short", "h": "07aca71654", "ko": "번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다. 상고대 프랙탈이 2차원 평면 너머로 실가닥에 결을 새긴다."}
+{"k": "ZoneTerrain#object[PhaseWeb]/part[Render]@DisplayName", "h": "890dd730b1", "ko": "위상 거미줄"}
+{"k": "ZoneTerrain#object[PhaseWeb]/part[Description]@Short", "h": "b1626c0d57", "ko": "번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다. 실가닥이 다양체 속에서 차원을 가로질러 진동한다."}
+{"k": "ZoneTerrain#object[Stairs]/part[Render]@DisplayName", "h": "5f56addc08", "ko": "계단"}
+{"k": "ZoneTerrain#object[StairsUp]/part[Render]@DisplayName", "h": "2717139e38", "ko": "올라가는 계단"}
+{"k": "ZoneTerrain#object[StairsUp]/part[Description]@Short", "h": "341b394ff3", "ko": "오르는 계단 위로 먼지가 피어오른다."}
+{"k": "ZoneTerrain#object[StairsDown]/part[Render]@DisplayName", "h": "f88a941e37", "ko": "내려가는 계단"}
+{"k": "ZoneTerrain#object[StairsDown]/part[Description]@Short", "h": "94d76d2e5f", "ko": "내려가는 계단에서 빛이 썰물처럼 물러난다."}
+{"k": "ZoneTerrain#object[SlimyShaft]/part[Render]@DisplayName", "h": "5c5255e9e7", "ko": "점액 묻은 수직갱"}
+{"k": "ZoneTerrain#object[SlimyShaft]/part[StairsDown]@PullMessage", "h": "600918edf7", "ko": "점액 묻은 수직갱 아래로 떨어졌다!"}
+{"k": "ZoneTerrain#object[SlimyShaft]/part[Description]@Short", "h": "135cb67f9c", "ko": "어둑한 수직갱의 점액 젖은 벽에 부딪혀 기계음이 부드럽게 가라앉는다. 아래에는 공허가 있다."}
+{"k": "ZoneTerrain#object[OpenShaft]/part[Render]@DisplayName", "h": "c0b3e86739", "ko": "깊은 수직갱"}
+{"k": "ZoneTerrain#object[OpenShaft]/part[Description]@Short", "h": "9f3846e619", "ko": "빈 공간에서 어둠이 밀려 올라온다."}
+{"k": "ZoneTerrain#object[Air]/part[Render]@DisplayName", "h": "537ed6e4d3", "ko": "허공"}
+{"k": "ZoneTerrain#object[Air]/part[StairsDown]@PullMessage", "h": "30bac22d42", "ko": "아래로 떨어졌다!"}
+{"k": "ZoneTerrain#object[Air]/part[StairsDown]@JumpPrompt", "h": "deee7286ca", "ko": "아찔하게 깊어 보인다. 정말 뛰어내리겠습니까?"}
+{"k": "ZoneTerrain#object[Air]/part[Description]@Short", "h": "1cc8f31b51", "ko": "공간에서 단단한 장애물이 비워져 있다."}
+{"k": "ZoneTerrain#object[Air]/tag[FallPreposition]@Value", "h": "be6a563e76", "ko": "속으로"}
+{"k": "ZoneTerrain#object[Pit]/part[Render]@DisplayName", "h": "537ed6e4d3", "ko": "허공"}
+{"k": "ZoneTerrain#object[Pit]/part[StairsDown]@PullMessage", "h": "d34c52a496", "ko": "험준한 바위 턱을 기어 내려갔다."}
+{"k": "ZoneTerrain#object[Pit]/part[StairsDown]@JumpPrompt", "h": "deee7286ca", "ko": "아찔하게 깊어 보인다. 정말 뛰어내리겠습니까?"}
+{"k": "ZoneTerrain#object[Pit]/part[Description]@Short", "h": "1cc8f31b51", "ko": "공간에서 단단한 장애물이 비워져 있다."}
+{"k": "ZoneTerrain#object[ElevatorShaft]/part[Render]@DisplayName", "h": "57d1a83f2f", "ko": "승강기 통로"}
+{"k": "ZoneTerrain#object[ElevatorShaft]/part[Description]@Short", "h": "9aed219225", "ko": "짐 없는 밧줄이 어둡고 광활한 통로 아래로 길게 드리워져 있다."}
+{"k": "ZoneTerrain#object[ReefOpenShaft]/part[Render]@DisplayName", "h": "c2005df88e", "ko": "산호 구덩이"}
+{"k": "ZoneTerrain#object[ReefOpenShaft]/part[Description]@Short", "h": "c8ff91dc19", "ko": "폴립이 흩뿌려진 열린 구덩이 가장자리를 따라 어둠이 밀려 올라온다."}
+{"k": "ZoneTerrain#object[PondDown]/part[Render]@DisplayName", "h": "93ccf81b8a", "ko": "작은 틈"}
+{"k": "ZoneTerrain#object[PondDown]/part[Description]@Short", "h": "a560aa454b", "ko": "붉은 돌의 갈라진 틈이 지하의 물보라를 향해 열려 있다."}
+{"k": "ZoneTerrain#object[Yd StairsDown Kitchen]/part[Render]@DisplayName", "h": "373ca1fc93", "ko": "부엌으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Columbarium]/part[Render]@DisplayName", "h": "4b2fdc44f1", "ko": "봉안소로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Library]/part[Render]@DisplayName", "h": "d3395a8ae4", "ko": "도서관으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Living Quarters]/part[Render]@DisplayName", "h": "ca42816324", "ko": "거주 구역으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Workshop]/part[Render]@DisplayName", "h": "b2525618d0", "ko": "공방으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Infirmary]/part[Render]@DisplayName", "h": "b4d39c5e17", "ko": "요양 구역으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Market]/part[Render]@DisplayName", "h": "3894d30273", "ko": "시장으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Many Eyes]/part[Render]@DisplayName", "h": "c1b7d48960", "ko": "많은 눈으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Yd StairsDown Salon]/part[Render]@DisplayName", "h": "934227a9a3", "ko": "살롱으로 내려가는 계단"}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsUp]/part[Render]@DisplayName", "h": "06e0d39ca2", "ko": "올라가는 나선 계단"}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsUp]/part[Description]@Short", "h": "ea3694c509", "ko": "매끈하고 뿌연 절두체가 사이오닉 부유의 나선 속에 떠 있다."}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsUp]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsDown]/part[Render]@DisplayName", "h": "5b87b6e169", "ko": "내려가는 나선 계단"}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsDown]/part[Description]@Short", "h": "ea3694c509", "ko": "매끈하고 뿌연 절두체가 사이오닉 부유의 나선 속에 떠 있다."}
+{"k": "ZoneTerrain#object[Chavvah Spiral StairsDown]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "ZoneTerrain#object[Brinestalk]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "ZoneTerrain#object[Chavvah Chime Left]/part[Description]@Short", "h": "e353ff431f", "ko": "모서리는 정전기에 매끈하게 닳아 나갔고, 수정 알줄기는 변환된 달빛으로 타오른다. 가깝고 먼 음조로 맑게 울린다."}
+{"k": "ZoneTerrain#object[Chavvah Chime Right]/part[Description]@Short", "h": "e353ff431f", "ko": "모서리는 정전기에 매끈하게 닳아 나갔고, 수정 알줄기는 변환된 달빛으로 타오른다. 가깝고 먼 음조로 맑게 울린다."}
+{"k": "ZoneTerrain#object[Chavvah Taproot Floor]/part[Description]@Short", "h": "9a0ac93290", "ko": "작은 수정 싹은 순수한 자아의 무게에 짓눌려, 스쳐 가는 사유소프트의 굵직하고 단단한 등축형 변환기가 되었다. 결이 어긋난 감정과 기억이 뿌리를 타고 치솟으며 결정화한다."}
+{"k": "ZoneTerrain#object[Stairs]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "ZoneTerrain#object[OpenShaft]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "ZoneTerrain#object[Air]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "ZoneTerrain#object[Pit]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}

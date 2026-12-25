@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<genders EnableSelection="false" EnableGeneration="false" GenerateGeneric="0" Lang="ko">
+
+  <gender Name="neuter" Subjective="그것" Objective="그것" PossessiveAdjective="그것의" SubstantivePossessive="그것의 것" Reflexive="자신" />
+
+  <gender Name="nonspecific" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" />
+
+  <gender Name="neuterperson" Subjective="그것" Objective="그것" PossessiveAdjective="그것의" SubstantivePossessive="그것의 것" Reflexive="자신" />
+
+  <gender Name="male" Subjective="그" Objective="그" PossessiveAdjective="그의" SubstantivePossessive="그의 것" Reflexive="자신" PersonTerm="남자" ImmaturePersonTerm="소년" FormalAddressTerm="벗" OffspringTerm="아들" SiblingTerm="형제" ParentTerm="아버지" />
+
+  <gender Name="female" Subjective="그녀" Objective="그녀" PossessiveAdjective="그녀의" SubstantivePossessive="그녀의 것" Reflexive="자신" PersonTerm="여자" ImmaturePersonTerm="소녀" FormalAddressTerm="벗" OffspringTerm="딸" SiblingTerm="자매" ParentTerm="어머니" />
+
+  <gender Name="plural" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" PersonTerm="사람들" ImmaturePersonTerm="아이들" FormalAddressTerm="벗들" OffspringTerm="자식들" SiblingTerm="동기들" ParentTerm="어버이들" />
+
+  <gender Name="collective" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" PersonTerm="인간들" ImmaturePersonTerm="아이들" FormalAddressTerm="벗들" OffspringTerm="자식들" SiblingTerm="동기들" ParentTerm="어버이들" />
+
+  <gender Name="males" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" PersonTerm="남자들" ImmaturePersonTerm="소년들" FormalAddressTerm="벗들" OffspringTerm="아들들" SiblingTerm="형제들" ParentTerm="아버지들" />
+
+  <gender Name="females" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" PersonTerm="여자들" ImmaturePersonTerm="소녀들" FormalAddressTerm="벗들" OffspringTerm="딸들" SiblingTerm="자매들" ParentTerm="어머니들" />
+
+  <gender Name="hindren male" Subjective="그" Objective="그" PossessiveAdjective="그의" SubstantivePossessive="그의 것" Reflexive="자신" PersonTerm="남자" ImmaturePersonTerm="새끼 사슴" FormalAddressTerm="수사슴" OffspringTerm="아들" SiblingTerm="형제" ParentTerm="아버지" />
+
+  <gender Name="hindren female" Subjective="그녀" Objective="그녀" PossessiveAdjective="그녀의" SubstantivePossessive="그녀의 것" Reflexive="자신" PersonTerm="여자" ImmaturePersonTerm="새끼 사슴" FormalAddressTerm="암사슴" OffspringTerm="딸" SiblingTerm="자매" ParentTerm="어머니" />
+
+  <gender Name="hartind" Subjective="그들" Objective="그들" PossessiveAdjective="그들의" SubstantivePossessive="그들의 것" Reflexive="자신" PersonTerm="하틴드" ImmaturePersonTerm="새끼 사슴" FormalAddressTerm="하틴드" OffspringTerm="자식" SiblingTerm="동기" ParentTerm="어버이" />
+
+  <gender Name="elverson" Subjective="그" Objective="그" PossessiveAdjective="그의" SubstantivePossessive="그의 것" Reflexive="자신" PersonTerm="사람" ImmaturePersonTerm="아이" FormalAddressTerm="벗" OffspringTerm="자식" SiblingTerm="동기" ParentTerm="어버이" />
+
+  </genders>

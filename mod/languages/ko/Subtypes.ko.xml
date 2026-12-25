@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<subtypes Lang="ko" Encoding="utf-8">
+  <class ID="Castes" ChargenTitle="계급 선택" SingularTitle="계급">
+    <category Name="Ekuemekiyye" DisplayName="{{G|성스러운 도시 에쿠에메키예의 맹독 수목원}}">
+      <subtype Name="Horticulturist" DisplayName="원예사" />
+      <subtype Name="Priest of All Suns" DisplayName="모든 해의 사제" />
+      <subtype Name="Priest of All Moons" DisplayName="모든 달의 사제" />
+      <subtype Name="Syzygyrior" DisplayName="합삭의 전사" />
+    </category>
+    <category Name="Ibul" DisplayName="{{C|얼음에 싸인 이뷸의 아콜로지}}">
+      <subtype Name="Artifex" DisplayName="장인" />
+      <subtype Name="Consul" DisplayName="집정관" />
+      <subtype Name="Praetorian" DisplayName="근위병" />
+      <subtype Name="Eunuch" DisplayName="환관" />
+    </category>
+    <category Name="Yawningmoon" DisplayName="{{R|하품하는 달의 지각 절구}}">
+      <subtype Name="Child of the Hearth" DisplayName="화로의 아이" />
+      <subtype Name="Child of the Wheel" DisplayName="바퀴의 아이" />
+      <subtype Name="Child of the Deep" DisplayName="심연의 아이" />
+      <subtype Name="Fuming God-Child" DisplayName="연기 뿜는 신의 아이" />
+    </category>
+  </class>
+  <class ID="Callings" ChargenTitle="소명 선택" SingularTitle="소명">
+    <subtype Name="Apostle" DisplayName="사도" />
+    <subtype Name="Arconaut" DisplayName="아르코노트">
+      
+    </subtype>
+    <subtype Name="Greybeard" DisplayName="잿빛 수염" />
+    <subtype Name="Gunslinger" DisplayName="총잡이" />
+    <subtype Name="Marauder" DisplayName="약탈자" />
+    <subtype Name="Pilgrim" DisplayName="순례자" />
+    <subtype Name="Nomad" DisplayName="유목민">
+      
+    </subtype>
+    <subtype Name="Scholar" DisplayName="학자" />
+    <subtype Name="Tinker" DisplayName="땜장이">
+      
+    </subtype>
+    <subtype Name="Warden" DisplayName="파수꾼" />
+    <subtype Name="Water Merchant" DisplayName="물 상인">
+      
+      
+    </subtype>
+    <subtype Name="Watervine Farmer" DisplayName="물덩굴 농부">
+      
+    </subtype>
+  </class>
+</subtypes>

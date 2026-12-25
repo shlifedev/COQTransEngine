@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<quests Lang="ko" Encoding="utf-8">
+  <quest ID="What's Eating the Watervine?" Name="무엇이 물덩굴을 갉아먹는가?" Accomplishment="갉아먹힌 물덩굴의 수수께끼를 풀고 조파 마을 사람들에게 기르시의 위협을 경고했다." Hagiograph="=year=년 =month=의 달, =name|은= 크롬 아치 아래로 걸어 들어가 기르시링 무리를 물리치고 시들어 가는 작물을 치유했다." Gospel="피로 물든 붉은 바위 전투에서 =name|은= 조파 마을 사람들을 해방하고자 기르시링과 개코원숭이 연합군에 맞서 싸웠다. 마을 사람들은 =name|을= 기리며 =spice:history.gospels.Celebration.LateSultanate.!random=." Factions="Joppa" Reputation="200" Level="1" Achievement="ACH_COMPLETE_WATERVINE" HagiographCategory="DoesSomethingRad">
+    <step ID="Travel to Red Rock" Name="붉은 바위로 가기" XP="50">
+      <text>조파에서 북쪽으로 두 파라상 떨어진 붉은 바위로 가라.</text>
+    </step>
+    <step ID="Find the Vermin" Name="해충 찾기" XP="100">
+      <text>조파의 물덩굴을 갉아먹는 생물을 찾아라.</text>
+    </step>
+    <step ID="Get a Corpse" Name="시체 구하기" XP="100">
+      <text>그 생물 중 하나의 시체를 모아라.</text>
+    </step>
+    <step ID="Return with the Corpse" Name="시체를 들고 돌아가기" XP="750">
+      <text>물덩굴 해충의 시체를 들고 조파로 돌아가라.</text>
+    </step>
+  </quest>
+  <quest ID="Raising Indrix" Name="인드릭스 일으켜 세우기" Hagiograph="오, 은총이여! =name|은= 생명이 들끓는 밀림에서 검은 유리 조각을 되찾아, 그 조각으로 회로를 구동하는 기계 염소에게 돌려주었다." Gospel="캬쿠캬 인근 밀림을 방랑하던 중, =name|은= 어둑한 별의 궤도를 돌며 그 광대한 강착 원반 위에 자아의 초석을 쌓아 올리는 꿈을 꾸었다. 그때부터 =name|은= 별빛 없는 삼각 프리즘을 몸에 지니고 다녔다." Level="20" Factions="Kyakukya,Wardens" Reputation="100" HagiographCategory="FindsObject">
+    <step ID="Find Mamon Souldrinker" Name="영혼 마시는 마몬 찾기" XP="1000">
+      <text>염소인 마을로 가서 영혼 마시는 마몬을 찾아라.</text>
+    </step>
+    <step ID="Recover the Amaranthine Prism" Name="시들지 않는 프리즘 되찾기" XP="3250">
+      <text>시들지 않는 프리즘을 파수꾼 인드릭스에게 돌려주어라.</text>
+    </step>
+  </quest>
+  <quest ID="Fetch Argyve a Knickknack" Name="아르기브에게 잡동사니 가져다주기" Accomplishment="노인에게 장신구를 가져다주었다." Hagiograph="물과 덩굴의 신전 안에서 =name|은= 한 노인에게 크롬의 가치를 일깨워 주었다." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random=, =name|은= 아르기브와 혼인하여 땜장이 길드와의 우의를 굳건히 다졌다." Level="3" System="ArgyveKnicknackSystem" HagiographCategory="Trysts">
+    <step ID="Find a Knickknack" Name="잡동사니 찾기" XP="0">
+      <text>조파 주변 지역에서 유물을 찾아라.</text>
+    </step>
+    <step ID="Return to Argyve" Name="아르기브에게 돌아가기" XP="75">
+      <text>유물을 아르기브에게 가져가라.</text>
+    </step>
+  </quest>
+  <quest ID="Fetch Argyve Another Knickknack" Name="아르기브에게 잡동사니 하나 더 가져다주기" Accomplishment="노인에게 장신구를 하나 더 가져다주었다." Hagiograph="한낮의 소금 태양 아래 강철의 그림자 속에서 =name|은= 한 노인에게 크롬의 가치를 일깨워 주었다." Gospel="=spice:elements.entity@elements[random].weddingConditions.!random=, =name|은= 아르기브와 두 번째로 혼인하여 땜장이 길드와의 우의를 굳건히 다졌다." Level="5" System="ArgyveAnotherKnicknackSystem" HagiographCategory="Trysts">
+    <step ID="Find Another Knickknack" Name="잡동사니 하나 더 찾기" XP="0">
+      <text>조파 주변 지역에서 또 다른 유물을 찾아라.</text>
+    </step>
+    <step ID="Return to Argyve" Name="아르기브에게 돌아가기" XP="150">
+      <text>유물을 들고 아르기브에게 돌아가라.</text>
+    </step>
+  </quest>
+  <quest ID="Weirdwire Conduit... Eureka!" Name="기묘전선 도관... 유레카!" Accomplishment="도움을 받아 아르기브가 기이한 신호를 포착했다." Hagiograph="늪의 가호 아래, =name|은= 기묘전선 도관을 발명하여 숨겨진 신호를 포착했다." Gospel="오아시스 마을 조파 인근의 외딴 공방에서, =name|과= 수습생 아르기브는 울려 퍼지는 북소리와 달궈진 전선의 기운을 불러일으키는 장치를 발명했다. 그들은 이를 기묘전선 도관이라 이름 붙였다." Level="7" System="WeirdwireConduitSystem" Achievement="ACH_WEIRDWIRE_CONDUIT" HagiographCategory="CreatesSomething">
+    <step ID="Find 200 Feet of Wire" Name="전선 200피트 찾기" XP="0">
+      <text>조파 동쪽의 녹슨 우물에서 전선 200피트를 찾아라.</text>
+    </step>
+    <step ID="Return to Argyve" Name="아르기브에게 돌아가기" XP="500">
+      <text>아르기브에게 전선을 전하라.</text>
+    </step>
+  </quest>
+  <quest ID="A Canticle for Barathrum" Name="바라스룸을 위한 찬송" Accomplishment="그릿 게이트의 은거지에서 바라스룸 문하와 이야기를 나누었다." Hagiograph="=name|은= 땅 밑에 사는 평화로운 가시곰들을 위해 찬가를 짓고 불렀다." Gospel="서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 그들은 =name=의 원반 같은 눈을 보고 =name|을= 일원으로 받아들여 일족의 비밀을 가르쳐 주었다." Level="10" HagiographCategory="CreatesSomething">
+    <step ID="Travel to Grit Gate" Name="그릿 게이트로 가기" XP="500">
+      <text>조파 북동쪽의 폐허가 된 지하 대문으로 이동하라.</text>
+    </step>
+    <step ID="Locate the Barathrumite Enclave" Name="바라스룸 문하의 은거지 찾기" XP="250">
+      <text>그릿 게이트 안에서 바라스룸 문하의 은거지를 찾아라.</text>
+    </step>
+    <step ID="Speak with the Barathrumites" Name="바라스룸 문하와 이야기하기" XP="500">
+      <text>바라스룸 문하에게 아르기브의 기이한 신호를 물어보라.</text>
+    </step>
+  </quest>
+  <quest ID="A Signal in the Noise" Name="잡음 속의 신호" Accomplishment="그릿 게이트의 은거지에서 바라스룸 문하와 이야기를 나누었다." Hagiograph="=name|은= 땅 밑에 사는 평화로운 가시곰들을 위해 찬가를 짓고 불렀다." Gospel="서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 그들은 =name=의 원반 같은 눈을 보고 =name|을= 일원으로 받아들여 일족의 비밀을 가르쳐 주었다." Level="10" HagiographCategory="CreatesSomething">
+    <step ID="Travel to Grit Gate" Name="그릿 게이트로 가기" XP="500">
+      <text>서쪽 밀림의 폐허가 된 지하 대문으로 이동하라.</text>
+    </step>
+    <step ID="Locate the Barathrumite Enclave" Name="바라스룸 문하의 은거지 찾기" XP="250">
+      <text>그릿 게이트 안에서 바라스룸 문하의 은거지를 찾아라.</text>
+    </step>
+    <step ID="Speak with the Barathrumites" Name="바라스룸 문하와 이야기하기" XP="500">
+      <text>바라스룸 문하에게 기이한 신호를 물어보라.</text>
+    </step>
+  </quest>
+  <quest ID="More Than a Willing Spirit" Name="마음만으로는 부족한 일" Accomplishment="골고타의 험난함을 이겨 내고 바라스룸 문하에게 기량을 증명했다." Hagiograph="=year= =month=의 달에, =name|은= 점액에 흠뻑 젖은 채 승리를 거두며 골고타의 쓰레기 투하로에서 걸어 나왔다." Gospel="서쪽 밀림을 거닐던 =name|은= 비밀 의식을 치르는 우르시브 일족과 마주쳤다. 불결한 점액을 뒤집어쓴 =name=의 모습 덕분에, 일족은 =name|을= 무리에 받아들이고 자신들의 비밀을 전수했다." Level="10" BonusAtLevel="12,18" System="WillingSpiritSystem" Factions="Barathrumites" Reputation="100" Achievement="ACH_WILLING_SPIRIT" HagiographCategory="DoesSomethingRad">
+    <step ID="Travel to Golgotha" Name="골고타로 가기" XP="250">
+      <text>그릿 게이트 북쪽의 거대한 동굴 골고타로 이동하라.</text>
+    </step>
+    <step ID="Find a Dysfunctional Waydroid" Name="고장 난 웨이드로이드 찾기" XP="250">
+      <text>골고타의 폐허 속에서 고장 난 웨이드로이드를 찾아라.</text>
+    </step>
+    <step ID="Repair the Waydroid" Name="웨이드로이드 수리하기" XP="250">
+      <text>웨이드로이드를 수리하라.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="그릿 게이트로 돌아가기" XP="1250">
+      <text>웨이드로이드를 데리고 그릿 게이트로 돌아가 바라스룸 문하와 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="Decoding the Signal" Name="신호 해독" Accomplishment="바위 사원의 베틸과 대화를 나누고 수수께끼의 신호를 해독했다." Hagiograph="용맹하도다! =name|은= 벌어진 빙붕의 입 속으로 뛰어들어 성스러운 언어로 베틸과 대화를 나누었다." Gospel="거대한 얼음 덩어리 안에서, =name|은= 불꽃 튀는 베틸과 속삭이듯 맹세를 주고받으며 메카니미스트와의 우정을 굳건히 했다." Level="15" Factions="Barathrumites" Reputation="100" Achievement="ACH_DECODING_SIGNAL" HagiographCategory="AppeasesBaetyl">
+    <step ID="Get Q Girl's Instructions onto the Data Disk" Name="데이터 디스크에 큐 걸의 지시 담기" XP="250">
+      <text>공방에 있는 큐 걸과 이야기하여 베틸에게 전할 지시를 디스크에 기록해 달라고 부탁하라.</text>
+    </step>
+    <step ID="Locate the Mechanimist Compound at Bethesda Susa" Name="베데스다 수사에서 메카니미스트 거점 찾기" XP="2500">
+      <text>북쪽의 거대한 동굴 베데스다 수사로 이동하여 메카니미스트 사원을 찾아라.</text>
+    </step>
+    <step ID="Decode the Signal" Name="신호 해독하기" XP="4000">
+      <text>메카니미스트 구역에 침투하여 베틸과 접촉하고 신호를 해독하라.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="그릿 게이트로 돌아가기" XP="6000">
+      <text>그릿 게이트로 돌아가 오토와 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="O Glorious Shekhinah!" Name="오, 영광스러운 셰키나여!" Accomplishment="개종자의 권유를 받아 엿새 장대의 상인 장터와 웅장한 대성당을 방문했다." Hagiograph="=name|은= 북서쪽의 소금 평원을 가로질러 엿새 장대의 상인 장터와 웅장한 대성당에 다다랐다. 그곳에서 장대의 백성이 술탄을 기리는 찬가를 불렀다." Gospel="텅 빈 평원을 가로지른 끝에, =name|은= 엿새 장대의 상인 장터와 대성당에 이르렀다. 그곳에서 메카니미스트와 벗이 되고 성스러운 우물 아래로 유물을 던져 넣었다." Level="3" System="TravelToStiltSystem" HagiographCategory="VisitsLocation">
+    <step ID="Make a Pilgrimage to the Six Day Stilt" Name="엿새 장대로 순례하기" XP="1500">
+      <text>대소금사막을 가로질러 상인 장터와 메카니미스트 대성당을 찾아가라. 개종자가 그곳에서 장신구를 바치라고 권했다.</text>
+    </step>
+  </quest>
+  <quest ID="The Earl of Omonporch" Name="오몬포치의 백작" Accomplishment="아스포델의 일을 처리하고 스핀들 기슭의 터를 확보했다." Hagiograph="=year= =month=에, =name|은= 사랑스러운 아스포델을 오몬포치의 백작이자 스핀들 쟈우스의 수호자로 임명했다." Gospel="=year=년에 =name|은= 부패한 행정관 아스포델을 오몬포치의 백작이자 대신으로 임명했다. 그곳에서 아스포델은 =name=의 이름으로 =spice:elements.entity@elements[random].practices.!random|을= 시행하도록 명했다." Level="20" System="OmonporchEarlSystem" Factions="Barathrumites" Reputation="100" Achievement="ACH_OMONPORCH_EARL" HagiographCategory="Treats">
+    <step ID="Travel to Omonporch" Name="오몬포치로 가기" XP="1000">
+      <text>북쪽 오몬포치의 스핀들로 이동하라.</text>
+    </step>
+    <step ID="Secure the Spindle" Name="스핀들 확보하기" XP="1000">
+      <text>스핀들 아래의 터를 장악하라.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="그릿 게이트로 돌아가기" XP="5000">
+      <text>그릿 게이트로 돌아가 성공을 보고하라.</text>
+    </step>
+  </quest>
+  <quest ID="Grave Thoughts" Name="무덤 같은 생각" Level="20">
+    <step ID="Investigate the Rumbling" Name="땅울림 조사하기">
+      <text>메인프레임에 접속하여 은거지를 둘러싼 셰일을 스캔하라.</text>
+    </step>
+    <step ID="Speak to Otho" Name="오토와 이야기하기">
+      <text>메인프레임실 인터콤으로, 혹은 직접 오토와 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="A Call to Arms" Name="전투 소집" Accomplishment="푸투스 성전기사단의 습격으로부터 그릿 게이트를 용감히 지켜 냈다." Hagiograph="=name|은= 아들과 딸 대대를 거대한 메인프레임에 처박아 산산조각 내어, 주위 신전에 유리와 갈륨이 비처럼 쏟아지게 했다." Gospel="=year= =month=에, =name|은= 피로 물든 그릿 게이트 전투에서 성전기사단 연합군에 맞서 결정적인 승리를 거두었다. 그릿 게이트는 뜨거운 갈륨과 깨진 유리로 처참히 파괴되어 오토의 묘지라 불리게 되었다." Level="20" Achievement="ACH_CALL_TO_ARMS" HagiographCategory="Slays">
+    <step ID="Prepare Defenses" Name="방어 준비하기" Optional="true">
+      <text>푸투스 성전기사단의 습격에 대비해 레이저 포대와 역장 투사기에 전력을 공급하고, 크롬링을 오버클럭하며, 로다니스 와이를 가동하라.</text>
+    </step>
+    <step ID="Defend Grit Gate" Name="그릿 게이트 지키기">
+      <text>침략자로부터 그릿 게이트를 지켜라.</text>
+    </step>
+  </quest>
+  <quest ID="The Assessment" Name="피해 평가" Level="20">
+    <step ID="Speak to Otho" Name="오토와 이야기하기" XP="10000">
+      <text>오토와 이야기하여 습격으로 입은 피해를 확인하라.</text>
+    </step>
+  </quest>
+  <quest ID="Pax Klanq, I Presume?" Name="팍스 클랭크 씨 아니십니까?" Accomplishment="산호 길을 걸어 버섯 영재 팍스 클랭크를 설득해 큐 걸의 설계대로 전지를 제작하게 했다." Hagiograph="우주의 공허 속에서 석공 =name|은= 별벽돌로 산호 길을 쌓고 성스러운 언어로 버섯과 대화를 나누었다." Gospel="산호와 균류의 살로 빚은 이차원의 대성당에서, =name|은= 팍스 클랭크와 혼인하여 균류와의 인연을 굳건히 했다." Level="25" System="PaxKlanqIPresumeSystem" Factions="Barathrumites" Reputation="100" Achievement="ACH_PAX_KLANQ" HagiographCategory="CreatesSomething">
+    <step ID="Get Q Girl's Blueprints for the Climber" Name="큐 걸의 등반기 설계도 받기" XP="250">
+      <text>팍스 클랭크에게 전할 등반기 설계도를 구하라.</text>
+    </step>
+    <step ID="Seek the Heart of the Rainbow" Name="무지개의 심장 찾기" XP="1500">
+      <text>수수께끼의 첫 번째 대목을 해독하라.</text>
+    </step>
+    <step ID="Eat the God's Flesh" Name="신의 살 먹기" XP="1500">
+      <text>수수께끼의 두 번째 대목을 해독하라.</text>
+    </step>
+    <step ID="Follow the Coral Path" Name="산호 길 따라가기" XP="1500">
+      <text>수수께끼의 세 번째 대목을 해독하라.</text>
+    </step>
+    <step ID="Convince Pax Klanq to Construct the Climber" Name="등반기를 만들도록 팍스 클랭크 설득하기" XP="1500">
+      <text>팍스 클랭크를 설득하여 큐 걸의 설계대로 등반기를 제작하게 하라.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="그릿 게이트로 돌아가기" XP="4000">
+      <text>그릿 게이트로 돌아가 바라스룸과 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="Petals on the Wind" Name="바람에 날리는 꽃잎" Accomplishment="힌드렌 외톨이의 청을 받아 숨겨진 마을 베이 라로 향해 수수께끼를 조사했다." Hagiograph="자비로운 =name|은= 사슴 종족 외톨이의 청을 받아들여 초원의 일에 관여하기로 했다. 술탄은 인자함으로 다스린다!" Gospel="초원이 드리운 =spice:time.partsOfDay.!random|담기:r0==spice:commonPhrases.strange.!random= 하늘 아래 =spice.ko:r0= 무렵, 베이 라의 힌드렌은 지평선에서 거대한 거울 같은 형상을 보았다. 다름 아닌 =name=의 모습이었다. =name|이= 당도하자 힌드렌은 기념비를 세워 기리고, 그때부터 거울의 켄드렌이라 불렀다." System="PetalsOnTheWindSystem" HagiographCategory="MeetsWithCounselors">
+    <step ID="Investigate Bey Lah" Name="베이 라 조사하기" XP="250">
+      <text>숨겨진 마을 베이 라로 이동하여 그곳의 문제를 조사하라.</text>
+    </step>
+  </quest>
+  <quest ID="Find Eskhind" Name="에스크힌드 찾기" Accomplishment="속이 빈 나무 안에서 힌드렌 외톨이 에스크힌드와 자매들을 찾아냈다." Hagiograph="기억하라! =name|은= 운명에서 달아난 외톨이 에스크힌드를 꾸짖었다. 그 뒤로 에스크힌드는 유순한 에스크힌드라 불렸다." Gospel="=year= =month=에, 죄인으로 몰린 에스크힌드가 힌드렌의 가보 킨드리시의 위치를 두고 =name=에게 결투를 신청했다. =name|은= 승리하여 에스크힌드를 꾸짖어 베이 라로 돌려보냈다." HagiographCategory="Slays">
+    <step ID="Find Eskhind" Name="에스크힌드 찾기" XP="250">
+      <text>에스크힌드를 찾아 킨드리시를 되찾아라.</text>
+    </step>
+    <step ID="Speak to Warden Neelahind" Name="파수꾼 닐라힌드와 이야기하기" XP="0" Optional="true">
+      <text>에스크힌드와 가까운 벗이었던 파수꾼 닐라힌드와 이야기하라.</text>
+    </step>
+    <step ID="Deliver News of Eskhind" Name="에스크힌드의 소식 전하기" XP="250">
+      <text>케에게 에스크힌드의 소식을 전하라.</text>
+    </step>
+  </quest>
+  <quest ID="Love and Fear" Name="사랑과 공포" Accomplishment="버려진 연시를 찾아 돌려주었다." Hagiograph="=name=의 존재는 얼마나 감화력이 깊은가! 유순한 에스크힌드를 온전히 구원하여 그녀가 베이 라 최고의 용사에게 청혼하게 만들었으니!" Gospel="불타 속이 빈 나무 그루터기 안에서, =name|은= 에스크힌드 및 파수꾼 닐라힌드와 혼인하여 베이 라의 힌드렌과의 우정을 굳건히 했다." Achievement="ACH_BEY_LAH_SONNET" HagiographCategory="Trysts">
+    <step ID="Rescue an Imperiled Love" Name="위태로운 사랑 구하기" XP="250" Optional="true">
+      <text>연인의 운명이 돌이킬 수 없이 굳어지기 전에 개입하라.</text>
+    </step>
+    <step ID="Return the Love Sonnet" Name="사랑의 소네트 돌려주기" XP="50">
+      <text>구겨진 종이를 쓴 이나 받을 이에게 건네라.</text>
+    </step>
+  </quest>
+  <quest ID="Kith and Kin" Name="벗과 피붙이" Accomplishment="베이 라의 운명이 어떻게 기울든, 킨드리시 실종 사건의 수수께끼를 풀고 파수꾼 닐라힌드가 정의를 집행하도록 도왔다." Hagiograph="성스러운 구원자여! =name|은= 시름에 잠긴 베이 라 초원의 사슴 종족에게 평화와 번영을 가져다주었다." Gospel="도둑과 이들에게 힘을 실어 주는 권력자에 맞서, =name|은= 베이 라 마을에서 조사를 이끌었다. =name=의 =spice:elements.entity@elements[random].adjectives.!random= 기지 덕분에, 파수꾼 닐라힌드는 올바르게 정의를 집행할 수 있었다." HagiographCategory="BecomesLoved">
+    <step ID="Brief Warden Neelahind" Name="파수꾼 닐라힌드에게 보고하기" XP="250">
+      <text>베이 라의 파수꾼에게 킨드리시 도난 사건을 둘러싼 논란을 전하라.</text>
+    </step>
+    <step ID="Discover all the evidence" Name="모든 증거 찾기" XP="250" Optional="true">
+      <text>도둑을 찾아낼 수 있는 모든 증거를 발견하라.</text>
+    </step>
+    <step ID="Accuse the thief" Name="도둑 고발하기" XP="1000">
+      <text>사건의 증거를 챙겨 파수꾼 닐라힌드와 이야기하고, 킨드리시를 훔친 도둑을 고발하라.</text>
+    </step>
+  </quest>
+  <quest ID="The Buried Watchers" Name="묻힌 감시자들" Accomplishment="무덤에 사는 모팡고 무리를 방문했다." Hagiograph="오몬포치의 먹는 자들의 무덤 깊은 곳에서, =name|은= 비밀 의식을 치르는 모팡고 일족과 우연히 마주쳤다. 일족은 술탄을 무리에 받아들이고 자신들의 비밀을 전수했다." Gospel="오몬포치의 먹는 자들의 무덤 깊은 곳에서, =name|은= 비밀 의식을 치르는 모팡고 일족과 우연히 마주쳤다. 일족은 =sultanTerm|을= 무리에 받아들이고 자신들의 비밀을 전수했다." HagiographCategory="Treats">
+    <step ID="Visit the Mopango Settlement in the Tomb of the Eaters" Name="먹는 자들의 무덤에 있는 모팡고 정착지 방문하기" XP="2000">
+      <text>북서쪽 지하묘지에 있는 우호적인 포탑 비비라를 찾아, 조톰이 보냈다고 말하라.</text>
+    </step>
+  </quest>
+  <quest ID="Fraying Favorites" Name="해어지는 총애" System="FrayingFavoritesSystem">
+    <step ID="Talk to Lebah" Name="레바와 이야기하기" XP="500">
+      <text>레바에게 반발 장치와 마주쳤던 일을 물어보라.</text>
+    </step>
+    <step ID="Recover the Repulsive Device" Name="반발 장치 되찾기" XP="4000">
+      <text>민중의 지하묘지에서 케이-고니논을 찾아 반발 장치를 되찾으라.</text>
+    </step>
+    <step ID="Speak with the Watchers" Name="감시자들과 이야기하기" XP="0" Optional="true">
+      <text>모팡고 감시자 다도곰, 도요바, 갸묘, 요나에게 반발 장치에 관해 물어보라.</text>
+    </step>
+    <step ID="Use the Repulsive Device" Name="반발 장치 쓰기" XP="4000">
+      <text>반발 장치를 가장 잘 활용할 방법을 선택하라.</text>
+    </step>
+  </quest>
+  <quest ID="Tomb of the Eaters" Name="먹는 자들의 무덤" Accomplishment="스핀들의 자기장을 무사히 해제하고 먹는 자들의 무덤에서 돌아왔다." Level="30" Factions="Barathrumites" Reputation="100" Achievement="ACH_EATER_TOMB">
+    <step ID="Recover the Mark of Death" Name="죽음의 표식 되찾기" XP="2500">
+      <text>먹는 자들이 죽은 이에게 새기던 잃어버린 인장을 되찾으라.</text>
+    </step>
+    <step ID="Inscribe the Mark" Name="표식 새기기" XP="2500">
+      <text>몸에 표식을 문신으로 새기라.</text>
+    </step>
+    <step ID="Enter the Tomb of the Eaters" Name="먹는 자들의 무덤에 들어가기" XP="2500">
+      <text>봉인된 무덤 안으로 들어가라.</text>
+    </step>
+    <step ID="Ascend the Tomb and Cross into Brightsheol" Name="무덤을 올라 브라이트셰올로 건너가기" XP="2500">
+      <text>무덤을 올라 레셰프의 묘실을 찾으라. 그곳에서 브라이트셰올로 건너갈 방법을 찾아내라.</text>
+    </step>
+    <step ID="Disable the Spindle's Magnetic Field" Name="스핀들의 자기장 끄기" XP="2500">
+      <text>스핀들의 제어 장치에 접근해 자기장을 끄라.</text>
+    </step>
+    <step ID="Return to Grit Gate" Name="그릿 게이트로 돌아가기" XP="7500">
+      <text>그릿 게이트로 돌아가 바라스룸과 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="Landing Pads" Name="착륙장" Level="35" Factions="Newly Sentient Beings" Reputation="300" System="LandingPadsSystem" Achievement="ACH_SLYNTH_HOME">
+    <step ID="Consult Settlements" Name="정착지들과 상의하기">
+      <text>정착지 세 곳 이상의 지도자를 설득해 슬린스에게 피난처를 제공하게 하라.</text>
+    </step>
+    <step ID="Sanctuary Candidates" Name="피난처 후보">
+      <text>이 세력들이 슬린스를 받아들이기로 동의했다.</text>
+    </step>
+    <step ID="Bid the Slynth to Choose" Name="슬린스에게 선택 청하기">
+      <text>타에게 슬린스를 소집해 결정을 내리라고 전하라.</text>
+    </step>
+  </quest>
+  <quest ID="Return to the Hydropon" Name="수경원으로 돌아가기" Level="35">
+    <step ID="Return to the Hydropon" Name="수경원으로 돌아가기">
+      <text>슬린스가 새 보금자리에 도착하면 수경원에서 타와 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="If, Then, Else" Name="만약, 그러면, 아니면" Accomplishment="생명의 나무 하바가 -달리됨의 의식을 마치고 자신의 차임 중 하나를 영원히 끊어 내도록 도왔다." Hagiograph="덜어냄의 아름다움이로다! 가지치는 자 =name|은= 생명의 나무를 더욱 아름다운 모습으로 다듬었다." Gospel="생명의 나무가 품은 수많은 뜻에 따라, =name|은= 하바의 줄기 아래 빛나는 소프트로 이송석을 가져갔다. 그곳에서 비밀 의식을 치른 뒤 영원히 변모한 모습으로 지상에 돌아왔다." Level="40" Factions="Chavvah" Reputation="200" HagiographCategory="DoesSomethingRad">
+    <step ID="Gather Tau's Chime" Name="타우의 차임 거두기" XP="2500">
+      <text>케테르의 타우 가지에서 타우의 차임을 회수하라.</text>
+    </step>
+    <step ID="Go to the Bottom of Taproot" Name="곧은뿌리 밑바닥으로 가기" XP="5000">
+      <text>하바의 곧은뿌리를 따라 지하 40층 끝자락까지 내려가라.</text>
+    </step>
+    <step ID="Reunite Tau with Her Chime" Name="타우와 차임을 다시 만나게 하기" XP="5000">
+      <text>타우의 차임을 곧은뿌리에 대어 -달리됨의 의식을 마치라.</text>
+    </step>
+    <step ID="Return to the Keter" Name="케테르로 돌아가기" XP="15000">
+      <text>케테르로 돌아가 디브라크와 이야기하라.</text>
+    </step>
+  </quest>
+  <quest ID="The Golem" Name="골렘" Accomplishment="" Level="40" Achievement="ACH_GOLEM">
+    <step ID="Soup" Name="핏빛 액체 구하기">
+      <text>원시 수프 20드램을 팍스 클랭크에게 가져다주라.</text>
+    </step>
+    <step ID="Body" Name="몸 고르기">
+      <text>레벨 30 이상의 추종자를 제공하라.</text>
+    </step>
+    <step ID="Catalyst" Name="촉매 고르기">
+      <text>순수한 액체 3드램을 제공하라.</text>
+    </step>
+    <step ID="Atzmus" Name="아츠무스 고르기">
+      <text>생물의 사지를 제공하라.</text>
+    </step>
+    <step ID="Armament" Name="무장 고르기">
+      <text>제타크롬 무기 하나를 제공하라.</text>
+    </step>
+    <step ID="Incantation" Name="주문 고르기">
+      <text>연대기의 기록 하나를 제공하라.</text>
+    </step>
+    <step ID="Hamsa" Name="함사 고르기">
+      <text>무게가 5파운드 이하인 물건을 제공하라.</text>
+    </step>
+    <step ID="Power" Name="승천 동력원 구하기">
+      <text>중성자 유체 3드램을 제공하거나 다른 동력원을 찾으라.</text>
+    </step>
+  </quest>
+  <quest ID="We Are Starfreight" Name="우리는 별의 화물" Level="40" Achievement="ACH_STARFREIGHT" System="AscensionSystem">
+    <step ID="Barathrum" Name="승천 준비하기">
+      <text>바라스룸을 골렘에 태우라.</text>
+    </step>
+    <step ID="Ascend" Name="승천하기">
+      <text>스핀들의 상승 장치를 가동하라.</text>
+    </step>
+  </quest>
+  <quest ID="Reclamation" Name="탈환" Level="40" System="ReclamationSystem" Achievement="ACH_RECLAMATION">
+    <property Name="MessageLeaving">
+      전장을 떠나면 성전기사단이 전열을 가다듬을 시간을 주어 바라스룸 문하의 사상자가 늘어날 수 있습니다. 계속하겠습니까?
+      </property>
+    <property Name="MessageArrival">
+      {{m|우우우우우우우우우우우우크!}}
+			
+			네필림의 사무치는 세계의 신음이 울려 퍼지고, 전기가 감도는 대기 속에서 몸이 욱신거린다!
+			
+			그 존재가 도착했다, {{R|=direction=}}.
+      </property>
+    <property Name="MessageArrivalSuper">
+      {{m|크크크이크크크이크크크이크크크이크크크!}}
+
+      폭발하는 별의 분출물이 불타는 띠를 이루며 쏟아져 내리고, 태초 우주의 형언할 수 없는 신음이 몸을 무로 지워 버릴 듯 짓누른다!
+
+      =name|이= 강림한다, {{R|=direction=}}.
+      </property>
+    <step ID="Warleader1" Name="=name= 물리치기" Value="OmonporchBattle_Major_KnightCommander">
+      <text>오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라.</text>
+    </step>
+    <step ID="Warleader2" Name="=name= 물리치기" Value="OmonporchBattle_Major_KnightCommander">
+      <text>오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라.</text>
+    </step>
+    <step ID="Warleader3" Name="=name= 물리치기" Value="OmonporchBattle_Major_GrandNewfather">
+      <text>오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라.</text>
+    </step>
+    <step ID="Warleader4" Name="=name= 물리치기" Value="OmonporchBattle_Major_TemplarMech">
+      <text>오몬포치 외곽에서 성전기사단 전쟁지도자의 위협을 제거하라.</text>
+    </step>
+    <step ID="Nephal" Name="웅크려 다가오는 짐승" Hidden="true">
+      <text>=name=의 위협을 제거하라.</text>
+    </step>
+  </quest>
+</quests>

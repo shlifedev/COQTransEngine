@@ -1,0 +1,327 @@
+{"k": "Foods#object[Preservable]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "Foods#object[Preservable]/xtagGrammar@adjunctNoun", "h": "7b813d6381", "ko": "분량"}
+{"k": "Foods#object[Raw Meat]/part[Food]@Message", "h": "9973eaa9d8", "ko": "고기는 질기지만 든든한 식사다."}
+{"k": "Foods#object[Raw Bear Meat]/part[Render]@DisplayName", "h": "f1800a1935", "ko": "{{r|날 곰고기}}"}
+{"k": "Foods#object[Raw Bear Meat]/part[Description]@Short", "h": "4bf36d99aa", "ko": "곰의 날살이 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Bear Meat]/part[Food]@Message", "h": "e90fd5cd02", "ko": "맛은 역겹지만 요기는 된다."}
+{"k": "Foods#object[Raw Pig Meat]/part[Render]@DisplayName", "h": "5995cf4fc7", "ko": "{{r|날 돼지고기}}"}
+{"k": "Foods#object[Raw Pig Meat]/part[Description]@Short", "h": "0cf469dcaf", "ko": "돼지의 날살이 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Pig Meat]/part[Food]@Message", "h": "d89935f4cf", "ko": "소금을 치면 더 맛있을 것이다."}
+{"k": "Foods#object[Raw Boar Meat]/part[Render]@DisplayName", "h": "a69999e42d", "ko": "{{r|날 멧돼지고기}}"}
+{"k": "Foods#object[Raw Boar Meat]/part[Description]@Short", "h": "5d054077dc", "ko": "멧돼지의 날살이 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Boar Meat]/part[Food]@Message", "h": "d89935f4cf", "ko": "소금을 치면 더 맛있을 것이다."}
+{"k": "Foods#object[Raw Barkbiter Meat]/part[Render]@DisplayName", "h": "1d502169a7", "ko": "{{r|껍질물이의 날고기}}"}
+{"k": "Foods#object[Raw Barkbiter Meat]/part[Description]@Short", "h": "81df50add1", "ko": "껍질물이의 날살이 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Barkbiter Meat]/part[Food]@Message", "h": "d89935f4cf", "ko": "소금을 치면 더 맛있을 것이다."}
+{"k": "Foods#object[Raw Beetle Meat]/part[Render]@DisplayName", "h": "5df8882f11", "ko": "{{y|날 딱정벌레 고기}}"}
+{"k": "Foods#object[Raw Beetle Meat]/part[Description]@Short", "h": "efc7b76b6c", "ko": "벌레 근육이 부서진 껍데기 위에 수북이 담겨 있다."}
+{"k": "Foods#object[Raw Beetle Meat]/part[Food]@Message", "h": "938040bb89", "ko": "쓰고 짠맛이 난다."}
+{"k": "Foods#object[Raw Goat Meat]/part[Render]@DisplayName", "h": "b8e6d26801", "ko": "{{r|날 염소고기}}"}
+{"k": "Foods#object[Raw Goat Meat]/part[Description]@Short", "h": "093ee4f023", "ko": "염소의 날살이 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Goat Meat]/part[Food]@Message", "h": "34a0729baa", "ko": "고기 조각들이 소금과 기름으로 녹아내린다."}
+{"k": "Foods#object[Raw Scorpiock Meat]/part[Render]@DisplayName", "h": "32d551e47f", "ko": "{{r|날 스코르피오크 고기}}"}
+{"k": "Foods#object[Raw Scorpiock Meat]/part[Description]@Short", "h": "8feb968f3d", "ko": "벌레 근육이 부서진 외골격 위에 수북이 담겨 있다."}
+{"k": "Foods#object[Raw Scorpiock Meat]/part[Food]@Message", "h": "f537ed2808", "ko": "톡 쏘는 맛이다."}
+{"k": "Foods#object[Raw Frog Meat]/part[Render]@DisplayName", "h": "88d9711bf0", "ko": "{{r|날 개구리 고기}}"}
+{"k": "Foods#object[Raw Frog Meat]/part[Description]@Short", "h": "2f6d30f290", "ko": "개구리 다리가 스스로 흘린 피에 물들어 있다."}
+{"k": "Foods#object[Raw Fish Meat]/part[Render]@DisplayName", "h": "dc4b80a79a", "ko": "{{Y|날 물고기 살}}"}
+{"k": "Foods#object[Raw Fish Meat]/part[Description]@Short", "h": "71b889f200", "ko": "볼살과 턱살에 소금 냄새가 배어 있다."}
+{"k": "Foods#object[Raw Fish Meat]/part[Food]@Message", "h": "dc26433c23", "ko": "살결이 부드럽게 부서지며 맛있다."}
+{"k": "Foods#object[Raw Worm Meat]/part[Render]@DisplayName", "h": "91c656e167", "ko": "{{r|날 벌레 고기}}"}
+{"k": "Foods#object[Raw Worm Meat]/part[Description]@Short", "h": "39a61b901e", "ko": "벌레 살이 스스로 흘린 점액에 물들어 있다."}
+{"k": "Foods#object[Dawnglider Tail]/part[Render]@DisplayName", "h": "ff196eaa99", "ko": "{{G|새벽활공뱀 꼬리}}"}
+{"k": "Foods#object[Dawnglider Tail]/part[Description]@Short", "h": "dc4cee53a4", "ko": "용골 비늘의 모자이크가 감긴 밧줄처럼 또아리를 틀고 있다. 겉은 그을음으로 굳어 있고 연기 냄새가 난다."}
+{"k": "Foods#object[Dawnglider Tail]/part[Food]@Message", "h": "7d1d485ca3", "ko": "향신료를 입힌 불맛과 함께 열기가 치밀어 오른다."}
+{"k": "Foods#object[Albino Ape Heart]/part[Render]@DisplayName", "h": "bc9739122c", "ko": "{{r|백색증 유인원 심장}}"}
+{"k": "Foods#object[Albino Ape Heart]/part[Description]@Short", "h": "124b423674", "ko": "네 개의 방으로 이루어진 젖은 날조직 덩어리가 흥건한 제 무게에 눌려 축 처져 있다."}
+{"k": "Foods#object[Albino Ape Heart]/part[Food]@Message", "h": "d6937ec711", "ko": "질기고 미지근한 쇳맛이 난다."}
+{"k": "Foods#object[Ogre Ape Heart]/part[Render]@DisplayName", "h": "59dfac8a64", "ko": "{{r|오우거 유인원 심장}}"}
+{"k": "Foods#object[Ogre Ape Heart]/part[Description]@Short", "h": "124b423674", "ko": "네 개의 방으로 이루어진 젖은 날조직 덩어리가 흥건한 제 무게에 눌려 축 처져 있다."}
+{"k": "Foods#object[Ogre Ape Heart]/part[Food]@Message", "h": "d6937ec711", "ko": "질기고 미지근한 쇳맛이 난다."}
+{"k": "Foods#object[Black Puma Haunch]/part[Render]@DisplayName", "h": "35c9095354", "ko": "{{K|검은 퓨마}} 넓적다리"}
+{"k": "Foods#object[Black Puma Haunch]/part[Description]@Short", "h": "e93d4aa60c", "ko": "오팔빛 검은 털 한 줌이 젖은 다리 살에 달라붙어 있다."}
+{"k": "Foods#object[Black Puma Haunch]/part[Food]@Message", "h": "102199bc20", "ko": "훈연 향이 나며 맛있다."}
+{"k": "Foods#object[Tongue Twist]/part[Render]@DisplayName", "h": "237898bb54", "ko": "{{r|꼬인 혀}}"}
+{"k": "Foods#object[Tongue Twist]/part[Description]@Short", "h": "5d1e3d3ca9", "ko": "세 가닥 혀가 섬유질 매듭처럼 서로 꼬여 있다. 침 막에 덮여 번들거린다."}
+{"k": "Foods#object[Tongue Twist]/part[Food]@Message", "h": "d94d7d1646", "ko": "혀끝에 익숙한 맛이 감돈다."}
+{"k": "Foods#object[Eyeless Crab Legs]/part[Render]@DisplayName", "h": "81b741d91b", "ko": "눈 없는 게 다리"}
+{"k": "Foods#object[Eyeless Crab Legs]/part[Description]@Short", "h": "9782f2e785", "ko": "마디지고 가시 돋친 다리들이 뼈 젤리 웅덩이에 가지런히 놓여 있다."}
+{"k": "Foods#object[Eyeless King Crab Legs]/part[Render]@DisplayName", "h": "5d9c3b9caa", "ko": "눈 없는 왕게 다리"}
+{"k": "Foods#object[Eyeless King Crab Legs]/part[Description]@Short", "h": "ee1a48c87b", "ko": "거대하고 마디진 가시 돋친 다리들이 뼈 젤리 웅덩이에 가지런히 놓여 있다."}
+{"k": "Foods#object[Fire Ant Gaster]/part[Render]@DisplayName", "h": "e32775d0e2", "ko": "{{R|불개미 배마디}}"}
+{"k": "Foods#object[Fire Ant Gaster]/part[Description]@Short", "h": "1e2912bfb0", "ko": "석회화된 구슬에서 연기 무리가 피어오른다."}
+{"k": "Foods#object[Fire Ant Gaster]/part[Food]@Message", "h": "6ca4cdebb2", "ko": "질기면서도 시뻘겋게 달아오르는 매운맛이 난다."}
+{"k": "Foods#object[Spark Tick Scutum]/part[Render]@DisplayName", "h": "0b908b735c", "ko": "{{W|불꽃 진드기 등판}}"}
+{"k": "Foods#object[Spark Tick Scutum]/part[Description]@Short", "h": "13bca9ab15", "ko": "종잇장처럼 얇은 뼈 그릇에 밝고 갈라진 번개 자국이 새겨져 있다."}
+{"k": "Foods#object[Spark Tick Scutum]/part[Food]@Message", "h": "3d3274d923", "ko": "미뢰 위에서 파지직 튄다."}
+{"k": "Foods#object[Voider Gland]/part[Render]@DisplayName", "h": "b2e3057bbb", "ko": "{{B|공허거미 분비샘}}"}
+{"k": "Foods#object[Voider Gland]/part[Food]@Message", "h": "32f154dfd1", "ko": "입안에서 녹아내린다."}
+{"k": "Foods#object[Voider Gland]/part[Description]@Short", "h": "33c775199a", "ko": "우회 기관 둘레에 음압을 만들기 위해 공간이 세 개의 변위실로 나뉘어 있다."}
+{"k": "Foods#object[Psychal Gland]/part[Render]@DisplayName", "h": "e4aabaa22f", "ko": "{{m|심령 분비샘}}"}
+{"k": "Foods#object[Psychal Gland]/part[Description]@Short", "h": "9a26443ff8", "ko": "미궁처럼 얽힌 신경이 투명한 조직 막을 뚫고 삐져나와 있다."}
+{"k": "Foods#object[Psychal Gland]/part[Food]@Message", "h": "25e81f2b40", "ko": "분비샘이 톡 터지며 차가운 액체가 입안을 채운다. 타인의 기억이 내 안으로 스며든다."}
+{"k": "Foods#object[Compacted Bone Matter]/part[Render]@DisplayName", "h": "0b4c6d1ac8", "ko": "{{Y|압착된 뼛가루}}"}
+{"k": "Foods#object[Compacted Bone Matter]/part[Description]@Short", "h": "1e7400cef0", "ko": "영겁의 뼈가 뼈벌레의 흉터 난 창자 속에서 가루로 부서져 단단히 압축되었다."}
+{"k": "Foods#object[Compacted Bone Matter]/part[Food]@Message", "h": "aca92d3083", "ko": "기분 좋게 바삭거린다."}
+{"k": "Foods#object[Compacted Bone Matter]/xtagGrammar@iArticle", "h": "eb87581285", "ko": ""}
+{"k": "Foods#object[Compacted Bone Matter]/xtagGrammar@adjunctNoun", "h": "78c7e54473", "ko": "덩어리"}
+{"k": "Foods#object[BaseBreatherGland]/part[Food]@Message", "h": "12386ad46c", "ko": "분비샘이 톡 터지며 역겨운 액체가 입안을 채운다."}
+{"k": "Foods#object[FireBreatherGland]/part[Render]@DisplayName", "h": "36f9b6cecf", "ko": "{{r|불꽃수염 분비샘}}"}
+{"k": "Foods#object[FireBreatherGland]/part[Description]@Short", "h": "14c6bb165d", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 그을린다."}
+{"k": "Foods#object[ElderFireBreatherGland]/part[Render]@DisplayName", "h": "ff7f72b8f7", "ko": "{{R|장로 불꽃수염 분비샘}}"}
+{"k": "Foods#object[ElderFireBreatherGland]/part[Description]@Short", "h": "14c6bb165d", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 그을린다."}
+{"k": "Foods#object[IceBreatherGland]/part[Render]@DisplayName", "h": "eee48a8f43", "ko": "{{c|진눈깨비수염 분비샘}}"}
+{"k": "Foods#object[IceBreatherGland]/part[Description]@Short", "h": "575cce3504", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 얼린다."}
+{"k": "Foods#object[ElderIceBreatherGland]/part[Render]@DisplayName", "h": "5b0f8351cf", "ko": "{{c|장로 진눈깨비수염 분비샘}}"}
+{"k": "Foods#object[ElderIceBreatherGland]/part[Description]@Short", "h": "575cce3504", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 얼린다."}
+{"k": "Foods#object[CorrosiveBreatherGland]/part[Render]@DisplayName", "h": "286503f341", "ko": "{{g|신맛수염 분비샘}}"}
+{"k": "Foods#object[CorrosiveBreatherGland]/part[Description]@Short", "h": "4946bbaa66", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다."}
+{"k": "Foods#object[ElderCorrosiveBreatherGland]/part[Render]@DisplayName", "h": "b756fac5ad", "ko": "{{G|장로 신맛수염 분비샘}}"}
+{"k": "Foods#object[ElderCorrosiveBreatherGland]/part[Description]@Short", "h": "4946bbaa66", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다."}
+{"k": "Foods#object[NormalityBreatherGland]/part[Render]@DisplayName", "h": "604ff164f6", "ko": "{{y|무효수염 분비샘}}"}
+{"k": "Foods#object[NormalityBreatherGland]/part[Description]@Short", "h": "f6c4c6f663", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 편극시킨다."}
+{"k": "Foods#object[ElderNormalityBreatherGland]/part[Render]@DisplayName", "h": "b02e7f1b82", "ko": "{{Y|장로 무효수염 분비샘}}"}
+{"k": "Foods#object[ElderNormalityBreatherGland]/part[Description]@Short", "h": "f6c4c6f663", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 편극시킨다."}
+{"k": "Foods#object[PoisonBreatherGland]/part[Render]@DisplayName", "h": "19bb123730", "ko": "{{g|쓸개수염 분비샘}}"}
+{"k": "Foods#object[PoisonBreatherGland]/part[Description]@Short", "h": "4946bbaa66", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다."}
+{"k": "Foods#object[ElderPoisonBreatherGland]/part[Render]@DisplayName", "h": "9e47fc8326", "ko": "{{G|장로 쓸개수염 분비샘}}"}
+{"k": "Foods#object[ElderPoisonBreatherGland]/part[Description]@Short", "h": "4946bbaa66", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다."}
+{"k": "Foods#object[SleepBreatherGland]/part[Render]@DisplayName", "h": "f4d2252589", "ko": "{{w|꿈수염 분비샘}}"}
+{"k": "Foods#object[SleepBreatherGland]/part[Description]@Short", "h": "578d59e816", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 눅눅하게 만든다."}
+{"k": "Foods#object[ElderSleepBreatherGland]/part[Render]@DisplayName", "h": "2846dd5473", "ko": "{{W|장로 꿈수염 분비샘}}"}
+{"k": "Foods#object[ElderSleepBreatherGland]/part[Description]@Short", "h": "578d59e816", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 눅눅하게 만든다."}
+{"k": "Foods#object[StunBreatherGland]/part[Render]@DisplayName", "h": "e85c50b0d6", "ko": "{{c|고요수염 분비샘}}"}
+{"k": "Foods#object[StunBreatherGland]/part[Description]@Short", "h": "357ac7d6b9", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 멈춰 세운다."}
+{"k": "Foods#object[ElderStunBreatherGland]/part[Render]@DisplayName", "h": "5362ed404c", "ko": "{{C|장로 고요수염 분비샘}}"}
+{"k": "Foods#object[ElderStunBreatherGland]/part[Description]@Short", "h": "357ac7d6b9", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 멈춰 세운다."}
+{"k": "Foods#object[ConfusionBreatherGland]/part[Render]@DisplayName", "h": "47d4c4a729", "ko": "{{b|미로수염 분비샘}}"}
+{"k": "Foods#object[ConfusionBreatherGland]/part[Description]@Short", "h": "a09cc08ea0", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 흐려 놓는다."}
+{"k": "Foods#object[ElderConfusionBreatherGland]/part[Render]@DisplayName", "h": "c83a0b497b", "ko": "{{B|장로 미로수염 분비샘}}"}
+{"k": "Foods#object[ElderConfusionBreatherGland]/part[Description]@Short", "h": "a09cc08ea0", "ko": "향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 흐려 놓는다."}
+{"k": "Foods#object[Yondercane]/part[Render]@DisplayName", "h": "193fd36f58", "ko": "{{W|저편줄기}}"}
+{"k": "Foods#object[Yondercane]/part[Food]@Message", "h": "13432b43c5", "ko": "아득히 먼 곳의 맛이 난다."}
+{"k": "Foods#object[Vinewafer]/part[Render]@DisplayName", "h": "d80215c003", "ko": "덩굴전병"}
+{"k": "Foods#object[Vinewafer]/part[Description]@Short", "h": "cbee677626", "ko": "작은 코르크 혹이 수분을 머금고 부풀어 있다. 인외의 인내를 두른 채 펼쳐진 엽상체가 백 마일 바람에서 빗방울 티끌 하나를 빨아들여, 뜨거운 몇 주 동안 물을 대어 기른 것이다."}
+{"k": "Foods#object[Dreadroot Tuber]/part[Render]@DisplayName", "h": "12fa22a195", "ko": "{{K|공포뿌리 덩이줄기}}"}
+{"k": "Foods#object[Dreadroot Tuber]/part[Description]@Short", "h": "01d2ed7719", "ko": "대지의 흉터가 계피빛 구근을 가로지르며, 흙과 크롬의 압력에 뒤틀린 그 형상에는 천년기의 폐허가 새겨져 있다."}
+{"k": "Foods#object[Starapple]/part[Render]@DisplayName", "h": "5fa98255f5", "ko": "별사과"}
+{"k": "Foods#object[Starapple]/part[Description]@Short", "h": "e0bb90287c", "ko": "퀸컹크스 속심을 감싼 밝은 껍질에서 즙이 뚝뚝 떨어진다. 허기에 젖은 눈에는 화산 소금 속의 석류석처럼 빛난다."}
+{"k": "Foods#object[Spine Fruit]/part[Render]@DisplayName", "h": "5155f5860f", "ko": "가시열매"}
+{"k": "Foods#object[Spine Fruit]/part[Description]@Short", "h": "cef07f5ebe", "ko": "프랙투스의 갈비뼈 같은 줄기에서, 햇볕에 부푼 초록빛 사이로 젖고 뾰족한 배 열매가 솟아 있다."}
+{"k": "Foods#object[Plump Mushroom]/part[Render]@DisplayName", "h": "330148bd31", "ko": "통통한 버섯"}
+{"k": "Foods#object[Plump Mushroom]/part[Description]@Short", "h": "139fd2c49f", "ko": "펼쳐진 주름살 갓 아래로 줄기가 터질 듯한 허리선을 그리며 부풀어 있다. 이 균류는 한 줌 양토 속 죽은 것들을 먹고 살이 올랐다."}
+{"k": "Foods#object[Smoldered Mushroom]/part[Render]@DisplayName", "h": "472be55dce", "ko": "그을린 버섯"}
+{"k": "Foods#object[Smoldered Mushroom]/part[Description]@Short", "h": "80b71b81e7", "ko": "지상에는 알려지지 않은 기체가 빚어낸 포도주빛 그을음 찌꺼기가 송로버섯을 뒤덮고 있다. 땅속 깊고도 깊은 곳, 창백한 바다 너머에서 은근히 그을려 즙이 가득 차올랐다."}
+{"k": "Foods#object[Hoarshroom]/part[Render]@DisplayName", "h": "7dfaab9f9f", "ko": "{{C|빛나는}} 서리버섯"}
+{"k": "Foods#object[Hoarshroom]/part[Description]@Short", "h": "69967839a4", "ko": "부드러운 생체발광으로 빛나는 갓등 모양의 갓 위에 서리가 반짝인다."}
+{"k": "Foods#object[Hoarshroom]/part[RulesDescription]@Text", "h": "ba4efb36c3", "ko": "지속 시간: 180-220턴\n반경 2칸을 밝힌다.\n섭취 후 첫 5턴 동안, 매 턴 레벨당 체력을 0.6(최소 3) 회복한다.\n냉기 저항 +20\n중독되지 않는다."}
+{"k": "Foods#object[Godshroom Cap]/part[Render]@DisplayName", "h": "f1e2f0065e", "ko": "{{o|먹는 자의 살}}"}
+{"k": "Foods#object[Godshroom Cap]/part[Description]@Short", "h": "b1c0415e01", "ko": "부푼 산호 달의 해면질 분화구 위로 시야가 흐려진다. 이것이 신의 살점인가?"}
+{"k": "Foods#object[Lah Petals]/part[Render]@DisplayName", "h": "5b7becda7e", "ko": "{{lah|라 꽃잎}}"}
+{"k": "Foods#object[Lah Petals]/part[Description]@Short", "h": "b6f3ddb2c0", "ko": "톡 쏘는 황토빛 꽃잎은 향긋한 약초처럼 보이지만, 그 감칠맛은 허브차보다 육수에 가깝다."}
+{"k": "Foods#object[Lah Petals]/part[Food]@Message", "h": "3bfd358585", "ko": "감칠맛은 나지만 딱히 만족스럽지는 않다."}
+{"k": "Foods#object[Clump of Grave Moss]/part[Render]@DisplayName", "h": "0bbb4a3633", "ko": "{{C|무덤이끼}} 한 줌"}
+{"k": "Foods#object[Clump of Grave Moss]/part[Description]@Short", "h": "b4dd649cf9", "ko": "빛바랜 청록빛 무덤이끼가 드물고도 부드러운 한 뭉치로 자라 있다."}
+{"k": "Foods#object[Clump of Grave Moss]/part[Food]@Message", "h": "8134dd34aa", "ko": "입안에서 바스락거리며 부서진다."}
+{"k": "Foods#object[Banana]/part[Render]@DisplayName", "h": "cdb5566a06", "ko": "{{W|바나나}}"}
+{"k": "Foods#object[Banana]/part[Description]@Short", "h": "f61e1029b8", "ko": "휘어진 몸체에 완숙한 빛깔이 짙게 배어 있고, 껍질에는 스핀들의 반짝임이 점점이 박혀 있다."}
+{"k": "Foods#object[Yuckwheat Stem]/part[Render]@DisplayName", "h": "cb3feaa01f", "ko": "{{w|역겨밀 줄기}}"}
+{"k": "Foods#object[Yuckwheat Stem]/part[Food]@Message", "h": "2061cbb550", "ko": "역겨울 정도로 쓰다."}
+{"k": "Foods#object[Yuckwheat Stem]/part[Description]@Short", "h": "d25bed83ea", "ko": "아이들은 역겨밀 줄기가 똑 하고 경쾌하게 잘리는 소리에 울음을 터뜨린다. 수백 년 동안 그래 왔다. 아이들은 울부짖고 버둥대며 어미의 손아귀에서 몸을 비틀고, 약효가 좋다는 달램에는 귀를 닫는다. 잘라 으깬 줄기는 혀에 산성의 시큼한 맛을 남기고, 아이들의 얼굴은 어린아이 특유의 고통으로 일그러진다. 그래도 밤에는 더 잘 잔다고 어미들은 말한다."}
+{"k": "Foods#object[Lagroot Tuber]/part[Render]@DisplayName", "h": "09de279f5d", "ko": "래그루트 덩이줄기"}
+{"k": "Foods#object[Lagroot Tuber]/part[Description]@Short", "h": "1f06221887", "ko": "녹말이 가득한 수상돌기를 땅에서 베어 내어 깎아 다듬었다."}
+{"k": "Foods#object[Vanta Petals]/part[Render]@DisplayName", "h": "d3a919057b", "ko": "{{K|반타 꽃잎}}"}
+{"k": "Foods#object[Vanta Petals]/part[Description]@Short", "h": "7fcfa86c8e", "ko": "초승달의 영향권 경계에서 빛이 뚝뚝 흘러내려 공허로 스며든다."}
+{"k": "Foods#object[Vanta Petals]/part[Food]@Message", "h": "fb1ef21095", "ko": "빛과 열의 부재로 얼어붙을 듯 차갑다."}
+{"k": "Foods#object[Urberry]/part[Render]@DisplayName", "h": "7e07c8d62d", "ko": "{{m|원초딸기}}"}
+{"k": "Foods#object[Urberry]/part[Food]@Message", "h": "d59f14b18f", "ko": "원형적으로 맛있다."}
+{"k": "Foods#object[Urberry]/part[Description]@Short", "h": "41618988a4", "ko": "대지처럼 묵직한 즙이 열매 껍질을 밀어내 빛을 굽히는 완벽한 구체로 빚어 놓았다. 그 안의 씨앗 하나에는 형상의 형상을 이루는 백만 겹의 지침이 새겨져 있다."}
+{"k": "Foods#object[Arsplice Seed]/part[Render]@DisplayName", "h": "52ec110468", "ko": "{{C-C-c-m-m-c-C-C sequence|아스플라이스}} 씨앗"}
+{"k": "Foods#object[Arsplice Seed]/part[Description]@Short", "h": "9ec484e2a7", "ko": "창자 속에서 그림자처럼 갈라져 뻗는 풀-산호-균류 혼종을 먹여 살린, 수천 년 치 유미즙화된 거대도시가 생태 뭉치의 씨껍질 안으로 재흡수되어 있다."}
+{"k": "Foods#object[Arsplice Seed]/part[Food]@Message", "h": "edf945f9a0", "ko": "포근한 온기의 광선이 몸속에서 프랙탈처럼 뻗어 나간다."}
+{"k": "Foods#object[Bop Cheek]/part[Render]@DisplayName", "h": "2186114cde", "ko": "{{B|밥 볼살}}"}
+{"k": "Foods#object[Bop Cheek]/part[Description]@Short", "h": "bb6f8338c7", "ko": "겹겹이 쌓인 해면의 최상급 부위다. 손대면 탱글탱글 흔들린다."}
+{"k": "Foods#object[Bop Cheek]/part[Food]@Message", "h": "5bea697896", "ko": "지금까지 먹어본 그 무엇보다 쫄깃하다."}
+{"k": "Foods#object[Mirror Shard]/part[Render]@DisplayName", "h": "c18d46c692", "ko": "{{Y|거울 조각}}"}
+{"k": "Foods#object[Mirror Shard]/part[Description]@Short", "h": "9a281aa796", "ko": "유리 조각의 날카로운 모서리가 번뜩이며, 갈라진 무늬는 지질학적 압력 단련의 특징을 띤다."}
+{"k": "Foods#object[Mirror Shard]/part[Food]@Message", "h": "a3c11f3585", "ko": "날카롭고 아른거린다."}
+{"k": "Foods#object[Bundle of Noisegrass]/part[Render]@DisplayName", "h": "4138a12fa4", "ko": "잡음풀 묶음"}
+{"k": "Foods#object[Bundle of Noisegrass]/part[Description]@Short", "h": "5958e2c2e5", "ko": "별빛처럼 밝은 풀이 의미의 국지적 정점에 이르렀을 때 베어 묶어 두었다."}
+{"k": "Foods#object[Bundle of Noisegrass]/part[Food]@Message", "h": "8a60992785", "ko": "지직거리는 맛이 난다."}
+{"k": "Foods#object[Qudzu Stem]/part[Render]@DisplayName", "h": "f4a9628824", "ko": "{{r|쿼드칡 줄기}}"}
+{"k": "Foods#object[Qudzu Stem]/part[Description]@Short", "h": "9a8f3e4952", "ko": "붉은 셀러리 줄기 하나가 수백 년 동안 깎여 나온 먼지를 밀가루처럼 뒤집어쓰고 있다."}
+{"k": "Foods#object[Lover's Blossom]/part[Render]@DisplayName", "h": "7d960d1800", "ko": "{{R|연인의 꽃}}"}
+{"k": "Foods#object[Lover's Blossom]/part[Description]@Short", "h": "c4b5a86eaf", "ko": "버림받은 연인의 심장이 잉걸불 같은 꽃잎 아래에서 타오르며, 황수정빛 꽃밥에 찝혀 고통을 맺은 채 눈물짓는 옥빛 꽃받침 침상 위에 놓여 있다."}
+{"k": "Foods#object[Humble Pie]/part[Render]@DisplayName", "h": "c0e25178e1", "ko": "겸손 파이"}
+{"k": "Foods#object[Humble Pie]/part[Description]@Short", "h": "5d5f3e7c15", "ko": "껍질 아래 갇힌 다진 고기에 간을 맞추는 것은 동명의 버섯 자루에서 깎아 곱게 간 이푸르 가루 한 꼬집이다. 버섯 한 송이를 통째로 먹기에는 포유류의 정신에 지나치게 강력하지만(먹는 순간 순식간에 자아가 완전히 지워진다), 맛있는 파이에 가루를 한 꼬집 얹으면 우주 속에서 제 자리를 떠올리게 해 준다."}
+{"k": "Foods#object[Humble Pie]/part[RulesDescription]@Text", "h": "c30aac51f1", "ko": "영구적으로 자아 -1"}
+{"k": "Foods#object[Humble Pie]/part[Food]@Message", "h": "46e3c85e0d", "ko": "쓴맛이 난다.\n{{Y|자아}}가 {{C|1}} 감소했다."}
+{"k": "Foods#object[Ripe Cucumber]/part[Render]@DisplayName", "h": "29004710e7", "ko": "{{G|잘 익은 오이}}"}
+{"k": "Foods#object[Ripe Cucumber]/part[Description]@Short", "h": "2274f416ca", "ko": "박하빛 녹색의 길고 사마귀 돋은 목이 비옥한 덩굴에서 열려 아삭할 때 따냈다."}
+{"k": "Foods#object[Ripe Cucumber]/part[Food]@Message", "h": "9335858333", "ko": "아삭하게 씹히고는 물이 터져 나온다."}
+{"k": "Foods#object[Taco Suprema]/part[Render]@DisplayName", "h": "487b024e74", "ko": "{{m|타코 수프레마}}"}
+{"k": "Foods#object[Taco Suprema]/part[Food]@Message", "h": "a6c30ca1b5", "ko": "신성한 바삭함이 소금 친 만나로 녹아내린다."}
+{"k": "Foods#object[Taco Suprema]/part[Description]@Short", "h": "2d63b3265c", "ko": "기름때가 겹겹이 덧씌워진 얇고 오래된 팔림프세스트 종이가 튀긴 웨이퍼의 바삭한 안장을 감싸고 있다. 굳힌 넥타르 일곱 층이 바삭한 틈새를 채우고 있다."}
+{"k": "Foods#object[Crystal of Eve]/part[Render]@DisplayName", "h": "534a65e65d", "ko": "{{crystalline|이브의 수정}}"}
+{"k": "Foods#object[Crystal of Eve]/part[Description]@Short", "h": "471f20e57f", "ko": "심령 에너지는 영점 부근에서 부드러운 솜털처럼 맴돌다가 사면체 결정형에서 정점에 이른다. 이 수정은 체계가 차임의 지성을 갖추기 전에 뿌리 다발에서 떼어 낸 것이다. 갓 싹튼 생각과 감정을 품고 진동한다."}
+{"k": "Foods#object[Crystal of Eve]/part[Food]@Message", "h": "3cac611ee2", "ko": "수정이 산산조각 나며 농축된 사념질이 밀물처럼 밀려들어 정신을 적신다."}
+{"k": "Foods#object[Hunk of Cheese]/part[Render]@DisplayName", "h": "904111b65a", "ko": "{{W|치즈}} 한 덩이"}
+{"k": "Foods#object[Hunk of Cheese]/part[Description]@Short", "h": "68fab741a4", "ko": "돼지로 빚어낸 기름진 직육면체의 표면에 치즈천이 달라붙어 있다. 2년 동안 미생물이 그 면을 점령해 짙은 풍미로 숙성시켰다."}
+{"k": "Foods#object[Rubber Tree Seed]/part[Render]@DisplayName", "h": "b9322f01f9", "ko": "{{r|고무나무 씨앗}}"}
+{"k": "Foods#object[Rubber Tree Seed]/part[Description]@Short", "h": "7f41a8aff1", "ko": "매끈하고 햇살 무늬가 진 껍데기가 머지않아 터져 나올 폭발적인 새순을 감싸 보호한다."}
+{"k": "Foods#object[Starapple Preserves]/part[Render]@DisplayName", "h": "19624c6390", "ko": "{{R|별사과 잼}}"}
+{"k": "Foods#object[Starapple Preserves]/part[Description]@Short", "h": "da52932892", "ko": "달콤한 별사과를 으깨 불 위에 올려 졸이고 식힌 뒤, 나중에 쓰려고 병에 담았다. 과일 향이 감도는 에테르 속에 실처럼 질긴 과육 조각이 떠 있다."}
+{"k": "Foods#object[Spine Fruit Jam]/part[Render]@DisplayName", "h": "e88a499dca", "ko": "{{M|가시열매 잼}}"}
+{"k": "Foods#object[Spine Fruit Jam]/part[Description]@Short", "h": "bca9130bfc", "ko": "프락투스의 가시 돋친 열매를 으깨 불 위에 올려 졸이고 식힌 뒤, 나중에 쓰려고 병에 담았다. 과일 향이 감도는 에테르 속에 가시 돋친 과육 조각이 떠 있다."}
+{"k": "Foods#object[Vinewafer Sheaf]/part[Render]@DisplayName", "h": "11b66cd40d", "ko": "{{g|덩굴전병 다발}}"}
+{"k": "Foods#object[Vinewafer Sheaf]/part[Description]@Short", "h": "10e2cd06e3", "ko": "수분을 빨아들이는 물덩굴에서 거둬들인 덩굴전병을 한데 모아 노끈으로 묶었다."}
+{"k": "Foods#object[Pickled Mushrooms]/part[Render]@DisplayName", "h": "648a72f93b", "ko": "{{K|절인 버섯}}"}
+{"k": "Foods#object[Pickled Mushrooms]/part[Description]@Short", "h": "3eceb12b1d", "ko": "흙에서 뽑혀 나온 뒤, 염수 속을 헤치며 새 삶을 살아간다."}
+{"k": "Foods#object[Freeze-Dried Hoarshrooms]/part[Render]@DisplayName", "h": "929dc231fd", "ko": "{{C|동결건조 서리버섯}}"}
+{"k": "Foods#object[Freeze-Dried Hoarshrooms]/part[Description]@Short", "h": "8d492e82e3", "ko": "주름진 독버섯을 차갑게 식힌 뒤 제 서리로 얼려 말렸다."}
+{"k": "Foods#object[Pickles]/part[Render]@DisplayName", "h": "408a298b5f", "ko": "{{g|피클}}"}
+{"k": "Foods#object[Pickles]/part[Description]@Short", "h": "2ba4d003bf", "ko": "사마귀 돋은 열매들이 염수의 바다에 섬처럼 떠서 세계유리 병에 담겨 있다. 이제는 소금의 속도로 썩어 간다."}
+{"k": "Foods#object[Fire Ant Gaster Paste]/part[Render]@DisplayName", "h": "3dbef25875", "ko": "{{R|불개미 배마디 반죽}}"}
+{"k": "Foods#object[Fire Ant Gaster Paste]/part[Description]@Short", "h": "39f131a1db", "ko": "열기를 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[Cured Dawnglider Tail]/part[Render]@DisplayName", "h": "3e81c0771c", "ko": "{{W|염장한 새벽활공뱀 꼬리}}"}
+{"k": "Foods#object[Cured Dawnglider Tail]/part[Description]@Short", "h": "ee5486461e", "ko": "소금이 또아리를 튼 고기 살점에서 프리즘 같은 색채를 빼내 희게 바래게 했지만, 연기 냄새의 잔향이 희미하게 남아 있다."}
+{"k": "Foods#object[Salthopper Chip]/part[Render]@DisplayName", "h": "f9a50d5eab", "ko": "소금메뚜기 칩"}
+{"k": "Foods#object[Salthopper Chip]/part[Description]@Short", "h": "d3ba2a8eb6", "ko": "붙잡은 소금메뚜기의 외골격 옆구리에서 키틴을 깎아 내어 마른 채로 두들겨 바삭하게 만들었다."}
+{"k": "Foods#object[Phase Silk]/part[Render]@DisplayName", "h": "b00b8ff9b9", "ko": "{{Y|위상 비단}}"}
+{"k": "Foods#object[Phase Silk]/part[Description]@Short", "h": "4c34a5be28", "ko": "위상 거미의 이중 차원 보금자리 그물에서 잘라 낸 실을 실패에 감아 두었다."}
+{"k": "Foods#object[Fermented Yondercane]/part[Render]@DisplayName", "h": "9dc5fb2e10", "ko": "{{B|발효한 저편줄기}}"}
+{"k": "Foods#object[Fermented Yondercane]/part[Description]@Short", "h": "9bd3857314", "ko": "몇 주 묵은 소금 결정이 젖은 줄기의 홈 진 골짜기를 따라 늘어서 있다."}
+{"k": "Foods#object[Fermented Yuckwheat Stem]/part[Render]@DisplayName", "h": "bd3f66e584", "ko": "{{w|발효한 역겨밀 줄기}}"}
+{"k": "Foods#object[Fermented Yuckwheat Stem]/part[Description]@Short", "h": "353c592b63", "ko": "몇 주 묵은 소금 결정이 줄기의 꺾인 갈래마다 옹기종기 모여 있다."}
+{"k": "Foods#object[Voider Gland Paste]/part[Render]@DisplayName", "h": "4e371ce5c4", "ko": "{{B|공허거미 분비샘 반죽}}"}
+{"k": "Foods#object[Voider Gland Paste]/part[Description]@Short", "h": "3a9d5911e1", "ko": "공기를 비켜 보내는 활꼴 구조물을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[Spark Tick Plasma]/part[Render]@DisplayName", "h": "ba4e4b40c8", "ko": "{{W|불꽃 진드기 플라스마}}"}
+{"k": "Foods#object[Spark Tick Plasma]/part[Description]@Short", "h": "e05d009636", "ko": "등딱지를 바짝 긁어 말린 뒤 부수고 갈았다. 진드기 조각에서 자성을 띤 생명혈을 짜내 약병에 담았다."}
+{"k": "Foods#object[Dried Lah Petals]/part[Render]@DisplayName", "h": "988970d903", "ko": "말린 {{lah|라 꽃잎}}"}
+{"k": "Foods#object[Dried Lah Petals]/part[Description]@Short", "h": "4d78265f56", "ko": "말려 놓으면 이 두툼한 누런 갈색 꽃잎은 다른 대부분의 꽃보다 육포를 더 닮아 있다."}
+{"k": "Foods#object[Dried Vanta Petals]/part[Render]@DisplayName", "h": "0d5eedef3d", "ko": "{{K|말린 반타 꽃잎}}"}
+{"k": "Foods#object[Dried Vanta Petals]/part[Description]@Short", "h": "cc2a5c4aac", "ko": "말린 초승달의 영향권 경계에서 빛이 뚝뚝 흘러내려 공허로 스며든다."}
+{"k": "Foods#object[Compacted Bone Meal]/part[Render]@DisplayName", "h": "e76fe91e17", "ko": "{{Y|뼛가루}}"}
+{"k": "Foods#object[Compacted Bone Meal]/part[Description]@Short", "h": "8ebce044bf", "ko": "세월을 모르는 뼈를 가루로 내어 뼈벌레의 흉터 진 창자 속에서 다져 넣었다. 그런 뒤 곱게 빻아 뼛가루로 만들었다."}
+{"k": "Foods#object[Crushed Grave Moss]/part[Render]@DisplayName", "h": "da2ad5c738", "ko": "{{C|으깬 무덤이끼}}"}
+{"k": "Foods#object[Crushed Grave Moss]/part[Description]@Short", "h": "b5cd71bd75", "ko": "무덤이끼가 드물고도 부드러운 뭉치로 자라난 것을 빻아 향신료 쟁반에 올려 두었다."}
+{"k": "Foods#object[Mashed Lag]/part[Render]@DisplayName", "h": "09ffa5e1db", "ko": "{{W|으깬 라그}}"}
+{"k": "Foods#object[Mashed Lag]/part[Description]@Short", "h": "aab621ca65", "ko": "껍질을 벗긴 래그루트 덩이줄기를 으깨 소금을 치고 병에 담았다."}
+{"k": "Foods#object[Sun-Dried Banana]/part[Render]@DisplayName", "h": "77ff457a67", "ko": "{{W|햇볕에 말린 바나나}}"}
+{"k": "Foods#object[Sun-Dried Banana]/part[Description]@Short", "h": "082f0c3ce1", "ko": "소금 태양이 과일의 수분을 바짝 구워 냈지만, 스핀들의 반짝임이 여전히 둥근 조각 위에 내려앉아 빛난다."}
+{"k": "Foods#object[Psychal Gland Paste]/part[Render]@DisplayName", "h": "3b639bc85f", "ko": "{{m|심령 분비샘 반죽}}"}
+{"k": "Foods#object[Psychal Gland Paste]/part[Description]@Short", "h": "0fcb798bf8", "ko": "기억에 흠뻑 젖은 신경을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[Mirror Dust]/part[Render]@DisplayName", "h": "cdcd3da668", "ko": "{{Y|거울 가루}}"}
+{"k": "Foods#object[Mirror Dust]/part[Description]@Short", "h": "55ffca0567", "ko": "거울 세계의 유물을 산산조각 내어 고운 가루로 갈았다."}
+{"k": "Foods#object[Canned Have-It-All]/part[Render]@DisplayName", "h": "18de47843c", "ko": "{{w|다 있음 통조림}}"}
+{"k": "Foods#object[Canned Have-It-All]/part[Description]@Short", "h": "4b52941343", "ko": "깡통에 찍힌 도안에는 발톱을 지닌 짐승이 그려져 있다. 아니, 저건 발굽인가? 볏(아니면 뿔? 가지뿔?)이 코와 미간을 주름지게 한다. 덥수룩하고 엉킨 털, 아니면 부풀린 깃털이 열(또는 냉기)로부터 몸을 감싸고 있다."}
+{"k": "Foods#object[Crusty Loaf]/part[Render]@DisplayName", "h": "4ccdf8ccc0", "ko": "딱딱한 빵"}
+{"k": "Foods#object[Crusty Loaf]/part[Description]@Short", "h": "e92793e2a6", "ko": "매년 가을이면 많은 협곡 거주민이 장대 들로 걸어가 가을 포도주를 사 온다. 집으로 돌아와 포도주에 밀기울을 우려내고, 점토 화덕에서 반죽을 부풀린다. 더 운이 좋은 이들도 있다. 균류 숲 거주민은 문밖으로 한 걸음만 나가도 효모를 수확할 수 있고, 균류의 벗은 효모가 잔뜩 묻은 부속지를 흔들기만 하면 된다."}
+{"k": "Foods#object[Ekuemekiyyen Greens]/part[Render]@DisplayName", "h": "6661c732fb", "ko": "{{g|에쿠에메키예 푸성귀}}"}
+{"k": "Foods#object[Ekuemekiyyen Greens]/part[Description]@Short", "h": "73136f6862", "ko": "공작석빛 잎사귀와 피스타치오가 별 노끈으로 묶여 있다. 푸른 잎은 공기 중에 독소가 없다는 사실에 의기양양하게 부풀어 오른다."}
+{"k": "Foods#object[Food Cube]/part[Render]@DisplayName", "h": "94ab322677", "ko": "음식 큐브"}
+{"k": "Foods#object[Food Cube]/part[Description]@Short", "h": "8f4a4a1056", "ko": "해면 같은 식재료를 완벽한 비율의 점판암빛 정육면체로 빚어 놓았다. 먹는 일의 어수선함과 정육면체의 정밀함을 대체 어떤 힘이 맺어 주었을까?"}
+{"k": "Foods#object[Fermented Tongue]/part[Render]@DisplayName", "h": "8d44456247", "ko": "{{r|발효한 혀}}"}
+{"k": "Foods#object[Fermented Tongue]/part[Description]@Short", "h": "7fecea95f7", "ko": "잘게 썬 혀를 제 침으로 시큼하게 삭힌 뒤 막대에 감아 비틀어 놓았다."}
+{"k": "Foods#object[Sliced Bop Cheek]/part[Render]@DisplayName", "h": "687cab6f3b", "ko": "{{B|저민 밥 볼살}}"}
+{"k": "Foods#object[Sliced Bop Cheek]/part[Description]@Short", "h": "2379f8a5c5", "ko": "겹겹이 쌓인 해면의 최상급 부위를 먹기 좋게 썰어 놓았다. 손대면 탱글탱글 흔들린다."}
+{"k": "Foods#object[Wild Rice]/part[Render]@DisplayName", "h": "5fe4728f81", "ko": "{{m-M-m-M sequence|야생}} 쌀"}
+{"k": "Foods#object[Wild Rice]/part[Description]@Short", "h": "b799206b6b", "ko": "자두빛 흰 볍씨는 손대면 치직거리고, 그 까락은 변덕스럽고도 서정적인 신음을 낸다."}
+{"k": "Foods#object[Dream Smoke]/part[Render]@DisplayName", "h": "05e45cc486", "ko": "{{dreamsmoke|꿈 연기}}"}
+{"k": "Foods#object[Dream Smoke]/part[Description]@Short", "h": "9dcce10975", "ko": "꿈의 물질을 기억으로 깨워 내어 감정의 습기로 증발하기 전에 병에 담았다."}
+{"k": "Foods#object[Barkbiter Jerky]/part[Render]@DisplayName", "h": "4bbf09707e", "ko": "{{W|껍질물이 육포}}"}
+{"k": "Foods#object[Barkbiter Jerky]/part[Description]@Short", "h": "12b926228f", "ko": "곰 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Bear Jerky]/part[Render]@DisplayName", "h": "8bf26b1bc6", "ko": "{{w|곰 육포}}"}
+{"k": "Foods#object[Bear Jerky]/part[Description]@Short", "h": "12b926228f", "ko": "곰 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Boar Jerky]/part[Render]@DisplayName", "h": "0774d5c12b", "ko": "멧돼지 육포"}
+{"k": "Foods#object[Boar Jerky]/part[Description]@Short", "h": "6e55663178", "ko": "멧돼지 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Beetle Jerky]/part[Render]@DisplayName", "h": "4a7b85dfb5", "ko": "{{K|딱정벌레 육포}}"}
+{"k": "Foods#object[Beetle Jerky]/part[Description]@Short", "h": "eea6916116", "ko": "으깬 딱정벌레 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Croc Jerky]/part[Render]@DisplayName", "h": "b1442283fb", "ko": "{{g|악어 육포}}"}
+{"k": "Foods#object[Croc Jerky]/part[Description]@Short", "h": "69a55c18af", "ko": "악어 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Crab Jerky]/part[Render]@DisplayName", "h": "677ccbcec9", "ko": "{{Y|게 육포}}"}
+{"k": "Foods#object[Crab Jerky]/part[Description]@Short", "h": "e15c0c5c7b", "ko": "게 다리를 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Frog Jerky]/part[Render]@DisplayName", "h": "ad72ce56d0", "ko": "{{w|개구리 육포}}"}
+{"k": "Foods#object[Frog Jerky]/part[Description]@Short", "h": "a45c292886", "ko": "개구리 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Goat Jerky]/part[Render]@DisplayName", "h": "2d53b011a0", "ko": "{{w|염소 육포}}"}
+{"k": "Foods#object[Goat Jerky]/part[Description]@Short", "h": "07d9772a9b", "ko": "염소 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Worm Jerky]/part[Render]@DisplayName", "h": "32bd214c22", "ko": "벌레 육포"}
+{"k": "Foods#object[Worm Jerky]/part[Description]@Short", "h": "48160c956e", "ko": "벌레 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Scorpiock Jerky]/part[Render]@DisplayName", "h": "bafcfcc6e4", "ko": "{{W|스코르피오크 육포}}"}
+{"k": "Foods#object[Scorpiock Jerky]/part[Description]@Short", "h": "555ef21ef2", "ko": "으깬 스코르피오크 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[Fish Jerky]/part[Render]@DisplayName", "h": "65b4cf1181", "ko": "{{Y|물고기 육포}}"}
+{"k": "Foods#object[Fish Jerky]/part[Description]@Short", "h": "5ccc1791e2", "ko": "물고기 살을 반듯한 조각으로 썰어 소금을 치고 훈연했다."}
+{"k": "Foods#object[BaseBreatherGlandPaste]/part[Description]@Short", "h": "6e5532346b", "ko": "안개에 젖은 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[FireBreatherGlandPaste]/part[Render]@DisplayName", "h": "75cecb84f6", "ko": "{{r|불꽃수염 분비샘 반죽}}"}
+{"k": "Foods#object[FireBreatherGlandPaste]/part[Description]@Short", "h": "cc7e405a66", "ko": "그을린 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderFireBreatherGlandPaste]/part[Render]@DisplayName", "h": "49db4f9bc6", "ko": "{{R|농축한 불꽃수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderFireBreatherGlandPaste]/part[Description]@Short", "h": "cc7e405a66", "ko": "그을린 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[IceBreatherGlandPaste]/part[Render]@DisplayName", "h": "66cba38ad7", "ko": "{{c|진눈깨비수염 분비샘 반죽}}"}
+{"k": "Foods#object[IceBreatherGlandPaste]/part[Description]@Short", "h": "22cf795612", "ko": "서리 낀 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderIceBreatherGlandPaste]/part[Render]@DisplayName", "h": "2e752b00b8", "ko": "{{c|농축한 진눈깨비수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderIceBreatherGlandPaste]/part[Description]@Short", "h": "22cf795612", "ko": "서리 낀 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[CorrosiveBreatherGlandPaste]/part[Render]@DisplayName", "h": "b8e9fa43b7", "ko": "{{g|신맛수염 분비샘 반죽}}"}
+{"k": "Foods#object[CorrosiveBreatherGlandPaste]/part[Description]@Short", "h": "bd9d8a3f47", "ko": "시큼한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderCorrosiveBreatherGlandPaste]/part[Render]@DisplayName", "h": "0171d27455", "ko": "{{G|농축한 신맛수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderCorrosiveBreatherGlandPaste]/part[Description]@Short", "h": "bd9d8a3f47", "ko": "시큼한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[NormalityBreatherGlandPaste]/part[Render]@DisplayName", "h": "7d6b4d772e", "ko": "{{y|무효수염 분비샘 반죽}}"}
+{"k": "Foods#object[NormalityBreatherGlandPaste]/part[Description]@Short", "h": "0f6726e429", "ko": "육각형 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderNormalityBreatherGlandPaste]/part[Render]@DisplayName", "h": "96b9fabf02", "ko": "{{Y|농축한 무효수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderNormalityBreatherGlandPaste]/part[Description]@Short", "h": "0f6726e429", "ko": "육각형 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[PoisonBreatherGlandPaste]/part[Render]@DisplayName", "h": "64d6fa0d9f", "ko": "{{g|쓸개수염 분비샘 반죽}}"}
+{"k": "Foods#object[PoisonBreatherGlandPaste]/part[Description]@Short", "h": "acf50b4a72", "ko": "독성 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderPoisonBreatherGlandPaste]/part[Render]@DisplayName", "h": "c3502c1f3d", "ko": "{{G|농축한 쓸개수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderPoisonBreatherGlandPaste]/part[Description]@Short", "h": "acf50b4a72", "ko": "독성 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[SleepBreatherGlandPaste]/part[Render]@DisplayName", "h": "871f604772", "ko": "{{w|꿈수염 분비샘 반죽}}"}
+{"k": "Foods#object[SleepBreatherGlandPaste]/part[Description]@Short", "h": "9c4363879d", "ko": "쪼그라든 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderSleepBreatherGlandPaste]/part[Render]@DisplayName", "h": "ec96b61561", "ko": "{{W|농축한 꿈수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderSleepBreatherGlandPaste]/part[Description]@Short", "h": "9c4363879d", "ko": "쪼그라든 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[StunBreatherGlandPaste]/part[Render]@DisplayName", "h": "2431b9705a", "ko": "{{c|고요수염 분비샘 반죽}}"}
+{"k": "Foods#object[StunBreatherGlandPaste]/part[Description]@Short", "h": "9d6c270e0f", "ko": "고요히 멈춘 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderStunBreatherGlandPaste]/part[Render]@DisplayName", "h": "e395b451f7", "ko": "{{C|농축한 고요수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderStunBreatherGlandPaste]/part[Description]@Short", "h": "9d6c270e0f", "ko": "고요히 멈춘 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ConfusionBreatherGlandPaste]/part[Render]@DisplayName", "h": "97ccf44f0b", "ko": "{{b|미로수염 분비샘 반죽}}"}
+{"k": "Foods#object[ConfusionBreatherGlandPaste]/part[Description]@Short", "h": "2b3239f71a", "ko": "기이한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[ElderConfusionBreatherGlandPaste]/part[Render]@DisplayName", "h": "6139de1cec", "ko": "{{B|농축한 미로수염 분비샘 반죽}}"}
+{"k": "Foods#object[ElderConfusionBreatherGlandPaste]/part[Description]@Short", "h": "2b3239f71a", "ko": "기이한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다."}
+{"k": "Foods#object[Starch]/part[Render]@DisplayName", "h": "c8eda52249", "ko": "{{Y|녹말}}"}
+{"k": "Foods#object[Lignin]/part[Render]@DisplayName", "h": "2ec61df03b", "ko": "{{G|리그닌}}"}
+{"k": "Foods#object[Congealed Shade Oil]/part[Render]@DisplayName", "h": "e20716789f", "ko": "굳힌 {{shade|그늘 기름}}"}
+{"k": "Foods#object[Congealed Shade Oil]/part[Description]@Short", "h": "371d404264", "ko": "그늘 기름을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Congealed Blaze]/part[Render]@DisplayName", "h": "5899bbfd20", "ko": "굳힌 {{blaze|불길}}"}
+{"k": "Foods#object[Congealed Blaze]/part[Description]@Short", "h": "37903d2cab", "ko": "불길을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Congealed Salve]/part[Description]@Short", "h": "1616466e31", "ko": "연고를 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Soul Curd]/part[Render]@DisplayName", "h": "9486eaf651", "ko": "{{soul|영혼 응유}}"}
+{"k": "Foods#object[Soul Curd]/part[Description]@Short", "h": "796caa26d6", "ko": "우버노스트럼을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Drop of Nectar]/part[Render]@DisplayName", "h": "822fabd536", "ko": "{{nectar|넥타르}} 한 방울"}
+{"k": "Foods#object[Drop of Nectar]/part[Description]@Short", "h": "cc0bbc3381", "ko": "먹는 자들의 넥타르를 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Drop of Nectar]/tag[ServingType]@Value", "h": "aa20c3bf5e", "ko": "방울"}
+{"k": "Foods#object[Congealed Hulk Honey]/part[Render]@DisplayName", "h": "aa85ae7250", "ko": "굳힌 {{G|헐크}} {{w|꿀}}"}
+{"k": "Foods#object[Congealed Hulk Honey]/part[Description]@Short", "h": "e48c6656bc", "ko": "주사기에서 뽑아낸 헐크 꿀을 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Congealed Skulk]/part[Render]@DisplayName", "h": "8f30b4802d", "ko": "굳힌 {{skulk|잠행}}"}
+{"k": "Foods#object[Congealed Skulk]/part[Description]@Short", "h": "7cf07c8f78", "ko": "주사기에서 뽑아낸 잠행 강장제를 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Congealed Love]/part[Render]@DisplayName", "h": "ea24f46c83", "ko": "굳힌 {{love|사랑}}"}
+{"k": "Foods#object[Congealed Love]/part[Description]@Short", "h": "bc96a33347", "ko": "주사기에서 뽑아낸 사랑 강장제를 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Congealed Rubbergum]/part[Render]@DisplayName", "h": "da125b82ed", "ko": "굳힌 {{rubbergum|고무껌}}"}
+{"k": "Foods#object[Congealed Rubbergum]/part[Description]@Short", "h": "df3c38b298", "ko": "주사기에서 뽑아낸 고무껌을 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다."}
+{"k": "Foods#object[Preservable]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Raw Meat]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Compacted Bone Matter]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Yondercane]/part[Description]@Short", "h": "69d1ededc3", "ko": "술 달린 저편덤불의 홈이 파인 줄기가 초점 밖 머나먼 한 점을 향해 휘어 있다."}
+{"k": "Foods#object[Lah Petals]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Vanta Petals]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Bop Cheek]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Humble Pie]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Vinewafer Sheaf]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Foods#object[Pickled Mushrooms]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Freeze-Dried Hoarshrooms]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Pickles]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Salthopper Chip]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Foods#object[Dried Lah Petals]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Dried Vanta Petals]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Crusty Loaf]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Foods#object[Ekuemekiyyen Greens]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Foods#object[Food Cube]/xtagGrammar@massNoun", "h": "7cb6efb98b", "ko": "false"}
+{"k": "Foods#object[Congealed Salve]/part[Render]@DisplayName", "h": "245f521691", "ko": "굳힌 {{Y|연고}}"}
+{"k": "Foods#object[Drop of Nectar]/tag[ServingName]@Value", "h": "bdf9d192f6", "ko": "{{nectar|넥타르}}"}
+{"k": "Foods#object[Preservable]/tag[CustomStackerDisplay]@Value", "h": "283d2bd89e", "ko": "{{y|[{{C|=number=}}인분]}}"}

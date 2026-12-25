@@ -1,0 +1,31 @@
+{"k": "Subtypes#class[Castes]@ChargenTitle", "h": "9eac5b0e3c", "ko": "계급 선택"}
+{"k": "Subtypes#class[Castes]@SingularTitle", "h": "be66b79184", "ko": "계급"}
+{"k": "Subtypes#class[Castes]/category[Ekuemekiyye]@DisplayName", "h": "787b8d41d7", "ko": "{{G|성스러운 도시 에쿠에메키예의 맹독 수목원}}"}
+{"k": "Subtypes#class[Castes]/category[Ekuemekiyye]/subtype[Horticulturist]@DisplayName", "h": "3ea8f947fb", "ko": "원예사"}
+{"k": "Subtypes#class[Castes]/category[Ekuemekiyye]/subtype[Priest of All Suns]@DisplayName", "h": "cfe13f5fe3", "ko": "모든 해의 사제"}
+{"k": "Subtypes#class[Castes]/category[Ekuemekiyye]/subtype[Priest of All Moons]@DisplayName", "h": "581bca38fb", "ko": "모든 달의 사제"}
+{"k": "Subtypes#class[Castes]/category[Ekuemekiyye]/subtype[Syzygyrior]@DisplayName", "h": "23c0bed14f", "ko": "합삭의 전사"}
+{"k": "Subtypes#class[Castes]/category[Ibul]@DisplayName", "h": "accad63604", "ko": "{{C|얼음에 싸인 이뷸의 아콜로지}}"}
+{"k": "Subtypes#class[Castes]/category[Ibul]/subtype[Artifex]@DisplayName", "h": "ff84d19ed6", "ko": "장인"}
+{"k": "Subtypes#class[Castes]/category[Ibul]/subtype[Consul]@DisplayName", "h": "37baee4d69", "ko": "집정관"}
+{"k": "Subtypes#class[Castes]/category[Ibul]/subtype[Praetorian]@DisplayName", "h": "09132568b9", "ko": "근위병"}
+{"k": "Subtypes#class[Castes]/category[Ibul]/subtype[Eunuch]@DisplayName", "h": "2e145b03e3", "ko": "환관"}
+{"k": "Subtypes#class[Castes]/category[Yawningmoon]@DisplayName", "h": "5d919c0e11", "ko": "{{R|하품하는 달의 지각 절구}}"}
+{"k": "Subtypes#class[Castes]/category[Yawningmoon]/subtype[Child of the Hearth]@DisplayName", "h": "c94aee7343", "ko": "화로의 아이"}
+{"k": "Subtypes#class[Castes]/category[Yawningmoon]/subtype[Child of the Wheel]@DisplayName", "h": "eda1cb615e", "ko": "바퀴의 아이"}
+{"k": "Subtypes#class[Castes]/category[Yawningmoon]/subtype[Child of the Deep]@DisplayName", "h": "c1e74a124b", "ko": "심연의 아이"}
+{"k": "Subtypes#class[Castes]/category[Yawningmoon]/subtype[Fuming God-Child]@DisplayName", "h": "84c19beb44", "ko": "연기 뿜는 신의 아이"}
+{"k": "Subtypes#class[Callings]@ChargenTitle", "h": "b733c77c54", "ko": "소명 선택"}
+{"k": "Subtypes#class[Callings]@SingularTitle", "h": "eed986797f", "ko": "소명"}
+{"k": "Subtypes#class[Callings]/subtype[Apostle]@DisplayName", "h": "b1f70fe78d", "ko": "사도"}
+{"k": "Subtypes#class[Callings]/subtype[Arconaut]@DisplayName", "h": "367bae0cf1", "ko": "아르코노트"}
+{"k": "Subtypes#class[Callings]/subtype[Greybeard]@DisplayName", "h": "244add7a3f", "ko": "잿빛 수염"}
+{"k": "Subtypes#class[Callings]/subtype[Gunslinger]@DisplayName", "h": "c722b01349", "ko": "총잡이"}
+{"k": "Subtypes#class[Callings]/subtype[Marauder]@DisplayName", "h": "9ef0c107c4", "ko": "약탈자"}
+{"k": "Subtypes#class[Callings]/subtype[Pilgrim]@DisplayName", "h": "fa90e82f42", "ko": "순례자"}
+{"k": "Subtypes#class[Callings]/subtype[Nomad]@DisplayName", "h": "cb22efe213", "ko": "유목민"}
+{"k": "Subtypes#class[Callings]/subtype[Scholar]@DisplayName", "h": "3c479754a6", "ko": "학자"}
+{"k": "Subtypes#class[Callings]/subtype[Tinker]@DisplayName", "h": "2256c71b64", "ko": "땜장이"}
+{"k": "Subtypes#class[Callings]/subtype[Warden]@DisplayName", "h": "d0b96381ec", "ko": "파수꾼"}
+{"k": "Subtypes#class[Callings]/subtype[Water Merchant]@DisplayName", "h": "8b385a1b61", "ko": "물 상인"}
+{"k": "Subtypes#class[Callings]/subtype[Watervine Farmer]@DisplayName", "h": "9d12eae825", "ko": "물덩굴 농부"}

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<biomes Lang="ko" Encoding="utf-8">
+  <biome Name="Fungal">
+    <variant Name="Weak">
+      <noun>버섯 군락</noun>
+    </variant>
+    <variant Name="Medium">
+      <noun>버섯 숲</noun>
+    </variant>
+    <variant Name="Strong">
+      <noun>버섯 삼림</noun>
+      <journalSecret>{{m|버섯}} 삼림</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Slimy">
+    <variant Name="Weak">
+      <noun>점액 지대</noun>
+      <adjective>점액</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>점액 들판</noun>
+      <adjective>점액에 젖은</adjective>
+    </variant>
+    <variant Name="Strong">
+      <noun>점액 늪</noun>
+      <journalSecret>{{g|점액}} 늪</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Tarry">
+    <variant Name="Weak">
+      <noun>타르 지대</noun>
+      <adjective>타르 묻은</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>타르 웅덩이</noun>
+    </variant>
+    <variant Name="Strong">
+      <noun>불타는 타르 구덩이</noun>
+      <journalSecret>{{fiery|불타는}} {{K|타르}} 구덩이</journalSecret>
+    </variant>
+  </biome>
+  <biome Name="Rusty">
+    <variant Name="Weak">
+      <noun>녹 지대</noun>
+      <adjective>녹</adjective>
+    </variant>
+    <variant Name="Medium">
+      <noun>녹 들판</noun>
+      <adjective>녹으로 뒤덮인</adjective>
+    </variant>
+    <variant Name="Strong">
+      <noun>녹 늪</noun>
+      <journalSecret>{{rusty|녹}} 늪</journalSecret>
+    </variant>
+  </biome>
+</biomes>

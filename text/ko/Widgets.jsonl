@@ -1,0 +1,18 @@
+{"k": "Widgets#object[LandmarkJoppaIrudadHut]/part[ZoneLandmarkBox]@DisplayName", "h": "00020d3566", "ko": "오두막"}
+{"k": "Widgets#object[LandmarkJoppaIrudadHut]/part[ZoneLandmarkBox]@Preposition", "h": "af10ef20dd", "ko": "안"}
+{"k": "Widgets#object[LandmarkJoppaArgyveWorkshop]/part[ZoneLandmarkBox]@DisplayName", "h": "e17a11ce64", "ko": "공방"}
+{"k": "Widgets#object[LandmarkJoppaArgyveWorkshop]/part[ZoneLandmarkBox]@Preposition", "h": "af10ef20dd", "ko": "안"}
+{"k": "Widgets#object[LandmarkJoppaTamTent]/part[ZoneLandmarkBox]@DisplayName", "h": "899343d863", "ko": "천막"}
+{"k": "Widgets#object[LandmarkJoppaTamTent]/part[ZoneLandmarkBox]@Preposition", "h": "af10ef20dd", "ko": "안"}
+{"k": "Widgets#object[LandmarkJoppaWatervine]/part[ZoneLandmarkGroup]@DisplayName", "h": "f2d0131dd8", "ko": "물덩굴 밭"}
+{"k": "Widgets#object[LandmarkJoppaWatervine]/part[ZoneLandmarkGroup]@Preposition", "h": "408158643e", "ko": "옆"}
+{"k": "Widgets#object[LandmarkJoppaMill]/part[ZoneLandmarkBox]@DisplayName", "h": "d0bac1ce9a", "ko": "마을 방앗간"}
+{"k": "Widgets#object[LandmarkJoppaMill]/part[ZoneLandmarkBox]@Preposition", "h": "408158643e", "ko": "옆"}
+{"k": "Widgets#object[CoralPolypSpawner]/part[Render]@DisplayName", "h": "0cf4e70788", "ko": "산호 폴립"}
+{"k": "Widgets#object[CoralAndPalladiumSpawner]/part[Render]@DisplayName", "h": "4be3eb72dd", "ko": "산호가 자란 팔라듐 버팀대"}
+{"k": "Widgets#object[PalladiumStrutSpawner]/part[Render]@DisplayName", "h": "72336705d5", "ko": "팔라듐 버팀대"}
+{"k": "Widgets#object[ArspliceHyphaeSpawner]/part[Render]@DisplayName", "h": "e0b7e88a21", "ko": "아스플라이스 균사"}
+{"k": "Widgets#object[PistonPressController]/part[Render]@DisplayName", "h": "c7e4d4d515", "ko": "기계 압착기"}
+{"k": "Widgets#object[PistonPressElement]/part[Render]@DisplayName", "h": "c7e4d4d515", "ko": "기계 압착기"}
+{"k": "Widgets#object[PistonPressElement]/part[Description]@Short", "h": "7ada0e892a", "ko": "거대한 관의 크롬 표면에는 금속이 뼈를 갈아 굴복시킨 자리에 미세한 긁힘이 패여 있고, 그 위로 빛이 번뜩인다."}
+{"k": "Widgets#object[DummyTinkerScreenObject]/part[Render]@DisplayName", "h": "c666ef8865", "ko": "{{C|알고 있는 개조}}"}

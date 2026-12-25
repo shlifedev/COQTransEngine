@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="Preservable" Load="Merge">
+    <part Name="Description" Short="" />
+    <tag Name="CustomStackerDisplay" Value="{{y|[{{C|=number=}}인분]}}" />
+    <xtagGrammar iArticle="" adjunctNoun="분량" massNoun="true" />
+  </object>
+  <object Name="Raw Meat" Load="Merge">
+    <part Name="Food" Message="고기는 질기지만 든든한 식사다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Raw Bear Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 곰고기}}" />
+    <part Name="Description" Short="곰의 날살이 스스로 흘린 피에 물들어 있다." />
+    <part Name="Food" Message="맛은 역겹지만 요기는 된다." />
+  </object>
+  <object Name="Raw Pig Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 돼지고기}}" />
+    <part Name="Description" Short="돼지의 날살이 스스로 흘린 피에 물들어 있다." />
+    <part Name="Food" Message="소금을 치면 더 맛있을 것이다." />
+  </object>
+  <object Name="Raw Boar Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 멧돼지고기}}" />
+    <part Name="Description" Short="멧돼지의 날살이 스스로 흘린 피에 물들어 있다." />
+    <part Name="Food" Message="소금을 치면 더 맛있을 것이다." />
+  </object>
+  <object Name="Raw Barkbiter Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|껍질물이의 날고기}}" />
+    <part Name="Description" Short="껍질물이의 날살이 스스로 흘린 피에 물들어 있다." />
+    <part Name="Food" Message="소금을 치면 더 맛있을 것이다." />
+  </object>
+  <object Name="Raw Beetle Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{y|날 딱정벌레 고기}}" />
+    <part Name="Description" Short="벌레 근육이 부서진 껍데기 위에 수북이 담겨 있다." />
+    <part Name="Food" Message="쓰고 짠맛이 난다." />
+  </object>
+  <object Name="Raw Goat Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 염소고기}}" />
+    <part Name="Description" Short="염소의 날살이 스스로 흘린 피에 물들어 있다." />
+    <part Name="Food" Message="고기 조각들이 소금과 기름으로 녹아내린다." />
+  </object>
+  <object Name="Raw Scorpiock Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 스코르피오크 고기}}" />
+    <part Name="Description" Short="벌레 근육이 부서진 외골격 위에 수북이 담겨 있다." />
+    <part Name="Food" Message="톡 쏘는 맛이다." />
+  </object>
+  <object Name="Raw Frog Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 개구리 고기}}" />
+    <part Name="Description" Short="개구리 다리가 스스로 흘린 피에 물들어 있다." />
+  </object>
+  <object Name="Raw Fish Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|날 물고기 살}}" />
+    <part Name="Description" Short="볼살과 턱살에 소금 냄새가 배어 있다." />
+    <part Name="Food" Message="살결이 부드럽게 부서지며 맛있다." />
+  </object>
+  <object Name="Raw Worm Meat" Load="Merge">
+    <part Name="Render" DisplayName="{{r|날 벌레 고기}}" />
+    <part Name="Description" Short="벌레 살이 스스로 흘린 점액에 물들어 있다." />
+  </object>
+  <object Name="Dawnglider Tail" Load="Merge">
+    <part Name="Render" DisplayName="{{G|새벽활공뱀 꼬리}}" />
+    <part Name="Description" Short="용골 비늘의 모자이크가 감긴 밧줄처럼 또아리를 틀고 있다. 겉은 그을음으로 굳어 있고 연기 냄새가 난다." />
+    <part Name="Food" Message="향신료를 입힌 불맛과 함께 열기가 치밀어 오른다." />
+  </object>
+  <object Name="Albino Ape Heart" Load="Merge">
+    <part Name="Render" DisplayName="{{r|백색증 유인원 심장}}" />
+    <part Name="Description" Short="네 개의 방으로 이루어진 젖은 날조직 덩어리가 흥건한 제 무게에 눌려 축 처져 있다." />
+    <part Name="Food" Message="질기고 미지근한 쇳맛이 난다." />
+  </object>
+  <object Name="Ogre Ape Heart" Load="Merge">
+    <part Name="Render" DisplayName="{{r|오우거 유인원 심장}}" />
+    <part Name="Description" Short="네 개의 방으로 이루어진 젖은 날조직 덩어리가 흥건한 제 무게에 눌려 축 처져 있다." />
+    <part Name="Food" Message="질기고 미지근한 쇳맛이 난다." />
+  </object>
+  <object Name="Black Puma Haunch" Load="Merge">
+    <part Name="Render" DisplayName="{{K|검은 퓨마}} 넓적다리" />
+    <part Name="Description" Short="오팔빛 검은 털 한 줌이 젖은 다리 살에 달라붙어 있다." />
+    <part Name="Food" Message="훈연 향이 나며 맛있다." />
+  </object>
+  <object Name="Tongue Twist" Load="Merge">
+    <part Name="Render" DisplayName="{{r|꼬인 혀}}" />
+    <part Name="Description" Short="세 가닥 혀가 섬유질 매듭처럼 서로 꼬여 있다. 침 막에 덮여 번들거린다." />
+    <part Name="Food" Message="혀끝에 익숙한 맛이 감돈다." />
+  </object>
+  <object Name="Eyeless Crab Legs" Load="Merge">
+    <part Name="Render" DisplayName="눈 없는 게 다리" />
+    <part Name="Description" Short="마디지고 가시 돋친 다리들이 뼈 젤리 웅덩이에 가지런히 놓여 있다." />
+  </object>
+  <object Name="Eyeless King Crab Legs" Load="Merge">
+    <part Name="Render" DisplayName="눈 없는 왕게 다리" />
+    <part Name="Description" Short="거대하고 마디진 가시 돋친 다리들이 뼈 젤리 웅덩이에 가지런히 놓여 있다." />
+  </object>
+  <object Name="Fire Ant Gaster" Load="Merge">
+    <part Name="Render" DisplayName="{{R|불개미 배마디}}" />
+    <part Name="Description" Short="석회화된 구슬에서 연기 무리가 피어오른다." />
+    <part Name="Food" Message="질기면서도 시뻘겋게 달아오르는 매운맛이 난다." />
+  </object>
+  <object Name="Spark Tick Scutum" Load="Merge">
+    <part Name="Render" DisplayName="{{W|불꽃 진드기 등판}}" />
+    <part Name="Description" Short="종잇장처럼 얇은 뼈 그릇에 밝고 갈라진 번개 자국이 새겨져 있다." />
+    <part Name="Food" Message="미뢰 위에서 파지직 튄다." />
+  </object>
+  <object Name="Voider Gland" Load="Merge">
+    <part Name="Render" DisplayName="{{B|공허거미 분비샘}}" />
+    <part Name="Food" Message="입안에서 녹아내린다." />
+    <part Name="Description" Short="우회 기관 둘레에 음압을 만들기 위해 공간이 세 개의 변위실로 나뉘어 있다." />
+  </object>
+  <object Name="Psychal Gland" Load="Merge">
+    <part Name="Render" DisplayName="{{m|심령 분비샘}}" />
+    <part Name="Description" Short="미궁처럼 얽힌 신경이 투명한 조직 막을 뚫고 삐져나와 있다." />
+    <part Name="Food" Message="분비샘이 톡 터지며 차가운 액체가 입안을 채운다. 타인의 기억이 내 안으로 스며든다." />
+  </object>
+  <object Name="Compacted Bone Matter" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|압착된 뼛가루}}" />
+    <part Name="Description" Short="영겁의 뼈가 뼈벌레의 흉터 난 창자 속에서 가루로 부서져 단단히 압축되었다." />
+    <part Name="Food" Message="기분 좋게 바삭거린다." />
+    <xtagGrammar iArticle="" adjunctNoun="덩어리" massNoun="true" />
+  </object>
+  <object Name="BaseBreatherGland" Load="Merge">
+    <part Name="Food" Message="분비샘이 톡 터지며 역겨운 액체가 입안을 채운다." />
+  </object>
+  <object Name="FireBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{r|불꽃수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 그을린다." />
+  </object>
+  <object Name="ElderFireBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{R|장로 불꽃수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 그을린다." />
+  </object>
+  <object Name="IceBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|진눈깨비수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 얼린다." />
+  </object>
+  <object Name="ElderIceBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|장로 진눈깨비수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 얼린다." />
+  </object>
+  <object Name="CorrosiveBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{g|신맛수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다." />
+  </object>
+  <object Name="ElderCorrosiveBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{G|장로 신맛수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다." />
+  </object>
+  <object Name="NormalityBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{y|무효수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 편극시킨다." />
+  </object>
+  <object Name="ElderNormalityBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|장로 무효수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 편극시킨다." />
+  </object>
+  <object Name="PoisonBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{g|쓸개수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다." />
+  </object>
+  <object Name="ElderPoisonBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{G|장로 쓸개수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 따갑게 찌른다." />
+  </object>
+  <object Name="SleepBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{w|꿈수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 눅눅하게 만든다." />
+  </object>
+  <object Name="ElderSleepBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{W|장로 꿈수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 눅눅하게 만든다." />
+  </object>
+  <object Name="StunBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{c|고요수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 멈춰 세운다." />
+  </object>
+  <object Name="ElderStunBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{C|장로 고요수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 멈춰 세운다." />
+  </object>
+  <object Name="ConfusionBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{b|미로수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 흐려 놓는다." />
+  </object>
+  <object Name="ElderConfusionBreatherGland" Load="Merge">
+    <part Name="Render" DisplayName="{{B|장로 미로수염 분비샘}}" />
+    <part Name="Description" Short="향기로운 이슬이 쪼그라든 조직의 주름을 적시고, 주변 공기를 흐려 놓는다." />
+  </object>
+  <object Name="Yondercane" Load="Merge">
+    <part Name="Render" DisplayName="{{W|저편줄기}}" />
+    <part Name="Description" Short="술 달린 저편덤불의 홈이 파인 줄기가 초점 밖 머나먼 한 점을 향해 휘어 있다." />
+    <part Name="Food" Message="아득히 먼 곳의 맛이 난다." />
+  </object>
+  <object Name="Vinewafer" Load="Merge">
+    <part Name="Render" DisplayName="덩굴전병" />
+    <part Name="Description" Short="작은 코르크 혹이 수분을 머금고 부풀어 있다. 인외의 인내를 두른 채 펼쳐진 엽상체가 백 마일 바람에서 빗방울 티끌 하나를 빨아들여, 뜨거운 몇 주 동안 물을 대어 기른 것이다." />
+  </object>
+  <object Name="Dreadroot Tuber" Load="Merge">
+    <part Name="Render" DisplayName="{{K|공포뿌리 덩이줄기}}" />
+    <part Name="Description" Short="대지의 흉터가 계피빛 구근을 가로지르며, 흙과 크롬의 압력에 뒤틀린 그 형상에는 천년기의 폐허가 새겨져 있다." />
+  </object>
+  <object Name="Starapple" Load="Merge">
+    <part Name="Render" DisplayName="별사과" />
+    <part Name="Description" Short="퀸컹크스 속심을 감싼 밝은 껍질에서 즙이 뚝뚝 떨어진다. 허기에 젖은 눈에는 화산 소금 속의 석류석처럼 빛난다." />
+  </object>
+  <object Name="Spine Fruit" Load="Merge">
+    <part Name="Render" DisplayName="가시열매" />
+    <part Name="Description" Short="프랙투스의 갈비뼈 같은 줄기에서, 햇볕에 부푼 초록빛 사이로 젖고 뾰족한 배 열매가 솟아 있다." />
+  </object>
+  <object Name="Plump Mushroom" Load="Merge">
+    <part Name="Render" DisplayName="통통한 버섯" />
+    <part Name="Description" Short="펼쳐진 주름살 갓 아래로 줄기가 터질 듯한 허리선을 그리며 부풀어 있다. 이 균류는 한 줌 양토 속 죽은 것들을 먹고 살이 올랐다." />
+  </object>
+  <object Name="Smoldered Mushroom" Load="Merge">
+    <part Name="Render" DisplayName="그을린 버섯" />
+    <part Name="Description" Short="지상에는 알려지지 않은 기체가 빚어낸 포도주빛 그을음 찌꺼기가 송로버섯을 뒤덮고 있다. 땅속 깊고도 깊은 곳, 창백한 바다 너머에서 은근히 그을려 즙이 가득 차올랐다." />
+  </object>
+  <object Name="Hoarshroom" Load="Merge">
+    <part Name="Render" DisplayName="{{C|빛나는}} 서리버섯" />
+    <part Name="Description" Short="부드러운 생체발광으로 빛나는 갓등 모양의 갓 위에 서리가 반짝인다." />
+    <part Name="RulesDescription" Text="지속 시간: 180-220턴&#10;반경 2칸을 밝힌다.&#10;섭취 후 첫 5턴 동안, 매 턴 레벨당 체력을 0.6(최소 3) 회복한다.&#10;냉기 저항 +20&#10;중독되지 않는다." />
+  </object>
+  <object Name="Godshroom Cap" Load="Merge">
+    <part Name="Render" DisplayName="{{o|먹는 자의 살}}" />
+    <part Name="Description" Short="부푼 산호 달의 해면질 분화구 위로 시야가 흐려진다. 이것이 신의 살점인가?" />
+  </object>
+  <object Name="Lah Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{lah|라 꽃잎}}" />
+    <part Name="Description" Short="톡 쏘는 황토빛 꽃잎은 향긋한 약초처럼 보이지만, 그 감칠맛은 허브차보다 육수에 가깝다." />
+    <part Name="Food" Message="감칠맛은 나지만 딱히 만족스럽지는 않다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Clump of Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="{{C|무덤이끼}} 한 줌" />
+    <part Name="Description" Short="빛바랜 청록빛 무덤이끼가 드물고도 부드러운 한 뭉치로 자라 있다." />
+    <part Name="Food" Message="입안에서 바스락거리며 부서진다." />
+  </object>
+  <object Name="Banana" Load="Merge">
+    <part Name="Render" DisplayName="{{W|바나나}}" />
+    <part Name="Description" Short="휘어진 몸체에 완숙한 빛깔이 짙게 배어 있고, 껍질에는 스핀들의 반짝임이 점점이 박혀 있다." />
+  </object>
+  <object Name="Yuckwheat Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{w|역겨밀 줄기}}" />
+    <part Name="Food" Message="역겨울 정도로 쓰다." />
+    <part Name="Description" Short="아이들은 역겨밀 줄기가 똑 하고 경쾌하게 잘리는 소리에 울음을 터뜨린다. 수백 년 동안 그래 왔다. 아이들은 울부짖고 버둥대며 어미의 손아귀에서 몸을 비틀고, 약효가 좋다는 달램에는 귀를 닫는다. 잘라 으깬 줄기는 혀에 산성의 시큼한 맛을 남기고, 아이들의 얼굴은 어린아이 특유의 고통으로 일그러진다. 그래도 밤에는 더 잘 잔다고 어미들은 말한다." />
+  </object>
+  <object Name="Lagroot Tuber" Load="Merge">
+    <part Name="Render" DisplayName="래그루트 덩이줄기" />
+    <part Name="Description" Short="녹말이 가득한 수상돌기를 땅에서 베어 내어 깎아 다듬었다." />
+  </object>
+  <object Name="Vanta Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{K|반타 꽃잎}}" />
+    <part Name="Description" Short="초승달의 영향권 경계에서 빛이 뚝뚝 흘러내려 공허로 스며든다." />
+    <part Name="Food" Message="빛과 열의 부재로 얼어붙을 듯 차갑다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Urberry" Load="Merge">
+    <part Name="Render" DisplayName="{{m|원초딸기}}" />
+    <part Name="Food" Message="원형적으로 맛있다." />
+    <part Name="Description" Short="대지처럼 묵직한 즙이 열매 껍질을 밀어내 빛을 굽히는 완벽한 구체로 빚어 놓았다. 그 안의 씨앗 하나에는 형상의 형상을 이루는 백만 겹의 지침이 새겨져 있다." />
+  </object>
+  <object Name="Arsplice Seed" Load="Merge">
+    <part Name="Render" DisplayName="{{C-C-c-m-m-c-C-C sequence|아스플라이스}} 씨앗" />
+    <part Name="Description" Short="창자 속에서 그림자처럼 갈라져 뻗는 풀-산호-균류 혼종을 먹여 살린, 수천 년 치 유미즙화된 거대도시가 생태 뭉치의 씨껍질 안으로 재흡수되어 있다." />
+    <part Name="Food" Message="포근한 온기의 광선이 몸속에서 프랙탈처럼 뻗어 나간다." />
+  </object>
+  <object Name="Bop Cheek" Load="Merge">
+    <part Name="Render" DisplayName="{{B|밥 볼살}}" />
+    <part Name="Description" Short="겹겹이 쌓인 해면의 최상급 부위다. 손대면 탱글탱글 흔들린다." />
+    <part Name="Food" Message="지금까지 먹어본 그 무엇보다 쫄깃하다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Mirror Shard" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|거울 조각}}" />
+    <part Name="Description" Short="유리 조각의 날카로운 모서리가 번뜩이며, 갈라진 무늬는 지질학적 압력 단련의 특징을 띤다." />
+    <part Name="Food" Message="날카롭고 아른거린다." />
+  </object>
+  <object Name="Bundle of Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="잡음풀 묶음" />
+    <part Name="Description" Short="별빛처럼 밝은 풀이 의미의 국지적 정점에 이르렀을 때 베어 묶어 두었다." />
+    <part Name="Food" Message="지직거리는 맛이 난다." />
+  </object>
+  <object Name="Qudzu Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{r|쿼드칡 줄기}}" />
+    <part Name="Description" Short="붉은 셀러리 줄기 하나가 수백 년 동안 깎여 나온 먼지를 밀가루처럼 뒤집어쓰고 있다." />
+  </object>
+  <object Name="Lover's Blossom" Load="Merge">
+    <part Name="Render" DisplayName="{{R|연인의 꽃}}" />
+    <part Name="Description" Short="버림받은 연인의 심장이 잉걸불 같은 꽃잎 아래에서 타오르며, 황수정빛 꽃밥에 찝혀 고통을 맺은 채 눈물짓는 옥빛 꽃받침 침상 위에 놓여 있다." />
+  </object>
+  <object Name="Humble Pie" Load="Merge">
+    <part Name="Render" DisplayName="겸손 파이" />
+    <part Name="Description" Short="껍질 아래 갇힌 다진 고기에 간을 맞추는 것은 동명의 버섯 자루에서 깎아 곱게 간 이푸르 가루 한 꼬집이다. 버섯 한 송이를 통째로 먹기에는 포유류의 정신에 지나치게 강력하지만(먹는 순간 순식간에 자아가 완전히 지워진다), 맛있는 파이에 가루를 한 꼬집 얹으면 우주 속에서 제 자리를 떠올리게 해 준다." />
+    <part Name="RulesDescription" Text="영구적으로 자아 -1" />
+    <xtagGrammar massNoun="true" />
+    <part Name="Food" Message="쓴맛이 난다.&#10;{{Y|자아}}가 {{C|1}} 감소했다." />
+  </object>
+  <object Name="Ripe Cucumber" Load="Merge">
+    <part Name="Render" DisplayName="{{G|잘 익은 오이}}" />
+    <part Name="Description" Short="박하빛 녹색의 길고 사마귀 돋은 목이 비옥한 덩굴에서 열려 아삭할 때 따냈다." />
+    <part Name="Food" Message="아삭하게 씹히고는 물이 터져 나온다." />
+  </object>
+  <object Name="Taco Suprema" Load="Merge">
+    <part Name="Render" DisplayName="{{m|타코 수프레마}}" />
+    <part Name="Food" Message="신성한 바삭함이 소금 친 만나로 녹아내린다." />
+    <part Name="Description" Short="기름때가 겹겹이 덧씌워진 얇고 오래된 팔림프세스트 종이가 튀긴 웨이퍼의 바삭한 안장을 감싸고 있다. 굳힌 넥타르 일곱 층이 바삭한 틈새를 채우고 있다." />
+  </object>
+  <object Name="Crystal of Eve" Load="Merge">
+    <part Name="Render" DisplayName="{{crystalline|이브의 수정}}" />
+    <part Name="Description" Short="심령 에너지는 영점 부근에서 부드러운 솜털처럼 맴돌다가 사면체 결정형에서 정점에 이른다. 이 수정은 체계가 차임의 지성을 갖추기 전에 뿌리 다발에서 떼어 낸 것이다. 갓 싹튼 생각과 감정을 품고 진동한다." />
+    <part Name="Food" Message="수정이 산산조각 나며 농축된 사념질이 밀물처럼 밀려들어 정신을 적신다." />
+  </object>
+  <object Name="Hunk of Cheese" Load="Merge">
+    <part Name="Render" DisplayName="{{W|치즈}} 한 덩이" />
+    <part Name="Description" Short="돼지로 빚어낸 기름진 직육면체의 표면에 치즈천이 달라붙어 있다. 2년 동안 미생물이 그 면을 점령해 짙은 풍미로 숙성시켰다." />
+  </object>
+  <object Name="Rubber Tree Seed" Load="Merge">
+    <part Name="Render" DisplayName="{{r|고무나무 씨앗}}" />
+    <part Name="Description" Short="매끈하고 햇살 무늬가 진 껍데기가 머지않아 터져 나올 폭발적인 새순을 감싸 보호한다." />
+  </object>
+  <object Name="Starapple Preserves" Load="Merge">
+    <part Name="Render" DisplayName="{{R|별사과 잼}}" />
+    <part Name="Description" Short="달콤한 별사과를 으깨 불 위에 올려 졸이고 식힌 뒤, 나중에 쓰려고 병에 담았다. 과일 향이 감도는 에테르 속에 실처럼 질긴 과육 조각이 떠 있다." />
+  </object>
+  <object Name="Spine Fruit Jam" Load="Merge">
+    <part Name="Render" DisplayName="{{M|가시열매 잼}}" />
+    <part Name="Description" Short="프락투스의 가시 돋친 열매를 으깨 불 위에 올려 졸이고 식힌 뒤, 나중에 쓰려고 병에 담았다. 과일 향이 감도는 에테르 속에 가시 돋친 과육 조각이 떠 있다." />
+  </object>
+  <object Name="Vinewafer Sheaf" Load="Merge">
+    <part Name="Render" DisplayName="{{g|덩굴전병 다발}}" />
+    <part Name="Description" Short="수분을 빨아들이는 물덩굴에서 거둬들인 덩굴전병을 한데 모아 노끈으로 묶었다." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Pickled Mushrooms" Load="Merge">
+    <part Name="Render" DisplayName="{{K|절인 버섯}}" />
+    <part Name="Description" Short="흙에서 뽑혀 나온 뒤, 염수 속을 헤치며 새 삶을 살아간다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Freeze-Dried Hoarshrooms" Load="Merge">
+    <part Name="Render" DisplayName="{{C|동결건조 서리버섯}}" />
+    <part Name="Description" Short="주름진 독버섯을 차갑게 식힌 뒤 제 서리로 얼려 말렸다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Pickles" Load="Merge">
+    <part Name="Render" DisplayName="{{g|피클}}" />
+    <part Name="Description" Short="사마귀 돋은 열매들이 염수의 바다에 섬처럼 떠서 세계유리 병에 담겨 있다. 이제는 소금의 속도로 썩어 간다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Fire Ant Gaster Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{R|불개미 배마디 반죽}}" />
+    <part Name="Description" Short="열기를 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="Cured Dawnglider Tail" Load="Merge">
+    <part Name="Render" DisplayName="{{W|염장한 새벽활공뱀 꼬리}}" />
+    <part Name="Description" Short="소금이 또아리를 튼 고기 살점에서 프리즘 같은 색채를 빼내 희게 바래게 했지만, 연기 냄새의 잔향이 희미하게 남아 있다." />
+  </object>
+  <object Name="Salthopper Chip" Load="Merge">
+    <part Name="Render" DisplayName="소금메뚜기 칩" />
+    <part Name="Description" Short="붙잡은 소금메뚜기의 외골격 옆구리에서 키틴을 깎아 내어 마른 채로 두들겨 바삭하게 만들었다." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Phase Silk" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|위상 비단}}" />
+    <part Name="Description" Short="위상 거미의 이중 차원 보금자리 그물에서 잘라 낸 실을 실패에 감아 두었다." />
+  </object>
+  <object Name="Fermented Yondercane" Load="Merge">
+    <part Name="Render" DisplayName="{{B|발효한 저편줄기}}" />
+    <part Name="Description" Short="몇 주 묵은 소금 결정이 젖은 줄기의 홈 진 골짜기를 따라 늘어서 있다." />
+  </object>
+  <object Name="Fermented Yuckwheat Stem" Load="Merge">
+    <part Name="Render" DisplayName="{{w|발효한 역겨밀 줄기}}" />
+    <part Name="Description" Short="몇 주 묵은 소금 결정이 줄기의 꺾인 갈래마다 옹기종기 모여 있다." />
+  </object>
+  <object Name="Voider Gland Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{B|공허거미 분비샘 반죽}}" />
+    <part Name="Description" Short="공기를 비켜 보내는 활꼴 구조물을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="Spark Tick Plasma" Load="Merge">
+    <part Name="Render" DisplayName="{{W|불꽃 진드기 플라스마}}" />
+    <part Name="Description" Short="등딱지를 바짝 긁어 말린 뒤 부수고 갈았다. 진드기 조각에서 자성을 띤 생명혈을 짜내 약병에 담았다." />
+  </object>
+  <object Name="Dried Lah Petals" Load="Merge">
+    <part Name="Render" DisplayName="말린 {{lah|라 꽃잎}}" />
+    <part Name="Description" Short="말려 놓으면 이 두툼한 누런 갈색 꽃잎은 다른 대부분의 꽃보다 육포를 더 닮아 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Dried Vanta Petals" Load="Merge">
+    <part Name="Render" DisplayName="{{K|말린 반타 꽃잎}}" />
+    <part Name="Description" Short="말린 초승달의 영향권 경계에서 빛이 뚝뚝 흘러내려 공허로 스며든다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Compacted Bone Meal" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|뼛가루}}" />
+    <part Name="Description" Short="세월을 모르는 뼈를 가루로 내어 뼈벌레의 흉터 진 창자 속에서 다져 넣었다. 그런 뒤 곱게 빻아 뼛가루로 만들었다." />
+  </object>
+  <object Name="Crushed Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="{{C|으깬 무덤이끼}}" />
+    <part Name="Description" Short="무덤이끼가 드물고도 부드러운 뭉치로 자라난 것을 빻아 향신료 쟁반에 올려 두었다." />
+  </object>
+  <object Name="Mashed Lag" Load="Merge">
+    <part Name="Render" DisplayName="{{W|으깬 라그}}" />
+    <part Name="Description" Short="껍질을 벗긴 래그루트 덩이줄기를 으깨 소금을 치고 병에 담았다." />
+  </object>
+  <object Name="Sun-Dried Banana" Load="Merge">
+    <part Name="Render" DisplayName="{{W|햇볕에 말린 바나나}}" />
+    <part Name="Description" Short="소금 태양이 과일의 수분을 바짝 구워 냈지만, 스핀들의 반짝임이 여전히 둥근 조각 위에 내려앉아 빛난다." />
+  </object>
+  <object Name="Psychal Gland Paste" Load="Merge">
+    <part Name="Render" DisplayName="{{m|심령 분비샘 반죽}}" />
+    <part Name="Description" Short="기억에 흠뻑 젖은 신경을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="Mirror Dust" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|거울 가루}}" />
+    <part Name="Description" Short="거울 세계의 유물을 산산조각 내어 고운 가루로 갈았다." />
+  </object>
+  <object Name="Canned Have-It-All" Load="Merge">
+    <part Name="Render" DisplayName="{{w|다 있음 통조림}}" />
+    <part Name="Description" Short="깡통에 찍힌 도안에는 발톱을 지닌 짐승이 그려져 있다. 아니, 저건 발굽인가? 볏(아니면 뿔? 가지뿔?)이 코와 미간을 주름지게 한다. 덥수룩하고 엉킨 털, 아니면 부풀린 깃털이 열(또는 냉기)로부터 몸을 감싸고 있다." />
+  </object>
+  <object Name="Crusty Loaf" Load="Merge">
+    <part Name="Render" DisplayName="딱딱한 빵" />
+    <part Name="Description" Short="매년 가을이면 많은 협곡 거주민이 장대 들로 걸어가 가을 포도주를 사 온다. 집으로 돌아와 포도주에 밀기울을 우려내고, 점토 화덕에서 반죽을 부풀린다. 더 운이 좋은 이들도 있다. 균류 숲 거주민은 문밖으로 한 걸음만 나가도 효모를 수확할 수 있고, 균류의 벗은 효모가 잔뜩 묻은 부속지를 흔들기만 하면 된다." />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Ekuemekiyyen Greens" Load="Merge">
+    <part Name="Render" DisplayName="{{g|에쿠에메키예 푸성귀}}" />
+    <part Name="Description" Short="공작석빛 잎사귀와 피스타치오가 별 노끈으로 묶여 있다. 푸른 잎은 공기 중에 독소가 없다는 사실에 의기양양하게 부풀어 오른다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Food Cube" Load="Merge">
+    <part Name="Render" DisplayName="음식 큐브" />
+    <part Name="Description" Short="해면 같은 식재료를 완벽한 비율의 점판암빛 정육면체로 빚어 놓았다. 먹는 일의 어수선함과 정육면체의 정밀함을 대체 어떤 힘이 맺어 주었을까?" />
+    <xtagGrammar iArticle="" adjunctNoun="" massNoun="false" />
+  </object>
+  <object Name="Fermented Tongue" Load="Merge">
+    <part Name="Render" DisplayName="{{r|발효한 혀}}" />
+    <part Name="Description" Short="잘게 썬 혀를 제 침으로 시큼하게 삭힌 뒤 막대에 감아 비틀어 놓았다." />
+  </object>
+  <object Name="Sliced Bop Cheek" Load="Merge">
+    <part Name="Render" DisplayName="{{B|저민 밥 볼살}}" />
+    <part Name="Description" Short="겹겹이 쌓인 해면의 최상급 부위를 먹기 좋게 썰어 놓았다. 손대면 탱글탱글 흔들린다." />
+  </object>
+  <object Name="Wild Rice" Load="Merge">
+    <part Name="Render" DisplayName="{{m-M-m-M sequence|야생}} 쌀" />
+    <part Name="Description" Short="자두빛 흰 볍씨는 손대면 치직거리고, 그 까락은 변덕스럽고도 서정적인 신음을 낸다." />
+  </object>
+  <object Name="Dream Smoke" Load="Merge">
+    <part Name="Render" DisplayName="{{dreamsmoke|꿈 연기}}" />
+    <part Name="Description" Short="꿈의 물질을 기억으로 깨워 내어 감정의 습기로 증발하기 전에 병에 담았다." />
+  </object>
+  <object Name="Barkbiter Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{W|껍질물이 육포}}" />
+    <part Name="Description" Short="곰 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Bear Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|곰 육포}}" />
+    <part Name="Description" Short="곰 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Boar Jerky" Load="Merge">
+    <part Name="Render" DisplayName="멧돼지 육포" />
+    <part Name="Description" Short="멧돼지 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Beetle Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{K|딱정벌레 육포}}" />
+    <part Name="Description" Short="으깬 딱정벌레 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Croc Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{g|악어 육포}}" />
+    <part Name="Description" Short="악어 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Crab Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|게 육포}}" />
+    <part Name="Description" Short="게 다리를 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Frog Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|개구리 육포}}" />
+    <part Name="Description" Short="개구리 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Goat Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{w|염소 육포}}" />
+    <part Name="Description" Short="염소 살점을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Worm Jerky" Load="Merge">
+    <part Name="Render" DisplayName="벌레 육포" />
+    <part Name="Description" Short="벌레 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Scorpiock Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{W|스코르피오크 육포}}" />
+    <part Name="Description" Short="으깬 스코르피오크 고기를 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="Fish Jerky" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|물고기 육포}}" />
+    <part Name="Description" Short="물고기 살을 반듯한 조각으로 썰어 소금을 치고 훈연했다." />
+  </object>
+  <object Name="BaseBreatherGlandPaste" Load="Merge">
+    <part Name="Description" Short="안개에 젖은 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="FireBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{r|불꽃수염 분비샘 반죽}}" />
+    <part Name="Description" Short="그을린 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderFireBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{R|농축한 불꽃수염 분비샘 반죽}}" />
+    <part Name="Description" Short="그을린 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="IceBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|진눈깨비수염 분비샘 반죽}}" />
+    <part Name="Description" Short="서리 낀 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderIceBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|농축한 진눈깨비수염 분비샘 반죽}}" />
+    <part Name="Description" Short="서리 낀 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="CorrosiveBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{g|신맛수염 분비샘 반죽}}" />
+    <part Name="Description" Short="시큼한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderCorrosiveBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{G|농축한 신맛수염 분비샘 반죽}}" />
+    <part Name="Description" Short="시큼한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="NormalityBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{y|무효수염 분비샘 반죽}}" />
+    <part Name="Description" Short="육각형 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderNormalityBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|농축한 무효수염 분비샘 반죽}}" />
+    <part Name="Description" Short="육각형 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="PoisonBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{g|쓸개수염 분비샘 반죽}}" />
+    <part Name="Description" Short="독성 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderPoisonBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{G|농축한 쓸개수염 분비샘 반죽}}" />
+    <part Name="Description" Short="독성 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="SleepBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{w|꿈수염 분비샘 반죽}}" />
+    <part Name="Description" Short="쪼그라든 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderSleepBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{W|농축한 꿈수염 분비샘 반죽}}" />
+    <part Name="Description" Short="쪼그라든 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="StunBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{c|고요수염 분비샘 반죽}}" />
+    <part Name="Description" Short="고요히 멈춘 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderStunBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{C|농축한 고요수염 분비샘 반죽}}" />
+    <part Name="Description" Short="고요히 멈춘 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ConfusionBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{b|미로수염 분비샘 반죽}}" />
+    <part Name="Description" Short="기이한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="ElderConfusionBreatherGlandPaste" Load="Merge">
+    <part Name="Render" DisplayName="{{B|농축한 미로수염 분비샘 반죽}}" />
+    <part Name="Description" Short="기이한 조직을 절구에 빻아 염수에 은근히 졸여 굳혔다." />
+  </object>
+  <object Name="Starch" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|녹말}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Lignin" Load="Merge">
+    <part Name="Render" DisplayName="{{G|리그닌}}" />
+    <part Name="Description" Short="" />
+  </object>
+  <object Name="Congealed Shade Oil" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{shade|그늘 기름}}" />
+    <part Name="Description" Short="그늘 기름을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Congealed Blaze" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{blaze|불길}}" />
+    <part Name="Description" Short="불길을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Congealed Salve" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{Y|연고}}" />
+    <part Name="Description" Short="연고를 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Soul Curd" Load="Merge">
+    <part Name="Render" DisplayName="{{soul|영혼 응유}}" />
+    <part Name="Description" Short="우버노스트럼을 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Drop of Nectar" Load="Merge">
+    <part Name="Render" DisplayName="{{nectar|넥타르}} 한 방울" />
+    <part Name="Description" Short="먹는 자들의 넥타르를 주사기에서 뽑아내 매캐한 공기 속에서 걸쭉하게 만든 뒤 요리에 쓰려고 병에 담았다." />
+    <tag Name="ServingType" Value="방울" />
+    <tag Name="ServingName" Value="{{nectar|넥타르}}" />
+  </object>
+  <object Name="Congealed Hulk Honey" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{G|헐크}} {{w|꿀}}" />
+    <part Name="Description" Short="주사기에서 뽑아낸 헐크 꿀을 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Congealed Skulk" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{skulk|잠행}}" />
+    <part Name="Description" Short="주사기에서 뽑아낸 잠행 강장제를 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Congealed Love" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{love|사랑}}" />
+    <part Name="Description" Short="주사기에서 뽑아낸 사랑 강장제를 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다." />
+  </object>
+  <object Name="Congealed Rubbergum" Load="Merge">
+    <part Name="Render" DisplayName="굳힌 {{rubbergum|고무껌}}" />
+    <part Name="Description" Short="주사기에서 뽑아낸 고무껌을 매캐한 공기 속에서 걸쭉하게 졸여, 요리에 쓰려고 병에 담았다." />
+  </object>
+</objects>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<bodies Lang="ko">
+
+  <bodyparttypes>
+    <bodyparttype Type="Body" Description="몸" />
+    <bodyparttype Type="Head" Description="머리" />
+    <bodyparttype Type="Face" Description="얼굴" />
+    <bodyparttype Type="Back" DescriptionPrefix="" Description="등" />
+    <bodyparttype Type="Arm" Description="팔" />
+    <bodyparttype Type="Hand" Description="손" />
+    <bodyparttype Type="Foot" Description="발" />
+    <bodyparttype Type="Hands" DescriptionPrefix="" Description="양손" />
+    <bodyparttype Type="Feet" Description="양발" />
+    <bodyparttype Type="Floating Nearby" Description="주변 허공" />
+    <bodyparttype Type="Thrown Weapon" Description="투척 무기" />
+    <bodyparttype Type="Missile Weapon" Description="원거리 무기" />
+    <bodyparttype Type="Fungal Outcrop" Description="균류 돌출부" />
+    <bodyparttype Type="Icy Outcrop" Description="얼음 돌출부" />
+    <bodyparttype Type="Fin" Description="지느러미" />
+    <bodyparttype Type="Roots" Description="뿌리 다발" />
+    <bodyparttype Type="Tail" Description="꼬리" />
+    <bodyparttype Type="Tread" Description="무한궤도" />
+    <bodyparttype Type="Ammo" Description="탄약" />
+  </bodyparttypes>
+
+  <bodyparttypevariants>
+
+    <bodyparttypevariant VariantOf="Head" Type="Blossom" Description="꽃송이" />
+    <bodyparttypevariant VariantOf="Head" Type="Cap" Description="갓" />
+    <bodyparttypevariant VariantOf="Head" Type="Centerpiece" Description="중앙 장식" />
+    <bodyparttypevariant VariantOf="Head" Type="Central Lobe" Description="중앙엽" />
+    <bodyparttypevariant VariantOf="Head" Type="Central Mass" Description="중심 덩어리" />
+    <bodyparttypevariant VariantOf="Head" Type="Central Node" Description="중심 마디" />
+    <bodyparttypevariant VariantOf="Head" Type="Control Unit" Description="제어 장치" />
+    <bodyparttypevariant VariantOf="Head" Type="Ear" Description="귀" />
+    <bodyparttypevariant VariantOf="Head" Type="Easel" Description="이젤" />
+    <bodyparttypevariant VariantOf="Head" Type="Head Section" Description="머리 부분" />
+    <bodyparttypevariant VariantOf="Head" Type="Header" Description="상인방" />
+    <bodyparttypevariant VariantOf="Head" Type="Neck" Description="목" />
+    <bodyparttypevariant VariantOf="Head" Type="Nuclear Protrusion" Description="핵 돌기" />
+    <bodyparttypevariant VariantOf="Head" Type="Pillow" Description="베개" />
+    <bodyparttypevariant VariantOf="Head" Type="Skull" Description="두개골" />
+    <bodyparttypevariant VariantOf="Head" Type="Top Rail" Description="윗가로대" />
+    <bodyparttypevariant VariantOf="Head" Type="Top" Description="윗부분" />
+    <bodyparttypevariant VariantOf="Head" Type="Dome" Description="돔" />
+
+    <bodyparttypevariant VariantOf="Face" Type="Access Panel" Description="점검판" />
+    <bodyparttypevariant VariantOf="Face" Type="Antennae" Description="더듬이" />
+    <bodyparttypevariant VariantOf="Face" Type="Decoration" Description="장식" />
+    <bodyparttypevariant VariantOf="Face" Type="Extra Face" Description="덤 얼굴" />
+    <bodyparttypevariant VariantOf="Face" Type="Faceplate" Description="안면판" />
+    <bodyparttypevariant VariantOf="Face" Type="Feelers" Description="촉각" />
+    <bodyparttypevariant VariantOf="Face" Type="Knocker" Description="문고리쇠" />
+    <bodyparttypevariant VariantOf="Face" Type="Lip" Description="아가리" />
+    <bodyparttypevariant VariantOf="Face" Type="Pillowcase" Description="베갯잇" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensor Array" Description="감지기 배열" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensory Bud" Description="감각 눈" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensory Bulb" Description="감각 망울" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensory Nodule" Description="감각 결절" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensory Frill" Description="감각 주름" />
+    <bodyparttypevariant VariantOf="Face" Type="Sensory Ganglion" Description="감각 신경절" />
+    <bodyparttypevariant VariantOf="Face" Type="Skull Face" Description="해골 얼굴" />
+    <bodyparttypevariant VariantOf="Face" Type="Splat" Description="등널" />
+    <bodyparttypevariant VariantOf="Face" Type="Mouth" Description="입" />
+    <bodyparttypevariant VariantOf="Face" Type="Eye" Description="눈" />
+    <bodyparttypevariant VariantOf="Face" Type="Reflective Surface" Description="반사면" />
+    <bodyparttypevariant VariantOf="Face" Type="Smooth Face" Description="매끈한 면" />
+    <bodyparttypevariant VariantOf="Face" Type="Writing Surface" Description="글 쓰는 면" />
+		<bodyparttypevariant VariantOf="Face" Type="Hands-Face" Description="손얼굴" />		
+
+    <bodyparttypevariant VariantOf="Back" Type="Blanket" Description="담요" />
+    <bodyparttypevariant VariantOf="Back" Type="Breadth" DescriptionPrefix="" Description="너비" />
+    <bodyparttypevariant VariantOf="Back" Type="Case" DescriptionPrefix="" Description="겉싸개" />
+    <bodyparttypevariant VariantOf="Back" Type="Chassis" DescriptionPrefix="" Description="차대" />
+    <bodyparttypevariant VariantOf="Back" Type="Equipment Rack" Description="장비 걸이" />
+    <bodyparttypevariant VariantOf="Back" Type="Frame" Description="틀" />
+    <bodyparttypevariant VariantOf="Back" Type="Membrane" Description="막" />
+    <bodyparttypevariant VariantOf="Back" Type="Molding" Description="쇠시리" />
+    <bodyparttypevariant VariantOf="Back" Type="Tablecloth" Description="식탁보" />
+
+    <bodyparttypevariant VariantOf="Arm" Type="Arm Section" Description="팔 부분" />
+    <bodyparttypevariant VariantOf="Arm" Type="Armature" Description="전기자" />
+    <bodyparttypevariant VariantOf="Arm" Type="Armbone" Description="팔뼈" />
+    <bodyparttypevariant VariantOf="Arm" Type="Bine" Description="덩굴줄기" />
+    <bodyparttypevariant VariantOf="Arm" Type="Branch" Description="가지" />
+    <bodyparttypevariant VariantOf="Arm" Type="Cheliped" Description="집게다리" />
+    <bodyparttypevariant VariantOf="Arm" Type="Fibrous Node" Description="섬유질 마디" />
+    <bodyparttypevariant VariantOf="Arm" Type="Frond" Description="엽상체" />
+    <bodyparttypevariant VariantOf="Arm" Type="Hinge" Description="경첩" />
+    <bodyparttypevariant VariantOf="Arm" Type="Knot" Description="옹이" />
+    <bodyparttypevariant VariantOf="Arm" Type="Leg" Description="다리" />
+    <bodyparttypevariant VariantOf="Arm" Type="Lobe" Description="엽" />
+    <bodyparttypevariant VariantOf="Arm" Type="Pipe" Description="관" />
+    <bodyparttypevariant VariantOf="Arm" Type="Reinforcement" Description="보강재" />
+    <bodyparttypevariant VariantOf="Arm" Type="Robo-Arm" Description="로봇 팔" />
+    <bodyparttypevariant VariantOf="Arm" Type="Side Rail" Description="옆가로대" />
+    <bodyparttypevariant VariantOf="Arm" Type="Stalk" Description="자루" />
+    <bodyparttypevariant VariantOf="Arm" Type="Stem" Description="줄기" />
+    <bodyparttypevariant VariantOf="Arm" Type="Stud" Description="샛기둥" />
+    <bodyparttypevariant VariantOf="Arm" Type="Support Pole" Description="받침대" />
+    <bodyparttypevariant VariantOf="Arm" Type="Support Strut" Description="버팀대" />
+    <bodyparttypevariant VariantOf="Arm" Type="Taproot" Description="곧은뿌리" />
+    <bodyparttypevariant VariantOf="Arm" Type="Oral Arm" Description="구완" />
+		<bodyparttypevariant VariantOf="Arm" Type="Crystal Prism" Description="수정 프리즘" />
+
+    <bodyparttypevariant VariantOf="Hand" Type="Arm Stump" Description="팔 그루터기" />
+    <bodyparttypevariant VariantOf="Hand" Type="Bifurcation" Description="갈래" />
+    <bodyparttypevariant VariantOf="Hand" Type="Bottom Drawer" Description="아래 서랍" />
+    <bodyparttypevariant VariantOf="Hand" Type="Divider" Description="칸막이" />
+    <bodyparttypevariant VariantOf="Hand" Type="Tray" Description="받침 선반" />
+    <bodyparttypevariant VariantOf="Hand" Type="Drawer" Description="서랍" />
+    <bodyparttypevariant VariantOf="Hand" Type="Fine Root" Description="잔뿌리" />
+    <bodyparttypevariant VariantOf="Hand" Type="Hand Section" Description="손 부분" />
+    <bodyparttypevariant VariantOf="Hand" Type="Handbone" Description="손뼈" />
+    <bodyparttypevariant VariantOf="Hand" Type="Handle" Description="손잡이" />
+    <bodyparttypevariant VariantOf="Hand" Type="Hypha" Description="균사" />
+    <bodyparttypevariant VariantOf="Hand" Type="Knob" Description="둥근 손잡이" />
+    <bodyparttypevariant VariantOf="Hand" Type="Leaf" Description="잎" />
+    <bodyparttypevariant VariantOf="Hand" Type="Manipulator" Description="조작기" />
+    <bodyparttypevariant VariantOf="Hand" Type="Opening" Description="구멍" />
+    <bodyparttypevariant VariantOf="Hand" Type="Pincer" Description="집게발" />
+    <bodyparttypevariant VariantOf="Hand" Type="Pinnule" Description="작은깃조각" />
+    <bodyparttypevariant VariantOf="Hand" Type="Pseudopod" Description="위족" />
+    <bodyparttypevariant VariantOf="Hand" Type="Rail" Description="가로대" />
+    <bodyparttypevariant VariantOf="Hand" Type="Robo-Hand" Description="로봇 손" />
+    <bodyparttypevariant VariantOf="Hand" Type="Shelf" Description="선반" />
+    <bodyparttypevariant VariantOf="Hand" Type="Side Hypha" Description="곁균사" />
+    <bodyparttypevariant VariantOf="Hand" Type="Side" Description="옆면" />
+    <bodyparttypevariant VariantOf="Hand" Type="Small Crack" Description="작은 틈" />
+    <bodyparttypevariant VariantOf="Hand" Type="Tendril" Description="덩굴손" />
+    <bodyparttypevariant VariantOf="Hand" Type="Tentacle" Description="촉수" />
+    <bodyparttypevariant VariantOf="Hand" Type="Tie Point" Description="매듭점" />
+    <bodyparttypevariant VariantOf="Hand" Type="Top Drawer" Description="위 서랍" />
+    <bodyparttypevariant VariantOf="Hand" Type="Twig" Description="잔가지" />
+    <bodyparttypevariant VariantOf="Hand" Type="Vane" Description="날개판" />
+		<bodyparttypevariant VariantOf="Hand" Type="Quincunx" Description="퀸컹크스" />
+
+    <bodyparttypevariant VariantOf="Hands" Type="Arm Stumps" Description="양 팔 그루터기" />
+    <bodyparttypevariant VariantOf="Hands" Type="Bifurcations" Description="양 갈래" />
+    <bodyparttypevariant VariantOf="Hands" Type="Hand Sections" Description="양손 부분" />
+    <bodyparttypevariant VariantOf="Hands" Type="Handbones" Description="양손 뼈" />
+    <bodyparttypevariant VariantOf="Hands" Type="Knobs" Description="둥근 손잡이 한 쌍" />
+    <bodyparttypevariant VariantOf="Hands" Type="Lateral Hyphae" Description="곁균사 다발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Leaves" Description="잎사귀" />
+    <bodyparttypevariant VariantOf="Hands" Type="Manipulators" Description="양 조작기" />
+    <bodyparttypevariant VariantOf="Hands" Type="Pincers" Description="양 집게발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Pinnules" Description="작은깃조각 다발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Rails" Description="양 가로대" />
+    <bodyparttypevariant VariantOf="Hands" Type="Robo-Hands" Description="로봇 양손" />
+    <bodyparttypevariant VariantOf="Hands" Type="Tendrils" Description="덩굴손 다발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Tentacles" Description="촉수 다발" />
+		<bodyparttypevariant VariantOf="Hands" Type="Pseudopods" Description="위족 다발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Twigs" Description="잔가지 다발" />
+    <bodyparttypevariant VariantOf="Hands" Type="Vanes" Description="날개판 한 쌍" />
+		<bodyparttypevariant VariantOf="Hands" Type="Quincunces" Description="퀸컹크스 한 쌍" />
+		<bodyparttypevariant VariantOf="Hands" Type="Small Cracks" Description="작은 틈새들" />
+		<bodyparttypevariant VariantOf="Hands" Type="Shelves" Description="선반 여러 단" />
+		<bodyparttypevariant VariantOf="Hands" Type="Tie Points" Description="양 매듭점" />
+		<bodyparttypevariant VariantOf="Hands" Type="Fine Roots" Description="잔뿌리 다발" />
+		<bodyparttypevariant VariantOf="Hands" Type="Drawers" Description="서랍 여러 칸" />
+		<bodyparttypevariant VariantOf="Hands" Type="Openings" Description="양 구멍" />
+		<bodyparttypevariant VariantOf="Hands" Type="Handles" Description="양 손잡이" />
+		<bodyparttypevariant VariantOf="Hands" Type="Trays" Description="양 받침 선반" />
+
+    <bodyparttypevariant VariantOf="Feet" Type="Base" Description="받침" />
+    <bodyparttypevariant VariantOf="Feet" Type="Bottom Rail" Description="아랫가로대" />
+    <bodyparttypevariant VariantOf="Feet" Type="Bottom" Description="밑면" />
+    <bodyparttypevariant VariantOf="Feet" Type="Footbones" Description="발뼈" />
+    <bodyparttypevariant VariantOf="Feet" Type="Foundation" Description="기초" />
+    <bodyparttypevariant VariantOf="Feet" Type="Front Legs" Description="앞다리" />
+    <bodyparttypevariant VariantOf="Feet" Type="Legs" Description="양다리" />
+    <bodyparttypevariant VariantOf="Feet" Type="Rear Legs" Description="뒷다리" />
+    <bodyparttypevariant VariantOf="Feet" Type="Rockers" Description="흔들 받침" />
+    <bodyparttypevariant VariantOf="Feet" Type="Support Struts" Description="버팀대 여러 개" />
+    <bodyparttypevariant VariantOf="Feet" Type="Undercarriage" Description="하부 구조" />
+
+    <bodyparttypevariant VariantOf="Roots" Type="Support Hyphae" Description="받침 균사" />
+    <bodyparttypevariant VariantOf="Roots" Type="Mulch" Description="뿌리 덮개" />
+    <bodyparttypevariant VariantOf="Roots" Type="Stakes" Description="말뚝" />
+
+    <bodyparttypevariant VariantOf="Tail" Type="Muscular Foot" Description="근육질 발" />
+
+    <bodyparttypevariant VariantOf="Tread" Type="Wheels" Description="바퀴 여러 개" />
+    <bodyparttypevariant VariantOf="Tread" Type="Wheel" Description="바퀴" />
+
+    <bodyparttypevariant VariantOf="Fin" Type="Dorsal Fin" Description="등지느러미" />
+    <bodyparttypevariant VariantOf="Fin" Type="Tail Fin" Description="꼬리지느러미" />
+
+    <bodyparttypevariant VariantOf="Missile Weapon" Type="Hardpoint" Description="무장 거치부" />    
+
+    <bodyparttypevariant VariantOf="Thrown Weapon" Type="Middle Hardpoint" Description="중앙 무장 거치부" />
+    <bodyparttypevariant VariantOf="Thrown Weapon" Type="Grafted Mirror Arm" Description="접붙인 거울 팔" />
+
+  </bodyparttypevariants>
+
+  </bodies>

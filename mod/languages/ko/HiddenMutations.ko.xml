@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<mutations Lang="ko" Encoding="utf-8" Hidden="true" ExcludeFromPool="true">
+  <category Name="Physical">
+    <mutation Name="Dark Vision" DisplayName="암흑 시야" BearerDescription="어둠을 꿰뚫어 보는 자들">
+      <description>
+<p>어둠 속에서도 볼 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Heightened Smell" DisplayName="예민한 후각" BearerDescription="후각이 예민한 자들">
+      <description>
+<p>유달리 예민한 후각을 지녔다.</p></description>
+      <leveltext>
+<p>지형에 따라 보통 최대 <stat Name="Radius" Unit="칸" /> 이내에 있는 생물의 기척을 감지한다.</p>
+<switch Name="LevelMatch">
+<case Value="true"><p>근처에서 감지한 생물을 식별할 확률</p></case>
+<default><p>{{rules|근처에서 감지한 생물을 식별할 확률 증가}}</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Gills" DisplayName="아가미" BearerDescription="아가미를 지닌 자들" />
+    <mutation Name="Infiltrate" DisplayName="침투" BearerDescription="몰래 스며드는 자들">
+      <description>
+<p>다른 생물을 데리고 순간이동한다.</p></description>
+      <leveltext>
+<p>반경 <stat Name="TeleportRadius" /> 이내의 모두를 데리고 가까운 곳으로 순간이동한다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Heat Absorption" DisplayName="열 흡수" BearerDescription="열을 빨아들이는 자들">
+      <description>
+<p>열을 흡수해 재생한다.</p></description>
+      <leveltext>
+<p>열 피해 면역</p>
+<switch Name="HealFactor">
+<case Value="0" />
+<default><p>열 피해를 입게 될 때마다 대신 그 피해의 <stat Name="HealFactor" />%만큼 회복한다.</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Wall Climber" DisplayName="벽 타기" BearerDescription="벽을 타는 자들">
+      <description>
+<p>벽 위로 이동할 수 있으며, 오직 벽 위로만 이동할 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spider Webs" DisplayName="거미줄" BearerDescription="거미줄을 잣는 자들">
+      <description />
+      <leveltext>
+<p>끈적한 비단실을 자아내는 방적돌기가 두 개 달려 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Frost Webs" DisplayName="서리 거미줄" BearerDescription="서리 거미줄을 잣는 자들">
+      <description>
+<p>가까운 구역을 서리 거미줄로 채운다.</p>
+<br />
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Area" DisplayName="범위" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Acid Slime Glands" DisplayName="산성 점액샘" BearerDescription="산을 뱉는 자들">
+      <description>
+<p>부식성 산 웅덩이를 뱉는다.</p>
+<br />
+<p>일대를 산성 점액으로 뒤덮는다.</p>
+<statline Name="Area" DisplayName="범위" />
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Sticky Tongue" DisplayName="끈끈한 혀" BearerDescription="혀가 끈끈한 자들">
+      <description>
+<p>끈끈한 혀로 먹잇감을 붙잡는다.</p></description>
+      <leveltext>
+<p>가장 가까운 생물을 끌어당긴다.</p>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Spore Puff" DisplayName="포자 뿜기" BearerDescription="포자를 뿜는 자들">
+      <description>
+<p>누구 못지않게 포자를 뿜는다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Magnetic Pulse" DisplayName="자기 펄스" BearerDescription="자기 펄스를 내뿜는 자들">
+      <description>
+<p>강력한 자기 펄스를 방출한다.</p></description>
+      <leveltext>
+<p>1턴 동안 예열한 뒤 반경 <stat Name="Range" />의 펄스를 방출해, 생물이 착용한 금속 장비를 포함한 금속 물체를 끌어당기려 한다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Urchin Belching" DisplayName="성게 토하기" BearerDescription="성게를 토하는 자들">
+      <description>
+<p>여러 종류의 성게를 토해 낸다.</p></description>
+      <leveltext>
+<p>가까운 구역에 성게를 토해 낸다.</p>
+<statline Name="Amount" DisplayName="성게 수" />
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Radius" DisplayName="효과 반경" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Waveform" DisplayName="파형" BearerDescription="파형을 타고 내달리는 자들">
+      <description>
+<p>파형을 따라 질주한다.</p></description>
+      <leveltext>
+<p>한 방향으로 질주하며 통과한 생물에게 피해를 준다.</p>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Damage" DisplayName="피해" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Multiple Horns" DisplayName="여러 개의 뿔" BearerDescription="뿔이 여럿 돋은 자들">
+      <description>
+<p>머리에서 여러 개의 뿔이 솟아 있다.</p></description>
+      <leveltext>
+<p>근접 공격 시 20% 확률로 상대를 뿔로 들이받는다.</p>
+<statline Name="Damage" DisplayName="피해 증가분" />
+<switch Name="LevelMatch">
+<case Value="true"><p>뿔로 들이받으면 출혈을 일으킬 수 있다.</p></case>
+<default><p>{{rules|출혈 내성 굴림 난이도와 강도 증가}}</p></default>
+</switch>
+<p>AV +<stat Name="AV" /></p>
+<p>투구를 착용할 수 없다.</p>
+<p>1턴 준비 후 파괴적인 돌진을 감행할 수 있다.</p>
+<statline Name="Distance" DisplayName="돌진 거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Astral" DisplayName="성계의 몸" BearerDescription="성계의 몸을 지닌 자들">
+      <description>
+<p>또 다른 현실 차원에서 살아간다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Decarbonizer" DisplayName="탄소 추출" BearerDescription="탄소를 뽑아내는 자들">
+      <description>
+<p>살아 있는 물질에서 탄소를 추출한다.</p></description>
+      <leveltext>
+<p>3턴 준비 후 대상의 사지를 절단하는 광선을 발사한다.</p>
+<statline Name="BeamDistance" DisplayName="광선 사거리" Unit="칸" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Lithifying Gaze" DisplayName="석화의 눈길" BearerDescription="눈길로 돌을 만드는 자들">
+      <description>
+<p>눈길이 닿는 것을 돌로 만든다.</p></description>
+      <leveltext>
+<p><stat Name="Delay" />턴 준비 후 <stat Name="Range" Unit="칸" /> 거리까지 눈길을 던져 대상을 돌로 만들 수 있다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Crungling Gaze" DisplayName="크렁글의 눈길" BearerDescription="눈길로 꿈을 부르는 자들">
+      <description>
+<p>눈길로 깨어 꾸는 꿈을 불러일으킨다.</p></description>
+      <leveltext>
+<p><stat Name="Delay" />턴 준비 후 <stat Name="Range" Unit="칸" /> 거리까지 눈길을 던져 대상을 깨어 꾸는 꿈으로 보낼 수 있다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Liquid Font" DisplayName="액체 샘" BearerDescription="액체가 배어 나오는 자들">
+      <description>
+<p>남부럽지 않게 몸에서 액체가 배어 나온다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Irisdual Beam" DisplayName="무지개 쌍광선" BearerDescription="광선을 허물 벗듯 떨치는 자들">
+      <description>
+<p>빛과 물질의 스펙트럼을 아우르는 강력한 광선을 허물 벗듯 내뿜는다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 매 턴 무작위 적에게 <stat Name="Beams" Unit="줄기의 광선" Filters="을" /> 발사한다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Bilge Sphincter" DisplayName="구정물 괄약근" BearerDescription="구정물 괄약근을 지닌 자들">
+      <description>
+<p>괄약근으로 죈 구정물 호스가 달려 있어, 주변 액체를 후루룩 빨아들인 뒤 적에게 뿜어 간혹 넘어뜨린다.</p></description>
+      <leveltext>
+<p>힘 +6</p>
+<p>AV +1</p>
+<p>산성 저항 +100</p>
+<p>연체동물 평판 +300</p>
+<p>구정물 괄약근은 근접 무기로 쓰인다.</p>
+<p>액체가 200드램 이상 고인 칸을 지날 때 이동 속도 +50</p>
+<p>현재 칸의 액체를 주변 구역에 뿜어낼 수 있다.</p>
+<statline Name="Range" DisplayName="분출 사거리" />
+<statline Name="Area" DisplayName="분출 범위" />
+<p>액체 뿜기로 대상을 넘어뜨릴 확률: 캐릭터 레벨 대비 힘/민첩 내성 굴림</p>
+<statline Name="Cooldown" DisplayName="분출 재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Crystallinity" DisplayName="결정질" BearerDescription="몸이 결정질인 자들">
+      <description>
+<p>결정질의 존재다.</p></description>
+      <leveltext>
+<p>AV +4</p>
+<p>전기 저항 -50</p>
+<p>25% 확률로 빛 계열 공격을 굴절시킨다.</p>
+<p>자신의 비생물학적 복제체를 만드는 효과가 복제체를 두 배로 생성한다.</p></leveltext>
+    </mutation>
+    <mutation Name="Fear Aura" DisplayName="공포의 기운" BearerDescription="공포를 두르고 다니는 자들">
+      <description>
+<p>주변 생물을 겁먹게 한다.</p>
+<br />
+<p>인접한 생물이 공포에 질려 달아나게 한다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>또한 때때로 저절로 생물을 겁먹게 한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Burrowing" DisplayName="굴 파기" BearerDescription="땅속에 굴을 파는 자들">
+      <description>
+<p>굴을 파서 땅속을 이동할 수 있다.</p></description>
+      <leveltext>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Liquid Spitter" DisplayName="액체 뱉기" BearerDescription="액체를 뱉는 자들">
+      <description>
+<p><stat Name="Liquid" Filters="을" /> 뱉어 웅덩이를 만든다.</p>
+<br />
+<statline Name="Area" DisplayName="범위" />
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Freezing Ultraray" DisplayName="빙결 초광선" BearerDescription="손이 얼어붙은 자들">
+      <description>
+<p>입에서 서리 줄기를 내뿜는다.</p></description>
+      <leveltext>
+<p>고른 방향으로 <stat Name="Range" />칸 길이의 서리 광선을 내뿜는다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<statline Name="Damage" DisplayName="피해" />
+<p>얼굴 장신구 착용 불가</p></leveltext>
+    </mutation>
+    <mutation Name="Defensive Chromatophores" DisplayName="방어 색소포" BearerDescription="온몸이 번쩍이는 자들">
+      <description>
+<p>스트레스 상황에서 번쩍인다.</p></description>
+      <leveltext>
+<p>번쩍이는 동안에는 행동할 수 없다.</p>
+<p>주변의 적대적인 생물을 <stat Name="ConfusionRank" />등급 혼란에 빠뜨린다.</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Fire Breath" DisplayName="불 숨결" BearerDescription="불을 내쉬는 자들">
+      <description>
+<p>불을 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴로 불을 내뿜는다.</p>
+<statline Name="Damage" DisplayName="피해" />
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<switch Name="LevelMatch">
+<case Value="true" />
+<default><p>{{rules|온도 상승}}</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Ice Breath" DisplayName="얼음 숨결" BearerDescription="얼음을 내쉬는 자들">
+      <description>
+<p>얼음을 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴로 얼음을 내뿜는다.</p>
+<statline Name="Damage" DisplayName="피해" />
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<switch Name="LevelMatch">
+<case Value="true" />
+<default><p>{{rules|온도 하강}}</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Normality Breath" DisplayName="정상성 숨결" BearerDescription="정상성을 내쉬는 자들">
+      <description>
+<p>정상성 가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴로 정상성 가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Corrosive Breath" DisplayName="부식 숨결" BearerDescription="숨결이 부식성인 자들">
+      <description>
+<p>부식 가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴로 부식 가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Confusing Breath" DisplayName="혼란 숨결" BearerDescription="숨결이 정신을 어지럽히는 자들">
+      <description>
+<p>혼란 가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴 모양으로 혼란 가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Stun Breath" DisplayName="기절 숨결" BearerDescription="숨결이 기절을 부르는 자들">
+      <description>
+<p>기절 가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴 모양으로 기절 가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Poison Breath" DisplayName="독 숨결" BearerDescription="숨결에 독이 서린 자들">
+      <description>
+<p>독가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴 모양으로 독가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Sleep Breath" DisplayName="수면 숨결" BearerDescription="숨결이 잠을 부르는 자들">
+      <description>
+<p>수면 가스를 내뿜는다.</p></description>
+      <leveltext>
+<p>부채꼴 모양으로 수면 가스를 내뿜는다.</p>
+<statline Name="ConeLength" DisplayName="부채꼴 길이" Unit="칸" />
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Plasma Emission" DisplayName="플라스마 방출" BearerDescription="플라스마를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 분출한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 방출한다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Poison Gas Generation" DisplayName="독가스 생성" BearerDescription="독가스를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 분출한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 방출한다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Defoliant Generation" DisplayName="고엽제 생성" BearerDescription="고엽제를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 분출한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 방출한다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Fungicide Generation" DisplayName="살균제 생성" BearerDescription="살균제를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 분출한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 방출한다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Confusion Gas Generation" DisplayName="혼란 가스 생성" BearerDescription="혼란 가스를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 뿜어낸다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 뿜어낸다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Normality Gas Generation" DisplayName="정상성 가스 생성" BearerDescription="정상성 가스를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 뿜어낸다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 뿜어낸다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Glitter Dust Generation" DisplayName="반짝이 가루 생성" BearerDescription="반짝이 가루를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 뿜어낸다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 뿜어낸다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+  </category>
+  <category Name="Mental">
+    <mutation Name="Invisibility" DisplayName="투명화" BearerDescription="보이지 않는 자들">
+      <description>
+<p>모습이 보이지 않는다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Interdiction" DisplayName="금제" BearerDescription="금제를 거는 자들">
+      <description />
+      <leveltext />
+    </mutation>
+    <mutation Name="Ley Shifting" DisplayName="지맥 이동" BearerDescription="시공간을 옮기는 자들">
+      <description>
+<p>주변 지역의 시공간을 이동시킨다.</p>
+<br />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Quantum Fugue" DisplayName="양자 둔주" BearerDescription="양자 도망자들" />
+    <mutation Name="Reflect Shame" DisplayName="수치 반사" BearerDescription="수치를 되비추는 자들">
+      <description>
+<p>근처 생물의 수치스러운 낯빛을 되비춘다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Repelling Force" DisplayName="반발 역장" BearerDescription="밀쳐내는 자들">
+      <description>
+<p>주변에 반발 역장을 일으켜 적을 뒤로 날려 보낸다.</p></description>
+      <leveltext>
+<statline Name="Area" DisplayName="범위" />
+<switch Name="LevelMatch">
+<case Value="true"><p>생물이 폭발 중심에서 밀려난다.</p></case>
+<default><p>{{rules|밀어내는 힘 증가}}</p></default>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+  </category>
+</mutations>

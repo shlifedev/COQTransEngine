@@ -1,0 +1,76 @@
+{"k": "EmbarkModules#module/window[Chargen/Modes]/title@#", "h": "e0bec05c81", "ko": ":게임 모드 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/Modes]/name@#", "h": "1d2d93910b", "ko": "게임 모드"}
+{"k": "EmbarkModules#module/modes/mode[Tutorial]@Title", "h": "2701a94c0e", "ko": "튜토리얼"}
+{"k": "EmbarkModules#module/modes/mode[Tutorial]/description@#", "h": "0766ddaf2d", "ko": "\n          쿼드의 동굴의 기초를 배운다.\n              "}
+{"k": "EmbarkModules#module/modes/mode[Classic]@Title", "h": "130cd7fe33", "ko": "고전"}
+{"k": "EmbarkModules#module/modes/mode[Classic]/description@#", "h": "017aaab7b9", "ko": "\n          영구 사망: 죽으면 캐릭터를 잃는다.\n              "}
+{"k": "EmbarkModules#module/modes/mode[Roleplay]@Title", "h": "5a15357db4", "ko": "역할극"}
+{"k": "EmbarkModules#module/modes/mode[Roleplay]/description@#", "h": "46e025392e", "ko": "\n          정착지에서 진행이 저장된다.\n              "}
+{"k": "EmbarkModules#module/modes/mode[Wander]@Title", "h": "2ff22b8403", "ko": "방랑"}
+{"k": "EmbarkModules#module/modes/mode[Daily]@Title", "h": "728298d3db", "ko": "오늘의 도전"}
+{"k": "EmbarkModules#module/window[Chargen/CharType]/name@#", "h": "350f563ad4", "ko": "캐릭터 유형"}
+{"k": "EmbarkModules#module/window[Chargen/CharType]/title@#", "h": "3891f0571f", "ko": ":캐릭터 유형 선택:"}
+{"k": "EmbarkModules#module/types/type[Pregen]@Title", "h": "e709e76ff5", "ko": "기본 제공"}
+{"k": "EmbarkModules#module/types/type[Pregen]/description@#", "h": "a4dbf00023", "ko": "\n          미리 만든 여러 캐릭터 가운데 하나를 고른다. 익숙해지면 고쳐 쓸 수도 있다.\n               "}
+{"k": "EmbarkModules#module/types/type[New]@Title", "h": "6403f2b7eb", "ko": "새로 만들기"}
+{"k": "EmbarkModules#module/types/type[New]/description@#", "h": "b303ff7c33", "ko": "\n          새 캐릭터를 만든다.\n              "}
+{"k": "EmbarkModules#module/types/type[Random]@Title", "h": "58d888c08a", "ko": "무작위"}
+{"k": "EmbarkModules#module/types/type[Random]/description@#", "h": "ba77277e61", "ko": "\n          주사위를 굴려 캐릭터를 만든다.\n              "}
+{"k": "EmbarkModules#module/types/type[Library]@Title", "h": "b8100f5ba8", "ko": "보관함"}
+{"k": "EmbarkModules#module/types/type[Library]/description@#", "h": "4c27ef27b3", "ko": "\n          빌드 보관함에서 캐릭터를 고른다.\n              "}
+{"k": "EmbarkModules#module/types/type[Last]@Title", "h": "d1c69a859a", "ko": "지난 캐릭터"}
+{"k": "EmbarkModules#module/types/type[Last]/description@#", "h": "6b37ff9274", "ko": "\n          마지막으로 플레이한 캐릭터로 다시 시작한다.\n              "}
+{"k": "EmbarkModules#module/window[Chargen/BuildLibrary]/name@#", "h": "a9a7b96e0c", "ko": "빌드 보관함"}
+{"k": "EmbarkModules#module/window[Chargen/BuildLibrary]/title@#", "h": "75f2b517b2", "ko": ":빌드 보관함:"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseGenotypes]/name@#", "h": "10b9677f3a", "ko": "유전형"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseGenotypes]/title@#", "h": "e89479bf8d", "ko": ":유전형 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/Pregens]/name@#", "h": "54fe4e5add", "ko": "기본 제공 캐릭터"}
+{"k": "EmbarkModules#module/window[Chargen/Pregens]/title@#", "h": "6963a54d82", "ko": ":기본 제공 캐릭터 선택:"}
+{"k": "EmbarkModules#module/pregens/pregen[Praetorian Prime]@Name", "h": "ec223805fd", "ko": "으뜸 근위병"}
+{"k": "EmbarkModules#module/pregens/pregen[First Gardener]@Name", "h": "732bfaaf15", "ko": "첫 정원사"}
+{"k": "EmbarkModules#module/pregens/pregen[First Child of the Hearth]@Name", "h": "14f863c908", "ko": "화로의 첫아이"}
+{"k": "EmbarkModules#module/pregens/pregen[Marsh Taur]@Name", "h": "e00f661dc7", "ko": "늪 타우르"}
+{"k": "EmbarkModules#module/pregens/pregen[Dream Tortoise]@Name", "h": "2121d894b5", "ko": "꿈 거북"}
+{"k": "EmbarkModules#module/pregens/pregen[Gunwing]@Name", "h": "937254642c", "ko": "총날개"}
+{"k": "EmbarkModules#module/pregens/pregen[Star-Eye Esper]@Name", "h": "010b280892", "ko": "별눈 에스퍼"}
+{"k": "EmbarkModules#module/pregens/pregen[Firefrond]@Name", "h": "f5ae0bff45", "ko": "불잎"}
+{"k": "EmbarkModules#module/pregens/pregen[bzzzt]@Name", "h": "474de39a74", "ko": "파지직"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseSubtypes]/name@#", "h": "e096a8de9c", "ko": "세부 유형"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseSubtypes]/title@#", "h": "e543d3252a", "ko": ":세부 유형 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseSubtypesCategory]/name@#", "h": "a6967609a6", "ko": "갈래별 세부 유형"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseSubtypesCategory]/title@#", "h": "e543d3252a", "ko": ":세부 유형 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/Mutations]/name@#", "h": "00a7fb7314", "ko": "변이"}
+{"k": "EmbarkModules#module/window[Chargen/Mutations]/title@#", "h": "fe177d92bc", "ko": ":변이 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/PickAttributes]/title@#", "h": "c58af15eed", "ko": ":능력치 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/PickAttributes]/name@#", "h": "a6652617f2", "ko": "능력치"}
+{"k": "EmbarkModules#module/window[Chargen/Cybernetic]/name@#", "h": "3c39b2f93e", "ko": "사이버네틱스"}
+{"k": "EmbarkModules#module/window[Chargen/Cybernetic]/title@#", "h": "207c54cb36", "ko": ":사이버네틱 임플란트 선택:"}
+{"k": "EmbarkModules#module/window[Chargen/BuildSummary]/name@#", "h": "12b71c3e0f", "ko": "요약"}
+{"k": "EmbarkModules#module/window[Chargen/BuildSummary]/title@#", "h": "17bdc18c6c", "ko": ":빌드 요약:"}
+{"k": "EmbarkModules#module/window[Chargen/Customize]/name@#", "h": "239dce6223", "ko": "꾸미기"}
+{"k": "EmbarkModules#module/window[Chargen/Customize]/title@#", "h": "6e0844fb95", "ko": ":캐릭터 꾸미기:"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseStartingLocation]/name@#", "h": "01f9b6d198", "ko": "시작 위치"}
+{"k": "EmbarkModules#module/window[Chargen/ChooseStartingLocation]/title@#", "h": "0ca05b4f62", "ko": ":시작 위치 선택:"}
+{"k": "EmbarkModules#module/locations/location[Joppa]@Name", "h": "5080ffcd86", "ko": "{{Y|조파}}"}
+{"k": "EmbarkModules#module/locations/location[Joppa]/description@#", "h": "524b86bbf5", "ko": "\n          처음 하는 플레이어에게 권한다.\n              "}
+{"k": "EmbarkModules#module/locations/location[SaltMarshVillage]@Name", "h": "b4598562f8", "ko": "{{G|염습지}}\n마을"}
+{"k": "EmbarkModules#module/locations/location[SaltDuneVillage]@Name", "h": "a94928b2fc", "ko": "{{Y|소금 사구}}\n마을"}
+{"k": "EmbarkModules#module/locations/location[DesertCanyonsVillage]@Name", "h": "7620a651b3", "ko": "{{W|사막 협곡}}\n마을"}
+{"k": "EmbarkModules#module/locations/location[HillsVillage]@Name", "h": "011f70a77c", "ko": "{{Y|언덕}}\n마을"}
+{"k": "EmbarkModules#module/locations/location[JoppaTutorial]@Name", "h": "2a10011be8", "ko": "가라앉은 대상 숙소"}
+{"k": "EmbarkModules#module/locations/location[JoppaTutorial]/description@#", "h": "7c6c9c21c1", "ko": "\n          쿼드의 변두리에 다다른다.\n              "}
+{"k": "EmbarkModules#module/modes/mode[Wander]/description@#", "h": "a537598ee2", "ko": "\n          {{c|∙}} 대부분의 생물이 처음에 중립적이다.\n          {{c|∙}} 처치로는 XP를 얻지 못한다.\n          {{c|∙}} 새로운 발견과 물의 의식으로 더 많은 XP를 얻는다.\n          {{c|∙}} 정착지에서 체크포인트가 저장된다.\n              "}
+{"k": "EmbarkModules#module/modes/mode[Daily]/description@#", "h": "189a0b3b7b", "ko": "\n          {{c|∙}} 고정된 캐릭터와 세계 시드로 단 한 번만 도전한다.\n          {{c|∙}} 현재 {{W|=now.year=}}년 {{W|=now.dayOfYear=}}일째다.\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Praetorian Prime]/description@#", "h": "fa975a7894", "ko": "\n{{c|∙}} 돌진 기반 근접 전사\n{{c|∙}} 시작 시 밤눈 보유\n{{c|∙}} {{W|생존력이 가장 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[First Gardener]/description@#", "h": "24723e2fb8", "ko": "\n{{c|∙}} 근접·원거리 복합 전사\n{{c|∙}} 시작 시 요리와 채집 습득\n{{c|∙}} {{W|생존력이 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[First Child of the Hearth]/description@#", "h": "d111b846b4", "ko": "\n{{c|∙}} 근접 전사이자 막강한 투사\n{{c|∙}} 시작 시 카바이드 손뼈 장착\n{{c|∙}} {{W|생존력이 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Marsh Taur]/description@#", "h": "a80d02605b", "ko": "\n{{c|∙}} 돌진 기반 근접 전사\n{{c|∙}} 적을 얼리는 능력\n{{c|∙}} 뛰어난 기동성\n{{c|∙}} {{W|생존력이 가장 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Dream Tortoise]/description@#", "h": "9c8f9739b3", "ko": "\n{{c|∙}} 근접 전사\n{{c|∙}} 견고한 장갑\n{{c|∙}} 수면 가스를 내뿜어 적 무력화\n{{c|∙}} {{W|생존력이 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Gunwing]/description@#", "h": "12879341f5", "ko": "\n{{c|∙}} 원거리 중심 전사\n{{c|∙}} 빠른 속도와 뛰어난 기동성\n{{c|∙}} 비행 가능\n{{c|∙}} {{W|생존력이 높은}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Star-Eye Esper]/description@#", "h": "1a6287ff43", "ko": "\n{{c|∙}} 정신력 기반 원거리 전사\n{{c|∙}} 효과적인 군중 제어와 지도 시야\n{{c|∙}} {{W|생존력이 보통인}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[Firefrond]/description@#", "h": "c250febea4", "ko": "\n{{c|∙}} 근접·정신 시전 복합 전사\n{{c|∙}} 적에게 불을 붙이는 능력\n{{c|∙}} 주변에 수확 가능한 식물을 자라게 함\n{{c|∙}} {{W|도전적인}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/pregens/pregen[bzzzt]/description@#", "h": "dc8dc0b6fa", "ko": "\n{{c|∙}} 근접·전기 공격 복합 전사\n{{c|∙}} 굴착 및 함정 설치 특화\n{{c|∙}} 시작 시 밤눈 보유\n{{c|∙}} {{W|도전적인}} 시작 빌드\n              "}
+{"k": "EmbarkModules#module/locations/location[SaltMarshVillage]/description@#", "h": "833dcbd113", "ko": "\n          {{c|∙}} 소금 늪지의 무작위 마을.\n          {{c|∙}} 마을에서 수확술을 가르친다.\n          {{c|∙}} 곤충과 물고기 평판 +50.\n          {{c|∙}} {{g|악어 모{{G|카}}신}} 한 켤레를 지니고 시작한다.\n              "}
+{"k": "EmbarkModules#module/locations/location[SaltDuneVillage]/description@#", "h": "b346bb4496", "ko": "\n          {{c|∙}} 소금 사구의 무작위 마을.\n          {{c|∙}} 마을에서 단식의 길을 가르친다.\n          {{c|∙}} 파충류 평판 +100.\n          {{c|∙}} {{Y|이사{{r|카}}리}} 깃발을 지니고 시작한다.\n              "}
+{"k": "EmbarkModules#module/locations/location[DesertCanyonsVillage]/description@#", "h": "705e5d9171", "ko": "\n          {{c|∙}} 사막 협곡의 무작위 마을.\n          {{c|∙}} 마을에서 야외 생존을 가르친다.\n          {{c|∙}} 말, 거북, 덩굴 평판 +50.\n              "}
+{"k": "EmbarkModules#module/locations/location[HillsVillage]/description@#", "h": "48d45181c4", "ko": "\n          {{c|∙}} 언덕의 무작위 마을.\n          {{c|∙}} 마을에서 도축술을 가르친다.\n          {{c|∙}} 은둔자 평판 +100.\n          {{c|∙}} {{r|피 묻은}} 목고리를 지니고 시작한다.\n              "}

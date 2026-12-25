@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<objects Lang="ko" Encoding="utf-8">
+  <object Name="Plant" Load="Merge">
+    <stag Name="Plank" Value="널빤지" />
+    <stag Name="Fiber" Value="띠" />
+    <stag Name="FiberMaterial" Value="나무껍질" />
+  </object>
+  <object Name="Shimscale Mangrove Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="아른비늘 맹그로브" />
+    <part Name="Description" Short="빛이 젖은 잎사귀 사이로 산발적으로 스며들고, 뿌리는 밀랍 열주가 미로처럼 녹아내렸다가 다시 굳은 듯하다." />
+  </object>
+  <object Name="Shimscale Mangrove Tree" Load="Merge">
+    <part Name="Render" DisplayName="아른비늘 맹그로브" />
+    <part Name="Description" Short="빛이 젖은 잎사귀 사이로 산발적으로 스며들고, 뿌리는 밀랍 열주가 미로처럼 녹아내렸다가 다시 굳은 듯하다." />
+  </object>
+  <object Name="Banana Tree" Load="Merge">
+    <part Name="Render" DisplayName="바나나나무" />
+    <part Name="Description" Short="열매 맺은 송이가 사기꾼 나무의 자루를 타고 올라간다. 드러난 알줄기 표면에 빛이 닿으면, 스핀들의 반짝임이 빛을 넓어진 숲으로 되비춘다." />
+  </object>
+  <object Name="Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="개가시나무" />
+    <part Name="Description" Short="뒤엉킨 뿌리 둥지가 땅을 뚫고 쏟아져 나온다. 나무껍질은 뾰족한 가시로 쪼개져 있다. 잎사귀는 기름지고 악취가 난다." />
+  </object>
+  <object Name="Leafless Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="개가시나무" />
+    <part Name="Description" Short="뒤엉킨 뿌리 둥지가 땅을 뚫고 쏟아져 나온다. 나무껍질은 뾰족한 가시로 쪼개져 있다." />
+  </object>
+  <object Name="Fracti" Load="Merge">
+    <part Name="Render" DisplayName="프랙투스" />
+    <part Name="Description" Short="유난히 가시 돋친 페아노 덤불이다." />
+    <stag Name="Plank" Value="띠" />
+    <stag Name="Fiber" Value="띠" />
+    <stag Name="FiberMaterial" Value="섬유" />
+  </object>
+  <object Name="Starapple Tree" Load="Merge">
+    <part Name="Render" DisplayName="별사과나무" />
+    <part Name="Description" Short="잿빛 가지에 별사과가 매달려, 바랜 풍경 속 농밀한 붉은빛의 티끌처럼 빛난다." />
+  </object>
+  <object Name="Starapple Tree Ripe" Load="Merge">
+    <part Name="Render" DisplayName="별사과나무" />
+    <part Name="Description" Short="잿빛 가지에 별사과가 매달려, 바랜 풍경 속 농밀한 붉은빛의 티끌처럼 빛난다." />
+  </object>
+  <object Name="Witchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="마녀나무" />
+    <part Name="Description" Short="사막 바람에 습기가 스미면 황금빛 엽상체가 펼쳐진다. 작은 교차 고리로 엮인 나무껍질 조각이 나무 초식동물에게 갉아먹혀 떨어져 나갔다." />
+  </object>
+  <object Name="Dreadroot" Load="Merge">
+    <part Name="Render" DisplayName="공포뿌리" />
+    <part Name="Description" Short="덩이줄기의 배가 땅을 울리는 저음으로 웅웅거리며 껍질이 벗겨지고, 새순은 불쾌한 스타카토로 맥동한다." />
+    <stag Name="Plank" Value="덩어리" />
+  </object>
+  <object Name="Sunflower" Load="Merge">
+    <part Name="Render" DisplayName="해바라기" />
+    <part Name="Description" Short="더 어둡고 소용돌이치는 꽃송이 원반의 중심에서 밝은 꽃송이들이 폭발하듯 피어난다. 어우러진 모습이 작은 태양 같다." />
+  </object>
+  <object Name="Dicalyptus Tree" Load="Merge">
+    <part Name="Render" DisplayName="디아칼립투스" />
+    <part Name="Description" Short="벌레가 갉아먹은 오두막만 한 둘레의 나무껍질이 아득한 하늘로 치솟아, 끝에서 잎 무성한 수관으로 펼쳐진다." />
+  </object>
+  <object Name="Lahbloom" Load="Merge">
+    <part Name="Render" DisplayName="라꽃" />
+    <part Name="Description" Short="곤충들이 굵직한 자루 위로 늘어진 황갈색 꽃잎 네 장 주위를 맴돌며 윙윙거린다. 무언가 닿으면 꽃송이가 꿈결 같은 분노에 사로잡혀 채찍처럼 치솟는다." />
+  </object>
+  <object Name="Yuckwheat" Load="Merge">
+    <part Name="Render" DisplayName="역겨밀" />
+    <part Name="Description" Short="산호빛 꽃잎이 가느다란 줄기 꼭대기에서 돋아난다. 금속이나 뼈 발굽이 옆 개체들을 짓밟아 산성 섬유질을 흙 위에 흩뿌려 놓았다." />
+    <stag Name="Fiber" Value="노끈" />
+    <stag Name="FiberMaterial" Value="이엉" />
+  </object>
+  <object Name="Watervine" Load="Merge">
+    <part Name="Render" DisplayName="물덩굴" />
+    <part Name="Description" Short="골 사이로 소금이 고인다. 잎사귀 대신 수분으로 부푼 얇은 판이 매듭처럼 엉겨 있다." />
+    <stag Name="Plank" Value="이엉" />
+    <stag Name="Fiber" Value="밧줄" />
+    <stag Name="FiberMaterial" Value="덩굴" />
+  </object>
+  <object Name="Gnawed Watervine" Load="Merge">
+    <part Name="Render" DisplayName="갉아먹힌 물덩굴" />
+    <part Name="Description" Short="골 사이로 소금이 고인다. 잎사귀 대신 수분으로 부푼 얇은 판이 매듭처럼 엉겨 있으며, 반쯤 뜯어먹힌 듯하다." />
+  </object>
+  <object Name="Brinestalk" Load="Merge">
+    <part Name="Render" DisplayName="소금대" />
+    <part Name="Description" Short="섬유질 소금 부패의 굵은 말뚝이 이 염수 웅덩이들의 경계를 세운다. 누구의 것도 아니다." />
+    <stag Name="Plank" Value="다발" />
+    <stag Name="Fiber" Value="밧줄" />
+    <stag Name="FiberMaterial" Value="섬유" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Swarmshade Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="떼그늘나무" />
+    <part Name="Description" Short="삽날 모양 잎사귀의 성운이 마른 개울 소리와 딱정벌레의 갉작거림 속에 사각거린다." />
+  </object>
+  <object Name="Swarmshade Tree" Load="Merge">
+    <part Name="Render" DisplayName="떼그늘나무" />
+    <part Name="Description" Short="삽날 모양 잎사귀의 성운이 마른 개울 소리와 딱정벌레의 갉작거림 속에 사각거린다." />
+  </object>
+  <object Name="Ziv Bough_blue" Load="Merge">
+    <part Name="Render" DisplayName="지브 가지" />
+    <part Name="Description" Short="줄기 기둥이 빛의 방사 경로를 따라 나선형으로 꼬여 오르며 승리의 월계관을 피워 올린다." />
+  </object>
+  <object Name="Ziv Bough" Load="Merge">
+    <part Name="Render" DisplayName="지브 가지" />
+    <part Name="Description" Short="줄기 기둥이 빛의 방사 경로를 따라 나선형으로 꼬여 오르며 승리의 월계관을 피워 올린다." />
+  </object>
+  <object Name="Star Palm" Load="Merge">
+    <part Name="Render" DisplayName="별야자" />
+    <part Name="Description" Short="태양에 흠뻑 취한 엽상체가 벌레 자국 남은, 녹아내린 별 모양의 줄기에 기대어 축 늘어진다." />
+  </object>
+  <object Name="Slime Grass" Load="Merge">
+    <part Name="Render" DisplayName="더껑이풀" />
+    <part Name="Description" Short="가닥들이 거품 이는 막으로 번들거린다." />
+    <xtagGrammar iArticle="" adjunctNoun="포기" />
+    <stag Name="Plank" Value="이엉" />
+    <stag Name="Fiber" Value="끈" />
+    <stag Name="FiberMaterial" Value="이엉" />
+  </object>
+  <object Name="Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="무덤이끼" />
+    <part Name="Description" Short="무채색이고 부서지기 쉬워 발밑에서 바스락거린다. 매트처럼 뭉쳐 자라는 모양새는 한때 이끼가 피어났고, 다시 짙은 붉은 피로 피어날 생명으로 젖은 몸의 둑을 본뜬 것이 틀림없다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Stillvine" Load="Merge">
+    <part Name="Render" DisplayName="고요덩굴" />
+    <part Name="Description" Short="유령 줄기가 그림 같은 정적 속으로 비틀려 있고, 꽃눈에 수분이 맺힌다." />
+    <stag Name="Plank" Value="이엉" />
+    <stag Name="Fiber" Value="밧줄" />
+    <stag Name="FiberMaterial" Value="덩굴" />
+  </object>
+  <object Name="Nimbus Beam" Load="Merge">
+    <part Name="Render" DisplayName="후광 들보" />
+    <part Name="Description" Short="부푼 고리를 이룬 산성 초록과 머틀 초록의 잎사귀가 하늘을 향한 나무 첨탑을 따라 둘려 있다. 꼭대기는 수관을 뚫고 솟아올라 태양 마시기 놀이에서 승리한다." />
+  </object>
+  <object Name="Nachash Tree" Load="Merge">
+    <part Name="Render" DisplayName="나하시 나무" />
+    <part Name="Description" Short="이끼로 미끈한 새순이 구부정한 줄기 꼭대기에서 암메두사처럼 똬리를 튼다. 바람이 새순을 더욱 흐트러뜨린다." />
+  </object>
+  <object Name="Urberry Bush" Load="Merge">
+    <part Name="Render" DisplayName="원초딸기 덤불" />
+    <part Name="Description" Short="궁륭진 뿌리 격자 아래편에서 잎사귀가 완벽한 각도로 뻗어 햇빛을 거르고, 원초의 꽃눈을 부드러운 금빛 온기에 적신다." />
+  </object>
+  <object Name="n-Ary Tree" Load="Merge">
+    <part Name="Render" DisplayName="엔항 나무" />
+    <part Name="Description" Short="밝은 스팽글 잎사귀가 남색 별자리처럼 반짝이고, 가지는 엔트로피 균류 사이로 갈라져 뻗는다." />
+  </object>
+  <object Name="Glitchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="글리치나무" />
+    <part Name="Description" Short="굽은 뿌리가 위로 뚫고 올라가 보송한 수관을 이룬다. 눈은 잎사귀 하나하나의 경계를 그리려 하지만, 빛의 선이 지직거리며 튀어 도함수를 잃어버린다." />
+  </object>
+  <object Name="Icosahedar" Load="Merge">
+    <part Name="Render" DisplayName="이십면삼나무" />
+    <part Name="Description" Short="밀랍 같은 잔가지가 대수적 덩이뿌리의 무게에 축 늘어져 있다. 하나하나가 완벽하고 규칙적이며, 각 면은 윤기 없는 플라톤의 이슬로 무광을 띤다." />
+  </object>
+  <object Name="Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="잡음풀" />
+    <part Name="Description" Short="실재하는 잠재력이 거친 물결을 타고 뿌리줄기를 가로질러 흐르다, 양자화되어 나무질 풀잎으로 굳어진다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Yempuris" Load="Merge">
+    <part Name="Render" DisplayName="옘푸리스 파이" />
+    <part Name="Description" Short="초록빛 탁엽 방울이 생동하는 격자 성장의 고리를 이루며 늘어서 있다. 그 속도는 요술과도 같아, 진지하고 쉼 없이 앞을 향하는 식물계의 의지가 이곳에 백만 배로 응축되어 있다." />
+    <stag Name="Plank" Value="엽상체" />
+  </object>
+  <object Name="Fungus" Load="Merge">
+    <stag Name="Plank" Value="덩어리" />
+  </object>
+  <object Name="Godshroom" Load="Merge">
+    <part Name="Render" DisplayName="{{o|엘카틀}}" />
+    <part Name="Description" Short="투명하게 빛나는 산호빛 자태를 띤 이 버섯은 그 무엇과도 달리 눈길을 사로잡는다. 쿼드에는 이런 빛깔이 없기에 스스로에게 묻게 된다. 대체 어떤 찬란한 비가 이 살을 물들였을까? 무지개 숲의 흙 속에 미라처럼 묻힌 먹는 자들의 한 조각이라도 되는 걸까?" />
+  </object>
+  <object Name="Brightshroom" Load="Merge">
+    <part Name="Render" DisplayName="환한버섯" />
+    <part Name="Description" Short="빛나는 균사가 부드러운 빛을 땅등불의 둥근 갓 속으로 부어 올린다." />
+    <stag Name="HardMaterial" Value="살" />
+  </object>
+  <object Name="Spotted Shagspook" Load="Merge">
+    <part Name="Render" DisplayName="점박이 털유령버섯" />
+    <part Name="Description" Short="자루는 나무줄기처럼 굵고, 거대한 갓의 반점에는 가루가 내려앉아 있다. 껍질의 색소는 근처 샘버섯에서 흘러나온 액체 염료다." />
+  </object>
+  <object Name="Dandy Cap" Load="Merge">
+    <part Name="Render" DisplayName="멋쟁이갓" />
+    <part Name="Description" Short="자연은 가느다랗고 휘어진 자루와 아랫면에서 오그라드는 주름살에 멋쟁이갓을 물려주었다. 껍질의 색소는 근처 샘버섯에서 흘러나온 액체 염료다." />
+  </object>
+  <object Name="Arsplice Hyphae" Load="Merge">
+    <part Name="Render" DisplayName="아스플라이스 균사" />
+    <part Name="Description" Short="풀과 산호와 균류가 땋이듯 섞인 잡종의 요정 고리가 그늘진 연결망을 따라 군데군데 솟아오르며, 복제된 버팀대를 외피로 분비한다." />
+  </object>
+  <object Name="Coral" Load="Merge">
+    <stag Name="Plank" Value="군체" />
+    <stag Name="Fiber" Value="폴립" />
+    <stag Name="FiberMaterial" Value="석회암" />
+  </object>
+  <object Name="PolypCache" Load="Merge">
+    <part Name="Render" DisplayName="부풀어 오른 구근" />
+    <part Name="Description" Short="폴립 군집의 촉각에 들러붙어 부식된 버팀대에서 불쑥 튀어나온 부푼 막 덩어리가 있다. 탄소에 녹아내린 백금 점액의 밝은 즙이 그 안에서 타오른다." />
+  </object>
+  <object Name="Coral Polyp" Load="Merge">
+    <part Name="Render" DisplayName="산호 폴립" />
+    <part Name="Description" Short="해골 같은 항아리 기둥 위에서 촉각이 고리를 이루어 흔들린다. 입 반대쪽 옆면은 다른 폴립과 엮여 화석화된 아콜로지를 이룬다." />
+  </object>
+  <object Name="Coral and Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="팔라듐 버팀대" />
+    <part Name="Description" Short="활 폴립이 격자의 원통형 위상에 터를 잡고, 생명의 그물망 속에서 직교하는 이웃 구획을 짜 맞춘다." />
+  </object>
+  <object Name="Finger Coral" Load="Merge">
+    <part Name="Render" DisplayName="손가락산호" />
+    <part Name="Description" Short="연체 생물이 석회질 아콜로지 벽을 분비해 허공으로 기어오르는 첨탑처럼 세운다. 표면은 돌처럼 거칠고, 속 빈 틈에는 미소한 생명이 깃들어 있다." />
+    <stag Name="Plank" Value="손가락" />
+    <stag Name="Fiber" Value="폴립" />
+    <stag Name="FiberMaterial" Value="석회암" />
+  </object>
+  <object Name="Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="팔라듐 버팀대" />
+    <part Name="Description" Short="저온 압축된 외피가 직각으로 맞물린 원통 위로 점점이 얼룩져 있다. 그 틈으로 더 무른 금속의 광채가 비쳐 나온다. 한때 거대한 아콜로지 격자 전역에 물과 전기를 전도하던 은백색 팔라듐이다." />
+  </object>
+  <object Name="Sponge" Load="Merge">
+    <stag Name="Plank" Value="덩이" />
+    <stag Name="Fiber" Value="뭉치" />
+    <stag Name="FiberMaterial" Value="해면" />
+  </object>
+  <object Name="Tunnel Sponge" Load="Merge">
+    <part Name="Render" DisplayName="굴해면" />
+    <part Name="Description" Short="스폰진의 다공성 골격이 뒤집힌 터널 바위언덕에서 돌처럼 각을 세운 채 삐죽이 솟아 있다." />
+    <stag Name="Plank" Value="통로" />
+    <stag Name="Fiber" Value="고리" />
+    <stag Name="FiberMaterial" Value="해면" />
+  </object>
+  <object Name="Bop Sponge" Load="Merge">
+    <part Name="Render" DisplayName="밥 해면" />
+    <part Name="Description" Short="여러 겹으로 포개진 젤리가 물말을 걸러 씹어 먹을 구멍이 뚫린 구상체로 빚어져 출렁인다." />
+    <stag Name="Plank" Value="띠" />
+    <stag Name="Fiber" Value="뺨" />
+    <stag Name="FiberMaterial" Value="해면" />
+  </object>
+  <object Name="Crystal" Load="Merge">
+    <stag Name="Plank" Value="프리즘" />
+    <stag Name="Fiber" Value="파편" />
+    <stag Name="FiberMaterial" Value="수정" />
+  </object>
+  <object Name="Psychal Rhythm Rock" Load="Merge">
+    <part Name="Render" DisplayName="심령 박자석" />
+    <part Name="Description" Short="종유석 같은 프리즘이 심령의 바다 너머 수조 존재의 압축된 사념질을 더듬거리듯 웅얼거리며 울린다." />
+  </object>
+  <object Name="Chavvah Branch" Load="Merge">
+    <part Name="Render" DisplayName="결정질 가지" />
+    <part Name="Description" Short="백열하는 수정 미세 기둥이 촘촘한 꽃다발처럼 묶여, 장엄한 프랙탈을 그리며 하늘로 가지를 뻗는다. 기둥 사이로 달빛을 주거니 받거니 되던진다." />
+  </object>
+  <object Name="Chavvah Dense Leaves" Load="Merge">
+    <part Name="Render" DisplayName="빽빽한 수정 잎사귀" />
+    <part Name="Description" Short="정전기 이슬 방울이 날카로운 수정 모서리를 보풀처럼 흐린다. 잎의 평면은 찬란히 빛나며 심령의 산들바람에 사각거린다. 전체로 보면 마음과 몸의 경계를 가로질러 뒤집히는 스팽글처럼 흘러간다." />
+  </object>
+  <object Name="Chavvah Sparse Leaves" Load="Merge">
+    <part Name="Render" DisplayName="성긴 수정 잎사귀" />
+    <part Name="Description" Short="정전기 이슬 방울이 날카로운 수정 모서리를 보풀처럼 흐린다. 잎의 평면은 찬란히 빛나며 심령의 산들바람에 사각거린다. 전체로 보면 마음과 몸의 경계를 가로질러 뒤집히는 스팽글처럼 흘러간다." />
+  </object>
+  <object Name="Chavvah Chime Left" Load="Merge">
+    <part Name="Render" DisplayName="울림돌" />
+    <part Name="Description" Short="모서리는 정전기에 매끈하게 닳아 나갔고, 수정 알줄기는 변환된 달빛으로 타오른다. 가깝고 먼 음조로 맑게 울린다." />
+  </object>
+  <object Name="Chavvah Chime Right" Load="Merge">
+    <part Name="Render" DisplayName="울림돌" />
+    <part Name="Description" Short="모서리는 정전기에 매끈하게 닳아 나갔고, 수정 알줄기는 변환된 달빛으로 타오른다. 가깝고 먼 음조로 맑게 울린다." />
+  </object>
+  <object Name="Chavvah Taproot Floor" Load="Merge">
+    <part Name="Render" DisplayName="결정질 곧은뿌리" />
+    <part Name="Description" Short="작은 수정 싹은 순수한 자아의 무게에 짓눌려, 스쳐 가는 사유소프트의 굵직하고 단단한 등축형 변환기가 되었다. 결이 어긋난 감정과 기억이 뿌리를 타고 치솟으며 결정화한다." />
+  </object>
+  <object Name="Crystalline Root" Load="Merge">
+    <part Name="Render" DisplayName="결정질 뿌리" />
+    <part Name="Description" Short="섬세한 수정의 육각 섬유가 땅속을 감아 돌며, 주변의 심령 광채를 체관을 따라 지성 있는 차임까지 밀어 올린다." />
+  </object>
+  <object Name="Crystalline Radicle" Load="Merge">
+    <part Name="Render" DisplayName="어린 결정질 뿌리" />
+    <part Name="Description" Short="막 돋아난 섬세한 수정의 육각 섬유가 땅속을 감아 돌며, 심령 이전의 충만함으로 떨린다. 이른 광채가 배어 나온다." />
+  </object>
+  <object Name="TauSoft" Load="Merge">
+    <part Name="Render" DisplayName="빛나는 소프트" />
+    <part Name="Description" Short="심장뿌리가 수정 나무의 벌어진 심령 결절에서 뒤엉켜 있다. 기체 같은 감각질의 빛으로 타오르며, 흙과 바위 속 주변 질서의 조각이 더 깊은 차원의 뒤틀림에 깨어나 살아 움직인다. 이곳은 심령의 바다에 맞닿은 기슭이다." />
+  </object>
+  <object Name="BaseStalagmite" Load="Merge">
+    <part Name="Render" DisplayName="석순" />
+  </object>
+  <object Name="MiasmaticStalagmite" Load="Merge">
+    <part Name="Description" Short="유석 사지 한 무리가 동굴 바닥을 움켜쥐고, 띠무늬 방해석 줄기가 썩어 가는 허공을 찌른다. 빙글빙글 도는 꼭대기는 뼈로 빚은 증기에 감싸여 있다." />
+    <part Name="Render" DisplayName="잿빛 석순" />
+  </object>
+  <object Name="DirtFloor" Load="Merge">
+    <part Name="Render" DisplayName="다져진 흙바닥" />
+  </object>
+  <object Name="DirtPath" Load="Merge">
+    <part Name="Render" DisplayName="흙길" />
+  </object>
+  <object Name="DirtRoad" Load="Merge">
+    <part Name="Render" DisplayName="흙길" />
+  </object>
+  <object Name="SaltPath" Load="Merge">
+    <part Name="Render" DisplayName="소금돌 길" />
+  </object>
+  <object Name="PaintedFlowers" Load="Merge">
+    <part Name="Render" DisplayName="소금돌 길" />
+  </object>
+  <object Name="WhiteTile" Load="Merge">
+    <part Name="Render" DisplayName="흰 타일" />
+  </object>
+  <object Name="GreenTile" Load="Merge">
+    <part Name="Render" DisplayName="초록 타일" />
+  </object>
+  <object Name="RedTile" Load="Merge">
+    <part Name="Render" DisplayName="빨간 타일" />
+  </object>
+  <object Name="FungalTrailBrick" Load="Merge">
+    <part Name="Render" DisplayName="산호 길" />
+    <part Name="Description" Short="산호 벽돌이 다른 곳으로 향하는 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="CryptTrail" Load="Merge">
+    <part Name="Render" DisplayName="검은 대리석 보도" />
+    <part Name="Description" Short="검은 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="StiltTile" Load="Merge">
+    <part Name="Render" DisplayName="흰 타일" />
+  </object>
+  <object Name="Bridge" Load="Merge">
+    <part Name="Render" DisplayName="다리" />
+    <part Name="Description" Short="직사각형 벽돌이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="MetalWalkway" Load="Merge">
+    <part Name="Render" DisplayName="금속 보도" />
+    <part Name="Description" Short="직사각형 금속판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="BrickWalkway" Load="Merge">
+    <part Name="Render" DisplayName="벽돌 보도" />
+    <part Name="Description" Short="직사각형 벽돌이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="MarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="대리석 보도" />
+    <part Name="Description" Short="대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="CyanMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="대리석 보도" />
+    <part Name="Description" Short="대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="BlackMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="검은 대리석 보도" />
+    <part Name="Description" Short="검은 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="GreyMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="대리석 보도" />
+    <part Name="Description" Short="회색 대리석 직사각형 판이 길을 빈틈없이 짜 맞추고 있다." />
+  </object>
+  <object Name="WoodFloor" Load="Merge">
+    <part Name="Render" DisplayName="나무 바닥" />
+  </object>
+  <object Name="BrineBridge" Load="Merge">
+    <part Name="Render" DisplayName="다리" />
+    <part Name="Description" Short="말린 소금대로 만든 다리다." />
+  </object>
+  <object Name="SaltDune" Load="Merge">
+    <part Name="Render" DisplayName="소금 언덕" />
+  </object>
+  <object Name="HighSaltDune" Load="Merge">
+    <part Name="Render" DisplayName="소금 언덕" />
+  </object>
+  <object Name="Sunken Room Stairs" Load="Merge">
+    <part Name="Render" DisplayName="대리석 계단" />
+    <part Name="Description" Short="얼룩무늬 대리석 직사각형 판이 구덩이를 드나드는 디딤돌을 이룬다." />
+  </object>
+  <object Name="Primal Grass" Load="Merge">
+    <part Name="Render" DisplayName="태고의 풀" />
+    <stag Name="Plank" Value="이엉" />
+    <stag Name="Fiber" Value="잎" />
+    <stag Name="FiberMaterial" Value="풀" />
+  </object>
+  <object Name="SmallHexFloor" Load="Merge">
+    <part Name="Render" DisplayName="기묘한 바닥" />
+  </object>
+  <object Name="FoamcreteFloor" Load="Merge">
+    <part Name="Render" DisplayName="폼크리트 바닥" />
+  </object>
+  <object Name="Web" Load="Merge">
+    <part Name="Render" DisplayName="거미줄" />
+    <part Name="Description" Short="번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다." />
+  </object>
+  <object Name="FrostWeb" Load="Merge">
+    <part Name="Render" DisplayName="서리 낀 거미줄" />
+    <part Name="Description" Short="번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다. 상고대 프랙탈이 2차원 평면 너머로 실가닥에 결을 새긴다." />
+  </object>
+  <object Name="PhaseWeb" Load="Merge">
+    <part Name="Render" DisplayName="위상 거미줄" />
+    <part Name="Description" Short="번들거리는 비단실이 포획 나선으로 짜여 여러 가닥의 다리실 위에 걸려 있다. 실가닥이 다양체 속에서 차원을 가로질러 진동한다." />
+  </object>
+  <object Name="Stairs" Load="Merge">
+    <part Name="Render" DisplayName="계단" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="올라가는 계단" />
+    <part Name="Description" Short="오르는 계단 위로 먼지가 피어오른다." />
+  </object>
+  <object Name="StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="내려가는 계단" />
+    <part Name="Description" Short="내려가는 계단에서 빛이 썰물처럼 물러난다." />
+  </object>
+  <object Name="SlimyShaft" Load="Merge">
+    <part Name="Render" DisplayName="점액 묻은 수직갱" />
+    <part Name="StairsDown" PullMessage="점액 묻은 수직갱 아래로 떨어졌다!" />
+    <part Name="Description" Short="어둑한 수직갱의 점액 젖은 벽에 부딪혀 기계음이 부드럽게 가라앉는다. 아래에는 공허가 있다." />
+  </object>
+  <object Name="OpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="깊은 수직갱" />
+    <part Name="Description" Short="빈 공간에서 어둠이 밀려 올라온다." />
+    <xtagGrammar massNoun="false" />
+  </object>
+  <object Name="Air" Load="Merge">
+    <part Name="Render" DisplayName="허공" />
+    <part Name="StairsDown" PullMessage="아래로 떨어졌다!" JumpPrompt="아찔하게 깊어 보인다. 정말 뛰어내리겠습니까?" />
+    <part Name="Description" Short="공간에서 단단한 장애물이 비워져 있다." />
+    <tag Name="FallPreposition" Value="속으로" />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="Pit" Load="Merge">
+    <part Name="Render" DisplayName="허공" />
+    <part Name="StairsDown" PullMessage="험준한 바위 턱을 기어 내려갔다." JumpPrompt="아찔하게 깊어 보인다. 정말 뛰어내리겠습니까?" />
+    <part Name="Description" Short="공간에서 단단한 장애물이 비워져 있다." />
+    <xtagGrammar massNoun="true" />
+  </object>
+  <object Name="ElevatorShaft" Load="Merge">
+    <part Name="Render" DisplayName="승강기 통로" />
+    <part Name="Description" Short="짐 없는 밧줄이 어둡고 광활한 통로 아래로 길게 드리워져 있다." />
+  </object>
+  <object Name="ReefOpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="산호 구덩이" />
+    <part Name="StairsDown" PullMessage="" />
+    <part Name="Description" Short="폴립이 흩뿌려진 열린 구덩이 가장자리를 따라 어둠이 밀려 올라온다." />
+  </object>
+  <object Name="PondDown" Load="Merge">
+    <part Name="Render" DisplayName="작은 틈" />
+    <part Name="Description" Short="붉은 돌의 갈라진 틈이 지하의 물보라를 향해 열려 있다." />
+  </object>
+  <object Name="Yd StairsDown Kitchen" Load="Merge">
+    <part Name="Render" DisplayName="부엌으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Columbarium" Load="Merge">
+    <part Name="Render" DisplayName="봉안소로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Library" Load="Merge">
+    <part Name="Render" DisplayName="도서관으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Living Quarters" Load="Merge">
+    <part Name="Render" DisplayName="거주 구역으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Workshop" Load="Merge">
+    <part Name="Render" DisplayName="공방으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Infirmary" Load="Merge">
+    <part Name="Render" DisplayName="요양 구역으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Market" Load="Merge">
+    <part Name="Render" DisplayName="시장으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Many Eyes" Load="Merge">
+    <part Name="Render" DisplayName="많은 눈으로 내려가는 계단" />
+  </object>
+  <object Name="Yd StairsDown Salon" Load="Merge">
+    <part Name="Render" DisplayName="살롱으로 내려가는 계단" />
+  </object>
+  <object Name="Chavvah Spiral StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="올라가는 나선 계단" />
+    <part Name="Description" Short="매끈하고 뿌연 절두체가 사이오닉 부유의 나선 속에 떠 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+  <object Name="Chavvah Spiral StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="내려가는 나선 계단" />
+    <part Name="Description" Short="매끈하고 뿌연 절두체가 사이오닉 부유의 나선 속에 떠 있다." />
+    <xtagGrammar iArticle="" />
+  </object>
+</objects>

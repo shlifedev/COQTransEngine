@@ -1,0 +1,95 @@
+{"k": "DamageTypes#damage[AcidEating]/message@#", "h": "4e0d6de083", "ko": "=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AcidGas]/message@#", "h": "d3f4d347dc", "ko": "=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AcidGas]/messageWithOrigin@#", "h": "d3f4d347dc", "ko": "=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AcidTrap]/message@#", "h": "9dd1cf208c", "ko": "=target.name|이= 산성 연무에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AcidTrap]/messageWithOrigin@#", "h": "9dd1cf208c", "ko": "=target.name|이= 산성 연무에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AcidWeapon]/message@#", "h": "4a0102c204", "ko": "=target.name|이= =amount=의 산성 피해를 입었다."}
+{"k": "DamageTypes#damage[AcidWeapon]/messageWithOrigin@#", "h": "98a5dfc348", "ko": "=target.name|이= =origin.name's.item#source=에 =amount=의 산성 피해를 입었다."}
+{"k": "DamageTypes#damage[AcidWeapon]/terseMessageWithOrigin@#", "h": "d23be7aac3", "ko": "=target.name|이= =origin.name=의 공격에 =amount=의 산성 피해를 입었다."}
+{"k": "DamageTypes#damage[AshPoison]/message@#", "h": "7c9fdcfe3a", "ko": "=target.name|이= {{W|숨 막히는 재}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[AshPoison]/messageWithOrigin@#", "h": "e3cec9bb58", "ko": "=target.name|이= =origin.name=의 {{W|숨 막히는 재}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Burning]/message@#", "h": "490c109bd2", "ko": "=target.name|이= 불에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Burning]/messageWithOrigin@#", "h": "146ba60314", "ko": "=target.name|이= =origin.name|이= 일으킨 불에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[ColdWeapon]/message@#", "h": "49463b9568", "ko": "=target.name|이= =amount=의 냉기 피해를 입었다."}
+{"k": "DamageTypes#damage[ColdWeapon]/messageWithOrigin@#", "h": "dc05586acb", "ko": "=target.name|이= =origin.name's.item#source=에 =amount=의 냉기 피해를 입었다."}
+{"k": "DamageTypes#damage[ColdWeapon]/terseMessageWithOrigin@#", "h": "b368cc7890", "ko": "=target.name|이= =origin.name=의 공격에 =amount=의 냉기 피해를 입었다."}
+{"k": "DamageTypes#damage[CosmicWeapon]/message@#", "h": "789f23681f", "ko": "=target.name|이= =amount=의 우주 피해를 입었다."}
+{"k": "DamageTypes#damage[CosmicWeapon]/messageWithOrigin@#", "h": "73bc93f894", "ko": "=target.name|이= =origin.name's.item#source=에 =amount=의 우주 피해를 입었다."}
+{"k": "DamageTypes#damage[CosmicWeapon]/terseMessageWithOrigin@#", "h": "d24c459930", "ko": "=target.name|이= =origin.name=의 공격에 =amount=의 우주 피해를 입었다."}
+{"k": "DamageTypes#damage[DefoliantGas]/message@#", "h": "9f3eb2151f", "ko": "=target.name|이= {{y|고엽제}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[DefoliantGas]/messageWithOrigin@#", "h": "9f3eb2151f", "ko": "=target.name|이= {{y|고엽제}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Disintegration]/message@#", "h": "250cce9900", "ko": "=target.name|이= 붕괴로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Disintegration]/messageWithOrigin@#", "h": "069ee8b50e", "ko": "=target.name|이= =origin.name=의 붕괴로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[ElectricWeapon]/message@#", "h": "54e1371d67", "ko": "=target.name|이= =amount=의 전기 피해를 입었다."}
+{"k": "DamageTypes#damage[ElectricWeapon]/messageWithOrigin@#", "h": "146e69d10d", "ko": "=target.name|이= =origin.its.item#source|로= =amount=의 전기 피해를 입었다."}
+{"k": "DamageTypes#damage[ElectricWeapon]/terseMessageWithOrigin@#", "h": "fd791a344e", "ko": "=target.name|이= =origin.name=의 공격으로 =amount=의 전기 피해를 입었다."}
+{"k": "DamageTypes#damage[Falling]/message@#", "h": "7454f96b70", "ko": "=target.name|이= 추락해 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[FireTrap]/message@#", "h": "14618ff686", "ko": "=target.name|이= {{fiery|화염 줄기}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[FireTrap]/messageWithOrigin@#", "h": "14618ff686", "ko": "=target.name|이= {{fiery|화염 줄기}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[FreezingRay]/message@#", "h": "48a963c225", "ko": "=target.name|이= 빙결 효과로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[FreezingRay]/messageWithOrigin@#", "h": "d17314e196", "ko": "=target.name|이= =origin.name=의 빙결 효과로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[FungicideGas]/message@#", "h": "410287eb78", "ko": "=target.name|이= {{y|살균제}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[FungicideGas]/messageWithOrigin@#", "h": "410287eb78", "ko": "=target.name|이= {{y|살균제}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[GasAsh]/message@#", "h": "7c9fdcfe3a", "ko": "=target.name|이= {{W|숨 막히는 재}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[GasAsh]/messageWithOrigin@#", "h": "e3cec9bb58", "ko": "=target.name|이= =origin.name=의 {{W|숨 막히는 재}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[GasCryo]/message@#", "h": "9bcc0eb8bf", "ko": "=target.name|이= {{icy|극저온 안개}}로 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[GasCryo]/messageWithOrigin@#", "h": "9bcc0eb8bf", "ko": "=target.name|이= {{icy|극저온 안개}}로 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[GasPoison]/message@#", "h": "8ea944668c", "ko": "=target.name|이= {{g|독}}으로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[GasPoison]/messageWithOrigin@#", "h": "39ea136499", "ko": "=target.name|이= =origin.name=의 {{g|독}}으로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[GeomagneticDisc]/message@#", "h": "1846cac348", "ko": "=target.name|이= =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[GeomagneticDisc]/messageWithOrigin@#", "h": "6d655ca0ea", "ko": "=target.name|이= =origin.its.item#source|로= =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[HeatWeapon]/message@#", "h": "dc8fb2b966", "ko": "=target.name|이= =amount=의 열 피해를 입었다."}
+{"k": "DamageTypes#damage[HeatWeapon]/messageWithOrigin@#", "h": "063b7cc1ef", "ko": "=target.name|이= =origin.its.item#source|로= =amount=의 열 피해를 입었다."}
+{"k": "DamageTypes#damage[HeatWeapon]/terseMessageWithOrigin@#", "h": "616314fe5d", "ko": "=target.name|이= =origin.name=의 공격으로 =amount=의 열 피해를 입었다."}
+{"k": "DamageTypes#damage[LifeDrain]/message@#", "h": "1846cac348", "ko": "=target.name|이= =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[LifeDrain]/messageWithOrigin@#", "h": "d92ad4e4fb", "ko": "=target.name|이= =origin.name=의 생명력 흡수로 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[LightManipulation]/message@#", "h": "dc58f6eb0b", "ko": "=target.name|이= 레이저 광선에 =amount=의 피해를 입었다! =penetrations.penetrations="}
+{"k": "DamageTypes#damage[LightManipulation]/messageWithOrigin@#", "h": "3752f221fe", "ko": "=target.name|이= =origin.name=의 레이저 광선에 =amount=의 피해를 입었다! =penetrations.penetrations="}
+{"k": "DamageTypes#damage[NormalityGas]/message@#", "h": "a72ce8fe64", "ko": "=target.name|이= {{y|정상성 가스}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[NormalityGas]/messageWithOrigin@#", "h": "a72ce8fe64", "ko": "=target.name|이= {{y|정상성 가스}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[PistonPress]/message@#", "h": "56af020279", "ko": "=target.name|이= 기계 압착기에 짓눌려 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[PistonPress]/messageWithOrigin@#", "h": "56af020279", "ko": "=target.name|이= 기계 압착기에 짓눌려 =amount=의 피해를 입었다."}
+{"k": "DamageTypes#damage[Plasma]/message@#", "h": "04b911621a", "ko": "=target.name|이= {{W|플라스마}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Plasma]/messageWithOrigin@#", "h": "04b911621a", "ko": "=target.name|이= {{W|플라스마}}로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Quills]/message@#", "h": "84e30506a2", "ko": "=target.name|이= {{W|=quillsName=}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Quills]/messageWithOrigin@#", "h": "067c67b8fe", "ko": "=target.name|이= =origin.name=의 {{W|=quillsName=}}에 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[ShieldSlam]/message@#", "h": "b01b207e12", "ko": "=target.name|이= 방패 치기로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[ShieldSlam]/messageWithOrigin@#", "h": "b01b207e12", "ko": "=target.name|이= 방패 치기로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Sheyd_Claw]/message@#", "h": "8fee29531f", "ko": "=target.name|이= =amount=의 암영 꿈 참격 레이저 피해를 입었다."}
+{"k": "DamageTypes#damage[Sheyd_Claw]/messageWithOrigin@#", "h": "8fefa0a4fd", "ko": "=target.name|이= =origin.its.item#source|로= =amount=의 암영 꿈 참격 레이저 피해를 입었다."}
+{"k": "DamageTypes#damage[Sheyd_Claw]/terseMessageWithOrigin@#", "h": "9cacaf020e", "ko": "=target.name|이= =origin.name=의 공격으로 =amount=의 암영 꿈 참격 레이저 피해를 입었다."}
+{"k": "DamageTypes#damage[Slam]/message@#", "h": "6b30b095e8", "ko": "=target.name|이= 밀어치기로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[Slam]/messageWithOrigin@#", "h": "7322ade0e4", "ko": "=target.name|이= =origin.name=의 밀어치기로 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[SlamWalls]/message@#", "h": "8b6cc2792b", "ko": "=target.name|이= =intoWalls#totalWalls= 내동댕이쳐져 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[SlamWalls]/messageWithOrigin@#", "h": "8b6cc2792b", "ko": "=target.name|이= =intoWalls#totalWalls= 내동댕이쳐져 =amount=의 피해를 입었다!"}
+{"k": "DamageTypes#damage[UmbralWeapon]/message@#", "h": "576d135391", "ko": "=target.name|이= =amount=의 암영 피해를 입었다."}
+{"k": "DamageTypes#damage[UmbralWeapon]/messageWithOrigin@#", "h": "3915f66ab8", "ko": "=target.name|이= =origin.its.item#source|로= =amount=의 암영 피해를 입었다."}
+{"k": "DamageTypes#damage[UmbralWeapon]/terseMessageWithOrigin@#", "h": "76fdc1e819", "ko": "=target.name|이= =origin.name=의 공격으로 =amount=의 암영 피해를 입었다."}
+{"k": "DamageTypes#deathCategory[Default]/deathMessage@#", "h": "8837599692", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 목숨을 잃었다."}
+{"k": "DamageTypes#deathCategory[Default]/deathMessageWithOrigin@#", "h": "1c03873ff4", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 목숨을 잃었다."}
+{"k": "DamageTypes#deathCategory[Acid]/deathMessage@#", "h": "870fe84b30", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 녹아 죽었다."}
+{"k": "DamageTypes#deathCategory[Acid]/deathMessageWithOrigin@#", "h": "e394d6fdfd", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 녹아 죽었다."}
+{"k": "DamageTypes#deathCategory[Asphyxiation]/deathMessage@#", "h": "a24674c26d", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 질식해 죽었다."}
+{"k": "DamageTypes#deathCategory[Asphyxiation]/deathMessageWithOrigin@#", "h": "651fcf98f5", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 질식해 죽었다."}
+{"k": "DamageTypes#deathCategory[Cold]/deathMessage@#", "h": "af016df19a", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 얼어 죽었다."}
+{"k": "DamageTypes#deathCategory[Cold]/deathMessageWithOrigin@#", "h": "4930ff28fe", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 얼어 죽었다."}
+{"k": "DamageTypes#deathCategory[Disintegration]/deathMessage@#", "h": "44a79d6e23", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 산산이 붕괴했다."}
+{"k": "DamageTypes#deathCategory[Disintegration]/deathMessageWithOrigin@#", "h": "7be6515f3d", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 산산이 붕괴했다."}
+{"k": "DamageTypes#deathCategory[Drain]/deathMessage@#", "h": "7712ef8297", "ko": "=target.name=의 생명력이 =reflected.if:반사 피해로= 남김없이 고갈되었다."}
+{"k": "DamageTypes#deathCategory[Drain]/deathMessageWithOrigin@#", "h": "788e83be8b", "ko": "=target.name|은= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 생명력을 남김없이 빼앗겼다."}
+{"k": "DamageTypes#deathCategory[Electric]/deathMessage@#", "h": "817de7ed4b", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 감전되어 죽었다."}
+{"k": "DamageTypes#deathCategory[Electric]/deathMessageWithOrigin@#", "h": "d282223a44", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 감전되어 죽었다."}
+{"k": "DamageTypes#deathCategory[Falling]/deathMessage@#", "h": "804b221661", "ko": "=target.name|은= 높은 곳에서 추락했다."}
+{"k": "DamageTypes#deathCategory[Falling]/deathMessageWithOrigin@#", "h": "a6872460db", "ko": "=target.name|은= =origin.name= 아래로 추락했다."}
+{"k": "DamageTypes#deathCategory[Heat]/deathMessage@#", "h": "415523bfab", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 불타 죽었다."}
+{"k": "DamageTypes#deathCategory[Heat]/deathMessageWithOrigin@#", "h": "70704a7926", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 불타 죽었다."}
+{"k": "DamageTypes#deathCategory[HeatNoBurn]/deathMessage@#", "h": "38734b1074", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 익어 죽었다."}
+{"k": "DamageTypes#deathCategory[HeatNoBurn]/deathMessageWithOrigin@#", "h": "cc12acf591", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 익어 죽었다."}
+{"k": "DamageTypes#deathCategory[Laser]/deathMessage@#", "h": "3c27eba715", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 레이저에 맞아 죽었다."}
+{"k": "DamageTypes#deathCategory[Laser]/deathMessageWithOrigin@#", "h": "7aab857d70", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 레이저에 맞아 죽었다."}
+{"k": "DamageTypes#deathCategory[Poison]/deathMessage@#", "h": "37f3f3f46b", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 중독되어 죽었다."}
+{"k": "DamageTypes#deathCategory[Poison]/deathMessageWithOrigin@#", "h": "58e08d5f3b", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 중독되어 죽었다."}
+{"k": "DamageTypes#deathCategory[Plasma]/deathMessage@#", "h": "01838dd260", "ko": "=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 플라스마에 타 죽었다."}
+{"k": "DamageTypes#deathCategory[Plasma]/deathMessageWithOrigin@#", "h": "956e0aa70e", "ko": "=target.name|은= =accidental.if:실수로= =responsible.damage.source:withTitles|로= 인해 =reflected.if:피해가 반사되어= 플라스마에 타 죽었다."}
+{"k": "DamageTypes#deathCategory[Slam]/deathMessage@#", "h": "c38072fed1", "ko": "=target.name|은= =attacker.name:single=의 밀어치기로 =intoWalls#totalWalls= 내동댕이쳐져 죽었다."}
+{"k": "DamageTypes#deathCategory[SlamWithWeapon]/deathMessage@#", "h": "852ff4f8d0", "ko": "=target.name|은= =attacker.name:single=의 =weapon.name:single|로= =intoWalls#totalWalls= 내동댕이쳐져 죽었다."}

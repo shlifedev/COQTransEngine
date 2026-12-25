@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<propertyDescriptions Lang="ko" Encoding="utf-8">
+  <propertyDescription Name="Analgesia">
+    <displayName>무통각</displayName>
+  </propertyDescription>
+  <propertyDescription Name="BioScannerEquipped">
+    <displayName>생체 스캔</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ButcheryToolEquipped">
+    <displayName>도축</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CarryBonus">
+    <displayName>소지 무게 한도</displayName>
+  </propertyDescription>
+  <propertyDescription Name="CyberneticsLicenses">
+    <displayName>사이버네틱스 면허 등급</displayName>
+  </propertyDescription>
+  <propertyDescription Name="DisassembleBonus">
+    <displayName>유물 분해</displayName>
+  </propertyDescription>
+  <propertyDescription Name="ForcefieldNullifier">
+    <displayName>역장 무효화</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Horrifying">
+    <displayName>섬뜩한 기운</displayName>
+  </propertyDescription>
+  <propertyDescription Name="InspectorEquipped">
+    <displayName>유물 조사</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationForceShift">
+    <displayName>레벨과 무관한 정신 변이</displayName>
+  </propertyDescription>
+  <propertyDescription Name="MentalMutationShift">
+    <displayName>정신 변이</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationForceShift">
+    <displayName>레벨과 무관한 신체 변이</displayName>
+  </propertyDescription>
+  <propertyDescription Name="PhysicalMutationShift">
+    <displayName>신체 변이</displayName>
+  </propertyDescription>
+  <propertyDescription Name="Serene">
+    <displayName>명상의 평온</displayName>
+  </propertyDescription>
+  <propertyDescription Name="StructureScannerEquipped">
+    <displayName>구조물 스캔</displayName>
+  </propertyDescription>
+  <propertyDescription Name="TechScannerEquipped">
+    <displayName>기술 스캔</displayName>
+  </propertyDescription>
+</propertyDescriptions>

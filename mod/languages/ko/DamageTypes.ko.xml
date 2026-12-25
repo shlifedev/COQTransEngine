@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<damageTypes Lang="ko" Encoding="utf-8">
+  <damage Name="AcidEating">
+    <message>=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!</message>
+  </damage>
+  <damage Name="AcidGas">
+    <message>=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{G|산}}에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="AcidTrap">
+    <message>=target.name|이= 산성 연무에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= 산성 연무에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="AcidWeapon">
+    <message>=target.name|이= =amount=의 산성 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.name's.item#source=에 =amount=의 산성 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격에 =amount=의 산성 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="AshPoison">
+    <message>=target.name|이= {{W|숨 막히는 재}}에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 {{W|숨 막히는 재}}에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="Burning">
+    <message>=target.name|이= 불에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name|이= 일으킨 불에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="ColdWeapon">
+    <message>=target.name|이= =amount=의 냉기 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.name's.item#source=에 =amount=의 냉기 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격에 =amount=의 냉기 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="CosmicWeapon">
+    <message>=target.name|이= =amount=의 우주 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.name's.item#source=에 =amount=의 우주 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격에 =amount=의 우주 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="DefoliantGas">
+    <message>=target.name|이= {{y|고엽제}}에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{y|고엽제}}에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="Disintegration">
+    <message>=target.name|이= 붕괴로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 붕괴로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="ElectricWeapon">
+    <message>=target.name|이= =amount=의 전기 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.its.item#source|로= =amount=의 전기 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격으로 =amount=의 전기 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Falling">
+    <message>=target.name|이= 추락해 =amount=의 피해를 입었다.</message>
+  </damage>
+  <damage Name="FireTrap">
+    <message>=target.name|이= {{fiery|화염 줄기}}에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{fiery|화염 줄기}}에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="FreezingRay">
+    <message>=target.name|이= 빙결 효과로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 빙결 효과로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="FungicideGas">
+    <message>=target.name|이= {{y|살균제}}로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{y|살균제}}로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="GasAsh">
+    <message>=target.name|이= {{W|숨 막히는 재}}로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 {{W|숨 막히는 재}}로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="GasCryo">
+    <message>=target.name|이= {{icy|극저온 안개}}로 =amount=의 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= {{icy|극저온 안개}}로 =amount=의 피해를 입었다.</messageWithOrigin>
+  </damage>
+  <damage Name="GasPoison">
+    <message>=target.name|이= {{g|독}}으로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 {{g|독}}으로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="GeomagneticDisc">
+    <message>=target.name|이= =amount=의 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.its.item#source|로= =amount=의 피해를 입었다.</messageWithOrigin>
+  </damage>
+  <damage Name="HeatWeapon">
+    <message>=target.name|이= =amount=의 열 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.its.item#source|로= =amount=의 열 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격으로 =amount=의 열 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="LifeDrain">
+    <message>=target.name|이= =amount=의 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 생명력 흡수로 =amount=의 피해를 입었다.</messageWithOrigin>
+  </damage>
+  <damage Name="LightManipulation">
+    <message>=target.name|이= 레이저 광선에 =amount=의 피해를 입었다! =penetrations.penetrations=</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 레이저 광선에 =amount=의 피해를 입었다! =penetrations.penetrations=</messageWithOrigin>
+  </damage>
+  <damage Name="NormalityGas">
+    <message>=target.name|이= {{y|정상성 가스}}로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{y|정상성 가스}}로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="PistonPress">
+    <message>=target.name|이= 기계 압착기에 짓눌려 =amount=의 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= 기계 압착기에 짓눌려 =amount=의 피해를 입었다.</messageWithOrigin>
+  </damage>
+  <damage Name="Plasma">
+    <message>=target.name|이= {{W|플라스마}}로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= {{W|플라스마}}로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="Quills">
+    <message>=target.name|이= {{W|=quillsName=}}에 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 {{W|=quillsName=}}에 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="ShieldSlam">
+    <message>=target.name|이= 방패 치기로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= 방패 치기로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="Sheyd_Claw">
+    <message>=target.name|이= =amount=의 암영 꿈 참격 레이저 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.its.item#source|로= =amount=의 암영 꿈 참격 레이저 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격으로 =amount=의 암영 꿈 참격 레이저 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <damage Name="Slam">
+    <message>=target.name|이= 밀어치기로 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =origin.name=의 밀어치기로 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="SlamWalls">
+    <message>=target.name|이= =intoWalls#totalWalls= 내동댕이쳐져 =amount=의 피해를 입었다!</message>
+    <messageWithOrigin>=target.name|이= =intoWalls#totalWalls= 내동댕이쳐져 =amount=의 피해를 입었다!</messageWithOrigin>
+  </damage>
+  <damage Name="UmbralWeapon">
+    <message>=target.name|이= =amount=의 암영 피해를 입었다.</message>
+    <messageWithOrigin>=target.name|이= =origin.its.item#source|로= =amount=의 암영 피해를 입었다.</messageWithOrigin>
+    <terseMessageWithOrigin>=target.name|이= =origin.name=의 공격으로 =amount=의 암영 피해를 입었다.</terseMessageWithOrigin>
+  </damage>
+  <deathCategory Name="Default">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 목숨을 잃었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 목숨을 잃었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Acid">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 녹아 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 녹아 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Asphyxiation">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 질식해 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 질식해 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Cold">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 얼어 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 얼어 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Disintegration">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 산산이 붕괴했다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 산산이 붕괴했다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Drain">
+    <deathMessage>=target.name=의 생명력이 =reflected.if:반사 피해로= 남김없이 고갈되었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 생명력을 남김없이 빼앗겼다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Electric">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 감전되어 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 감전되어 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Falling">
+    <deathMessage>=target.name|은= 높은 곳에서 추락했다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =origin.name= 아래로 추락했다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Heat">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 불타 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 불타 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="HeatNoBurn">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 익어 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 익어 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Laser">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 레이저에 맞아 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 레이저에 맞아 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Poison">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 중독되어 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 중독되어 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Plasma">
+    <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 플라스마에 타 죽었다.</deathMessage>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:withTitles|로= 인해 =reflected.if:피해가 반사되어= 플라스마에 타 죽었다.</deathMessageWithOrigin>
+  </deathCategory>
+  <deathCategory Name="Slam">
+    <deathMessage>=target.name|은= =attacker.name:single=의 밀어치기로 =intoWalls#totalWalls= 내동댕이쳐져 죽었다.</deathMessage>
+  </deathCategory>
+  <deathCategory Name="SlamWithWeapon">
+    <deathMessage>=target.name|은= =attacker.name:single=의 =weapon.name:single|로= =intoWalls#totalWalls= 내동댕이쳐져 죽었다.</deathMessage>
+  </deathCategory>
+</damageTypes>

@@ -1,0 +1,180 @@
+{"k": "Data#object[BaseUnknown]/part[Render]@DisplayName", "h": "50d6e449ba", "ko": "기묘한 유물"}
+{"k": "Data#object[BaseUnknown]/part[Description]@Short", "h": "3cedfae8d9", "ko": "수수께끼 같은 장치에 먼지가 뽀얗게 앉아 있다."}
+{"k": "Data#object[UnknownGigantic]/part[Description]@Short", "h": "1c25c4beca", "ko": "거대한 장치에 먼지가 뽀얗게 앉아 있다."}
+{"k": "Data#object[UnknownGigantic]/part[SizeAdjective]@Adjective", "h": "176177cf7f", "ko": "거대한"}
+{"k": "Data#object[UnknownOddTrinket]/part[Render]@DisplayName", "h": "c68ccf01f5", "ko": "기이한 장신구"}
+{"k": "Data#object[UnknownOddTrinket]/part[Description]@Short", "h": "baeda2da63", "ko": "작은 골동품의 테두리에서 빛이 반짝인다."}
+{"k": "Data#object[UnknownStrangeTubes]/part[Render]@DisplayName", "h": "a226dfee33", "ko": "이상한 관들"}
+{"k": "Data#object[UnknownStrangeTubes]/part[Description]@Short", "h": "04c0d30d01", "ko": "용도를 알 수 없는 관들이 용접된 이음새마다 사방으로 뻗어 있다."}
+{"k": "Data#object[UnknownStrangeFurniture]/part[Render]@DisplayName", "h": "16edbf6db6", "ko": "이상한 가구"}
+{"k": "Data#object[UnknownStrangeFurniture]/part[Description]@Short", "h": "cd542f1fb2", "ko": "무슨 용도인지 알 수 없는 앉는 물건 위로 먼지와 빗긴 빛이 내려앉는다."}
+{"k": "Data#object[UnknownStrangeFurniture]/xtagGrammar@adjunctNoun", "h": "c3499c2729", "ko": "예시"}
+{"k": "Data#object[UnknownBizarreContraption]/part[Render]@DisplayName", "h": "3759b88da8", "ko": "괴상한 장치"}
+{"k": "Data#object[UnknownBizarreContraption]/part[Description]@Short", "h": "26090a5b50", "ko": "정체를 알 수 없는 기계 위로 둥근 손잡이와 리벳이 어지럽게 박혀 있다."}
+{"k": "Data#object[UnknownMed]/part[Render]@DisplayName", "h": "0ae2f41c62", "ko": "관"}
+{"k": "Data#object[UnknownMed]/part[Description]@Short", "h": "59d8b62fcd", "ko": "유리관 속을 기이한 물질이 채우고 있다."}
+{"k": "Data#object[UnknownMed]/part[SizeAdjective]@Adjective", "h": "89f6229a11", "ko": "작은"}
+{"k": "Data#object[UnknownStrangeMeat]/part[Render]@DisplayName", "h": "4daf84b7f7", "ko": "이상한 고깃덩어리"}
+{"k": "Data#object[UnknownStrangeMeat]/part[Description]@Short", "h": "68c8fa7ee5", "ko": "정체 모를 장기가 생의 절박함을 담아 가냘프게 운다."}
+{"k": "Data#object[UnknownStrangePlant]/part[Render]@DisplayName", "h": "b31a75a8ae", "ko": "이상한 식물"}
+{"k": "Data#object[UnknownStrangePlant]/part[Description]@Short", "h": "2221a73ff5", "ko": "잎집에 싸인 낯선 푸른 덩굴손이 제 몸을 휘감고 있다."}
+{"k": "Data#object[UnknownPistol]/part[Render]@DisplayName", "h": "1831eb9c72", "ko": "권총"}
+{"k": "Data#object[UnknownPistol]/part[Description]@Short", "h": "a42485d0c8", "ko": "정체 모를 총의 짧은 총열 위로 흠집이 가로질러 있다."}
+{"k": "Data#object[UnknownRifle]/part[Render]@DisplayName", "h": "efade50ee3", "ko": "소총"}
+{"k": "Data#object[UnknownRifle]/part[Description]@Short", "h": "02aeaf943d", "ko": "정체 모를 총의 긴 총열 위로 흠집이 가로질러 있다."}
+{"k": "Data#object[UnknownCannon]/part[Render]@DisplayName", "h": "8de5f29877", "ko": "대포"}
+{"k": "Data#object[UnknownCannon]/part[Description]@Short", "h": "3216a5313d", "ko": "그을음 자국이 가늠쇠를 검게 물들이며 거대한 포신을 따라 길게 뻗어 있다."}
+{"k": "Data#object[UnknownBow]/part[Render]@DisplayName", "h": "fa5bd38090", "ko": "활"}
+{"k": "Data#object[UnknownBow]/part[Description]@Short", "h": "c4cd789031", "ko": "팽팽한 철사가 정체 모를 활의 양쪽 활고자를 잇고 있다."}
+{"k": "Data#object[UnknownGrenade]/part[Render]@DisplayName", "h": "d40db3767d", "ko": "수류탄"}
+{"k": "Data#object[UnknownGrenade]/part[Description]@Short", "h": "4538ac0173", "ko": "폭발을 담은 통이 해독할 수 없는 금속에 싸여 있다."}
+{"k": "Data#object[UnknownClub]/part[Render]@DisplayName", "h": "e9933e8a75", "ko": "몽둥이"}
+{"k": "Data#object[UnknownClub]/part[Description]@Short", "h": "e573b4c6e6", "ko": "녹아 붙은 덩어리가 때리기 좋은 막대를 이루고 있다."}
+{"k": "Data#object[UnknownKnife]/part[Render]@DisplayName", "h": "6e32618ee3", "ko": "칼"}
+{"k": "Data#object[UnknownKnife]/part[Description]@Short", "h": "ba544a60ab", "ko": "이상한 자루 끝에 날카로운 날이 서 있다."}
+{"k": "Data#object[UnknownSword]/part[Render]@DisplayName", "h": "10b0b9bccb", "ko": "검"}
+{"k": "Data#object[UnknownSword]/part[Description]@Short", "h": "e0219f3d7d", "ko": "상당한 길이의 칼날이 이상한 자루를 꿰뚫고 있다."}
+{"k": "Data#object[UnknownAxe]/part[Render]@DisplayName", "h": "237b501739", "ko": "도끼"}
+{"k": "Data#object[UnknownAxe]/part[Description]@Short", "h": "dcdbf1f15d", "ko": "손때 묻은 자루 끝에 날이 걸려 있다."}
+{"k": "Data#object[UnknownShield]/part[Render]@DisplayName", "h": "733aa03fdd", "ko": "방패"}
+{"k": "Data#object[UnknownShield]/part[Description]@Short", "h": "ea953c502f", "ko": "단단한 표면 재질로 된 굽은 방판에 용접된 손잡이가 달려 있다."}
+{"k": "Data#object[UnknownArmor]/part[Render]@DisplayName", "h": "e3aa3ff7e2", "ko": "방어구"}
+{"k": "Data#object[UnknownArmor]/part[Description]@Short", "h": "59213f214e", "ko": "출처를 알 수 없는 흉갑이 몸의 상당 부분을 감싸 보호한다."}
+{"k": "Data#object[UnknownHelmet]/part[Render]@DisplayName", "h": "749440ec6a", "ko": "투구"}
+{"k": "Data#object[UnknownHelmet]/part[Description]@Short", "h": "c52f2f5e20", "ko": "알 수 없는 용도로 만든 머리쓰개다."}
+{"k": "Data#object[UnknownMask]/part[Render]@DisplayName", "h": "9d4cca1595", "ko": "가면"}
+{"k": "Data#object[UnknownMask]/part[Description]@Short", "h": "fa5e0d22c9", "ko": "알 수 없는 의도로 모양을 잡고 꿰맨 거짓 얼굴이다."}
+{"k": "Data#object[UnknownGoggles]/part[Render]@DisplayName", "h": "56ecce0f45", "ko": "고글"}
+{"k": "Data#object[UnknownGoggles]/part[Description]@Short", "h": "656480bc38", "ko": "둥근 투시경이 끈에 매여 있다."}
+{"k": "Data#object[UnknownGoggles]/xtagGrammar@adjunctNoun", "h": "20166cc53d", "ko": "쌍"}
+{"k": "Data#object[UnknownGloves]/part[Render]@DisplayName", "h": "33ac0350c3", "ko": "장갑"}
+{"k": "Data#object[UnknownGloves]/part[Description]@Short", "h": "da0074fc50", "ko": "기묘한 손싸개는 웬만한 손목과 손가락에 맞는다."}
+{"k": "Data#object[UnknownGloves]/xtagGrammar@adjunctNoun", "h": "20166cc53d", "ko": "켤레"}
+{"k": "Data#object[UnknownJewelry]/part[Render]@DisplayName", "h": "101dfc9d14", "ko": "장신구"}
+{"k": "Data#object[UnknownJewelry]/part[Description]@Short", "h": "b4db5fe7f4", "ko": "둥근 고리 목걸이가 의도치 않은 눈길 앞에서 번뜩인다."}
+{"k": "Data#object[UnknownJewelry]/xtagGrammar@adjunctNoun", "h": "b0a94b3de0", "ko": "점"}
+{"k": "Data#object[UnknownCloak]/part[Render]@DisplayName", "h": "0e0e0d9d05", "ko": "망토"}
+{"k": "Data#object[UnknownCloak]/part[Description]@Short", "h": "ad3b80c02d", "ko": "어떤 천을 알 수 없는 용도로 기워 놓았다."}
+{"k": "Data#object[UnknownBackpack]/part[Render]@DisplayName", "h": "d49f2e7607", "ko": "배낭"}
+{"k": "Data#object[UnknownBackpack]/part[Description]@Short", "h": "bc9ccec988", "ko": "무언가를 메고 다니기 위해 끈을 달아 기운 자루다."}
+{"k": "Data#object[UnknownBoots]/part[Render]@DisplayName", "h": "bb6edd2521", "ko": "장화"}
+{"k": "Data#object[UnknownBoots]/part[Description]@Short", "h": "4c1917bd64", "ko": "오랜 세월의 흠집이 신발 겉면을 가로지른다."}
+{"k": "Data#object[UnknownBoots]/xtagGrammar@adjunctNoun", "h": "20166cc53d", "ko": "켤레"}
+{"k": "Data#object[UnknownBottle]/part[Render]@DisplayName", "h": "afcac3549c", "ko": "병"}
+{"k": "Data#object[UnknownBottle]/part[Description]@Short", "h": "566278a02b", "ko": "정교하면서도 기이한 만듦새의 용기다."}
+{"k": "Data#object[UnknownDataDisk]/part[Render]@DisplayName", "h": "afb30abe49", "ko": "데이터 디스크"}
+{"k": "Data#object[UnknownDataDisk]/part[Description]@Short", "h": "c5188cc161", "ko": "네모난 관 속에서 비트가 깨어날 때까지 잠들어 있다."}
+{"k": "Data#object[UnknownTool]/part[Render]@DisplayName", "h": "1937c4c28f", "ko": "도구"}
+{"k": "Data#object[UnknownTool]/part[Description]@Short", "h": "3cddcfcf4a", "ko": "기묘한 부품이 한데 모여 일종의 도구를 이룬다."}
+{"k": "Data#object[UnknownEmptyMed]/part[Render]@DisplayName", "h": "0ae2f41c62", "ko": "튜브"}
+{"k": "Data#object[UnknownEmptyMed]/part[Description]@Short", "h": "82d9359483", "ko": "텅 빈 공기가 유리 통로에 압력을 가한다."}
+{"k": "Data#object[UnknownSmallMilkyTube]/part[Render]@DisplayName", "h": "371f3fc529", "ko": "{{Y|우윳빛}} 튜브"}
+{"k": "Data#object[UnknownSmallSmokeyTube]/part[Render]@DisplayName", "h": "035401b4bd", "ko": "{{K|연기빛}} 튜브"}
+{"k": "Data#object[UnknownSmallRoseyTube]/part[Render]@DisplayName", "h": "15c1244d18", "ko": "{{R|장밋빛}} 튜브"}
+{"k": "Data#object[UnknownSmallTurquoiseTube]/part[Render]@DisplayName", "h": "8e85b7de05", "ko": "{{C|청록빛}} 튜브"}
+{"k": "Data#object[UnknownSmallCobaltTube]/part[Render]@DisplayName", "h": "d80de1f8cb", "ko": "{{b|코발트}} 튜브"}
+{"k": "Data#object[UnknownSmallMossyTube]/part[Render]@DisplayName", "h": "0d77305e66", "ko": "{{g|이끼빛}} 튜브"}
+{"k": "Data#object[UnknownSmallGoldFleckedTube]/part[Render]@DisplayName", "h": "d8cd7c0959", "ko": "{{W|금점 박힌}} 튜브"}
+{"k": "Data#object[UnknownSmallMuddyTube]/part[Render]@DisplayName", "h": "7d8185acba", "ko": "{{w|흙빛}} 튜브"}
+{"k": "Data#object[UnknownSmallVioletTube]/part[Render]@DisplayName", "h": "81515fc1a4", "ko": "{{m|보랏빛}} 튜브"}
+{"k": "Data#object[UnknownSmallPlatinumTube]/part[Render]@DisplayName", "h": "d212ccdd0b", "ko": "{{y|백금}} 튜브"}
+{"k": "Data#object[ProceduralCookingIngredient_artifacts]/tag[Description]@Value", "h": "18f4bee6d1", "ko": "유물 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_thirst]/tag[Description]@Value", "h": "38306ce546", "ko": "물과 갈증 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_secrets]/tag[Description]@Value", "h": "2ace1e0576", "ko": "비밀 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_darkness]/tag[Description]@Value", "h": "2ec5328386", "ko": "어둠 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_armor]/tag[Description]@Value", "h": "cbb3aa7425", "ko": "방어구 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_plantMinor]/tag[Description]@Value", "h": "917ea7f74e", "ko": "단순 식물 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_plantHighTier]/tag[Description]@Value", "h": "229ed0372a", "ko": "강력한 식물 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_electric]/tag[Description]@Value", "h": "7d31ec211d", "ko": "전기 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_cold]/tag[Description]@Value", "h": "b1fbba12a9", "ko": "냉기 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_heat]/tag[Description]@Value", "h": "5e9ad30f64", "ko": "열과 화염 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_love]/tag[Description]@Value", "h": "fe890a52c6", "ko": "사랑과 충성 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_teleport]/tag[Description]@Value", "h": "6a0a3e275a", "ko": "순간이동 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_regenLowtier]/tag[Description]@Value", "h": "45d92c91aa", "ko": "재생과 치유 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_regenHightier]/tag[Description]@Value", "h": "b18c5b5215", "ko": "강력한 재생과 치유 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_medicinal]/tag[Description]@Value", "h": "50166e6c10", "ko": "질병 예방과 치료 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_acid]/tag[Description]@Value", "h": "30eff8af25", "ko": "산성 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_fungus]/tag[Description]@Value", "h": "971661a767", "ko": "균류 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_phase]/tag[Description]@Value", "h": "2079f20144", "ko": "위상 전환 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_HP]/tag[Description]@Value", "h": "1cc60577b5", "ko": "HP 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_reflectHighTier]/tag[Description]@Value", "h": "6374a400d4", "ko": "강력한 피해 반사 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_reflect]/tag[Description]@Value", "h": "21ee28259c", "ko": "피해 반사 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_willpower]/tag[Description]@Value", "h": "227b9e73b5", "ko": "단순 의지 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_strength]/tag[Description]@Value", "h": "9330f628c6", "ko": "힘 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_burrowing]/tag[Description]@Value", "h": "661745aba1", "ko": "굴착 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_agility]/tag[Description]@Value", "h": "f67798a5af", "ko": "민첩 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_fear]/tag[Description]@Value", "h": "a4c54725ec", "ko": "공포 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_fireBreath]/tag[Description]@Value", "h": "1a4e91e45c", "ko": "화염 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderFireBreath]/tag[Description]@Value", "h": "0a5f37e212", "ko": "강력한 화염 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_iceBreath]/tag[Description]@Value", "h": "fcab876494", "ko": "얼음 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderIceBreath]/tag[Description]@Value", "h": "9f50c70904", "ko": "강력한 얼음 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_corrosiveGasBreath]/tag[Description]@Value", "h": "b8c99c9679", "ko": "부식성 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderCorrosiveGasBreath]/tag[Description]@Value", "h": "5719431a86", "ko": "강력한 부식성 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_sleepGasBreath]/tag[Description]@Value", "h": "e9004cbc4c", "ko": "수면 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderSleepGasBreath]/tag[Description]@Value", "h": "eb8a6d3cfb", "ko": "강력한 수면 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_normalityGasBreath]/tag[Description]@Value", "h": "c556e9f3ef", "ko": "정상성 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderNormalityGasBreath]/tag[Description]@Value", "h": "7af181b3bf", "ko": "강력한 정상성 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_poisonGasBreath]/tag[Description]@Value", "h": "8fc72d2b5d", "ko": "독가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderPoisonGasBreath]/tag[Description]@Value", "h": "0377a42835", "ko": "강력한 독가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_stunGasBreath]/tag[Description]@Value", "h": "c13373bb49", "ko": "기절 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderStunGasBreath]/tag[Description]@Value", "h": "94087ae30d", "ko": "강력한 기절 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_confusionGasBreath]/tag[Description]@Value", "h": "4e4be41f41", "ko": "혼란 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_elderConfusionGasBreath]/tag[Description]@Value", "h": "dce6c02d22", "ko": "강력한 혼란 가스 숨결"}
+{"k": "Data#object[ProceduralCookingIngredient_starch]/tag[Description]@Value", "h": "e1b4a10bcc", "ko": "특수 신속 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_lignin]/tag[Description]@Value", "h": "b5e1329aa2", "ko": "특수 재생 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_quicknessMinor]/tag[Description]@Value", "h": "a10639e788", "ko": "단순 신속 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_density]/tag[Description]@Value", "h": "ea5f3302e1", "ko": "불안정한 밀도 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_attributes]/tag[Description]@Value", "h": "f123d02f3a", "ko": "불확실한 능력치 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_slimeSpitting]/tag[Description]@Value", "h": "0c56205498", "ko": "점액 뱉기"}
+{"k": "Data#object[ProceduralCookingIngredient_regenLowtierMinor]/tag[Description]@Value", "h": "f334f28462", "ko": "간단한 재생 및 치유 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_coldMinor]/tag[Description]@Value", "h": "5047d38ddd", "ko": "간단한 냉기 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_heatMinor]/tag[Description]@Value", "h": "dbbf5f9a2b", "ko": "간단한 열 및 화염 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_medicinalMinor]/tag[Description]@Value", "h": "9841eba169", "ko": "간단한 질병 예방 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_acidMinor]/tag[Description]@Value", "h": "9bc4119e50", "ko": "간단한 산성 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_tastyMinor]/tag[Description]@Value", "h": "c6a3f77f6c", "ko": "간단한 맛 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_cloningMinor]/tag[Description]@Value", "h": "ae4ccc0bfe", "ko": "간단한 복제"}
+{"k": "Data#object[ProceduralCookingIngredient_stabilityMinor]/tag[Description]@Value", "h": "22d02182e2", "ko": "간단한 안정 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_selfPoison]/tag[Description]@Value", "h": "8dc292582a", "ko": "자가 중독"}
+{"k": "Data#object[ProceduralCookingIngredient_selfGlotrot]/tag[Description]@Value", "h": "7c9a998e5b", "ko": "자가 감염"}
+{"k": "Data#object[ProceduralCookingIngredient_rubberLowTier]/tag[Description]@Value", "h": "427a78d0b9", "ko": "고무 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_rubberHighTier]/tag[Description]@Value", "h": "d15584efdc", "ko": "강력한 고무 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_tongue]/tag[Description]@Value", "h": "d49f99de41", "ko": "혀 계열"}
+{"k": "Data#object[ProceduralCookingIngredient_dissociation]/tag[Description]@Value", "h": "a1f138c6bf", "ko": "해리성"}
+{"k": "Data#object[ProceduralCookingIngredient_random]/tag[Description]@Value", "h": "a415ab5cc1", "ko": "무작위"}
+{"k": "Data#object[ProceduralCookingIngredient_randomHighTier]/tag[Description]@Value", "h": "08543a729e", "ko": "무작위, 대체로 강력한"}
+{"k": "Data#object[ProceduralCookingIngredient_ego]/tag[Description]@Value", "h": "425d5a02af", "ko": "자아 계열"}
+{"k": "Data#object[Data_Asterisk_Joppa]/tag[DisplayName]@Value", "h": "efb1cc69cd", "ko": "조파"}
+{"k": "Data#object[Data_Asterisk_GritGate]/tag[DisplayName]@Value", "h": "de3fc63254", "ko": "그릿 게이트"}
+{"k": "Data#object[Data_Asterisk_Kyakukya]/tag[DisplayName]@Value", "h": "b0cde2512b", "ko": "캬쿠캬"}
+{"k": "Data#object[Data_Asterisk_Ezra]/tag[DisplayName]@Value", "h": "6af422b240", "ko": "에즈라"}
+{"k": "Data#object[Data_Asterisk_YdFreehold]/tag[DisplayName]@Value", "h": "e02ee0e250", "ko": "이드 자유령"}
+{"k": "Data#object[Data_Asterisk_SixDayStilt]/tag[DisplayName]@Value", "h": "18e7e5c642", "ko": "엿새 장대"}
+{"k": "Data#object[Data_Asterisk_Mopango]/tag[DisplayName]@Value", "h": "95a9d17921", "ko": "모팡고"}
+{"k": "Data#object[Data_Asterisk_Pariahs]/tag[DisplayName]@Value", "h": "ac7ce51a5f", "ko": "외톨이"}
+{"k": "Data#object[BitType_1_r_Data]/tag[DisplayName]@Value", "h": "14d59438a5", "ko": "{{r|위상 동력 장치}}"}
+{"k": "Data#object[BitType_2_g_Data]/tag[DisplayName]@Value", "h": "d8fddf9d38", "ko": "{{g|흠 없는 수정}}"}
+{"k": "Data#object[BitType_3_b_Data]/tag[DisplayName]@Value", "h": "9e09ffceb7", "ko": "{{b|순수 합금}}"}
+{"k": "Data#object[BitType_4_c_Data]/tag[DisplayName]@Value", "h": "70eb317698", "ko": "{{c|온전한 전자 부품}}"}
+{"k": "Data#object[BitType_5_K_Data]/tag[DisplayName]@Value", "h": "0c8ebb9293", "ko": "{{K|나노 소재}}"}
+{"k": "Data#object[BitType_6_W_Data]/tag[DisplayName]@Value", "h": "651da0757a", "ko": "{{W|광자 소자}}"}
+{"k": "Data#object[BitType_7_Y_Data]/tag[DisplayName]@Value", "h": "05e5f6df49", "ko": "{{Y|AI 마이크로컨트롤러}}"}
+{"k": "Data#object[BitType_8_M_Data]/tag[DisplayName]@Value", "h": "43491cb353", "ko": "{{M|메타수정}}"}
+{"k": "Data#object[Data_Asterisk_SpiceVillage]/tag[Postfix]@Value", "h": "0aab25ad8d", "ko": "=spice.entity:sacredThing:짝짓기|이름=에 바치는 도상이 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_Joppa]/tag[Postfix]@Value", "h": "000e9e6788", "ko": "각 뾰족한 끝을 따라 기어오르는 물덩굴이 부조로 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_GritGate]/tag[Postfix]@Value", "h": "0f0b3da8c4", "ko": "설계도와 회로를 연상시키는 각진 선이 양각되어 있다."}
+{"k": "Data#object[Data_Asterisk_BeyLah]/tag[DisplayName]@Value", "h": "5ece2a414e", "ko": "베이 라"}
+{"k": "Data#object[Data_Asterisk_BeyLah]/tag[Postfix]@Value", "h": "f914235cde", "ko": "각 살에서 중심으로 이어지는 사슴 발굽 자국이 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_Kyakukya]/tag[Postfix]@Value", "h": "892703677d", "ko": "온면에 작은 버섯이 가늘게 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_Ezra]/tag[Postfix]@Value", "h": "c2ccacdd48", "ko": "여러 종류의 무사가 부조로 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_YdFreehold]/tag[Postfix]@Value", "h": "cea7cfcb00", "ko": "각 살에서 중심을 향해 뛰어오르는 스바르딤의 형상이 부조로 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_SixDayStilt]/tag[Postfix]@Value", "h": "ae092d15e7", "ko": "각 살마다 손을 내민 설교자가 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_Mopango]/tag[Postfix]@Value", "h": "88e73cc9a3", "ko": "각 살을 따라 별빛 무늬가, 중심 둘레에는 둥근 원환이 양각되어 있다."}
+{"k": "Data#object[Data_Asterisk_Pariahs]/tag[Postfix]@Value", "h": "20429c811e", "ko": "구불구불한 길과 그 위를 홀로 걷는 외로운 형상이 새겨져 있다."}
+{"k": "Data#object[Data_Asterisk_Chavvah]/tag[DisplayName]@Value", "h": "ac149a0e59", "ko": "하바"}
+{"k": "Data#object[Data_Asterisk_Chavvah]/tag[Postfix]@Value", "h": "75bf04d89b", "ko": "각 살을 휘감은 결정질 뿌리가 새겨져 있다."}
+{"k": "Data#object[UnknownStrangeFurniture]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Data#object[UnknownArmor]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Data#object[BitType_0_R_Data]/tag[DisplayName]@Value", "h": "bf4a7fc6ad", "ko": "{{R|폐동력 장치}}"}
+{"k": "Data#object[BitType_0_G_Data]/tag[DisplayName]@Value", "h": "2f40873db9", "ko": "{{G|수정 조각}}"}
+{"k": "Data#object[BitType_0_B_Data]/tag[DisplayName]@Value", "h": "91e16660b4", "ko": "{{B|고철}}"}
+{"k": "Data#object[BitType_0_C_Data]/tag[DisplayName]@Value", "h": "195024da15", "ko": "{{C|폐전자 부품}}"}

@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<commands Encoding="utf-8" Lang="ko">
+
+  
+  <command ID="CmdMoveNW" DisplayText="북서쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveN" DisplayText="북쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveNE" DisplayText="북동쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveW" DisplayText="서쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveE" DisplayText="동쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveSW" DisplayText="남서쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveS" DisplayText="남쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveSE" DisplayText="남동쪽으로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveU" DisplayText="위로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveD" DisplayText="아래로 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdMoveTo" DisplayText="지정한 칸으로 이동" Category="기본 이동 / 공격">
+    </command>
+  
+  <command ID="CmdAttackNW" DisplayText="북서쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackN" DisplayText="북쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackNE" DisplayText="북동쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackW" DisplayText="서쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackE" DisplayText="동쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackSW" DisplayText="남서쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackS" DisplayText="남쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackSE" DisplayText="남동쪽으로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackU" DisplayText="위로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackD" DisplayText="아래로 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackDirection" DisplayText="방향을 정해 강제 공격" Category="기본 이동 / 공격">
+    </command>
+  <command ID="CmdAttackCell" DisplayText="강제 공격할 칸 선택" Category="기본 이동 / 공격">
+    </command>
+
+
+  <command ID="IndicateDirection" DisplayText="방향 지정 " Category="기본 이동 / 공격">
+    </command>
+  <command ID="IndicateDirection/up" DisplayText="북쪽 지정" Category="기본 이동 / 공격">
+  </command>
+  <command ID="IndicateDirection/down" DisplayText="남쪽 지정" Category="기본 이동 / 공격">
+  </command>
+  <command ID="IndicateDirection/left" DisplayText="서쪽 지정" Category="기본 이동 / 공격">
+  </command>
+  <command ID="IndicateDirection/right" DisplayText="동쪽 지정" Category="기본 이동 / 공격">
+  </command>
+
+  <command ID="Take A Step" DisplayText="방향 지정 후 한 걸음 이동" Category="기본 이동 / 공격">
+    </command>
+  <command ID="ForceAttack" DisplayText="방향 지정 후 강제 공격" Category="기본 이동 / 공격">
+    </command>  
+  
+  
+  <command ID="Accept" DisplayText="확인" Category="메뉴">
+    </command>
+  <command ID="Cancel" DisplayText="취소" Category="메뉴">
+    </command>
+  
+  <command ID="UI:Navigate" DisplayText="이동" Category="메뉴">
+    </command>
+  <command ID="UI:Navigate/up" DisplayText="위로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:Navigate/down" DisplayText="아래로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:Navigate/left" DisplayText="왼쪽으로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:Navigate/right" DisplayText="오른쪽으로 이동" Category="메뉴">
+    </command>
+
+  <command ID="UI:DetailsNavigate" DisplayText="상세 정보 이동" Category="메뉴">
+    </command>
+  <command ID="UI:DetailsNavigate/up" DisplayText="상세 정보 위로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:DetailsNavigate/down" DisplayText="상세 정보 아래로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:DetailsNavigate/left" DisplayText="상세 정보 왼쪽으로 이동" Category="메뉴">
+    </command>
+  <command ID="UI:DetailsNavigate/right" DisplayText="상세 정보 오른쪽으로 이동" Category="메뉴">
+    </command>
+
+  <command ID="Page Up" DisplayText="페이지 위로" Category="메뉴">
+    </command>
+
+  <command ID="Page Down" DisplayText="페이지 아래로" Category="메뉴">
+    </command>
+
+  <command ID="Page Right" DisplayText="다음 페이지" Category="메뉴">
+    </command>
+  <command ID="Page Left" DisplayText="이전 페이지" Category="메뉴">
+    </command>
+
+  <command ID="Category Right" DisplayText="다음 분류" Category="메뉴">
+    </command>
+  <command ID="Category Left" DisplayText="이전 분류" Category="메뉴">
+    </command>  
+
+  <command ID="CmdInsert" DisplayText="삽입" Category="메뉴">
+    </command>
+  <command ID="CmdDelete" DisplayText="삭제" Category="메뉴">
+    </command>
+  <command ID="V Positive" DisplayText="값 늘리기" Category="메뉴">
+    </command>
+  <command ID="V Negative" DisplayText="값 줄이기" Category="메뉴">
+    </command>
+  <command ID="CmdFilter" DisplayText="필터/검색" Category="메뉴">
+    </command>
+  <command ID="Submit" DisplayText="입력 완료" Category="메뉴">
+    </command>
+
+  <command ID="CmdHelp" DisplayText="도움말" Category="메뉴">
+    </command>
+
+  <command ID="CmdOptions" DisplayText="옵션 보기" Category="메뉴">
+    </command>
+
+  <command ID="Toggle" DisplayText="전환" Category="메뉴">
+    </command>
+
+  
+  <command ID="GamepadAlt" DisplayText="게임패드 보조 키" Category="메뉴">
+    </command>
+  
+  <command ID="Take All" DisplayText="전체 가져오기" Category="메뉴">
+    </command>
+  
+  <command ID="Take Auto" DisplayText="자동 줍기" Category="메뉴">
+    </command>
+
+  <command ID="Store Items" DisplayText="물건 보관" Category="메뉴">
+    </command>
+
+
+  
+  <command ID="CmdUse" DisplayText="사용" Category="모험">
+    </command>
+  <command ID="CmdTalk" DisplayText="대화" Category="모험">
+    </command>
+  <command ID="CmdLook" DisplayText="살펴보기" Category="모험">
+    </command>
+  <command ID="LookDirection" DisplayText="한 방향으로 살펴보기" Category="모험">
+    </command>  
+  <command ID="CmdGet" DisplayText="줍기" Category="모험">
+    </command>
+  <command ID="CmdMoveToPointOfInterest" DisplayText="아는 장소로 이동" Category="모험">
+    </command>
+  <command ID="CmdMoveToEdge" DisplayText="구역 가장자리로 이동" Category="모험">
+    </command>  
+  <command ID="CmdGetFrom" DisplayText="주변 상호작용" Category="모험">
+    </command>
+  <command ID="CmdOpen" DisplayText="열기" Category="모험">
+    </command>
+  <command ID="CmdFire" DisplayText="원거리 무기 발사" Category="모험">
+    </command>
+  <command ID="CmdReload" DisplayText="원거리 무기 재장전" Category="모험">
+    </command>
+  <command ID="CmdReplaceCell" DisplayText="에너지 전지 교체" Category="모험">
+    </command>
+  <command ID="CmdThrow" DisplayText="투척" Category="모험">
+    </command>
+  <command ID="CmdTarget" DisplayText="대상 선택" Category="모험">
+    </command>
+  <command ID="CmdAttackNearest" DisplayText="가장 가까운 적 근접 공격" Category="모험">
+    </command>
+  <command ID="CmdWait" DisplayText="대기 / 불 끄기" Category="모험">
+    </command>
+  <command ID="CmdWait20" DisplayText="20턴 대기" Category="모험">
+    </command>
+  <command ID="CmdWait100" DisplayText="100턴 대기" Category="모험">
+    </command>
+  <command ID="CmdWaitN" DisplayText="지정 턴 수만큼 대기" Category="모험" />
+  <command ID="CmdWaitUntilHealed" DisplayText="회복될 때까지 휴식" Category="모험">
+    </command>
+  <command ID="CmdWaitUntilPartyHealed" DisplayText="일행이 회복될 때까지 휴식" Category="모험">
+  </command>
+  <command ID="CmdWaitUntilMorning" DisplayText="아침까지 휴식" Category="모험" />
+  <command ID="CmdWaitMenu" DisplayText="대기 메뉴 열기" Category="모험">
+    </command>
+  <command ID="CmdMoveMenu" DisplayText="이동 메뉴 열기" Category="모험">
+    </command>
+  <command ID="CmdAutoExplore" DisplayText="자동 탐험" Category="모험">
+    </command>
+  <command ID="CmdWalk" DisplayText="한 방향으로 걷기" Category="모험">
+    </command>
+  <command ID="CmdAutoAttack" DisplayText="자동 근접 공격" Category="모험">
+    </command>
+  <command ID="CmdCompanions" DisplayText="동료와 상호작용" Category="모험">
+    </command>
+  <command ID="CmdStartTrade" DisplayText="대화 중 거래 시작" Category="모험">
+    </command>  
+  <command ID="Highlight" DisplayText="오버레이 / 툴팁 표시" Category="모험">
+    </command>
+  <command ID="LookDirection/up" DisplayText="북쪽 살펴보기" Category="모험">
+  </command>
+  <command ID="LookDirection/down" DisplayText="남쪽 살펴보기" Category="모험">
+  </command>
+  <command ID="LookDirection/left" DisplayText="서쪽 살펴보기" Category="모험">
+  </command>
+  <command ID="LookDirection/right" DisplayText="동쪽 살펴보기" Category="모험">
+  </command>
+  <command ID="Navigate Vertical" DisplayText="북쪽 / 남쪽 이동 (구형 인터페이스에서 메뉴 위 / 아래 이동)" Category="모험" />
+  <command ID="Navigate Horizontal" DisplayText="서쪽 / 동쪽 이동 (구형 인터페이스에서 메뉴 왼쪽 / 오른쪽 이동)" Category="모험" />
+
+
+  
+  <command ID="CmdMoveFarNW" DisplayText="북서쪽 모퉁이로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarN" DisplayText="북쪽 가장자리로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarNE" DisplayText="북동쪽 모퉁이로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarW" DisplayText="서쪽 가장자리로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarE" DisplayText="동쪽 가장자리로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarSW" DisplayText="남서쪽 모퉁이로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarS" DisplayText="남쪽 가장자리로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveFarSE" DisplayText="남동쪽 모퉁이로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdMoveCenter" DisplayText="중앙으로 이동" Category="고급 모험">
+    </command>
+  <command ID="CmdWhereAmI" DisplayText="지도에서 내 위치 강조" Category="고급 모험">
+    </command>
+
+
+  
+  <command ID="CmdMissileWeaponMenu" DisplayText="원거리 무기 메뉴 열기" Category="조준">
+    </command>
+  <command ID="CmdTargetSelf" DisplayText="자신 조준" Category="조준">
+    </command>
+  <command ID="CmdMarkTarget" DisplayText="대상 표시" Category="조준">
+    </command>
+  <command ID="CmdLockUnlock" DisplayText="대상 고정 전환" Category="메뉴">
+    </command>
+  <command ID="CmdAltFire1" DisplayText="보조 원거리 발사 1" Category="조준">
+    </command>
+  <command ID="CmdAltFire2" DisplayText="보조 원거리 발사 2" Category="조준">
+    </command>
+  <command ID="CmdAltFire3" DisplayText="보조 원거리 발사 3" Category="조준">
+    </command>
+  <command ID="CmdAltFire4" DisplayText="보조 원거리 발사 4" Category="조준">
+    </command>
+  <command ID="CmdAltFire5" DisplayText="보조 원거리 발사 5" Category="조준">
+    </command>
+
+
+  
+  
+  <command ID="CmdAbility1" DisplayText="능력 1 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility2" DisplayText="능력 2 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility3" DisplayText="능력 3 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility4" DisplayText="능력 4 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility5" DisplayText="능력 5 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility6" DisplayText="능력 6 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility7" DisplayText="능력 7 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility8" DisplayText="능력 8 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility9" DisplayText="능력 9 사용" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbility10" DisplayText="능력 10 사용" Category="능력 단축 막대">
+    </command>
+
+  <command ID="CmdAbilityBar1" DisplayText="능력 단축 막대 1로 전환" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbilityBar2" DisplayText="능력 단축 막대 2로 전환" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbilityBar3" DisplayText="능력 단축 막대 3으로 전환" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbilityBar4" DisplayText="능력 단축 막대 4로 전환" Category="능력 단축 막대">
+    </command>
+  <command ID="CmdAbilityBar5" DisplayText="능력 단축 막대 5로 전환" Category="능력 단축 막대">
+    </command>  
+  <command ID="Ability Page Up" DisplayText="능력 단축 막대 페이지 위로" Category="능력 단축 막대">
+    </command>
+  <command ID="Ability Page Down" DisplayText="능력 단축 막대 페이지 아래로" Category="능력 단축 막대">
+    </command>
+  <command ID="Next Ability" DisplayText="다음 능력" Category="능력 단축 막대">
+    </command>
+  <command ID="Previous Ability" DisplayText="이전 능력" Category="능력 단축 막대">
+    </command>
+  <command ID="Use Ability" DisplayText="선택한 능력 사용" Category="모험">
+    </command>
+              
+
+  
+  <command ID="CmdAbilities" DisplayText="능력 창 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdInventory" DisplayText="소지품 창 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdEquipment" DisplayText="장비 창 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdSkillsPowers" DisplayText="기술 창 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdCharacter" DisplayText="능력치 창 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdQuests" DisplayText="퀘스트 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdFactions" DisplayText="평판 열기" Category="캐릭터 시트 바로 가기">
+    </command>  
+  <command ID="CmdTinkering" DisplayText="땜질 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdJournal" DisplayText="일지 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdActiveEffects" DisplayText="상태 효과 열기" Category="캐릭터 시트 바로 가기">
+    </command>
+  <command ID="CmdLastStatusPage" DisplayText="캐릭터 시트 최근 페이지 열기" Category="캐릭터 시트 바로 가기" />    
+  <command ID="CmdMessageHistory" DisplayText="메시지 기록 보기" Category="캐릭터 시트 바로 가기" />
+
+
+
+  
+  <command ID="InventoryQuickDrop" DisplayText="소지품: 물건 떨어뜨리기" Category="캐릭터 시트">
+    </command>
+  <command ID="InventoryQuickEat" DisplayText="소지품: 물건 먹기" Category="캐릭터 시트">
+    </command>
+  <command ID="InventoryQuickDrink" DisplayText="소지품: 용기에서 마시기" Category="캐릭터 시트">
+    </command>
+  <command ID="InventoryQuickApply" DisplayText="소지품: 물건 사용하기" Category="캐릭터 시트">
+    </command>
+  <command ID="CmdStatusBuyMutation" DisplayText="능력치 화면: 새 변이 구매" Category="캐릭터 시트">
+    </command>
+  <command ID="CmdStatusShowEffects" DisplayText="능력치 화면: 상태 효과 보기" Category="캐릭터 시트">
+    </command>
+  <command ID="CmdEquipmentToggleSet" DisplayText="장비: 현재 장비 세트에 넣기/빼기" Category="캐릭터 시트">
+    </command>
+  <command ID="CmdEquipmentNewSet" DisplayText="장비: 새 장비 세트 만들기" Category="캐릭터 시트">
+    </command>
+
+
+  
+  <command ID="CmdTradeAdd" DisplayText="물건 하나 추가" Category="거래">
+    </command>
+  <command ID="CmdTradeRemove" DisplayText="물건 하나 빼기" Category="거래">
+    </command>
+  <command ID="CmdTradeAllItems" DisplayText="물건 한 묶음 전체 추가 / 빼기" Category="거래">
+    </command>
+  <command ID="CmdTradeToggleAll" DisplayText="소지품 전체 추가 / 빼기" Category="거래">
+    </command>
+  <command ID="CmdTradeOffer" DisplayText="제안" Category="거래">
+    </command>
+  <command ID="CmdVendorActions" DisplayText="물건과 상호작용" Category="거래">
+    </command>
+  <command ID="CmdVendorLook" DisplayText="물건 살펴보기" Category="거래">
+    </command>
+  <command ID="CmdVendorRead" DisplayText="책 읽기" Category="거래">
+    </command>
+  <command ID="CmdVendorRepair" DisplayText="상인에게 수리 요청" Category="거래">
+    </command>
+  <command ID="CmdVendorRecharge" DisplayText="상인에게 충전 요청" Category="거래">
+    </command>
+  <command ID="CmdVendorExamine" DisplayText="상인에게 감정 요청" Category="거래">
+    </command>
+
+
+  
+  <command ID="CmdChargenRandom" DisplayText="무작위 선택" Category="캐릭터 만들기">
+    </command>
+  <command ID="CmdChargenReset" DisplayText="선택 초기화" Category="캐릭터 만들기">
+    </command>
+  <command ID="CmdChargenItemOptions" DisplayText="선택한 항목의 옵션 고르기" Category="캐릭터 만들기">
+    </command>
+  <command ID="CmdChargenMutationVariant" DisplayText="변이 종류 고르기" Category="캐릭터 만들기">
+    </command>
+  <command ID="CmdDebugQuickstart" DisplayText="빠른 시작 (디버그 옵션 활성화 필요)" Category="캐릭터 만들기" />
+  
+  
+  
+  <command ID="CmdZoomIn" DisplayText="확대" Category="인터페이스">
+    </command>
+  <command ID="CmdZoomOut" DisplayText="축소" Category="인터페이스">
+    </command>
+  <command ID="CmdShowSidebar" DisplayText="사이드바 켜기/끄기" Category="인터페이스">
+    </command>
+  <command ID="CmdShowSidebarMessages" DisplayText="사이드바 모드 전환" Category="인터페이스">
+    </command>
+  <command ID="CmdToggleMessageVerbosity" DisplayText="간결한 메시지 켜기/끄기" Category="인터페이스" />
+
+  
+  
+  <command ID="CmdQuit" DisplayText="나가기" Category="시스템">
+    </command>
+  <command ID="CmdLoad" DisplayText="게임 불러오기" Category="시스템">
+    </command>
+  <command ID="CmdSave" DisplayText="게임 저장" Category="시스템">
+    </command>
+  <command ID="CmdSystemMenu" DisplayText="시스템 메뉴" Category="시스템">
+    </command>  
+
+  
+  <command ID="AdventureMouseContextAction" DisplayText="마우스 스마트 사용" Category="마우스 전용">
+    </command>
+  <command ID="AdventureMouseInteract" DisplayText="마우스 상호작용" Category="마우스 전용">
+    </command>
+  <command ID="AdventureMouseInteractAll" DisplayText="마우스 전체 상호작용" Category="마우스 전용">
+    </command>
+  <command ID="AdventureMouseLook" DisplayText="마우스 살펴보기" Category="마우스 전용">
+    </command>
+  <command ID="AdventureMouseQuickLook" DisplayText="마우스 빠르게 살펴보기" Category="마우스 전용">
+  </command>
+  <command ID="AdventureMouseForceAttack" DisplayText="마우스 강제 공격" Category="마우스 전용">
+    </command>
+  <command ID="AdventureMouseForceMove" DisplayText="마우스 강제 이동" Category="마우스 전용">
+    </command>
+
+  <command ID="AdventureNavMouseLeftClick" DisplayText="마우스 조준 좌클릭" Category="마우스 전용">
+    </command>
+
+  <command ID="AdventureNavMouseRightClick" DisplayText="마우스 조준 우클릭" Category="마우스 전용">
+    </command>
+
+  
+  
+  <command ID="CmdShowReachability" DisplayText="도달 가능 지도 표시" Category="디버그" />
+  <command ID="CmdShowFPS" DisplayText="FPS 표시" Category="디버그" />
+  <command ID="CmdToggleAnimation" DisplayText="애니메이션 켜기/끄기" Category="디버그" />
+  <command ID="CmdShowBrainlog" DisplayText="두뇌 기록 표시" Category="디버그" />
+  <command ID="CmdWish" DisplayText="소원" Category="디버그">
+    </command>
+  <command ID="CmdWishMenu" DisplayText="소원 메뉴" Category="디버그">
+    </command>  
+  <command ID="CmdXP" DisplayText="경험치 250,000 얻기" Category="디버그" />
+  <command ID="CmdExplore" DisplayText="지도 전체 밝히기" Category="디버그" />
+  <command ID="CmdNoclipD" DisplayText="아래로 통과 이동" Category="디버그" />
+  <command ID="CmdNoclipU" DisplayText="위로 통과 이동" Category="디버그" />
+  <command ID="CmdDismemberLimb" DisplayText="사지 절단" Category="디버그" />
+  <command ID="CmdRegenerateLimb" DisplayText="사지 재생" Category="디버그" />   
+
+</commands>

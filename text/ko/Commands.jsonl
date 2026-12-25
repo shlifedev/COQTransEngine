@@ -1,0 +1,404 @@
+{"k": "Commands#command[CmdMoveNW]@DisplayText", "h": "eefb8f118d", "ko": "북서쪽으로 이동"}
+{"k": "Commands#command[CmdMoveNW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveN]@DisplayText", "h": "e82a484696", "ko": "북쪽으로 이동"}
+{"k": "Commands#command[CmdMoveN]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveNE]@DisplayText", "h": "5acb0ae63d", "ko": "북동쪽으로 이동"}
+{"k": "Commands#command[CmdMoveNE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveW]@DisplayText", "h": "f56938c9cd", "ko": "서쪽으로 이동"}
+{"k": "Commands#command[CmdMoveW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveE]@DisplayText", "h": "57dc7f3bf0", "ko": "동쪽으로 이동"}
+{"k": "Commands#command[CmdMoveE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveSW]@DisplayText", "h": "8ad71098fd", "ko": "남서쪽으로 이동"}
+{"k": "Commands#command[CmdMoveSW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveS]@DisplayText", "h": "907d1894c0", "ko": "남쪽으로 이동"}
+{"k": "Commands#command[CmdMoveS]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveSE]@DisplayText", "h": "b33c06eb6a", "ko": "남동쪽으로 이동"}
+{"k": "Commands#command[CmdMoveSE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveU]@DisplayText", "h": "b4f57cd0cd", "ko": "위로 이동"}
+{"k": "Commands#command[CmdMoveU]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveD]@DisplayText", "h": "260ff8ae71", "ko": "아래로 이동"}
+{"k": "Commands#command[CmdMoveD]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdMoveTo]@DisplayText", "h": "19054ea606", "ko": "지정한 칸으로 이동"}
+{"k": "Commands#command[CmdMoveTo]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackNW]@DisplayText", "h": "4ea788aa20", "ko": "북서쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackNW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackN]@DisplayText", "h": "e520185659", "ko": "북쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackN]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackNE]@DisplayText", "h": "91ab45b39d", "ko": "북동쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackNE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackW]@DisplayText", "h": "0e8fcdc278", "ko": "서쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackE]@DisplayText", "h": "73f09d38ed", "ko": "동쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackSW]@DisplayText", "h": "7302b82b4f", "ko": "남서쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackSW]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackS]@DisplayText", "h": "73610ed9d4", "ko": "남쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackS]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackSE]@DisplayText", "h": "e4be113bac", "ko": "남동쪽으로 강제 공격"}
+{"k": "Commands#command[CmdAttackSE]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackU]@DisplayText", "h": "9d9a4edb82", "ko": "위로 강제 공격"}
+{"k": "Commands#command[CmdAttackU]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackD]@DisplayText", "h": "4749d232c9", "ko": "아래로 강제 공격"}
+{"k": "Commands#command[CmdAttackD]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackDirection]@DisplayText", "h": "32f03ccf46", "ko": "방향을 정해 강제 공격"}
+{"k": "Commands#command[CmdAttackDirection]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[CmdAttackCell]@DisplayText", "h": "ffe6b0205b", "ko": "강제 공격할 칸 선택"}
+{"k": "Commands#command[CmdAttackCell]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[IndicateDirection]@DisplayText", "h": "2e57e2f98f", "ko": "방향 지정 "}
+{"k": "Commands#command[IndicateDirection]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[IndicateDirection/up]@DisplayText", "h": "b73af1b076", "ko": "북쪽 지정"}
+{"k": "Commands#command[IndicateDirection/up]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[IndicateDirection/down]@DisplayText", "h": "5f1c036a1d", "ko": "남쪽 지정"}
+{"k": "Commands#command[IndicateDirection/down]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[IndicateDirection/left]@DisplayText", "h": "530fb21d3a", "ko": "서쪽 지정"}
+{"k": "Commands#command[IndicateDirection/left]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[IndicateDirection/right]@DisplayText", "h": "e839b2ae7e", "ko": "동쪽 지정"}
+{"k": "Commands#command[IndicateDirection/right]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[Take A Step]@DisplayText", "h": "aa8d3c0af1", "ko": "방향 지정 후 한 걸음 이동"}
+{"k": "Commands#command[Take A Step]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[ForceAttack]@DisplayText", "h": "b90422e5e8", "ko": "방향 지정 후 강제 공격"}
+{"k": "Commands#command[ForceAttack]@Category", "h": "e9c1a55f08", "ko": "기본 이동 / 공격"}
+{"k": "Commands#command[Accept]@DisplayText", "h": "bb54db510a", "ko": "확인"}
+{"k": "Commands#command[Accept]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Cancel]@DisplayText", "h": "77dfd2135f", "ko": "취소"}
+{"k": "Commands#command[Cancel]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:Navigate]@DisplayText", "h": "1eee3afea2", "ko": "이동"}
+{"k": "Commands#command[UI:Navigate]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:Navigate/up]@DisplayText", "h": "c8f852ebd3", "ko": "위로 이동"}
+{"k": "Commands#command[UI:Navigate/up]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:Navigate/down]@DisplayText", "h": "8076f0f0b0", "ko": "아래로 이동"}
+{"k": "Commands#command[UI:Navigate/down]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:Navigate/left]@DisplayText", "h": "88aafe6c46", "ko": "왼쪽으로 이동"}
+{"k": "Commands#command[UI:Navigate/left]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:Navigate/right]@DisplayText", "h": "73e31bd710", "ko": "오른쪽으로 이동"}
+{"k": "Commands#command[UI:Navigate/right]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:DetailsNavigate]@DisplayText", "h": "92443aa7c0", "ko": "상세 정보 이동"}
+{"k": "Commands#command[UI:DetailsNavigate]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:DetailsNavigate/up]@DisplayText", "h": "51a496a55f", "ko": "상세 정보 위로 이동"}
+{"k": "Commands#command[UI:DetailsNavigate/up]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:DetailsNavigate/down]@DisplayText", "h": "0593a7ed25", "ko": "상세 정보 아래로 이동"}
+{"k": "Commands#command[UI:DetailsNavigate/down]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:DetailsNavigate/left]@DisplayText", "h": "12e4b86056", "ko": "상세 정보 왼쪽으로 이동"}
+{"k": "Commands#command[UI:DetailsNavigate/left]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[UI:DetailsNavigate/right]@DisplayText", "h": "0a30686768", "ko": "상세 정보 오른쪽으로 이동"}
+{"k": "Commands#command[UI:DetailsNavigate/right]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Page Up]@DisplayText", "h": "44f540f1a9", "ko": "페이지 위로"}
+{"k": "Commands#command[Page Up]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Page Down]@DisplayText", "h": "f31eb063d6", "ko": "페이지 아래로"}
+{"k": "Commands#command[Page Down]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Page Right]@DisplayText", "h": "4bfc194b68", "ko": "다음 페이지"}
+{"k": "Commands#command[Page Right]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Page Left]@DisplayText", "h": "81f547195b", "ko": "이전 페이지"}
+{"k": "Commands#command[Page Left]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Category Right]@DisplayText", "h": "74afe047bd", "ko": "다음 분류"}
+{"k": "Commands#command[Category Right]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Category Left]@DisplayText", "h": "59c10ef2fb", "ko": "이전 분류"}
+{"k": "Commands#command[Category Left]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdInsert]@DisplayText", "h": "95802daab3", "ko": "삽입"}
+{"k": "Commands#command[CmdInsert]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdDelete]@DisplayText", "h": "f6fdbe48dc", "ko": "삭제"}
+{"k": "Commands#command[CmdDelete]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[V Positive]@DisplayText", "h": "e622fba55c", "ko": "값 늘리기"}
+{"k": "Commands#command[V Positive]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[V Negative]@DisplayText", "h": "ab84110cca", "ko": "값 줄이기"}
+{"k": "Commands#command[V Negative]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdFilter]@DisplayText", "h": "a7dcbbe2c6", "ko": "필터/검색"}
+{"k": "Commands#command[CmdFilter]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Submit]@DisplayText", "h": "4f0cf0d878", "ko": "입력 완료"}
+{"k": "Commands#command[Submit]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdHelp]@DisplayText", "h": "c47ae15370", "ko": "도움말"}
+{"k": "Commands#command[CmdHelp]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdOptions]@DisplayText", "h": "a09052c3b4", "ko": "옵션 보기"}
+{"k": "Commands#command[CmdOptions]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Toggle]@DisplayText", "h": "d5e14b0635", "ko": "전환"}
+{"k": "Commands#command[Toggle]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[GamepadAlt]@DisplayText", "h": "3dacef8c82", "ko": "게임패드 보조 키"}
+{"k": "Commands#command[GamepadAlt]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Take All]@DisplayText", "h": "d3b3b1b348", "ko": "전체 가져오기"}
+{"k": "Commands#command[Take All]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Take Auto]@DisplayText", "h": "efc12bc092", "ko": "자동 줍기"}
+{"k": "Commands#command[Take Auto]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[Store Items]@DisplayText", "h": "c77c106e77", "ko": "물건 보관"}
+{"k": "Commands#command[Store Items]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdUse]@DisplayText", "h": "1d4d43cc6f", "ko": "사용"}
+{"k": "Commands#command[CmdUse]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdTalk]@DisplayText", "h": "4e6a710d7f", "ko": "대화"}
+{"k": "Commands#command[CmdTalk]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdLook]@DisplayText", "h": "b8db515e7a", "ko": "살펴보기"}
+{"k": "Commands#command[CmdLook]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[LookDirection]@DisplayText", "h": "8bed521ad7", "ko": "한 방향으로 살펴보기"}
+{"k": "Commands#command[LookDirection]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdGet]@DisplayText", "h": "bfffd736cd", "ko": "줍기"}
+{"k": "Commands#command[CmdGet]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdMoveToPointOfInterest]@DisplayText", "h": "2d6dbc255f", "ko": "아는 장소로 이동"}
+{"k": "Commands#command[CmdMoveToPointOfInterest]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdMoveToEdge]@DisplayText", "h": "e86ea4a5c3", "ko": "구역 가장자리로 이동"}
+{"k": "Commands#command[CmdMoveToEdge]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdGetFrom]@DisplayText", "h": "583ed268e0", "ko": "주변 상호작용"}
+{"k": "Commands#command[CmdGetFrom]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdOpen]@DisplayText", "h": "cf9b77061f", "ko": "열기"}
+{"k": "Commands#command[CmdOpen]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdFire]@DisplayText", "h": "06a401ab07", "ko": "원거리 무기 발사"}
+{"k": "Commands#command[CmdFire]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdReload]@DisplayText", "h": "36b6f45f6f", "ko": "원거리 무기 재장전"}
+{"k": "Commands#command[CmdReload]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdReplaceCell]@DisplayText", "h": "a1b7baa943", "ko": "에너지 전지 교체"}
+{"k": "Commands#command[CmdReplaceCell]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdThrow]@DisplayText", "h": "5319f3b896", "ko": "투척"}
+{"k": "Commands#command[CmdThrow]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdTarget]@DisplayText", "h": "1e57fddb03", "ko": "대상 선택"}
+{"k": "Commands#command[CmdTarget]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdAttackNearest]@DisplayText", "h": "a674d6777e", "ko": "가장 가까운 적 근접 공격"}
+{"k": "Commands#command[CmdAttackNearest]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWait]@DisplayText", "h": "40142fa938", "ko": "대기 / 불 끄기"}
+{"k": "Commands#command[CmdWait]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWait20]@DisplayText", "h": "4abd0aacdf", "ko": "20턴 대기"}
+{"k": "Commands#command[CmdWait20]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWait100]@DisplayText", "h": "9c0d209251", "ko": "100턴 대기"}
+{"k": "Commands#command[CmdWait100]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWaitN]@DisplayText", "h": "14ab4f4ee6", "ko": "지정 턴 수만큼 대기"}
+{"k": "Commands#command[CmdWaitN]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWaitUntilHealed]@DisplayText", "h": "b55de6fd00", "ko": "회복될 때까지 휴식"}
+{"k": "Commands#command[CmdWaitUntilHealed]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWaitUntilPartyHealed]@DisplayText", "h": "20eebd5196", "ko": "일행이 회복될 때까지 휴식"}
+{"k": "Commands#command[CmdWaitUntilPartyHealed]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWaitUntilMorning]@DisplayText", "h": "8cc6a425e8", "ko": "아침까지 휴식"}
+{"k": "Commands#command[CmdWaitUntilMorning]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWaitMenu]@DisplayText", "h": "a202aa30ca", "ko": "대기 메뉴 열기"}
+{"k": "Commands#command[CmdWaitMenu]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdMoveMenu]@DisplayText", "h": "a634bee460", "ko": "이동 메뉴 열기"}
+{"k": "Commands#command[CmdMoveMenu]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdAutoExplore]@DisplayText", "h": "769f98cefe", "ko": "자동 탐험"}
+{"k": "Commands#command[CmdAutoExplore]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdWalk]@DisplayText", "h": "756e864f92", "ko": "한 방향으로 걷기"}
+{"k": "Commands#command[CmdWalk]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdAutoAttack]@DisplayText", "h": "8031910d02", "ko": "자동 근접 공격"}
+{"k": "Commands#command[CmdAutoAttack]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdCompanions]@DisplayText", "h": "e6d77f69af", "ko": "동료와 상호작용"}
+{"k": "Commands#command[CmdCompanions]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdStartTrade]@DisplayText", "h": "870b5d8385", "ko": "대화 중 거래 시작"}
+{"k": "Commands#command[CmdStartTrade]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[Highlight]@DisplayText", "h": "cf8e0498ae", "ko": "오버레이 / 툴팁 표시"}
+{"k": "Commands#command[Highlight]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[LookDirection/up]@DisplayText", "h": "71061d88b9", "ko": "북쪽 살펴보기"}
+{"k": "Commands#command[LookDirection/up]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[LookDirection/down]@DisplayText", "h": "a3adf13a5b", "ko": "남쪽 살펴보기"}
+{"k": "Commands#command[LookDirection/down]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[LookDirection/left]@DisplayText", "h": "9d6443f13f", "ko": "서쪽 살펴보기"}
+{"k": "Commands#command[LookDirection/left]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[LookDirection/right]@DisplayText", "h": "76b7d44a48", "ko": "동쪽 살펴보기"}
+{"k": "Commands#command[LookDirection/right]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[Navigate Vertical]@DisplayText", "h": "421184fde7", "ko": "북쪽 / 남쪽 이동 (구형 인터페이스에서 메뉴 위 / 아래 이동)"}
+{"k": "Commands#command[Navigate Vertical]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[Navigate Horizontal]@DisplayText", "h": "2987ae0eb7", "ko": "서쪽 / 동쪽 이동 (구형 인터페이스에서 메뉴 왼쪽 / 오른쪽 이동)"}
+{"k": "Commands#command[Navigate Horizontal]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdMoveFarNW]@DisplayText", "h": "c6f737caf5", "ko": "북서쪽 모퉁이로 이동"}
+{"k": "Commands#command[CmdMoveFarNW]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarN]@DisplayText", "h": "ae2131feae", "ko": "북쪽 가장자리로 이동"}
+{"k": "Commands#command[CmdMoveFarN]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarNE]@DisplayText", "h": "d8e7049e45", "ko": "북동쪽 모퉁이로 이동"}
+{"k": "Commands#command[CmdMoveFarNE]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarW]@DisplayText", "h": "83066ae933", "ko": "서쪽 가장자리로 이동"}
+{"k": "Commands#command[CmdMoveFarW]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarE]@DisplayText", "h": "a9fda51f96", "ko": "동쪽 가장자리로 이동"}
+{"k": "Commands#command[CmdMoveFarE]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarSW]@DisplayText", "h": "9c091e92a7", "ko": "남서쪽 모퉁이로 이동"}
+{"k": "Commands#command[CmdMoveFarSW]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarS]@DisplayText", "h": "430f36c074", "ko": "남쪽 가장자리로 이동"}
+{"k": "Commands#command[CmdMoveFarS]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveFarSE]@DisplayText", "h": "31711850e2", "ko": "남동쪽 모퉁이로 이동"}
+{"k": "Commands#command[CmdMoveFarSE]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMoveCenter]@DisplayText", "h": "d10257010f", "ko": "중앙으로 이동"}
+{"k": "Commands#command[CmdMoveCenter]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdWhereAmI]@Category", "h": "55edd4f678", "ko": "고급 모험"}
+{"k": "Commands#command[CmdMissileWeaponMenu]@DisplayText", "h": "d25b323eeb", "ko": "원거리 무기 메뉴 열기"}
+{"k": "Commands#command[CmdMissileWeaponMenu]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdTargetSelf]@DisplayText", "h": "a24cdadae9", "ko": "자신 조준"}
+{"k": "Commands#command[CmdTargetSelf]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdMarkTarget]@DisplayText", "h": "4e7721c936", "ko": "대상 표시"}
+{"k": "Commands#command[CmdMarkTarget]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdLockUnlock]@DisplayText", "h": "e554738244", "ko": "대상 고정 전환"}
+{"k": "Commands#command[CmdLockUnlock]@Category", "h": "e7c3800e31", "ko": "메뉴"}
+{"k": "Commands#command[CmdAltFire1]@DisplayText", "h": "656545cbd8", "ko": "보조 원거리 발사 1"}
+{"k": "Commands#command[CmdAltFire1]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdAltFire2]@DisplayText", "h": "b59bf5ec82", "ko": "보조 원거리 발사 2"}
+{"k": "Commands#command[CmdAltFire2]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdAltFire3]@DisplayText", "h": "52dcd8b132", "ko": "보조 원거리 발사 3"}
+{"k": "Commands#command[CmdAltFire3]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdAltFire4]@DisplayText", "h": "b105593054", "ko": "보조 원거리 발사 4"}
+{"k": "Commands#command[CmdAltFire4]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdAltFire5]@DisplayText", "h": "7d0fe44548", "ko": "보조 원거리 발사 5"}
+{"k": "Commands#command[CmdAltFire5]@Category", "h": "c4ac40d44c", "ko": "조준"}
+{"k": "Commands#command[CmdAbility1]@DisplayText", "h": "1177c28355", "ko": "능력 1 사용"}
+{"k": "Commands#command[CmdAbility1]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility2]@DisplayText", "h": "20d88bf072", "ko": "능력 2 사용"}
+{"k": "Commands#command[CmdAbility2]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility3]@DisplayText", "h": "dc03b87520", "ko": "능력 3 사용"}
+{"k": "Commands#command[CmdAbility3]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility4]@DisplayText", "h": "d7faf40ab2", "ko": "능력 4 사용"}
+{"k": "Commands#command[CmdAbility4]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility5]@DisplayText", "h": "48191b1157", "ko": "능력 5 사용"}
+{"k": "Commands#command[CmdAbility5]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility6]@DisplayText", "h": "f5a5b4ac2a", "ko": "능력 6 사용"}
+{"k": "Commands#command[CmdAbility6]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility7]@DisplayText", "h": "05489febc8", "ko": "능력 7 사용"}
+{"k": "Commands#command[CmdAbility7]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility8]@DisplayText", "h": "f760515feb", "ko": "능력 8 사용"}
+{"k": "Commands#command[CmdAbility8]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility9]@DisplayText", "h": "cb71df8884", "ko": "능력 9 사용"}
+{"k": "Commands#command[CmdAbility9]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbility10]@DisplayText", "h": "6e15b4bcef", "ko": "능력 10 사용"}
+{"k": "Commands#command[CmdAbility10]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbilityBar1]@DisplayText", "h": "f500ac5d37", "ko": "능력 단축 막대 1로 전환"}
+{"k": "Commands#command[CmdAbilityBar1]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbilityBar2]@DisplayText", "h": "e21fabc5f5", "ko": "능력 단축 막대 2로 전환"}
+{"k": "Commands#command[CmdAbilityBar2]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbilityBar3]@DisplayText", "h": "98134fa9ec", "ko": "능력 단축 막대 3으로 전환"}
+{"k": "Commands#command[CmdAbilityBar3]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbilityBar4]@DisplayText", "h": "47441eee90", "ko": "능력 단축 막대 4로 전환"}
+{"k": "Commands#command[CmdAbilityBar4]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[CmdAbilityBar5]@DisplayText", "h": "79b6c315eb", "ko": "능력 단축 막대 5로 전환"}
+{"k": "Commands#command[CmdAbilityBar5]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[Ability Page Up]@DisplayText", "h": "cd0c32eae7", "ko": "능력 단축 막대 페이지 위로"}
+{"k": "Commands#command[Ability Page Up]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[Ability Page Down]@DisplayText", "h": "fc18a7514a", "ko": "능력 단축 막대 페이지 아래로"}
+{"k": "Commands#command[Ability Page Down]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[Next Ability]@DisplayText", "h": "f3fc0218c3", "ko": "다음 능력"}
+{"k": "Commands#command[Next Ability]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[Previous Ability]@DisplayText", "h": "e6f049b514", "ko": "이전 능력"}
+{"k": "Commands#command[Previous Ability]@Category", "h": "63c1ae903d", "ko": "능력 단축 막대"}
+{"k": "Commands#command[Use Ability]@DisplayText", "h": "0fc8457e1c", "ko": "선택한 능력 사용"}
+{"k": "Commands#command[Use Ability]@Category", "h": "8c9fccad7c", "ko": "모험"}
+{"k": "Commands#command[CmdAbilities]@DisplayText", "h": "d2a58e9824", "ko": "능력 창 열기"}
+{"k": "Commands#command[CmdAbilities]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdInventory]@DisplayText", "h": "e88c13fff6", "ko": "소지품 창 열기"}
+{"k": "Commands#command[CmdInventory]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdEquipment]@DisplayText", "h": "4a61971bb5", "ko": "장비 창 열기"}
+{"k": "Commands#command[CmdEquipment]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdSkillsPowers]@DisplayText", "h": "bc1383c08c", "ko": "기술 창 열기"}
+{"k": "Commands#command[CmdSkillsPowers]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdCharacter]@DisplayText", "h": "4e269b2634", "ko": "능력치 창 열기"}
+{"k": "Commands#command[CmdCharacter]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdQuests]@DisplayText", "h": "a0e5716d1f", "ko": "퀘스트 열기"}
+{"k": "Commands#command[CmdQuests]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdFactions]@DisplayText", "h": "bdc1fb38ea", "ko": "평판 열기"}
+{"k": "Commands#command[CmdFactions]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdTinkering]@DisplayText", "h": "3f20a724cc", "ko": "땜질 열기"}
+{"k": "Commands#command[CmdTinkering]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdJournal]@DisplayText", "h": "bbd88cc130", "ko": "일지 열기"}
+{"k": "Commands#command[CmdJournal]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdActiveEffects]@DisplayText", "h": "8fb8c6cb94", "ko": "상태 효과 열기"}
+{"k": "Commands#command[CmdActiveEffects]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdLastStatusPage]@DisplayText", "h": "d1b95ec99c", "ko": "캐릭터 시트 최근 페이지 열기"}
+{"k": "Commands#command[CmdLastStatusPage]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[CmdMessageHistory]@DisplayText", "h": "dcfafd2e5f", "ko": "메시지 기록 보기"}
+{"k": "Commands#command[CmdMessageHistory]@Category", "h": "55e07118a9", "ko": "캐릭터 시트 바로 가기"}
+{"k": "Commands#command[InventoryQuickDrop]@DisplayText", "h": "3c446a520f", "ko": "소지품: 물건 떨어뜨리기"}
+{"k": "Commands#command[InventoryQuickDrop]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[InventoryQuickEat]@DisplayText", "h": "6ee44a88fa", "ko": "소지품: 물건 먹기"}
+{"k": "Commands#command[InventoryQuickEat]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[InventoryQuickDrink]@DisplayText", "h": "2439aaa1df", "ko": "소지품: 용기에서 마시기"}
+{"k": "Commands#command[InventoryQuickDrink]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[InventoryQuickApply]@DisplayText", "h": "f5f8f22573", "ko": "소지품: 물건 사용하기"}
+{"k": "Commands#command[InventoryQuickApply]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[CmdStatusBuyMutation]@DisplayText", "h": "eb19c0c7e5", "ko": "능력치 화면: 새 변이 구매"}
+{"k": "Commands#command[CmdStatusBuyMutation]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[CmdStatusShowEffects]@DisplayText", "h": "5c8de69443", "ko": "능력치 화면: 상태 효과 보기"}
+{"k": "Commands#command[CmdStatusShowEffects]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[CmdEquipmentToggleSet]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[CmdEquipmentNewSet]@Category", "h": "9446fe1cb0", "ko": "캐릭터 시트"}
+{"k": "Commands#command[CmdTradeAdd]@DisplayText", "h": "ce04dccbe5", "ko": "물건 하나 추가"}
+{"k": "Commands#command[CmdTradeAdd]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdTradeRemove]@DisplayText", "h": "74ec39caa7", "ko": "물건 하나 빼기"}
+{"k": "Commands#command[CmdTradeRemove]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdTradeAllItems]@DisplayText", "h": "3d539a8602", "ko": "물건 한 묶음 전체 추가 / 빼기"}
+{"k": "Commands#command[CmdTradeAllItems]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdTradeToggleAll]@DisplayText", "h": "a3ce14a444", "ko": "소지품 전체 추가 / 빼기"}
+{"k": "Commands#command[CmdTradeToggleAll]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdTradeOffer]@DisplayText", "h": "3898b9aa06", "ko": "제안"}
+{"k": "Commands#command[CmdTradeOffer]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorActions]@DisplayText", "h": "895f61928b", "ko": "물건과 상호작용"}
+{"k": "Commands#command[CmdVendorActions]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorLook]@DisplayText", "h": "9b22b9979c", "ko": "물건 살펴보기"}
+{"k": "Commands#command[CmdVendorLook]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorRead]@DisplayText", "h": "c2ba141946", "ko": "책 읽기"}
+{"k": "Commands#command[CmdVendorRead]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorRepair]@DisplayText", "h": "0c1b0d671f", "ko": "상인에게 수리 요청"}
+{"k": "Commands#command[CmdVendorRepair]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorRecharge]@DisplayText", "h": "985f0f9520", "ko": "상인에게 충전 요청"}
+{"k": "Commands#command[CmdVendorRecharge]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdVendorExamine]@DisplayText", "h": "5d2ce8985a", "ko": "상인에게 감정 요청"}
+{"k": "Commands#command[CmdVendorExamine]@Category", "h": "b0811e470d", "ko": "거래"}
+{"k": "Commands#command[CmdChargenRandom]@DisplayText", "h": "b4a5453caa", "ko": "무작위 선택"}
+{"k": "Commands#command[CmdChargenRandom]@Category", "h": "d34a914c8c", "ko": "캐릭터 만들기"}
+{"k": "Commands#command[CmdChargenReset]@DisplayText", "h": "e95af17f5e", "ko": "선택 초기화"}
+{"k": "Commands#command[CmdChargenReset]@Category", "h": "d34a914c8c", "ko": "캐릭터 만들기"}
+{"k": "Commands#command[CmdChargenItemOptions]@DisplayText", "h": "d45003b3fb", "ko": "선택한 항목의 옵션 고르기"}
+{"k": "Commands#command[CmdChargenItemOptions]@Category", "h": "d34a914c8c", "ko": "캐릭터 만들기"}
+{"k": "Commands#command[CmdChargenMutationVariant]@DisplayText", "h": "6576f9a903", "ko": "변이 종류 고르기"}
+{"k": "Commands#command[CmdChargenMutationVariant]@Category", "h": "d34a914c8c", "ko": "캐릭터 만들기"}
+{"k": "Commands#command[CmdDebugQuickstart]@DisplayText", "h": "498ce8cf4c", "ko": "빠른 시작 (디버그 옵션 활성화 필요)"}
+{"k": "Commands#command[CmdDebugQuickstart]@Category", "h": "d34a914c8c", "ko": "캐릭터 만들기"}
+{"k": "Commands#command[CmdZoomIn]@DisplayText", "h": "4fc05f2763", "ko": "확대"}
+{"k": "Commands#command[CmdZoomIn]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Commands#command[CmdZoomOut]@DisplayText", "h": "a4ae4b24a1", "ko": "축소"}
+{"k": "Commands#command[CmdZoomOut]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Commands#command[CmdShowSidebar]@DisplayText", "h": "8b9b1bbd66", "ko": "사이드바 켜기/끄기"}
+{"k": "Commands#command[CmdShowSidebar]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Commands#command[CmdShowSidebarMessages]@DisplayText", "h": "04db0b04d0", "ko": "사이드바 모드 전환"}
+{"k": "Commands#command[CmdShowSidebarMessages]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Commands#command[CmdToggleMessageVerbosity]@DisplayText", "h": "da618a1ded", "ko": "간결한 메시지 켜기/끄기"}
+{"k": "Commands#command[CmdToggleMessageVerbosity]@Category", "h": "9d57875196", "ko": "인터페이스"}
+{"k": "Commands#command[CmdQuit]@DisplayText", "h": "1a2285d888", "ko": "나가기"}
+{"k": "Commands#command[CmdQuit]@Category", "h": "bc0792d8dc", "ko": "시스템"}
+{"k": "Commands#command[CmdLoad]@DisplayText", "h": "fd63d3ae9f", "ko": "게임 불러오기"}
+{"k": "Commands#command[CmdLoad]@Category", "h": "bc0792d8dc", "ko": "시스템"}
+{"k": "Commands#command[CmdSave]@DisplayText", "h": "08cbaf9b35", "ko": "게임 저장"}
+{"k": "Commands#command[CmdSave]@Category", "h": "bc0792d8dc", "ko": "시스템"}
+{"k": "Commands#command[CmdSystemMenu]@DisplayText", "h": "d88bc422b6", "ko": "시스템 메뉴"}
+{"k": "Commands#command[CmdSystemMenu]@Category", "h": "bc0792d8dc", "ko": "시스템"}
+{"k": "Commands#command[AdventureMouseContextAction]@DisplayText", "h": "cd1a80ab99", "ko": "마우스 스마트 사용"}
+{"k": "Commands#command[AdventureMouseContextAction]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseInteract]@DisplayText", "h": "53e0be4f61", "ko": "마우스 상호작용"}
+{"k": "Commands#command[AdventureMouseInteract]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseInteractAll]@DisplayText", "h": "8c05be4d12", "ko": "마우스 전체 상호작용"}
+{"k": "Commands#command[AdventureMouseInteractAll]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseLook]@DisplayText", "h": "c376d3a336", "ko": "마우스 살펴보기"}
+{"k": "Commands#command[AdventureMouseLook]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseQuickLook]@DisplayText", "h": "39bacd8292", "ko": "마우스 빠르게 살펴보기"}
+{"k": "Commands#command[AdventureMouseQuickLook]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseForceAttack]@DisplayText", "h": "0bd1c548be", "ko": "마우스 강제 공격"}
+{"k": "Commands#command[AdventureMouseForceAttack]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureMouseForceMove]@DisplayText", "h": "b4bfca6e18", "ko": "마우스 강제 이동"}
+{"k": "Commands#command[AdventureMouseForceMove]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureNavMouseLeftClick]@DisplayText", "h": "ac322513bb", "ko": "마우스 조준 좌클릭"}
+{"k": "Commands#command[AdventureNavMouseLeftClick]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[AdventureNavMouseRightClick]@DisplayText", "h": "39514f08ea", "ko": "마우스 조준 우클릭"}
+{"k": "Commands#command[AdventureNavMouseRightClick]@Category", "h": "d72934e84c", "ko": "마우스 전용"}
+{"k": "Commands#command[CmdShowReachability]@DisplayText", "h": "8de4862d6b", "ko": "도달 가능 지도 표시"}
+{"k": "Commands#command[CmdShowReachability]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdShowFPS]@DisplayText", "h": "69f20384bd", "ko": "FPS 표시"}
+{"k": "Commands#command[CmdShowFPS]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdToggleAnimation]@DisplayText", "h": "636f8450dd", "ko": "애니메이션 켜기/끄기"}
+{"k": "Commands#command[CmdToggleAnimation]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdShowBrainlog]@DisplayText", "h": "cf8b56155a", "ko": "두뇌 기록 표시"}
+{"k": "Commands#command[CmdShowBrainlog]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdWish]@DisplayText", "h": "d3fd1ebbeb", "ko": "소원"}
+{"k": "Commands#command[CmdWish]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdWishMenu]@DisplayText", "h": "b5ae5fbae5", "ko": "소원 메뉴"}
+{"k": "Commands#command[CmdWishMenu]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdXP]@DisplayText", "h": "7a5ef69c6b", "ko": "경험치 250,000 얻기"}
+{"k": "Commands#command[CmdXP]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdExplore]@DisplayText", "h": "c9f07674ca", "ko": "지도 전체 밝히기"}
+{"k": "Commands#command[CmdExplore]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdNoclipD]@DisplayText", "h": "4328b79070", "ko": "아래로 통과 이동"}
+{"k": "Commands#command[CmdNoclipD]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdNoclipU]@DisplayText", "h": "650c1471df", "ko": "위로 통과 이동"}
+{"k": "Commands#command[CmdNoclipU]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdDismemberLimb]@DisplayText", "h": "7fc9d8fc81", "ko": "사지 절단"}
+{"k": "Commands#command[CmdDismemberLimb]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdRegenerateLimb]@DisplayText", "h": "09ac00c414", "ko": "사지 재생"}
+{"k": "Commands#command[CmdRegenerateLimb]@Category", "h": "bd604d99e7", "ko": "디버그"}
+{"k": "Commands#command[CmdWhereAmI]@DisplayText", "h": "630fe2741c", "ko": "지도에서 내 위치 강조"}
+{"k": "Commands#command[CmdEquipmentToggleSet]@DisplayText", "h": "39be2a8c5b", "ko": "장비: 현재 장비 세트에 넣기/빼기"}
+{"k": "Commands#command[CmdEquipmentNewSet]@DisplayText", "h": "df72d8cf88", "ko": "장비: 새 장비 세트 만들기"}

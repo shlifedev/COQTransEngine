@@ -1,0 +1,8 @@
+{
+  "id": "caves-of-kod",
+  "title": "쿼드의 동굴 한국어",
+  "description": "Caves of Qud 한국어 번역. lang-experimental 브랜치에서 메인 메뉴의 Language를 한국어로 바꾸면 켜져요.",
+  "version": "0.0.1",
+  "author": "shlifedev",
+  "tags": "Localization"
+}

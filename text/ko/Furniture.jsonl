@@ -1,0 +1,972 @@
+{"k": "Furniture#object[GritGateCommPanel]/part[Render]@DisplayName", "h": "a38c597e12", "ko": "통신 패널"}
+{"k": "Furniture#object[GritGateCommPanel]/part[Description]@Short", "h": "253e0365d0", "ko": "금속 덧살이 양방향 스피커의 소리를 고르게 흩뿌린다. 아래쪽 모서리에는 작은 버튼이 하나 튀어나와 있다."}
+{"k": "Furniture#object[GritGateCommPanel]/part[ChargeSink]@NameForStatus", "h": "978a1b1ce2", "ko": "인터콤"}
+{"k": "Furniture#object[GritGateMainframeRoomCommPanel]/part[Render]@DisplayName", "h": "a38c597e12", "ko": "통신 패널"}
+{"k": "Furniture#object[GritGateMainframeRoomCommPanel]/part[Description]@Short", "h": "253e0365d0", "ko": "금속 덧살이 양방향 스피커의 소리를 고르게 흩뿌린다. 아래쪽 모서리에는 작은 버튼이 하나 튀어나와 있다."}
+{"k": "Furniture#object[GritGateMainframeRoomCommPanel]/part[ChargeSink]@NameForStatus", "h": "978a1b1ce2", "ko": "인터콤"}
+{"k": "Furniture#object[Bell of Rest]/part[Render]@DisplayName", "h": "82f43d9788", "ko": "안식의 종"}
+{"k": "Furniture#object[Switch]/part[Render]@DisplayName", "h": "01ba7992f8", "ko": "스위치"}
+{"k": "Furniture#object[DoorSwitch]/part[Render]@DisplayName", "h": "d4c3888fa7", "ko": "조작 스위치"}
+{"k": "Furniture#object[DoorSwitch]/part[Description]@Short", "h": "a423ab2bbd", "ko": "낙서가 갈겨진 직사각형 금속판 위로 버튼 두 개가 세로로 나란히 박혀 있다."}
+{"k": "Furniture#object[ElevatorSwitch]/part[Render]@DisplayName", "h": "d4c3888fa7", "ko": "조작 스위치"}
+{"k": "Furniture#object[ElevatorSwitch]/part[Description]@Short", "h": "a423ab2bbd", "ko": "낙서가 갈겨진 직사각형 금속판 위로 버튼 두 개가 세로로 나란히 박혀 있다."}
+{"k": "Furniture#object[TempleSwitch]/part[Render]@DisplayName", "h": "d4c3888fa7", "ko": "조작 스위치"}
+{"k": "Furniture#object[TempleSwitch]/part[Description]@Short", "h": "3eb45e528a", "ko": "낙서가 갈겨진 직사각형 금속판 한가운데에 버튼 하나가 외롭게 박혀 있다."}
+{"k": "Furniture#object[Platform]/part[Render]@DisplayName", "h": "e069f08448", "ko": "크롬 발판"}
+{"k": "Furniture#object[Platform]/part[Description]@Short", "h": "504b367df9", "ko": "검은 격자 금속 발판 위로 세월의 먼지가 풀밭처럼 깔려 있다. 아주 작은 생명체가 남긴 자국이 얼기설기 교차해 있다."}
+{"k": "Furniture#object[StiltWell]/part[Description]@Short", "h": "34936f29ee", "ko": "검은 대리석 우물의 아가리 둘레에 교화 이후의 화려함을 담은 스핑크스 장면이 금빛 음각 부조로 늘어서 있다. 밝은 석맥의 무늬가 눈을 찌를 듯 선명하지만, 우물 아래로 내려갈수록 별 없는 심연 속으로 물러난다."}
+{"k": "Furniture#object[StiltWell]/part[Render]@DisplayName", "h": "2909d74c89", "ko": "성스러운 우물"}
+{"k": "Furniture#object[Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[Marble Dais]/part[Description]@Short", "h": "acf119ae11", "ko": "매끈한 담청색 대리석은 홀로그램 빛이 단단한 바위로 녹아 굳은 듯 보인다. 가장자리와 모서리는 금으로 둘렀다."}
+{"k": "Furniture#object[NW Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[N Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[NE Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[W Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[W1 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[W2 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[W3 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[E1 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[E2 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[E3 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[S1 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[S2 Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[E Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[SW Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[SE Marble Dais]/part[Render]@DisplayName", "h": "7bc609e713", "ko": "대리석 단상"}
+{"k": "Furniture#object[Archway]/part[Render]@DisplayName", "h": "f1d2a52b4f", "ko": "아치길"}
+{"k": "Furniture#object[Archway]/part[Description]@Short", "h": "da4db92e43", "ko": "돌을 겹겹이 쌓아 올린 열린 통로다."}
+{"k": "Furniture#object[Door]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Door]/part[Description]@Short", "h": "cedc55839f", "ko": "점판암 문짝에는 세월이 남긴 손자국이 배어 있고, 경첩 윗부분에서는 녹가루가 둥글게 벗겨져 내린다. 그럼에도 이 문은 '안'과 '밖'을 가르는 고집스러운 주장을 굽히지 않는다."}
+{"k": "Furniture#object[Door]/tag[HeroNameTitleDescriptor]@Value", "h": "67d63f9040", "ko": "반쯤 열린,닫힌,잠긴,한 번 두드려진,열린,세 번 두드려진,두 번 두드려진,두드릴 수 없는,두드려지지 않은,잠금 풀린"}
+{"k": "Furniture#object[Door]/xtagTextFragments@Skin", "h": "7040cb72e5", "ko": "판"}
+{"k": "Furniture#object[Door]/xtagTextFragments@PoeticFeatures", "h": "112909f4f6", "ko": "고운 쇠시리,기름칠한 경첩,손을 부르는 손잡이"}
+{"k": "Furniture#object[Windowed Door]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Windowed Door]/part[Description]@Short", "h": "32a4d7a343", "ko": "이 문의 지나온 어느 순간, 안의 거주민이 호기심에 의지를 풀어내어 경계 너머를 내다볼 구멍을 냈다."}
+{"k": "Furniture#object[Striped Door]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Striped Door]/part[Description]@Short", "h": "93d02ba5ba", "ko": "가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다."}
+{"k": "Furniture#object[Wavy Door]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Wavy Door]/part[Description]@Short", "h": "0ce5452bd2", "ko": "코사인 톱으로 자른 금속을 정밀하게 용접해 강철 틀에 끼워 넣었다. 잠금장치 쪽 세로대에는 크롬을 덧대었다."}
+{"k": "Furniture#object[Metal Door]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Metal Door]/part[Description]@Short", "h": "2f0c70f664", "ko": "홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있고, 한가운데에는 미닫이 판이 잘려 나 있다."}
+{"k": "Furniture#object[Double Door]/part[Description]@Short", "h": "0d13e698c9", "ko": "점판암 문짝 둘에는 세월이 남긴 손자국이 배어 있고, 모든 경첩 윗부분에서는 녹가루가 둥글게 벗겨져 내린다. 그럼에도 두 문은 '안'과 '밖'을 가르는 고집스러운 주장을 굽히지 않는다."}
+{"k": "Furniture#object[Double Windowed Door]/part[Description]@Short", "h": "522975d8f0", "ko": "이 양문의 지나온 어느 순간, 안의 거주민이 호기심에 의지를 풀어내어 경계 너머를 내다볼 구멍을 냈다."}
+{"k": "Furniture#object[Double Striped Door N]/part[Description]@Short", "h": "93d02ba5ba", "ko": "가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다."}
+{"k": "Furniture#object[Double Striped Door S]/part[Description]@Short", "h": "93d02ba5ba", "ko": "가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다."}
+{"k": "Furniture#object[Double Striped Door E]/part[Description]@Short", "h": "93d02ba5ba", "ko": "가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다."}
+{"k": "Furniture#object[Double Striped Door W]/part[Description]@Short", "h": "93d02ba5ba", "ko": "가로대에서 가로대까지 이어진 판을 빗장대로 보강해 안과 밖의 경계를 더욱 단단히 굳혔다."}
+{"k": "Furniture#object[BaseDoubleWavyDoor]/part[Description]@Short", "h": "be1c4f18ae", "ko": "코사인 톱으로 자른 금속을 정밀하게 용접해 두 짝 너비의 강철 틀에 끼워 넣었다. 잠금장치 쪽 세로대에는 크롬을 덧대었다."}
+{"k": "Furniture#object[BaseDoubleMetalDoor]/part[Description]@Short", "h": "0cd744eaf5", "ko": "홈이 파인 금속판 두 장이 양문 출입구 아치에 꼭 맞게 끼워져 있고, 각 판의 한가운데에는 미닫이 판이 잘려 나 있다."}
+{"k": "Furniture#object[Glass Door]/part[Render]@DisplayName", "h": "15ae3121c0", "ko": "유리문"}
+{"k": "Furniture#object[Glass Door]/part[Description]@Short", "h": "64962a84c0", "ko": "속이 비치고 매끈하게 연마한 유리판이 미닫이 레일에 끼워져 있다."}
+{"k": "Furniture#object[Tinted Glass Door W]/part[Render]@DisplayName", "h": "269727537b", "ko": "색유리문"}
+{"k": "Furniture#object[Tinted Glass Door W]/part[Description]@Short", "h": "d5d0652a83", "ko": "투명한 유리판 한 장이다."}
+{"k": "Furniture#object[Tinted Glass Door E]/part[Render]@DisplayName", "h": "269727537b", "ko": "색유리문"}
+{"k": "Furniture#object[Tinted Glass Door E]/part[Description]@Short", "h": "0007f0e2c0", "ko": "연마한 유리판을 어둡게 서리 낀 듯 처리해 미닫이 레일에 끼워 넣었다."}
+{"k": "Furniture#object[Security Door]/part[Render]@DisplayName", "h": "b3cf8261a0", "ko": "보안문"}
+{"k": "Furniture#object[Security Door]/part[Description]@Short", "h": "7b6139f748", "ko": "홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있고, 한가운데에는 미닫이 판이 움푹 들어가 자리 잡았다. 그 판에는 열쇠 카드 모양의 홈이 찍혀 있다."}
+{"k": "Furniture#object[Fused Security Door]/part[Render]@DisplayName", "h": "73640da67c", "ko": "융착된 보안문"}
+{"k": "Furniture#object[Fused Security Door]/part[Description]@Short", "h": "4c664f7598", "ko": "홈이 파인 금속판이 출입구 아치에 꼭 맞게 끼워져 있다. 경첩과 레일이 녹아내려 벽 틀에 들러붙어 굳었다."}
+{"k": "Furniture#object[Troll Door]/part[Render]@DisplayName", "h": "0a2894d01a", "ko": "축 늘어진 금속문"}
+{"k": "Furniture#object[Troll Door 1]/part[Description]@Short", "h": "08f07b9a3a", "ko": "구리빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다."}
+{"k": "Furniture#object[Troll Door 2]/part[Description]@Short", "h": "97d6e43831", "ko": "은빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다."}
+{"k": "Furniture#object[Troll Door 3]/part[Description]@Short", "h": "5527f312e1", "ko": "금빛으로 칠한 거대한 금속판이 고대 문틀에서 축 늘어져 있다. 손잡이는 화려한 기계 자물쇠에 물려 꼼짝하지 않는다."}
+{"k": "Furniture#object[Door_GritGateRank1]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Door_GritGateRank2]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Death Gate W]/part[Render]@DisplayName", "h": "64bf1edb88", "ko": "죽음의 문"}
+{"k": "Furniture#object[Death Gate W]/part[Description]@Short", "h": "b5d8a99314", "ko": "녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 서정적인 죽음이 고부조로 새겨져 있다. 사슬로 엮은 쇠줄이 뒤집힌 피라미드를 들어 올려 석회화된 마을과 기체의 불길, 염수의 궁륭 사이를 가로지른다. 해골 하프 연주자들이 띠장식을 따라 어슬렁거리고, 처마돌림 위에서는 염소가 구리 뼈를 씹고 있다."}
+{"k": "Furniture#object[Death Gate W]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Furniture#object[Death Gate E]/part[Render]@DisplayName", "h": "64bf1edb88", "ko": "죽음의 문"}
+{"k": "Furniture#object[Death Gate E]/part[Description]@Short", "h": "b5d8a99314", "ko": "녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 서정적인 죽음이 고부조로 새겨져 있다. 사슬로 엮은 쇠줄이 뒤집힌 피라미드를 들어 올려 석회화된 마을과 기체의 불길, 염수의 궁륭 사이를 가로지른다. 해골 하프 연주자들이 띠장식을 따라 어슬렁거리고, 처마돌림 위에서는 염소가 구리 뼈를 씹고 있다."}
+{"k": "Furniture#object[Death Gate E]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Furniture#object[Life Gate W]/part[Render]@DisplayName", "h": "a089c81b56", "ko": "생명의 문"}
+{"k": "Furniture#object[Life Gate W]/part[Description]@Short", "h": "6c9ec63537", "ko": "녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 생명의 연극이 고부조로 새겨져 있다. 야자 잎사귀가 피라미드를 별빛 띠가 드리운 하늘로 들어 올리고, 물이 오이노코에의 아가리 너머로 쏟아진다. 연인이 띠장식을 가로질러 함께 멍에를 메고 있으며, 처마돌림 위에서는 염소가 구리 먹이를 되새김질하고 있다."}
+{"k": "Furniture#object[Life Gate W]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Furniture#object[Life Gate E]/part[Render]@DisplayName", "h": "a089c81b56", "ko": "생명의 문"}
+{"k": "Furniture#object[Life Gate E]/part[Description]@Short", "h": "6c9ec63537", "ko": "녹청이 거석 같은 청동문을 바닷거품과 산호로 이루어진 거대한 층단으로 바꾸어 놓았다. 문판에는 생명의 연극이 고부조로 새겨져 있다. 야자 잎사귀가 피라미드를 별빛 띠가 드리운 하늘로 들어 올리고, 물이 오이노코에의 아가리 너머로 쏟아진다. 연인이 띠장식을 가로질러 함께 멍에를 메고 있으며, 처마돌림 위에서는 염소가 구리 먹이를 되새김질하고 있다."}
+{"k": "Furniture#object[Life Gate E]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Furniture#object[Crypt Door]/part[Render]@DisplayName", "h": "9155d2fc2d", "ko": "현판이 달린 화려한 새김 무늬 대리석문"}
+{"k": "Furniture#object[Crypt Door]/part[Description]@Short", "h": "88ad20fbf5", "ko": "밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다."}
+{"k": "Furniture#object[Crypt Double Door N]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Crypt Double Door N]/part[Description]@Short", "h": "88ad20fbf5", "ko": "밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다."}
+{"k": "Furniture#object[Crypt Double Door S]/part[Render]@DisplayName", "h": "2680b6746c", "ko": "문"}
+{"k": "Furniture#object[Crypt Double Door S]/part[Description]@Short", "h": "88ad20fbf5", "ko": "밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다."}
+{"k": "Furniture#object[Brightsheol Gate W]/part[Render]@DisplayName", "h": "52ddb0988b", "ko": "브라이트셰올로 통하는 대문"}
+{"k": "Furniture#object[Brightsheol Gate E]/part[Render]@DisplayName", "h": "52ddb0988b", "ko": "브라이트셰올로 통하는 대문"}
+{"k": "Furniture#object[Recoming Nook Door]/part[Render]@DisplayName", "h": "9155d2fc2d", "ko": "현판이 달린 화려한 새김 무늬 대리석문"}
+{"k": "Furniture#object[Recoming Nook Door]/part[Description]@Short", "h": "88ad20fbf5", "ko": "밝은 세공 무늬가 문의 검은 대리석 표면에 드리운 공허를 가로질러 한 생애의 의미를 그려 낸다. 추모 현판에는 가문의 이름이 새겨져 있다."}
+{"k": "Furniture#object[Brinestalk Gate]/part[Render]@DisplayName", "h": "736d3680ea", "ko": "소금대 대문"}
+{"k": "Furniture#object[Brinestalk Gate]/part[Description]@Short", "h": "239be6d353", "ko": "소금대를 깎아 말뚝살로 만들고, 철제 빗장이 달린 가로대에 세워 두었다."}
+{"k": "Furniture#object[Iron Gate]/part[Render]@DisplayName", "h": "1a9fbf57c6", "ko": "철제 대문"}
+{"k": "Furniture#object[Iron Gate]/part[Description]@Short", "h": "afac60d23a", "ko": "철제 말뚝살이 빗장 달린 가로대에 세워져 있다."}
+{"k": "Furniture#object[PowerLine]/part[Render]@DisplayName", "h": "cb9ba94b27", "ko": "전력선"}
+{"k": "Furniture#object[PowerLine]/part[Description]@Short", "h": "c0674180b7", "ko": "구리, 알루미늄, 유리 섬유를 둥글게 말아 전기 도관으로 만들었다."}
+{"k": "Furniture#object[HeavyPowerLine]/part[Render]@DisplayName", "h": "adf16badca", "ko": "고전압 전력선"}
+{"k": "Furniture#object[HeavyPowerLine]/part[Description]@Short", "h": "6d76f00d85", "ko": "구리, 탄소, 유리 섬유를 둥글게 말아 튼튼한 전기 도관으로 만들었다."}
+{"k": "Furniture#object[GlassHydraulicPipe]/part[Render]@DisplayName", "h": "c6312873cd", "ko": "유리 유압관"}
+{"k": "Furniture#object[GlassHydraulicPipe]/part[Description]@Short", "h": "d99f84c849", "ko": "유리를 불어 기계의 동맥으로 만들었다."}
+{"k": "Furniture#object[YdFreeholdGlassHydraulicPipe1]/part[Description]@Short", "h": "f15a9c539c", "ko": "유리를 불어 기계의 동맥으로 만들고, 우라늄으로 이온 착색해 형광 연두빛으로 물들였다."}
+{"k": "Furniture#object[WoodenMechanicalTransmission]/part[Render]@DisplayName", "h": "2366a39f76", "ko": "목제 기계장치"}
+{"k": "Furniture#object[WoodenMechanicalTransmission]/part[Description]@Short", "h": "c88cf02dc4", "ko": "나무를 깎아 매끈한 원통형 축으로 다듬은 뒤, 기어박스 안에 맞춰 넣어 움직임을 끊김 없이 전달한다."}
+{"k": "Furniture#object[HighTechInstallation]/xtagTextFragments@Skin", "h": "47e69de3e4", "ko": "기계 장치"}
+{"k": "Furniture#object[HighTechInstallation]/xtagTextFragments@PoeticFeatures", "h": "6cb52d9332", "ko": "우뚝한 키,기계다운 자세,박자 맞춰 울리는 배관"}
+{"k": "Furniture#object[Wooden Wind Turbine]/part[Render]@DisplayName", "h": "6155930f04", "ko": "{{w|목제}} 풍력 터빈"}
+{"k": "Furniture#object[Wooden Wind Turbine]/part[Description]@Short", "h": "a2b2ae7159", "ko": "돛천이 소금물에 절인 나무 팔에 단단히 매여 있어, 바람의 노래에 따라 돌며 중앙 축을 회전시킨다."}
+{"k": "Furniture#object[Wooden Wind Turbine]/part[Circuitry]@NameForStatus", "h": "b1ba8f0c93", "ko": "기어박스"}
+{"k": "Furniture#object[Wooden Wind Turbine]/tag[HeroNameTitleDescriptor]@Value", "h": "01d4b6f7ce", "ko": "순환하는,너그러운,회전하는,날개 달린"}
+{"k": "Furniture#object[Wooden Wind Turbine]/tag[HeroNameTitleClientele]@Value", "h": "9c18fbe67e", "ko": "제분업자"}
+{"k": "Furniture#object[Millstone]/part[Render]@DisplayName", "h": "1c798d8bbf", "ko": "맷돌"}
+{"k": "Furniture#object[Millstone]/part[Description]@Short", "h": "835bfd1ad8", "ko": "옛것의 껍데기가 박혀 굴빛 회색을 띠고 구멍이 송송 뚫린 석회암 원반이 세로로 맞대어 세워져 있다. 두 원반이 서로 맞물려 돌며 섬유질 곡물을 갈아 가루로 만든다."}
+{"k": "Furniture#object[Millstone]/tag[HeroNameTitleDescriptor]@Value", "h": "ebe7b2c916", "ko": "제분자,분쇄자,공급자"}
+{"k": "Furniture#object[Millstone]/tag[HeroNameTitleClientele]@Value", "h": "d5186821e6", "ko": "요리사,조리사,곡물,배고픈 자"}
+{"k": "Furniture#object[Wooden Water Wheel]/part[Render]@DisplayName", "h": "5bcaf89484", "ko": "{{w|목제}} 물레방아"}
+{"k": "Furniture#object[Wooden Water Wheel]/part[Description]@Short", "h": "2fa5ae09cc", "ko": "물썩음으로 검게 변한 나무 노가 졸졸 흐르는 시냇물의 힘을 받아, 바퀴를 수 세기의 느린 움직임으로 돌린다."}
+{"k": "Furniture#object[Wooden Water Wheel]/part[Circuitry]@NameForStatus", "h": "b1ba8f0c93", "ko": "기어박스"}
+{"k": "Furniture#object[Wooden Water Wheel]/tag[HeroNameTitleDescriptor]@Value", "h": "9efb7cc373", "ko": "순환하는,너그러운,수력의,아낌없는,헤픈,보충자,회전자"}
+{"k": "Furniture#object[Wooden Water Wheel]/tag[HeroNameTitleClientele]@Value", "h": "e7efbcf7eb", "ko": "태엽장치,기술자,제분업자"}
+{"k": "Furniture#object[Powered Orrery]/part[Render]@DisplayName", "h": "1678f2b657", "ko": "동력식 혼천의"}
+{"k": "Furniture#object[Powered Orrery]/part[ChargeSink]@NameForStatus", "h": "ce134ddadd", "ko": "서보 모터"}
+{"k": "Furniture#object[Kiln]/part[Render]@DisplayName", "h": "7908ea50da", "ko": "가마"}
+{"k": "Furniture#object[Kiln]/part[Description]@Short", "h": "f0e97c34d1", "ko": "윤이 나는 강철 외피가 연기 피어오르는 화덕을 감싸고 있다. 온갖 재료가 남긴 그을음 자국이 옆면에 두껍게 눌어붙어 있다."}
+{"k": "Furniture#object[Kiln]/part[ChargeSink]@NameForStatus", "h": "f2a3e6eae5", "ko": "가열 장치"}
+{"k": "Furniture#object[Electric Generator]/part[Render]@DisplayName", "h": "671646814c", "ko": "전기 발전기"}
+{"k": "Furniture#object[Electric Generator]/part[Description]@Short", "h": "477300b1d2", "ko": "외피에 싸인 회전자에 손크랭크로 전하를 불어넣고 태양열로 이를 보탠다. 흠집 난 금속 표면이 지면의 주파수에 맞춰 진동한다."}
+{"k": "Furniture#object[Electric Generator]/tag[HeroNameTitleDescriptor]@Value", "h": "403155d0cd", "ko": "너그러운,아낌없는,초소형 별,풍족한,강력한,헤픈,보충자"}
+{"k": "Furniture#object[Electric Generator]/tag[HeroNameTitleClientele]@Value", "h": "34dade39af", "ko": "가전기기,에너지 전지,전력망,고갈된 자,접속구를 단 자,전력에 굶주린 자,땜장이"}
+{"k": "Furniture#object[Induction Charging Station]/part[Render]@DisplayName", "h": "fe4c99a2e0", "ko": "유도식 충전소"}
+{"k": "Furniture#object[Induction Charging Station]/part[Description]@Short", "h": "1c32a4fa31", "ko": "코르크 패드 아래에 유도 코일이 뿌리내려 있어, 전력이 전지 셀로 전달된다."}
+{"k": "Furniture#object[Induction Charging Station]/tag[HeroNameTitleDescriptor]@Value", "h": "8161c23749", "ko": "가우스식,유도하는,강력한,보충자,복원자"}
+{"k": "Furniture#object[Induction Charging Station]/tag[HeroNameTitleClientele]@Value", "h": "b3297b849e", "ko": "에너지 전지,고갈된 자,레이저 뇌를 품은 자,전력에 굶주린 자,땜장이"}
+{"k": "Furniture#object[Hydraulic Irrigator]/part[Render]@DisplayName", "h": "d3f27662f8", "ko": "{{B|유압식}} 관개기"}
+{"k": "Furniture#object[Hydraulic Irrigator]/part[Description]@Short", "h": "a8ad12a7ea", "ko": "자화된 강철이 격막을 위로 밀어 올리면, 생명의 물이 크롬 관을 타고 목마른 식물에게 뿜어져 나간다."}
+{"k": "Furniture#object[Hydraulic Irrigator]/part[RadiusEventSender]@NameForStatus", "h": "0ac80869c1", "ko": "관개 시스템"}
+{"k": "Furniture#object[Hydraulic Irrigator]/part[ChargeSink]@NameForStatus", "h": "ce134ddadd", "ko": "서보 모터"}
+{"k": "Furniture#object[Hydraulic Irrigator]/tag[HeroNameTitleDescriptor]@Value", "h": "fcc470dcfe", "ko": "물기 어린,너그러운,아낌없는,양육하는,풍족한,물을 가져오는 자"}
+{"k": "Furniture#object[Hydraulic Irrigator]/tag[HeroNameTitleClientele]@Value", "h": "3f5c96557a", "ko": "농작물,농부,식물,농장"}
+{"k": "Furniture#object[Clockthing_QGirl]/part[Render]@DisplayName", "h": "29bd472246", "ko": "{{M|큐 걸}} {{Y|진자}}가 달린 바라스룸 시계"}
+{"k": "Furniture#object[Clockthing_QGirl]/part[Description]@Short", "h": "6303e49114", "ko": "큐 걸이 이 바라스룸 시계의 낡은 진동자를 흔들진자로 바꿔 달았다. 이제 시간이 관측자에게서 하루에 몇 시간씩 속여 빼앗아 가던 틈이 고작 몇 분으로 줄어들었다."}
+{"k": "Furniture#object[Clockthing_QGirl]/part[ChargeSink]@NameForStatus", "h": "ce134ddadd", "ko": "서보 모터"}
+{"k": "Furniture#object[Hydraulic Bubblething]/part[Render]@DisplayName", "h": "aef21c0595", "ko": "유압식 황동 거품기계"}
+{"k": "Furniture#object[Hydraulic Bubblething]/part[Description]@Short", "h": "4961e05113", "ko": "발명에 매진하다 보면 이따금 형태 없는 회색 거품이 필요할 때가 있다. 적어도 언젠가는 필요해질지도 모를 일이다. 그래서 어느 땜장이가 앞일을 내다보고 황동 거품기계를 발명해 두었다. 받침에는 이렇게 새겨져 있다. '거품은 잔뜩, 정작 필요할 때 거품이 없어 겪을지 모를 슬픔은 한 줌도 없이.'"}
+{"k": "Furniture#object[Hydraulic Bubblething]/part[ChargeSink]@NameForStatus", "h": "7e185060cc", "ko": "거품 장치"}
+{"k": "Furniture#object[Gas Burner]/part[Render]@DisplayName", "h": "7c3ef8e5a5", "ko": "가스 버너"}
+{"k": "Furniture#object[Gas Burner]/part[Description]@Short", "h": "a8015846be", "ko": "가스가 호스를 타고 밀려 나와 불꽃으로 타오른다. 이슬이 호스 마디의 톱니에 결을 더한다."}
+{"k": "Furniture#object[Gas Burner]/part[ChargeSink]@NameForStatus", "h": "d95a760490", "ko": "점화 불꽃"}
+{"k": "Furniture#object[Powered Telescope]/part[Render]@DisplayName", "h": "88fbd9f41f", "ko": "동력식 망원경"}
+{"k": "Furniture#object[Powered Telescope]/part[ChargeSink]@NameForStatus", "h": "ce134ddadd", "ko": "서보 모터"}
+{"k": "Furniture#object[Rock Tumbler]/part[Render]@DisplayName", "h": "9760baccaa", "ko": "암석 연마기"}
+{"k": "Furniture#object[Rock Tumbler]/part[Description]@Short", "h": "46c98ed7e3", "ko": "동력 회전통의 안쪽 굴곡은 고무로 덧대어져 있다. 아래 칸에는 흑단빛 카바이드 연마 가루가 한 솥 담겨 언제든 갈아낼 채비를 마쳤다."}
+{"k": "Furniture#object[Rock Tumbler]/part[ItemConvertor]@NameForStatus", "h": "988ce12dff", "ko": "연마"}
+{"k": "Furniture#object[Lathe]/part[Render]@DisplayName", "h": "1d6db4b2f7", "ko": "선반"}
+{"k": "Furniture#object[Lathe]/part[Description]@Short", "h": "28c9a8e0bd", "ko": "손바퀴와 주축이 돌아가며 물질을 깎아내어 세상에 나선과 둥근 물건을 선사한다. 아래 바닥에는 금속 가루가 쌓여 있다."}
+{"k": "Furniture#object[Lathe]/part[ChargeSink]@NameForStatus", "h": "906fe50688", "ko": "회전"}
+{"k": "Furniture#object[Solar Power Station]/part[Render]@DisplayName", "h": "54b38bbbde", "ko": "{{W|태양광}} 발전소"}
+{"k": "Furniture#object[Solar Power Station]/part[Description]@Short", "h": "c3fb2375e9", "ko": "광전 소자가 소켓에 끼워진 두 초승달 모양 판 위에 배열되어 있다. 최적의 범위를 찾아 회전하며 태양 에너지를 진공 외피에 싸인 플라이휠에 전달한다."}
+{"k": "Furniture#object[Solar Power Station]/part[ChargeSink]@NameForStatus", "h": "bb095306d3", "ko": "운동 손실 관리기"}
+{"k": "Furniture#object[Solar Power Station]/tag[HeroNameTitleDescriptor]@Value", "h": "d0a133c329", "ko": "햇볕 쬐는 자,굴광성의,광기전력의,풍족한,보충자"}
+{"k": "Furniture#object[Solar Power Station]/tag[HeroNameTitleClientele]@Value", "h": "c5163ec6bf", "ko": "가전기기,축전지,전력망,고갈된 자,접속구를 단 자,땜장이"}
+{"k": "Furniture#object[Solar Pumping Station]/part[Render]@DisplayName", "h": "13145ebacf", "ko": "{{W|태양광}} {{c|양수장}}"}
+{"k": "Furniture#object[Solar Pumping Station]/part[Description]@Short", "h": "164235d662", "ko": "크롬 원통 둘레의 기초에 깔린 광전 소자가 햇빛을 모아들이고, 그 열로 물을 관 속으로 퍼 올려 사방으로 보낸다."}
+{"k": "Furniture#object[Solar Pumping Station]/part[ChargeSink]@NameForStatus", "h": "736b0abce4", "ko": "수압 손실 관리기"}
+{"k": "Furniture#object[Solar Pumping Station]/tag[HeroNameTitleDescriptor]@Value", "h": "80c1f9af08", "ko": "림프의,흐르는,보충자,햇볕 쬐는 자,굴광성의,광기전력의,풍족한"}
+{"k": "Furniture#object[Solar Pumping Station]/tag[HeroNameTitleClientele]@Value", "h": "be5de90a78", "ko": "유압장치,흐름,유체,땜장이"}
+{"k": "Furniture#object[Food Processor]/part[Render]@DisplayName", "h": "a9c5545f55", "ko": "음식 가공기"}
+{"k": "Furniture#object[Food Processor]/part[Description]@Short", "h": "e51751ae20", "ko": "배선이 얽힌 금속 틀이 서랍과 버너로 이루어진 수납장을 둘러싸, 굽기와 절이기, 동결건조를 할 수 있게 한다."}
+{"k": "Furniture#object[Food Processor]/tag[HeroNameTitleDescriptor]@Value", "h": "14a6b7f5f9", "ko": "도축자,절임꾼,보존자"}
+{"k": "Furniture#object[Food Processor]/tag[HeroNameTitleClientele]@Value", "h": "66a4a857de", "ko": "요리사,배고픈 자"}
+{"k": "Furniture#object[Universal Charging Station]/part[Render]@DisplayName", "h": "3cd5f75a95", "ko": "범용 충전소"}
+{"k": "Furniture#object[Universal Charging Station]/part[Description]@Short", "h": "8bdaf3692c", "ko": "선반, 패드, 평판, 거치대가 크롬 벌집처럼 금속으로 세공되어 있다. 전력이 전지액으로 농축되어 거치된 전지에 공급된다."}
+{"k": "Furniture#object[Universal Charging Station]/tag[HeroNameTitleDescriptor]@Value", "h": "b42d39159c", "ko": "보편적인,강력한,보충자,복원자"}
+{"k": "Furniture#object[Universal Charging Station]/tag[HeroNameTitleClientele]@Value", "h": "b3297b849e", "ko": "에너지 전지,고갈된 자,레이저 뇌를 품은 자,전력에 굶주린 자,땜장이"}
+{"k": "Furniture#object[Hydraulic Turbine]/part[Render]@DisplayName", "h": "861537b89f", "ko": "{{B|유압식}} 터빈"}
+{"k": "Furniture#object[Hydraulic Turbine]/part[Description]@Short", "h": "e0e98ebe84", "ko": "정밀하게 깎아 낸 크롬 회전자가 발전기 축을 따라 층층이 쌓여 있고, 넓은 지느러미 날개가 유체가 미는 힘을 받아 전기의 실을 자아낸다."}
+{"k": "Furniture#object[Hydraulic Turbine]/tag[HeroNameTitleDescriptor]@Value", "h": "be0efb5575", "ko": "물기 어린,아낌없는,양육하는,풍족한,보충자"}
+{"k": "Furniture#object[Hydraulic Press]/part[Render]@DisplayName", "h": "7e9e222536", "ko": "유압 프레스"}
+{"k": "Furniture#object[Hydraulic Press]/part[Description]@Short", "h": "7a501ab3ce", "ko": "절단 판금으로 된 가로 들보를 따라 유압 피스톤이 아래로 내리꽂힌다. 평평한 밑면에는 쓰레기 조각에 긁혀 홈이 파여 있다."}
+{"k": "Furniture#object[Hydraulic Press]/tag[HeroNameTitleDescriptor]@Value", "h": "78bbecc33e", "ko": "압축자,분쇄자,압연자,파쇄자,압착자"}
+{"k": "Furniture#object[Hydraulic Press]/tag[HeroNameTitleClientele]@Value", "h": "27cefbc48b", "ko": "땜장이,넝마주이,해체자"}
+{"k": "Furniture#object[Force Projector]/part[Render]@DisplayName", "h": "d9a84f1094", "ko": "역장 투사기"}
+{"k": "Furniture#object[Force Projector]/part[Description]@Short", "h": "0f85c96223", "ko": "유리와 강철 차대 안에서 역장 유체의 바다가 난류로 소용돌이친다. 발전기가 이를 고체 물질로 분쇄해 허공에 역장으로 투사한다."}
+{"k": "Furniture#object[Fluxthing]/part[Render]@DisplayName", "h": "f80d355c03", "ko": "선속계"}
+{"k": "Furniture#object[Fluxthing]/part[Description]@Short", "h": "0a508ab17b", "ko": "플랜지 결합부 네 개가 십자를 이루고, 중앙에 파형 판독기가 자리한다. 액체와 가스가 관을 지나면 유속 수치가 네온 문자열로 떠오른다."}
+{"k": "Furniture#object[Fluxthing]/part[ChargeSink]@NameForStatus", "h": "d2f259f9db", "ko": "플럭스 축전기"}
+{"k": "Furniture#object[Electrothing]/part[Render]@DisplayName", "h": "9849d87acd", "ko": "일렉트로디쿠스"}
+{"k": "Furniture#object[Electrothing]/part[Description]@Short", "h": "f339a81917", "ko": "구리 구체 두 개가 불꽃 간극을 이루어, 이온화된 가스 길을 따라 전류가 흐르게 한다. 이 물건은 이쪽을 향해 탁탁 튀며 불꽃을 날린다."}
+{"k": "Furniture#object[Electrothing]/part[ChargeSink]@NameForStatus", "h": "9776cc6081", "ko": "아크 생성기"}
+{"k": "Furniture#object[Unicomputer]/part[Render]@DisplayName", "h": "9a01e45086", "ko": "유니컴퓨터"}
+{"k": "Furniture#object[Unicomputer]/part[Description]@Short", "h": "c2352fe6a8", "ko": "금속 차대 안에서 음극선이 그려 낸 주사선 위로 호박빛 문자가 흐른다. 원뿔대 모양 글쇠가 고요히 줄지어 있다."}
+{"k": "Furniture#object[Unicomputer]/part[ChargeSink]@NameForStatus", "h": "b74d0d4bb5", "ko": "프로세서"}
+{"k": "Furniture#object[Liquid-Cooled Unicomputer]/part[Render]@DisplayName", "h": "ee9c89c354", "ko": "수랭식 유니컴퓨터"}
+{"k": "Furniture#object[Loudspeaker]/part[Render]@DisplayName", "h": "38addb6ee0", "ko": "확성기"}
+{"k": "Furniture#object[Loudspeaker]/part[Description]@Short", "h": "f7c4db96bb", "ko": "자화된 내장이 전기 신호를 삼켜 파형으로 토해 내고, 진동판이 황동 격자망 위로 먼지를 숨결처럼 내뿜는다."}
+{"k": "Furniture#object[Loudspeaker]/part[ChargeSink]@NameForStatus", "h": "7c23b0d996", "ko": "스피커"}
+{"k": "Furniture#object[Glass Furnace]/part[Render]@DisplayName", "h": "70e3c61ed6", "ko": "유리 용광로"}
+{"k": "Furniture#object[Glass Furnace]/part[Description]@Short", "h": "76f9ee0ccc", "ko": "소다회와 석회암이 뜨거운 도가니와 수로를 잇달아 흘러 원료층으로 향하고, 그곳에서 유리를 건져 정제한다."}
+{"k": "Furniture#object[Glass Furnace]/part[ChargeSink]@NameForStatus", "h": "8857168b18", "ko": "제련"}
+{"k": "Furniture#object[Wire Extruder]/part[Render]@DisplayName", "h": "52f26f6d42", "ko": "전선 압출기"}
+{"k": "Furniture#object[Wire Extruder]/part[Description]@Short", "h": "72bd3fecd3", "ko": "번뜩이는 강철 축에 나선형 홈이 파여 있어, 원석 덩어리와 주괴에서 전선을 뽑아낸다."}
+{"k": "Furniture#object[Wire Extruder]/part[ItemConvertor]@NameForStatus", "h": "f1a195f0ef", "ko": "압출"}
+{"k": "Furniture#object[Broadcast Power Station]/part[Render]@DisplayName", "h": "e6d0eb3cf9", "ko": "전파 송신 발전소"}
+{"k": "Furniture#object[Broadcast Power Station]/part[Description]@Short", "h": "8b71b311b1", "ko": "금속을 엮어 전자기 비계를 세웠고, 그 안에서 변조기가 기저대역의 점토를 빚어 새 신호의 형상을 드러낸다."}
+{"k": "Furniture#object[Broadcast Power Station]/tag[HeroNameTitleDescriptor]@Value", "h": "73806d3373", "ko": "두루 돕는,너그러운,아낌없는,풍족한,강력한,헤픈,무선 주파수의,보충자,송신하는,무선의"}
+{"k": "Furniture#object[Broadcast Power Station]/tag[HeroNameTitleClientele]@Value", "h": "49d0cbb98b", "ko": "가전기구,코일 감긴 자들,고갈된 자들,전력에 굶주린 자들,수신하는 자들,땜장이"}
+{"k": "Furniture#object[Fusion Power Station]/part[Render]@DisplayName", "h": "5d6e372983", "ko": "{{C|핵융합}} 발전소"}
+{"k": "Furniture#object[Fusion Power Station]/part[Description]@Short", "h": "5248021cc4", "ko": "크롬 원통의 초승달꼴 면 뒤에서 미세한 물질 조각이 서로 부딪히며, 그 열로 전력을 전력망 아래로 퍼 보낸다."}
+{"k": "Furniture#object[Fusion Power Station]/tag[HeroNameTitleDescriptor]@Value", "h": "b682f6de3f", "ko": "두루 돕는,불꽃심장,너그러운,아낌없는,미소성,풍족한,강력한,헤픈,보충자"}
+{"k": "Furniture#object[Fusion Power Station]/tag[HeroNameTitleClientele]@Value", "h": "34dade39af", "ko": "가전기구,에너지 전지,전력망,고갈된 자들,접속구를 단 자들,전력에 굶주린 자들,땜장이"}
+{"k": "Furniture#object[Fusion Pumping Station]/part[Render]@DisplayName", "h": "cc944a5806", "ko": "{{C|핵융합}} 양수소"}
+{"k": "Furniture#object[Fusion Pumping Station]/part[Description]@Short", "h": "83f1b47365", "ko": "유리 원통의 초승달꼴 면 뒤에서 미세한 물질 조각이 서로 부딪히며, 그 열로 물을 관 속으로 퍼 올려 사방으로 보낸다."}
+{"k": "Furniture#object[Fusion Pumping Station]/tag[HeroNameTitleDescriptor]@Value", "h": "07d3a5563b", "ko": "림프의,흐르는,보충자,미소성,융합자"}
+{"k": "Furniture#object[Fusion Pumping Station]/tag[HeroNameTitleClientele]@Value", "h": "be5de90a78", "ko": "유압 장치,흐름,유체,땜장이"}
+{"k": "Furniture#object[Industrial Fan]/part[Render]@DisplayName", "h": "de2c019a71", "ko": "산업용 팬"}
+{"k": "Furniture#object[Industrial Fan]/part[Description]@Short", "h": "c2b4691648", "ko": "날개꼴로 빚은 거대한 날개가 세월의 흉터로 이지러진 금속 고리 안에 들어 있다. 까마득한 옛날, 누군가 장대한 규모로 공기의 흐름을 다스렸다."}
+{"k": "Furniture#object[Glass Printer]/part[Render]@DisplayName", "h": "78b0797f8e", "ko": "유리 프린터"}
+{"k": "Furniture#object[Glass Printer]/part[Description]@Short", "h": "68df7191fd", "ko": "청동빛 틀의 유리창 뒤에 유리 공예용 프로그램 제어 도구가 놓여 있다. 열가공용 화로와 취관, 냉가공용 기름통과 바퀴다."}
+{"k": "Furniture#object[Glass Printer]/part[ChargeSink]@NameForStatus", "h": "c2d2a897f0", "ko": "유리 제작"}
+{"k": "Furniture#object[Regen Tank]/part[Render]@DisplayName", "h": "b869dac86e", "ko": "재생 탱크"}
+{"k": "Furniture#object[Regen Tank]/part[Description]@Short", "h": "a487581df2", "ko": "테트라제논 유리 벽과 회복 겔이 양막의 환경을 재현해, 파충류와 새, 포유류의 배아를 온전한 생명으로 길러 낸다."}
+{"k": "Furniture#object[Regen Tank]/part[Enclosing]@NameForStatus", "h": "9c6a1ec138", "ko": "유체 순환"}
+{"k": "Furniture#object[Regen Tank]/part[RegenTank]@NameForStatus", "h": "760899d602", "ko": "재생 시스템"}
+{"k": "Furniture#object[Regen Tank]/part[TemperatureAdjuster]@NameForStatus", "h": "0f6176e057", "ko": "온도 제어"}
+{"k": "Furniture#object[Regen Tank]/tag[HeroNameTitleDescriptor]@Value", "h": "e63da524f0", "ko": "치유하는,치유자,복원자,기적의"}
+{"k": "Furniture#object[Regen Tank]/tag[HeroNameTitleClientele]@Value", "h": "9aea1fb358", "ko": "지친 자들,고단한 자들,다친 자들"}
+{"k": "Furniture#object[Psiamp Sarcophagus]/part[Render]@DisplayName", "h": "80ee67daf9", "ko": "사이오닉 석관"}
+{"k": "Furniture#object[Psiamp Sarcophagus]/part[Description]@Short", "h": "75064b7616", "ko": "이계의 석회암으로 빚은 석관이다. 어스름한 별을 도는 표류 세계에서 캐낸 돌로, 희미한 별빛으로는 바위의 산호질에서 공허물질이 바래지 않았다. 이제 잠든 이를 물질성의 광선으로부터 차단하고 심령 에테르로 인도한다."}
+{"k": "Furniture#object[Psiamp Sarcophagus]/part[Enclosing]@NameForStatus", "h": "fb018782a3", "ko": "정신 증폭기"}
+{"k": "Furniture#object[Base Ring Gate]/part[Render]@DisplayName", "h": "3c5b492776", "ko": "대문"}
+{"k": "Furniture#object[Base Ring Gate]/part[Description]@Short", "h": "8e2cbc2a88", "ko": "물의 띠가 뼈처럼 희게 바랜 대리석 기둥을 고부조로 타고 오른다. 아치 테두리를 넘어 나선 고리 사이로 굽이치다 이맛돌에서 날카롭게 위로 꺾인다. 여기가 곧 저기가 된다."}
+{"k": "Furniture#object[Base Ring Gate]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
+{"k": "Furniture#object[Ruined Ring Gate]/part[Render]@DisplayName", "h": "26bb2198e6", "ko": "무너진 대문"}
+{"k": "Furniture#object[Ruined Ring Gate]/part[Description]@Short", "h": "7113a8135b", "ko": "고부조로 새긴 물의 띠가 부서진 대리석에서 부스러져 내린다. 한때 길손의 전진을 감싸 안던 아치 조각들은 이제 다른 어딘가의 매끄러운 등 위에 누워 있다."}
+{"k": "Furniture#object[CyberneticsTerminal2]/part[Render]@DisplayName", "h": "358f62349a", "ko": "거듭남의 벽감"}
+{"k": "Furniture#object[CyberneticsTerminal2]/part[Description]@Short", "h": "ae2784adbe", "ko": "인간의 형상이 찍힌 뉴트로폼 사각판이 유리 아치 아래 매달려 있다. 폼의 눈높이에는 타원형 화면 위로 문양이 끝없이 순환한다. 눈부신 빛에 가려진 수술 기계가 감싸는 돔의 아래쪽에서 불쑥 뻗어 나온다."}
+{"k": "Furniture#object[ConveyorDrive]/part[Render]@DisplayName", "h": "ceac031821", "ko": "컨베이어 구동 장치"}
+{"k": "Furniture#object[ConveyorDrive]/part[Description]@Short", "h": "10fca46666", "ko": "밝은 크롬 기관에서 윤활유가 뚝뚝 떨어져 아이들러에 얼룩을 남긴다. 도르래 바퀴들이 기묘한 각도로 놓여 납작한 고무 벨트를 공간 너머로 휘저어 돌린다."}
+{"k": "Furniture#object[ConveyorPad]/part[Render]@DisplayName", "h": "1304f2ff8e", "ko": "컨베이어 벨트"}
+{"k": "Furniture#object[ConveyorPad]/part[Description]@Short", "h": "f8d45d19d8", "ko": "부패한 찌꺼기가 납작하고 새까만 이중 고무의 홈에 들러붙어 있다."}
+{"k": "Furniture#object[CrematoryConveyorPad]/part[Description]@Short", "h": "628f1808a0", "ko": "뼈빛 회색 재가 납작하고 새까만 이중 고무의 홈에 들러붙어 있다."}
+{"k": "Furniture#object[BeltCurtains]/part[Render]@DisplayName", "h": "4de9a8ea05", "ko": "고무 커튼"}
+{"k": "Furniture#object[BeltCurtains]/part[Description]@Short", "h": "9d4b6d2031", "ko": "빛바랜 금속 틀 아래로 검은 고무 한 장을 유연한 가닥으로 자른 커튼이 드리워져 있다."}
+{"k": "Furniture#object[Catchbasin]/part[Render]@DisplayName", "h": "b2717a27fb", "ko": "빗물받이"}
+{"k": "Furniture#object[Catchbasin]/part[Description]@Short", "h": "e22bd66208", "ko": "질그릇이 뼈처럼 메마른 공기가 내어 주는 미세한 습기를 받아 모은다."}
+{"k": "Furniture#object[Air Well]/part[Render]@DisplayName", "h": "99c623d84b", "ko": "공기 우물"}
+{"k": "Furniture#object[Air Well]/part[Description]@Short", "h": "9d015b92bb", "ko": "돌을 깎아 거친 돔 모양으로 빚고, 공기가 통하도록 일정한 간격으로 네모난 창을 냈다. 돔 안의 미세한 온도 차로 공기 속 이슬이 응결해 아래 빗물받이에 고인다."}
+{"k": "Furniture#object[Air Well]/tag[HeroNameTitleDescriptor]@Value", "h": "3b7bf85c3a", "ko": "물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은"}
+{"k": "Furniture#object[Solar Still]/part[Render]@DisplayName", "h": "3ad7db2056", "ko": "태양열 증류기"}
+{"k": "Furniture#object[Solar Still]/part[Description]@Short", "h": "e1f36a5b36", "ko": "소금 태양의 열이 찝찔한 물을 증발시킨다. 물이 다시 응결할 때 순수한 성분과 불순한 성분이 나뉜다. 소금은 증류기에 엉겨 붙고, 민물은 수조에 모인다."}
+{"k": "Furniture#object[Solar Still]/tag[HeroNameTitleDescriptor]@Value", "h": "3b7bf85c3a", "ko": "물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은"}
+{"k": "Furniture#object[Solar Condenser]/part[Render]@DisplayName", "h": "6632739f2a", "ko": "태양열 응축기"}
+{"k": "Furniture#object[Solar Condenser]/part[Description]@Short", "h": "3ab5edbff2", "ko": "크롬 플랜지가 표면적을 최대화해, 증발한 공기가 증류된 이슬로 다시 내려앉게 한다."}
+{"k": "Furniture#object[Solar Condenser]/part[TemperatureAdjuster]@NameForStatus", "h": "1b95097ab3", "ko": "냉각 시스템"}
+{"k": "Furniture#object[Solar Condenser]/part[LiquidProducer]@NameForStatus", "h": "3deb59df18", "ko": "수집 시스템"}
+{"k": "Furniture#object[Solar Condenser]/tag[HeroNameTitleDescriptor]@Value", "h": "3b7bf85c3a", "ko": "물기 어린,응결하는,이슬 맺힌,수분 공급자,관개자,젖은"}
+{"k": "Furniture#object[GritGateChromeBeacon]/part[Render]@DisplayName", "h": "f546ff77cc", "ko": "크롬링 신호 중계기"}
+{"k": "Furniture#object[GritGateChromeBeacon]/part[Description]@Short", "h": "bc4ae4daa9", "ko": "유리 초승달에 부서지는 사인파가 은거지의 기계 아이들이 따르는 행동 원리를 부호화한다. 전자장이 이를 안테나로 빨아들여 에테르로 흘려 보낸다."}
+{"k": "Furniture#object[GritGateChromeBeacon]/part[ZoneAdjust]@NameForStatus", "h": "137cacbd75", "ko": "신호 발생기"}
+{"k": "Furniture#object[Reclamation Cist]/part[Render]@DisplayName", "h": "fab30bb405", "ko": "{{r|회수 석관함}}"}
+{"k": "Furniture#object[Reclamation Cist]/part[Description]@Short", "h": "8f3b9ea5a2", "ko": "강철과 황동, 음극관으로 짠 관 안에 정밀 기구들이 늘어서 있다. 죽은 이의 장기 물질을 빨아들여 벗과 피붙이에게 되돌려 보내는 장치다."}
+{"k": "Furniture#object[Reclamation Cist]/tag[HeroNameTitleDescriptor]@Value", "h": "7618e1d034", "ko": "생물 순환의,진홍의,입체파의,생태적인,핏빛의"}
+{"k": "Furniture#object[Reclamation Cist]/tag[HeroNameTitleClientele]@Value", "h": "22c6f26cb0", "ko": "아콜로지,단백질,재활용자,지속 가능성,배고픈 자들,순혈인들"}
+{"k": "Furniture#object[FactoryArm]/part[Render]@DisplayName", "h": "58b5ce1f7f", "ko": "회전하는 기계 팔"}
+{"k": "Furniture#object[FactoryArm]/part[Description]@Short", "h": "462cbd4178", "ko": "금속 폼을 다져 도금한 거대한 생체 팔의 허상으로, 상완이두근과 상완삼두근의 머리가 번뜩인다. 거대한 관절이 회전할 때마다 힘겹게 끼익거린다."}
+{"k": "Furniture#object[GrabberArm]/part[Render]@DisplayName", "h": "8ce183cf8b", "ko": "붙잡는 기계 팔"}
+{"k": "Furniture#object[GrabberArm]/part[Description]@Short", "h": "f84fc2a2ca", "ko": "금속 폼을 다져 도금한 거대한 생체 팔의 허상으로, 상완이두근과 상완삼두근의 머리가 번뜩인다. 황동 집게가 표적의 움직임을 단숨에 앗아간다."}
+{"k": "Furniture#object[Exit Teleporter]/part[Render]@DisplayName", "h": "d32e2f5102", "ko": "계단실 순간이동기"}
+{"k": "Furniture#object[Exit Teleporter]/part[Description]@Short", "h": "2e5ccde1e9", "ko": "황동 테가 폼 전송 패드를 두르고, 머리 위 투각 장식은 한때 익숙했던 출구 상징의 문양으로 엮여 있다."}
+{"k": "Furniture#object[Quantum Rippler]/part[Render]@DisplayName", "h": "6464a685e9", "ko": "양자 물결기"}
+{"k": "Furniture#object[Quantum Rippler]/part[Description]@Short", "h": "69be027046", "ko": "금도금 상자에서 만화경 같은 조각과 음색이 여러 차원에 걸쳐 화음을 이룬다."}
+{"k": "Furniture#object[NormCore]/part[Render]@DisplayName", "h": "f22565f13d", "ko": "정상성 코어"}
+{"k": "Furniture#object[NormCore]/part[DeploymentMaintainer]@NameForStatus", "h": "fb826a2f47", "ko": "역장 투사기"}
+{"k": "Furniture#object[NormCore1]/part[Render]@DisplayName", "h": "599cca74cf", "ko": "정상성 코어 1형"}
+{"k": "Furniture#object[NormCore2]/part[Render]@DisplayName", "h": "76c0aecae8", "ko": "정상성 코어 2형"}
+{"k": "Furniture#object[NormCore3]/part[Render]@DisplayName", "h": "1f7bb17824", "ko": "정상성 코어 3형"}
+{"k": "Furniture#object[Full-Scale Recompositer]/part[Render]@DisplayName", "h": "209672c5a9", "ko": "전면형 재구성기"}
+{"k": "Furniture#object[Full-Scale Recompositer]/part[Description]@Short", "h": "90f3d7fbc9", "ko": "풀러라이트 테가 폼 착지 패드를 두르고, 머리 위 투각 장식은 한때 익숙했던 재구성과 귀환 상징의 문양으로 엮여 있다."}
+{"k": "Furniture#object[Melted Pad]/part[Render]@DisplayName", "h": "1fef03cca0", "ko": "무성하게 뒤덮인 폼 패드"}
+{"k": "Furniture#object[Melted Pad]/part[Description]@Short", "h": "fa419c74c8", "ko": "풀러라이트 테의 세공 무늬가 눈부신 흰빛으로 녹아내려 금이 간 폼 패드 위로 뚝뚝 떨어진다. 갈라진 틈에서 백합 새싹이 싹터 밀고 올라오며, 생명이 바깥으로 기어 나온다."}
+{"k": "Furniture#object[Reshaping Nook]/part[Render]@DisplayName", "h": "fb93424925", "ko": "재형성 벽감"}
+{"k": "Furniture#object[Reshaping Nook]/part[Description]@Short", "h": "66d9264e36", "ko": "특유의 유리 아치가 이곳이 새 용도를 위해 속을 비우고 전선을 걷어 낸 거듭남의 벽감임을 드러낸다. 납땜과 성형용 발톱이 뻗어 있고, 하부 드럼에서는 바퀴가 젖은 점토를 돌려 태양 용재 발효에 쓸 수 있게 신선히 빚어 둔다."}
+{"k": "Furniture#object[Reshaping Nook]/property[VehicleTerm]@Value", "h": "8caf03772d", "ko": "골렘"}
+{"k": "Furniture#object[Reshaping Pad]/part[Render]@DisplayName", "h": "829cfbbd2f", "ko": "재형성 패드"}
+{"k": "Furniture#object[Reshaping Pad]/part[Description]@Short", "h": "2c2b327b32", "ko": "거친 돌 테가 폼 착지 패드를 두르고, 머리 위 투각 장식은 새로 유행하는 재형성과 귀환 상징의 문양으로 엮여 있다."}
+{"k": "Furniture#object[BaseBookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[BaseBookshelf]/part[Description]@Short", "h": "abe262a0d5", "ko": "나무 널빤지를 직각으로 못질해 짰고, 종이 표지 위로 먼지가 잠들어 있다."}
+{"k": "Furniture#object[Joppa Bookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[NuntuBookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[NuntuBookshelf2]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[Village Bookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[UndergroundBookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[UndergroundMerchantBookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[HydroponBookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[Redrock Bookshelf]/part[Render]@DisplayName", "h": "b2de6c103b", "ko": "목제 책장"}
+{"k": "Furniture#object[BaseBed]/tag[HeroNameTitleDescriptor]@Value", "h": "25337c7180", "ko": "안락한,푹신한,울퉁불퉁한,단단한,호화로운,편안한,홑이불이 짧은,스프링이 없는"}
+{"k": "Furniture#object[BaseBed]/xtagTextFragments@Skin", "h": "76de1d190d", "ko": "이부자리"}
+{"k": "Furniture#object[BaseBed]/xtagTextFragments@PoeticFeatures", "h": "b7a9b3c498", "ko": "드러누운 자태,보드라운 표면,손짓하는 평평함"}
+{"k": "Furniture#object[Bed]/part[Render]@DisplayName", "h": "fefe2393a7", "ko": "침대"}
+{"k": "Furniture#object[Bed]/part[Description]@Short", "h": "65c76c8aa4", "ko": "천에 물덩굴 겨를 채워 산악민 방식대로 나무 널판 위에 얹어 두었다."}
+{"k": "Furniture#object[Bedroll]/part[Render]@DisplayName", "h": "c30cc4f61d", "ko": "침낭"}
+{"k": "Furniture#object[Bedroll]/part[Description]@Short", "h": "62921263fc", "ko": "염소 털로 만든 침대를 캔버스 끈으로 묶어 놓았다."}
+{"k": "Furniture#object[Crib]/part[Render]@DisplayName", "h": "a3382784ba", "ko": "요람"}
+{"k": "Furniture#object[Crib]/part[Description]@Short", "h": "b576ed1c13", "ko": "아이에게 나무 살은 거석과 같다. 깃털 베개는 차가운 풀밭이다. 여기가 황혼 세계의 경계다."}
+{"k": "Furniture#object[Crib]/tag[HeroNameTitleDescriptor]@Value", "h": "ca882464a6", "ko": "보살피는,안락한,편안한,수호자,아늑한"}
+{"k": "Furniture#object[Folding Cot]/part[Render]@DisplayName", "h": "f9e9846fb2", "ko": "접침대"}
+{"k": "Furniture#object[Folding Cot]/part[Description]@Short", "h": "32b83f32ab", "ko": "물덩굴 캔버스를 나무 다리 위에 팽팽히 걸쳐 접을 수 있게 만들었다."}
+{"k": "Furniture#object[Hammock]/part[Render]@DisplayName", "h": "f65e12faf6", "ko": "해먹"}
+{"k": "Furniture#object[Hammock]/part[Description]@Short", "h": "b96a55f3a3", "ko": "소금짚을 꼬아 밧줄 격자 안장을 만들어, 오래된 참나무 두 그루 사이에 걸고 낮잠을 잘 수 있게 했다. 가운데 처진 부분의 섬유는 누운 엉덩이의 무게가 실려 유난히 헤져 있다."}
+{"k": "Furniture#object[Four-Poster Bed]/part[Render]@DisplayName", "h": "9100dd0ab0", "ko": "네 기둥 침대"}
+{"k": "Furniture#object[Four-Poster Bed]/part[Description]@Short", "h": "b050d65b0f", "ko": "나무를 정교하게 깎아 기둥으로 세우고 장식 무늬를 새겼다. 스비 강둑의 재봉사들과 흥정해 들인 누비 솜이불을 케이크처럼 겹겹이 쌓고 베개로 설탕옷을 입혔다. 돈 많은 잠꾸러기가 꿈의 골짜기로 드는 아끼는 입구다."}
+{"k": "Furniture#object[Four-Poster Bed]/tag[HeroNameTitleDescriptor]@Value", "h": "2b696cc531", "ko": "안락한,푹신한,울퉁불퉁한,단단한,호화로운,화려한,몽환적인"}
+{"k": "Furniture#object[Medical Bed]/part[Render]@DisplayName", "h": "aff75a6418", "ko": "소화 침대"}
+{"k": "Furniture#object[Medical Bed]/part[Description]@Short", "h": "8f5f70db4f", "ko": "소금 표백제처럼 하얀 플라스틱을 평온한 잠과 회복, 체액 균형의 재정렬에 맞게 곡면으로 빚었다."}
+{"k": "Furniture#object[Medical Bed]/tag[HeroNameTitleDescriptor]@Value", "h": "540c76a20e", "ko": "단단한,돌봄이,조절 가능한,자선가,소화의,치유하는,복원자"}
+{"k": "Furniture#object[Waterbed]/part[Render]@DisplayName", "h": "6934ce7d84", "ko": "물침대"}
+{"k": "Furniture#object[Waterbed]/part[Description]@Short", "h": "18b70557a6", "ko": "나무 널판을 산악민 방식대로 직각으로 걸쳐 두었다. 다만 겨 방석 대신 미끌미끌한 물을 채운 플라스틱 매트리스가 놓여 있다. 호수의 물결을 그리워하는 뗏목꾼들이 즐겨 찾는 대안이다."}
+{"k": "Furniture#object[Waterbed]/tag[HeroNameTitleDescriptor]@Value", "h": "e11a18c6c7", "ko": "수압식,젖은,출렁이는,밀려들고 빠지는"}
+{"k": "Furniture#object[Waterbed]/tag[HeroNameTitleClientele]@Value", "h": "29101cefe1", "ko": "지친 이들,피곤한 이들,밀물과 썰물,선원들"}
+{"k": "Furniture#object[Bedger]/part[Render]@DisplayName", "h": "c4f41a5813", "ko": "침대오소리"}
+{"k": "Furniture#object[Bedger]/part[Description]@Short", "h": "08ea927e92", "ko": "여가의 역사가들은 모든 시대를 세 시기로 나눈다. 곰 같은 생물이 진화하거나 이를 흠모할 문명이 일어서기 전의 시기, 곰이 두드러진 뒤 문명이 그 모습을 본뜬 침상을 빚어내기까지의 시기, 그리고 그 뒤로 문명이 몰락하기까지의 시기다."}
+{"k": "Furniture#object[Bedger]/part[Bed]@NameForStatus", "h": "46e55a13b9", "ko": "정형 적응 장치"}
+{"k": "Furniture#object[Bedger]/tag[HeroNameTitleDescriptor]@Value", "h": "16debcc2f3", "ko": "부드러운,아늑한,복슬복슬한,따뜻한,사랑스러운"}
+{"k": "Furniture#object[Hyperbiotic Bed]/part[Render]@DisplayName", "h": "adeb81bc69", "ko": "하이퍼바이오틱 침대"}
+{"k": "Furniture#object[Hyperbiotic Bed]/part[Description]@Short", "h": "d451b35edd", "ko": "숨겨진 미세 반응로가 입자를 충돌시켜 열을 생성하고, 지친 잠꾸러기를 회춘시키는 생체 기계 장치에 동력을 댄다."}
+{"k": "Furniture#object[Hyperbiotic Bed]/part[Bed]@NameForStatus", "h": "af07515b7a", "ko": "초생체 시스템"}
+{"k": "Furniture#object[Hyperbiotic Bed]/tag[HeroNameTitleDescriptor]@Value", "h": "e63da524f0", "ko": "치료의,치유자,회복자,기적의"}
+{"k": "Furniture#object[Hyperbiotic Bed]/tag[HeroNameTitleClientele]@Value", "h": "ef0c709d13", "ko": "지친 이들,피곤한 이들,다친 이들"}
+{"k": "Furniture#object[BaseChair]/tag[HeroNameTitleDescriptor]@Value", "h": "c587713531", "ko": "편안한,다리 짧은,등받이 곧은,튼튼한,세 발 달린"}
+{"k": "Furniture#object[BaseChair]/tag[HeroNameTitleClientele]@Value", "h": "3b66ea1afd", "ko": "등,허리,피곤한 이들"}
+{"k": "Furniture#object[Chair]/part[Render]@DisplayName", "h": "851e13a653", "ko": "의자"}
+{"k": "Furniture#object[Chair]/part[Description]@Short", "h": "9ff3c76795", "ko": "나무 널빤지를 습지 주민 방식대로 직각으로 못질해 짰다."}
+{"k": "Furniture#object[Floor Cushion]/part[Render]@DisplayName", "h": "4eaebe2dc6", "ko": "바닥 방석"}
+{"k": "Furniture#object[Floor Cushion]/part[Description]@Short", "h": "3d1afa72f0", "ko": "물덩굴 겨와 빛까마귀 깃털을 채운 단추 달린 베개로, 사람들이 다리를 꼬고 앉아 쉴 수 있게 해 준다."}
+{"k": "Furniture#object[Floor Cushion]/tag[HeroNameTitleDescriptor]@Value", "h": "207e247c69", "ko": "편안한,비스듬한,향락적인,부드러운,관능적인,쾌락적인"}
+{"k": "Furniture#object[Kline]/part[Render]@DisplayName", "h": "41cbf13e54", "ko": "클리네"}
+{"k": "Furniture#object[Kline]/part[Description]@Short", "h": "6abac63ebb", "ko": "볕에 구워진 모그라이와 스핀들의 그늘 사이 경계인 문턱에서 열리는 연회에는, 사과주를 데워 향을 내는 일과 홀로그래피, 그리고 클리네를 직각으로 배치하는 일이 따른다."}
+{"k": "Furniture#object[Bench]/part[Render]@DisplayName", "h": "e5c89c529d", "ko": "벤치"}
+{"k": "Furniture#object[Bench]/part[Description]@Short", "h": "02163e31e9", "ko": "나무 널빤지를 소박하게 못질해 엄정한 좌석을 만들었다."}
+{"k": "Furniture#object[Stool]/part[Render]@DisplayName", "h": "377a599d22", "ko": "스툴"}
+{"k": "Furniture#object[Stool]/part[Description]@Short", "h": "ef5853b05c", "ko": "어느 것도 제자리에 머물지 않고 만물이 움직이며, 앉은 자는 여가의 기억이 신경증적 허수아비로 불타는 다음 순간에 대비해야 한다. 스툴은 이 진리를 묵묵히 견딘다."}
+{"k": "Furniture#object[Canvas Folding Chair]/part[Render]@DisplayName", "h": "5eb17bcade", "ko": "캔버스 접이식 의자"}
+{"k": "Furniture#object[Canvas Folding Chair]/part[Description]@Short", "h": "73de165a70", "ko": "관절로 이은 나무와 물덩굴로 짠 천이 엉덩이를 위한 이동식 부두를 이룬다."}
+{"k": "Furniture#object[Throne]/part[Render]@DisplayName", "h": "2af26745de", "ko": "왕좌"}
+{"k": "Furniture#object[Throne]/part[Description]@Short", "h": "201c0e0ff5", "ko": "부식 새김한 금속과 보석 장식이 세계의 축을 가리킨다."}
+{"k": "Furniture#object[Throne]/tag[HeroNameTitleDescriptor]@Value", "h": "2f805f418e", "ko": "왕실의,제국의,장엄한,아량 넓은,거만한,엄숙한,당당한,위엄 있는,기품 있는,웅장한,거창한,찬란한,고귀한"}
+{"k": "Furniture#object[Armchair]/part[Render]@DisplayName", "h": "2e3faf150d", "ko": "안락의자"}
+{"k": "Furniture#object[Armchair]/part[Description]@Short", "h": "ee38213b6c", "ko": "가죽장이가 소금 태양 아래서 주물러 빚고, 주인의 휴식을 위해 빛까마귀 깃털을 채워 넣었다."}
+{"k": "Furniture#object[Armchair]/tag[HeroNameTitleDescriptor]@Value", "h": "6dd4b75987", "ko": "호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인"}
+{"k": "Furniture#object[Medical Chair]/part[Render]@DisplayName", "h": "223799fb21", "ko": "소화 의자"}
+{"k": "Furniture#object[Medical Chair]/part[Description]@Short", "h": "1f2a292439", "ko": "소금 표백제처럼 새하얀 플라스틱을 이상적인 소화와 체액의 조화를 위해 곡면으로 빚어냈다."}
+{"k": "Furniture#object[Medical Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "557506c947", "ko": "돌보미,조절식,생명의 은인,선한 사마리아인,교정용,위생적인,살균의,치료의"}
+{"k": "Furniture#object[Massage Chair]/part[Render]@DisplayName", "h": "b01958f3f5", "ko": "사체 반죽기"}
+{"k": "Furniture#object[Massage Chair]/part[Description]@Short", "h": "b4b75bffc4", "ko": "오톨도톨한 고무 판을 돌리는 크랭크축이 달려 있어, 앉은 이의 뒤쪽에 뭉친 결림을 주물러 풀어 준다."}
+{"k": "Furniture#object[Massage Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "dcc89d98e8", "ko": "호화로운,퇴폐적인,향락적인,부드러운,관능적인,쾌락적인,주무르는"}
+{"k": "Furniture#object[Work Chair]/part[Render]@DisplayName", "h": "c3ef2317dd", "ko": "바퀴 달린 의자"}
+{"k": "Furniture#object[Work Chair]/part[Description]@Short", "h": "65b934a40c", "ko": "팽팽히 당긴 검은 그물망이 척추를 곧게 세워 준다. 바퀴는 받침축 아래로 내려와 이동한다."}
+{"k": "Furniture#object[Work Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "c44e66e66d", "ko": "부지런한,인체공학적,생산적인,매끄럽게 구르는,등받이 곧은,편안한"}
+{"k": "Furniture#object[Ergomax Chair]/part[Render]@DisplayName", "h": "77cb87a7ef", "ko": "인체공학 의자"}
+{"k": "Furniture#object[Ergomax Chair]/part[Description]@Short", "h": "af69a47ef5", "ko": "소금 표백제처럼 새하얀 플라스틱을 이상적인 사색을 위해 자세에 맞춰 곡면으로 빚어냈다."}
+{"k": "Furniture#object[Ergomax Chair]/part[Chair]@NameForStatus", "h": "32e95e136c", "ko": "인체공학 시스템"}
+{"k": "Furniture#object[Ergomax Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "d93e568751", "ko": "부지런한,인체공학적,생산적인,매끄럽게 구르는,등받이 곧은,편안한,유연한,반응 좋은"}
+{"k": "Furniture#object[Chairbear]/part[Render]@DisplayName", "h": "f288b3b0fc", "ko": "의자곰"}
+{"k": "Furniture#object[Chairbear]/part[Description]@Short", "h": "08ea927e92", "ko": "여가의 역사가들은 모든 역사를 세 시대로 나눈다. 곰을 닮은 생물이 진화하거나 이를 흠모할 문명이 일어서기 전의 시기, 곰이 두드러지게 나타난 뒤 문명이 그 모습을 본뜬 긴 의자를 빚어낼 역량을 갖추기까지의 시기, 그리고 그로부터 문명이 몰락하기까지의 시기다."}
+{"k": "Furniture#object[Chairbear]/part[Chair]@NameForStatus", "h": "f7372fc280", "ko": "인체공학 적응 장치"}
+{"k": "Furniture#object[Chairbear]/tag[HeroNameTitleDescriptor]@Value", "h": "6dd4b75987", "ko": "호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인"}
+{"k": "Furniture#object[Torture Chair]/part[Render]@DisplayName", "h": "0742879c14", "ko": "고문 의자"}
+{"k": "Furniture#object[Torture Chair]/part[Description]@Short", "h": "c9fae9a8b2", "ko": "새로운 맥락 속에서 소화 의자는 섬뜩한 위압을 풍긴다. 말라붙은 피가 플라스틱 좌석을 물들이고, 도관들은 엉킨 벌레 뭉치처럼 해어져 있다."}
+{"k": "Furniture#object[Torture Chair]/part[Chair]@NameForStatus", "h": "dfba121ed1", "ko": "강화 심문 시스템"}
+{"k": "Furniture#object[Torture Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "2965999845", "ko": "고문자,극악무도한,피 뽑는 자,도축자,잔혹한,파괴자,피를 말리는 자,꼬챙이로 꿰는 자,꿰뚫는 자"}
+{"k": "Furniture#object[Torture Chair]/tag[HeroNameTitleClientele]@Value", "h": "c7a4107906", "ko": "심문관들,취조관들,가학주의자들,잔혹한 이들,참회자들,고문하는 자들"}
+{"k": "Furniture#object[Hyperbiotic Chair]/part[Render]@DisplayName", "h": "10ad9eebed", "ko": "하이퍼바이오틱 의자"}
+{"k": "Furniture#object[Hyperbiotic Chair]/part[Description]@Short", "h": "96a8b49444", "ko": "숨겨진 미세 반응로가 입자를 충돌시켜 열을 일으키고, 기대어 앉은 부상자의 생명을 되살리는 생체 기계 장치에 동력을 공급한다."}
+{"k": "Furniture#object[Hyperbiotic Chair]/part[Chair]@NameForStatus", "h": "af07515b7a", "ko": "초생체 시스템"}
+{"k": "Furniture#object[Hyperbiotic Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "556df5d7e6", "ko": "돌보미,조절식,교정용,치료의,치유자,회복자"}
+{"k": "Furniture#object[Gravchair]/part[Render]@DisplayName", "h": "c00239d268", "ko": "{{K|중력}} 의자"}
+{"k": "Furniture#object[Gravchair]/part[Description]@Short", "h": "2b33ed08fc", "ko": "열 선반에서 매끈하게 다듬은 플라스틱을 주물러, 완전한 구체가 주위 시공간을 휘게 만드는 이치를 꿰뚫은 먹는 자의 직관을 떠올리게 하는 형태로 빚어냈다."}
+{"k": "Furniture#object[Gravchair]/part[Chair]@NameForStatus", "h": "fcae6e51a5", "ko": "반중력 시스템"}
+{"k": "Furniture#object[Gravchair]/tag[HeroNameTitleDescriptor]@Value", "h": "8c4a3ff376", "ko": "호화로운,퇴폐적인,편안한,게으른,향락적인,부드러운,관능적인,쾌락적인,역동적인"}
+{"k": "Furniture#object[Ornate Chair]/part[Render]@DisplayName", "h": "db4478869f", "ko": "화려한 의자"}
+{"k": "Furniture#object[Ornate Chair]/part[Description]@Short", "h": "70aa4bdb25", "ko": "방석의 푹신함은 앉아 사유하는 이에게 맞춰 가늠되었고, 첨두 아치가 장난스러운 등받이를 눌러 준다. 발톱이 구슬을 쥔 모양의 다리는 이 가구 자체에 숨은 생명이 깃들어 있음을 암시한다. 의미가 묵직이 실린 의자다."}
+{"k": "Furniture#object[Ornate Chair]/tag[HeroNameTitleDescriptor]@Value", "h": "ca28d8762a", "ko": "편안한,퇴폐적인,쾌락적인,게으른,호화로운,비스듬한,부드러운,향락적인,관능적인"}
+{"k": "Furniture#object[Ornate Bench]/part[Render]@DisplayName", "h": "9aec4992a6", "ko": "화려한 벤치"}
+{"k": "Furniture#object[Ornate Bench]/part[Description]@Short", "h": "9db0e27342", "ko": "길드 가구 장인들이 먹는 자의 태양 아래 밝은 작업실에서 공모하듯 머리를 맞대고, 열정적인 연인 둘에게 꼭 맞는 크기로 방석을 팽팽히 씌운 뒤 직각 모서리에 보기 좋은 사슬 마름모 장식을 놓았다. 발톱이 구슬을 쥔 모양의 다리는 움직임을 암시한다."}
+{"k": "Furniture#object[Scrapasan]/part[Render]@DisplayName", "h": "d382534954", "ko": "고철 파파산 의자"}
+{"k": "Furniture#object[Scrapasan]/part[Description]@Short", "h": "6e4ef5b805", "ko": "주워 모은 천 조각과 솜으로 엮은 사발 모양 바구니가, 소박하고 포근한 포옹과 그 뒤를 따를 고된 탈출을 약속하듯 입을 벌리고 있다."}
+{"k": "Furniture#object[Scrapasan]/tag[HeroNameTitleDescriptor]@Value", "h": "dd8dbbfe18", "ko": "편안한,느긋한,소박한,별난,기우뚱한,울퉁불퉁한,누덕누덕한,푹신한,기묘한"}
+{"k": "Furniture#object[Starmchair]/part[Render]@DisplayName", "h": "6ab6374926", "ko": "별안락의자"}
+{"k": "Furniture#object[Starmchair]/part[Description]@Short", "h": "ecb265644b", "ko": "불가사리의 팔에 식물질을 채워 단단히 굳힌 뒤, 오목한 원반 둘레에 고정해 두 발로 걷는 이에게 꼭 맞는 바닥 방석으로 빚어냈다. 중심축의 팔이 목을 곧게 세워 주며, 밑면의 가시밭이 은근한 침술 같은 자극을 준다."}
+{"k": "Furniture#object[Starmchair]/part[Chair]@NameForStatus", "h": "f7372fc280", "ko": "인체공학 적응 장치"}
+{"k": "Furniture#object[Starmchair]/tag[HeroNameTitleDescriptor]@Value", "h": "6dd4b75987", "ko": "호화로운,퇴폐적인,편안한,비스듬한,게으른,향락적인,부드러운,관능적인,쾌락적인"}
+{"k": "Furniture#object[Sofa]/part[Render]@DisplayName", "h": "68e0dce54a", "ko": "소파"}
+{"k": "Furniture#object[Sofa]/part[Description]@Short", "h": "3ca9f9ada0", "ko": "짙푸른 술을 촘촘하고 부드러운 격자로 엮어 물덩굴 겨와 빛까마귀 깃털을 채워 넣은 뒤, 비스듬한 나무 틀에 걸어 두었다."}
+{"k": "Furniture#object[Sofa L]/part[Render]@DisplayName", "h": "68e0dce54a", "ko": "소파"}
+{"k": "Furniture#object[Sofa C]/part[Render]@DisplayName", "h": "68e0dce54a", "ko": "소파"}
+{"k": "Furniture#object[Sofa R]/part[Render]@DisplayName", "h": "68e0dce54a", "ko": "소파"}
+{"k": "Furniture#object[Chest]/part[Render]@DisplayName", "h": "be3ee18195", "ko": "궤짝"}
+{"k": "Furniture#object[Chest]/part[Description]@Short", "h": "fe7697953c", "ko": "경첩 달린 뚜껑과 걸쇠가 있는 나무 보관함이다. 표면에 긁힌 홈들은 언어가 품은 모든 확률의 배열과, 동시에 그 부재를 암시한다."}
+{"k": "Furniture#object[ChestIsner]/part[Description]@Short", "h": "c75198d179", "ko": "경첩 달린 뚜껑과 걸쇠가 있는 나무 보관함이다. 표면에 긁힌 홈들은 언어가 품은 모든 확률의 배열과, 동시에 그 부재를 암시한다. 열린 자물쇠에는 쏟아진 물방울 하나가 새겨져 있다."}
+{"k": "Furniture#object[ChestIsner]/part[Render]@DisplayName", "h": "be3ee18195", "ko": "궤짝"}
+{"k": "Furniture#object[Metal Chest1]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest2]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest3]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest4]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest5]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest6]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest7]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[Metal Chest8]/part[Description]@Short", "h": "a4c32c1337", "ko": "빛바랜 강철 표면의 모서리를 황동으로 두르고, 오랜 손때가 얼룩져 있다. 뚜껑은 걸쇠로 굳게 잠겨 있다."}
+{"k": "Furniture#object[FossilizedRemains]/part[Render]@DisplayName", "h": "7b5b0a9385", "ko": "화석화된 유해"}
+{"k": "Furniture#object[FossilizedRemains]/part[Description]@Short", "h": "1a2b9065bf", "ko": "이빨과 껍데기, 뼈가 흙진흙에 엉겨 새까맣게 굳어 정지 상태가 되었다."}
+{"k": "Furniture#object[RustLocker]/part[Render]@DisplayName", "h": "ce55af2a37", "ko": "{{r|녹}}에 파먹힌 사물함"}
+{"k": "Furniture#object[RustLocker]/part[Description]@Short", "h": "9060687d26", "ko": "공기와 비에 붉게 잠식된 오래된 철제 상자를 황동 띠가 테처럼 두르고 있다."}
+{"k": "Furniture#object[MedLocker]/part[Render]@DisplayName", "h": "a3e2b3a519", "ko": "의료 사물함"}
+{"k": "Furniture#object[MedLocker]/part[Description]@Short", "h": "9265749824", "ko": "빛바랜 강철 표면에 오랜 손때가 얼룩져 있다. 뚜껑에는 붉은 십자 표식이 칠해져 있고 걸쇠로 잠겨 있다."}
+{"k": "Furniture#object[Locker]/part[Render]@DisplayName", "h": "e321a3ac1c", "ko": "사물함"}
+{"k": "Furniture#object[Locker]/part[Description]@Short", "h": "9e49297597", "ko": "세월의 흔적이 묻어나는 낡은 금속 사물함이다."}
+{"k": "Furniture#object[Scrapable Deposit Box 6]/part[Render]@DisplayName", "h": "b955f2cafd", "ko": "분해 가능한 보관함"}
+{"k": "Furniture#object[Scrapable Deposit Box 6]/part[Description]@Short", "h": "b0b0398764", "ko": "금속 판이 크롬 상자를 황금빛 직사각형 칸들로 구획한다. 그 안에서 유물들은 예정된 마모를 거쳐 다시 광물로 돌아갈 날을 기다리고 있다."}
+{"k": "Furniture#object[Weapon Rack]/part[Render]@DisplayName", "h": "61169caa1d", "ko": "무기 거치대"}
+{"k": "Furniture#object[Weapon Rack]/part[Description]@Short", "h": "5d36503c35", "ko": "나무와 크롬 기둥이 무기를 평온히 쉬게 해 준다."}
+{"k": "Furniture#object[Gun Rack]/part[Render]@DisplayName", "h": "6baf4c3494", "ko": "총기 거치대"}
+{"k": "Furniture#object[Gun Rack]/part[Description]@Short", "h": "524f263dfa", "ko": "나무와 크롬 기둥이 총기를 평온히 쉬게 해 준다."}
+{"k": "Furniture#object[Armor Rack]/part[Render]@DisplayName", "h": "d31a56b3a7", "ko": "방어구 거치대"}
+{"k": "Furniture#object[Armor Rack]/part[Description]@Short", "h": "3aa8fefe2d", "ko": "나무와 크롬 기둥이 방어구를 평온히 쉬게 해 준다."}
+{"k": "Furniture#object[CyberneticsRack]/part[Render]@DisplayName", "h": "40ea7c36cd", "ko": "사이버네틱스 거치대"}
+{"k": "Furniture#object[CyberneticsRack]/part[Description]@Short", "h": "785ff59365", "ko": "크롬 못이 격자를 이루고, 그 위에서 생체 공학 모듈이 결합을 기다리고 있다."}
+{"k": "Furniture#object[CyberneticsStationRack]/part[Render]@DisplayName", "h": "40ea7c36cd", "ko": "사이버네틱스 거치대"}
+{"k": "Furniture#object[CyberneticsStationRack]/part[Description]@Short", "h": "3dbfd9744b", "ko": "크롬 못이 격자를 이루고, 그 위에서 모듈이 결합을 기다리고 있다."}
+{"k": "Furniture#object[BaseWedgeChest]/part[Render]@DisplayName", "h": "e0fe392f1c", "ko": "크레딧 금고"}
+{"k": "Furniture#object[BaseWedgeChest]/part[Description]@Short", "h": "933e5f9c30", "ko": "윤이 나고 세월에도 삭지 않는 금속으로 만든 걸쇠 달린 상자다. 표면에 번호가 매겨진 직사각형 홈이 파여 있다."}
+{"k": "Furniture#object[Reliquary]/part[Render]@DisplayName", "h": "107f6a990c", "ko": "성유물함"}
+{"k": "Furniture#object[Reliquary]/part[Description]@Short", "h": "57d78d5eed", "ko": "먼지 쌓인 과거의 한구석에서 이름 없는 일꾼들이 줄무늬 대리석에 유약을 입히고 금을 상감해, 어깨가 축 처진 먹는 자의 가보와 부장품을 모실 함을 만들었다."}
+{"k": "Furniture#object[SultanReliquaryW]/part[Render]@DisplayName", "h": "107f6a990c", "ko": "성유물함"}
+{"k": "Furniture#object[SultanReliquaryW]/part[Description]@Short", "h": "3e4c1e2441", "ko": "거대한 대리석 판들이 생물이자 군주의 얼굴을 비롯한 제국의 보물을 가두는 금제 프리즘을 에워싸고 있다. 드넓은 표면 위로 금세공이 생명과 그 경계의 기하학적 수열을 그려 내고, 물은 세계를 떠받치는 여상주의 몸을 타고 쏟아져 내렸다가 다시 창공으로 말려 올라간다."}
+{"k": "Furniture#object[SultanReliquaryE]/part[Render]@DisplayName", "h": "107f6a990c", "ko": "성유물함"}
+{"k": "Furniture#object[SultanReliquaryE]/part[Description]@Short", "h": "3e4c1e2441", "ko": "거대한 대리석 판들이 생물이자 군주의 얼굴을 비롯한 제국의 보물을 가두는 금제 프리즘을 에워싸고 있다. 드넓은 표면 위로 금세공이 생명과 그 경계의 기하학적 수열을 그려 내고, 물은 세계를 떠받치는 여상주의 몸을 타고 쏟아져 내렸다가 다시 창공으로 말려 올라간다."}
+{"k": "Furniture#object[Recoming Reliquary]/part[Render]@DisplayName", "h": "e4bb312c03", "ko": "귀환 성유물함"}
+{"k": "Furniture#object[Recoming Reliquary]/part[Description]@Short", "h": "461571ca15", "ko": "먼지 쌓인 과거의 한구석에서 이름 없는 일꾼들이 줄무늬 대리석에 유약을 입히고 자수정을 상감해, 돌아온 고위 먹는 자의 세속 장비를 모실 함을 만들었다."}
+{"k": "Furniture#object[Melted Reliquary]/part[Render]@DisplayName", "h": "7757e4d9f2", "ko": "녹아내린 성유물함"}
+{"k": "Furniture#object[Melted Reliquary]/part[Description]@Short", "h": "ca0a94e5a0", "ko": "대리석의 줄무늬가 녹아 분홍빛 암석 찌꺼기로 번져 흐르고, 세월을 모르는 상자는 열린 채 놓여 있다."}
+{"k": "Furniture#object[Woven Basket]/part[Render]@DisplayName", "h": "82a67e186b", "ko": "엮은 바구니"}
+{"k": "Furniture#object[Woven Basket]/part[Description]@Short", "h": "fbd607b28f", "ko": "습지 갈대를 날줄과 씨줄로 손수 엮어 곡식 단과 마른 물품을 담는 그릇으로 만들었다."}
+{"k": "Furniture#object[Multicabinet]/part[Render]@DisplayName", "h": "18b7ee0daf", "ko": "미닫이 서랍장"}
+{"k": "Furniture#object[Multicabinet]/part[Description]@Short", "h": "88a6487248", "ko": "아연 도금 금속 서랍들이 제각각 다른 크기의 직사각형으로 수납장 안에 배열되어 있다. 수납은 프랙탈이다."}
+{"k": "Furniture#object[Brazier]/part[Render]@DisplayName", "h": "aea765dfe0", "ko": "청동 화로"}
+{"k": "Furniture#object[Brazier]/part[Description]@Short", "h": "01209624a1", "ko": "윤이 나게 닦은 청동이 뜨거운 숯불에 달궈져 의식의 빛으로 타오른다."}
+{"k": "Furniture#object[Tall Brazier]/part[Render]@DisplayName", "h": "aea765dfe0", "ko": "청동 화로"}
+{"k": "Furniture#object[Tall Brazier]/part[Description]@Short", "h": "01209624a1", "ko": "윤이 나게 닦은 청동이 뜨거운 숯불에 달궈져 의식의 빛으로 타오른다."}
+{"k": "Furniture#object[Sconce]/part[Render]@DisplayName", "h": "0a2b900f01", "ko": "횃불꽂이"}
+{"k": "Furniture#object[Sconce]/part[Description]@Short", "h": "c22e9c8e9b", "ko": "환히 타오르는 손불이 나무와 철 사이에 걸려 있다."}
+{"k": "Furniture#object[Torchpost]/part[Render]@DisplayName", "h": "0a2b900f01", "ko": "횃불꽂이"}
+{"k": "Furniture#object[Torchpost]/part[Description]@Short", "h": "c22e9c8e9b", "ko": "환히 타오르는 손불이 나무와 철 사이에 걸려 있다."}
+{"k": "Furniture#object[Unlit Torchpost]/part[Render]@DisplayName", "h": "0a2b900f01", "ko": "횃불꽂이"}
+{"k": "Furniture#object[Unlit Torchpost]/part[Description]@Short", "h": "ad67538337", "ko": "나무와 철로 만든 횃대가 빛 없이 매달려 있다."}
+{"k": "Furniture#object[Techlight1]/part[Render]@DisplayName", "h": "89d3d16902", "ko": "아크등"}
+{"k": "Furniture#object[Techlight1]/part[Description]@Short", "h": "0cf18813b5", "ko": "날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다."}
+{"k": "Furniture#object[Techlight2]/part[Render]@DisplayName", "h": "89d3d16902", "ko": "아크등"}
+{"k": "Furniture#object[Techlight2]/part[Description]@Short", "h": "0cf18813b5", "ko": "날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다."}
+{"k": "Furniture#object[Techlight3]/part[Render]@DisplayName", "h": "89d3d16902", "ko": "아크등"}
+{"k": "Furniture#object[Techlight3]/part[Description]@Short", "h": "0cf18813b5", "ko": "날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 밝힌다."}
+{"k": "Furniture#object[Full-Spectrum Techlight]/part[Render]@DisplayName", "h": "806f5f8831", "ko": "전 스펙트럼 밝은 벽걸이등"}
+{"k": "Furniture#object[Full-Spectrum Techlight]/part[Description]@Short", "h": "67ccb81217", "ko": "날카로운 크롬 끝이 이 실용적인 조명 기구의 꼭짓점을 이룬다. 전 파장의 광채가 가장자리에서 터져 나와 세상을 밝힌다."}
+{"k": "Furniture#object[Half Candelabra]/part[Render]@DisplayName", "h": "2ab5842483", "ko": "가지촛대"}
+{"k": "Furniture#object[Half Candelabra]/part[Description]@Short", "h": "c629619cfa", "ko": "완강한 초에서 밀랍이 눈물처럼 흘러내려 촛대 받침으로 뚝뚝 떨어지고, 청동 층계를 타고 밀랍 폭포를 이룬다."}
+{"k": "Furniture#object[Candelabra]/part[Render]@DisplayName", "h": "2ab5842483", "ko": "가지촛대"}
+{"k": "Furniture#object[Candelabra]/part[Description]@Short", "h": "c629619cfa", "ko": "완강한 초에서 밀랍이 눈물처럼 흘러내려 촛대 받침으로 뚝뚝 떨어지고, 청동 층계를 타고 밀랍 폭포를 이룬다."}
+{"k": "Furniture#object[Tomb Techlight1]/part[Render]@DisplayName", "h": "89d3d16902", "ko": "아크등"}
+{"k": "Furniture#object[Tomb Techlight1]/part[Description]@Short", "h": "7ece25ce42", "ko": "날카로운 크롬 끝이 이 장식용 조명 기구의 꼭짓점을 이룬다. 광채가 가장자리에서 터져 나와 세상을 불붙인다."}
+{"k": "Furniture#object[Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Vase]/part[Description]@Short", "h": "1d08613464", "ko": "장식용 분장토를 입힌 커다란 보관용 꽃병이다. 그 양식으로 보아 협곡 주민이 집 가마에서 구워 낸 물건임을 짐작할 수 있다."}
+{"k": "Furniture#object[Vase Unhandled]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Cider Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Honey Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Wine Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Oil Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Bottle]/part[Render]@DisplayName", "h": "3df8e7fe45", "ko": "유리병"}
+{"k": "Furniture#object[Bottle]/part[Description]@Short", "h": "a763e29ca3", "ko": "틀 없이 불어 만든 유리 그릇이 달의 호처럼 휘어 있다. 그 양식으로 보아 모그라이 너머 연기 뿜는 신의 바다 해안에서 비롯되었으며, 드로마드가 수출한 물건으로 보인다."}
+{"k": "Furniture#object[Wide Bottle]/part[Render]@DisplayName", "h": "72b1b11a1e", "ko": "넓은 유리병"}
+{"k": "Furniture#object[Wide Bottle]/part[Description]@Short", "h": "b0d996c4c5", "ko": "숲이 융단처럼 깔린 산악 지대의 라기노스 전통에 따라, 유리를 넓은 몸통과 가느다란 목으로 불어 만들었다. 이 양식의 첫 장인들은 무사 숲의 두텁고 무르익은 공기 속에서 일했을까? 스핀들의 반짝이가 그들의 성형판과 취관 위에 내려앉았을까?"}
+{"k": "Furniture#object[Pitcher]/part[Render]@DisplayName", "h": "ad216186f6", "ko": "점토 물주전자"}
+{"k": "Furniture#object[Pitcher]/part[Description]@Short", "h": "6dc1315bc7", "ko": "유약이 흘러내린 무늬의 그릇이 아침의 부드러운 온기 속에서 물레 위에 처음 빚어졌다. 협곡 주민은 생명의 귀한 액체를 지키려 주둥이를 각별히 정성껏 다듬었다."}
+{"k": "Furniture#object[Ewer]/part[Render]@DisplayName", "h": "f7c3b4041a", "ko": "주전자"}
+{"k": "Furniture#object[Ewer]/part[Description]@Short", "h": "cee81db263", "ko": "청동을 녹여 식히고 형태를 잡아 무늬를 새겨 넣어, 생명의 물을 따르도록 만들었다."}
+{"k": "Furniture#object[Jug]/part[Render]@DisplayName", "h": "153bdcf81d", "ko": "점토 항아리"}
+{"k": "Furniture#object[Jug]/part[Description]@Short", "h": "21426dadde", "ko": "점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다."}
+{"k": "Furniture#object[Jug Eastern Style]/part[Render]@DisplayName", "h": "153bdcf81d", "ko": "점토 항아리"}
+{"k": "Furniture#object[Jug Eastern Style]/part[Description]@Short", "h": "21426dadde", "ko": "점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다."}
+{"k": "Furniture#object[Jug Wide Eastern Style]/part[Render]@DisplayName", "h": "153bdcf81d", "ko": "점토 항아리"}
+{"k": "Furniture#object[Jug Wide Eastern Style]/part[Description]@Short", "h": "21426dadde", "ko": "점토를 둥글게 빚어 가마에 구워, 기름과 포도주를 보관하도록 만들었다."}
+{"k": "Furniture#object[Long Jug]/part[Render]@DisplayName", "h": "90370074d3", "ko": "그릇"}
+{"k": "Furniture#object[Long Jug]/part[Description]@Short", "h": "db4a233b2b", "ko": "점토를 물레 위에서 돌려 물결 모양으로 빚어 구워 내고, 유약을 입혀 전통 그릇으로 만들었다."}
+{"k": "Furniture#object[Recoming Water Jug]/part[Render]@DisplayName", "h": "5ae806d4b5", "ko": "첫 모금의 그릇"}
+{"k": "Furniture#object[Recoming Water Jug]/part[Description]@Short", "h": "e6900f24ba", "ko": "점토를 물레 위에서 돌려 물결 모양으로 빚어 구워 내고, 유약을 입혀 의식용 그릇으로 만들었다. 상형문자 둘이 나란히 새겨져 있다. '생명'과 '마심'."}
+{"k": "Furniture#object[Melted Jug]/part[Render]@DisplayName", "h": "d07adf2f5a", "ko": "금이 간 장식 그릇"}
+{"k": "Furniture#object[Melted Jug]/part[Description]@Short", "h": "b4467af2aa", "ko": "유약을 입힌 채 과열된 점토가 갈라져 벌어져 있다. 두 상형문자는 알아볼 수 없게 되었다."}
+{"k": "Furniture#object[Cider Pitcher]/part[Render]@DisplayName", "h": "ad216186f6", "ko": "점토 물주전자"}
+{"k": "Furniture#object[Honey Pitcher]/part[Render]@DisplayName", "h": "ad216186f6", "ko": "점토 물주전자"}
+{"k": "Furniture#object[Wine Pitcher]/part[Render]@DisplayName", "h": "ad216186f6", "ko": "점토 물주전자"}
+{"k": "Furniture#object[Oil Pitcher]/part[Render]@DisplayName", "h": "ad216186f6", "ko": "점토 물주전자"}
+{"k": "Furniture#object[Grit Gate Honey Vase]/part[Render]@DisplayName", "h": "28e4e60577", "ko": "꽃병"}
+{"k": "Furniture#object[Grit Gate Honey Vase]/part[Description]@Short", "h": "31b73ad435", "ko": "채색된 성가퀴 무늬가 이 금속 꽃병의 허리를 둘러싸고 있다."}
+{"k": "Furniture#object[Campfire]/part[Render]@DisplayName", "h": "4bed1c4ff9", "ko": "모닥불"}
+{"k": "Furniture#object[Campfire]/part[Description]@Short", "h": "136daad645", "ko": "태초 대지의 따스한 인광이 나무 벽돌 격자에 가지런히 얽혀, 이제는 극미한 별로 기능한다."}
+{"k": "Furniture#object[Campfire Remains]/part[Render]@DisplayName", "h": "9b72e287a0", "ko": "모닥불 흔적"}
+{"k": "Furniture#object[Campfire Remains]/part[Description]@Short", "h": "a7221020b8", "ko": "타 버린 나무 심이 발자국 찍힌 재에 감싸여 있다."}
+{"k": "Furniture#object[Oven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[Oven]/part[Description]@Short", "h": "9fa9118964", "ko": "두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 함께 감돈다."}
+{"k": "Furniture#object[ChefOven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[ChefOven]/part[Description]@Short", "h": "9fa9118964", "ko": "두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 함께 감돈다."}
+{"k": "Furniture#object[JoppaOven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[JoppaOven]/tag[PresetMealMessage]@Value", "h": "b72944e7e7", "ko": "신선한 사과 마차 먹기."}
+{"k": "Furniture#object[JoppaOven]/part[Description]@Short", "h": "3d251077d8", "ko": "두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 뜨거운 별사과 잼과 구운 마츠 냄새가 함께 감돈다."}
+{"k": "Furniture#object[KyakukyaOven]/part[Render]@DisplayName", "h": "fc35c882a2", "ko": "진흙 화덕"}
+{"k": "Furniture#object[KyakukyaOven]/tag[PresetMealMessage]@Value", "h": "401ec0dd07", "ko": "향신료를 넣어 데운 버섯 사과주 마시기."}
+{"k": "Furniture#object[KyakukyaOven]/part[Description]@Short", "h": "d11bd4bb27", "ko": "둥근 진흙 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 향신료를 넣어 데운 사과주와 소금에 절인 버섯 냄새가 함께 감돈다."}
+{"k": "Furniture#object[EzraOven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[EzraOven]/tag[PresetMealMessage]@Value", "h": "aeabbc9cbd", "ko": "단잎에 싼 염소 먹기."}
+{"k": "Furniture#object[EzraOven]/part[Description]@Short", "h": "a686ccf3a6", "ko": "둥근 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 찐 염소고기와 달콤한 바나나 냄새가 함께 감돈다."}
+{"k": "Furniture#object[YdFreeholdOven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[YdFreeholdOven]/tag[PresetMealMessage]@Value", "h": "03b95726c0", "ko": "혀와 볼 먹기."}
+{"k": "Furniture#object[YdFreeholdOven]/part[Description]@Short", "h": "259e0c1a76", "ko": "둥근 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 발효한 혀와 굳힌 사랑 냄새가 함께 감돈다."}
+{"k": "Furniture#object[MopangoOven]/part[Render]@DisplayName", "h": "710ba0bf5a", "ko": "뼈 화덕"}
+{"k": "Furniture#object[MopangoOven]/tag[PresetMealMessage]@Value", "h": "5ddf3ae080", "ko": "뼈 바브카 먹기."}
+{"k": "Furniture#object[MopangoOven]/part[Description]@Short", "h": "b4dc9dcc22", "ko": "둥근 뼈 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 부푼 페이스트리와 달콤한 바나나, 따뜻한 잠행 냄새가 함께 감돈다."}
+{"k": "Furniture#object[StiltOven]/part[Render]@DisplayName", "h": "e70df33ead", "ko": "돌 화덕"}
+{"k": "Furniture#object[StiltOven]/tag[PresetMealMessage]@Value", "h": "9fcd76e9b0", "ko": "맵고 가시 돋친 요리 먹기."}
+{"k": "Furniture#object[StiltOven]/part[Description]@Short", "h": "46b6305d90", "ko": "밝은 돌 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 뜨거운 가시열매 잼과 구운 꼬리 냄새가 함께 감돈다."}
+{"k": "Furniture#object[BeyLahOven]/part[Render]@DisplayName", "h": "da26decef2", "ko": "점토 화덕"}
+{"k": "Furniture#object[BeyLahOven]/tag[PresetMealMessage]@Value", "h": "417a0df199", "ko": "마라 수프 먹기."}
+{"k": "Furniture#object[BeyLahOven]/part[Description]@Short", "h": "99b5cb0a73", "ko": "두툼한 점토 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 라 육수와 찐 마츠 냄새가 함께 감돈다."}
+{"k": "Furniture#object[GritGateOven]/part[Render]@DisplayName", "h": "a08b8957a7", "ko": "전기 화덕"}
+{"k": "Furniture#object[GritGateOven]/tag[PresetMealMessage]@Value", "h": "889d3ddb49", "ko": "그 죽 먹기."}
+{"k": "Furniture#object[GritGateOven]/part[Description]@Short", "h": "d26f9b4062", "ko": "어두운 전기 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 씁쓸한 역겨밀과 끓인 플라스마 냄새가 함께 감돈다."}
+{"k": "Furniture#object[ChavvahOven]/part[Render]@DisplayName", "h": "4b4e5aba9e", "ko": "수정 화덕"}
+{"k": "Furniture#object[ChavvahOven]/part[Description]@Short", "h": "20d1b62937", "ko": "둥근 수정 화덕의 타닥거리는 불길에서 온기가 퍼져 나오고, 식어 가는 정전기 냄새가 함께 감돈다. 기이하게도 준비된 식사 재료는 하나도 없다."}
+{"k": "Furniture#object[Table]/part[Render]@DisplayName", "h": "c3ee137d4f", "ko": "탁자"}
+{"k": "Furniture#object[Table]/part[Description]@Short", "h": "28a11ec5e4", "ko": "살아 있는 나무의 가지가 다시 흡수되어 줄기의 옹이로 뭉쳤다. 그리고 수백 년 뒤, 협곡 목수의 기름 먹인 톱이 수목의 기하를 흩트려 사람들이 쓸 수 있도록 평평하게 깎았다. 그 세월은 먼지가 내려앉고 연필 자국이 긁힌 이차원의 면에 주조된 채 남아 있다."}
+{"k": "Furniture#object[Table]/tag[HeroNameTitleDescriptor]@Value", "h": "51c123e5a3", "ko": "평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Table]/tag[HeroNameTitleClientele]@Value", "h": "cdd0e312a3", "ko": "장식가,느긋한 자"}
+{"k": "Furniture#object[Table]/xtagTextFragments@Skin", "h": "81df42e4d8", "ko": "유약"}
+{"k": "Furniture#object[Table]/xtagTextFragments@PoeticFeatures", "h": "921d3ad274", "ko": "평평한 표면,정교한 솜씨,온화한 고요"}
+{"k": "Furniture#object[Metal Table]/part[Render]@DisplayName", "h": "772ab5c87e", "ko": "금속 탁자"}
+{"k": "Furniture#object[Metal Table]/tag[HeroNameTitleDescriptor]@Value", "h": "482a8d4751", "ko": "평평한,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Metal Table]/part[Description]@Short", "h": "d0079ce147", "ko": "강철에 액체 크롬을 발라 식힌 뒤, 두들겨 평평하고 쓰기 좋은 면으로 빚었다."}
+{"k": "Furniture#object[Workbench]/part[Render]@DisplayName", "h": "ecb78206bf", "ko": "작업대"}
+{"k": "Furniture#object[Workbench]/part[Description]@Short", "h": "68ce1a20f6", "ko": "알맞게 수분을 머금은 옹이목이 대지의 무게를 직각으로 떠받친다. 홈 사이사이를 그을음 자국과 소금이 장식한다."}
+{"k": "Furniture#object[Metal Workbench]/part[Render]@DisplayName", "h": "c3ee47b423", "ko": "금속 작업대"}
+{"k": "Furniture#object[Desk]/part[Render]@DisplayName", "h": "46e7cfa080", "ko": "책상"}
+{"k": "Furniture#object[Desk]/part[Description]@Short", "h": "050299fb72", "ko": "축축한 숲에서 건져 올린 나무를 판재로 깎아 셰일 다리의 자유령으로 실어 날랐다. 메마른 공기에 길든 그곳의 목수들은 기름진 목재를 반기며 저마다의 작업에 썼다."}
+{"k": "Furniture#object[Sleek Table]/part[Render]@DisplayName", "h": "c3ee137d4f", "ko": "탁자"}
+{"k": "Furniture#object[Sleek Table]/part[Description]@Short", "h": "9c623a89f7", "ko": "날카로운 직사각형이 더 작은 직사각형 위 금속 기둥 끝에 균형을 잡듯 얹혀 단단한 작업 면을 이룬다. 용접 자국은 보이지 않는다."}
+{"k": "Furniture#object[Low Table]/part[Render]@DisplayName", "h": "823aaadd40", "ko": "낮은 탁자"}
+{"k": "Furniture#object[Low Table]/part[Description]@Short", "h": "df5183edcc", "ko": "절굿공이가 나무를 쪼개며 긁어 놓은 흠집이 윗면에 나 있다."}
+{"k": "Furniture#object[Low Table]/tag[HeroNameTitleDescriptor]@Value", "h": "51c123e5a3", "ko": "평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Octagonal Table]/part[Render]@DisplayName", "h": "3f47824c8d", "ko": "팔각 탁자"}
+{"k": "Furniture#object[Octagonal Table]/part[Description]@Short", "h": "1b1de2254c", "ko": "그려 넣은 만다라로 장식하고 기하의 손길로 빚은 이 탁자는 대칭과 수비학을 기린다."}
+{"k": "Furniture#object[Octagonal Table]/tag[HeroNameTitleDescriptor]@Value", "h": "f57a032562", "ko": "여덟 겹의,평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Octagonal Table]/tag[HeroNameTitleClientele]@Value", "h": "cdd0e312a3", "ko": "장식가,느긋한 자"}
+{"k": "Furniture#object[Dresser]/part[Render]@DisplayName", "h": "7bf4a0ca24", "ko": "서랍장"}
+{"k": "Furniture#object[Dresser]/part[Description]@Short", "h": "2801f7bbd0", "ko": "나무를 정밀하게 깎아 서랍으로 짜고, 의류를 보관할 수 있게 황동 가로대 위에 얹었다."}
+{"k": "Furniture#object[Dresser]/tag[HeroNameTitleDescriptor]@Value", "h": "51c123e5a3", "ko": "평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Dresser]/tag[HeroNameTitleClientele]@Value", "h": "052abc5eed", "ko": "의복,멋쟁이,유행을 따르는 자"}
+{"k": "Furniture#object[Book Table]/part[Render]@DisplayName", "h": "ab46175820", "ko": "책 탁자"}
+{"k": "Furniture#object[Book Table]/part[Description]@Short", "h": "f3bc5ae590", "ko": "땅의 갈라진 틈에 사는 이들은 비밀 상자 양식으로 탁자를 빚는다. 그 서랍에는 속기처럼 압축된 상상력이 깃들어 있다."}
+{"k": "Furniture#object[Book Table]/tag[HeroNameTitleDescriptor]@Value", "h": "51c123e5a3", "ko": "평평한,옹이진,수평인,ㄱ자 모양의,튼튼한,세 다리의,흔들거리는"}
+{"k": "Furniture#object[Book Table]/tag[HeroNameTitleClientele]@Value", "h": "eabb0f51d6", "ko": "장식가,독서가,느긋한 자"}
+{"k": "Furniture#object[Ornate Table]/part[Render]@DisplayName", "h": "795ebcbc69", "ko": "화려한 탁자"}
+{"k": "Furniture#object[Ornate Table]/part[Description]@Short", "h": "3ac1386cc7", "ko": "호화로운 다리의 식각한 크롬 장식은 발톱이 구슬을 쥔 모양의 발로 가늘어지며, 대리석 상판의 기하학적 흠은 줄로 갈아내어 어딘가에 아직 남아 있을지도 모를 철제 양동이에 던져 버렸다. 먹는 자들이 여기서 말을 나누고 계획을 세웠다."}
+{"k": "Furniture#object[Alchemist Table]/part[Render]@DisplayName", "h": "47ba22652e", "ko": "연금술사의 탁자"}
+{"k": "Furniture#object[Alchemist Table]/part[Description]@Short", "h": "f95821540a", "ko": "뜨거운 화학이 남긴 방사형 그을음 무늬로 탄 탁자 위에 작은 유리병 거치대와 증류기가 놓여 있다."}
+{"k": "Furniture#object[Grit Gate Table]/part[Render]@DisplayName", "h": "ecb78206bf", "ko": "작업대"}
+{"k": "Furniture#object[Grit Gate Sleek Table]/part[Render]@DisplayName", "h": "ecb78206bf", "ko": "작업대"}
+{"k": "Furniture#object[Grit Gate Metal Table]/part[Render]@DisplayName", "h": "c3ee47b423", "ko": "금속 작업대"}
+{"k": "Furniture#object[Barathrum Table]/part[Render]@DisplayName", "h": "ecb78206bf", "ko": "작업대"}
+{"k": "Furniture#object[Klanq Table]/part[Render]@DisplayName", "h": "ecb78206bf", "ko": "작업대"}
+{"k": "Furniture#object[Globe]/part[Render]@DisplayName", "h": "1d5ea82fc5", "ko": "지구의"}
+{"k": "Furniture#object[Globe]/part[Description]@Short", "h": "35eacf8e1a", "ko": "높은 부조로 돋아난 모래빛 굴곡과 옹이진 형상이 구체 모형의 사파이어빛 표면을 왕관처럼 감싼다. 축척의 병치와 바다와 육지의 비율, 이런 물건을 고안해 낸 집단적 지혜를 헤아리자면 머리가 어지러워진다."}
+{"k": "Furniture#object[Orrery]/part[Render]@DisplayName", "h": "04371de54e", "ko": "혼천의"}
+{"k": "Furniture#object[Orrery]/part[Description]@Short", "h": "4b4b7c4e70", "ko": "황동 톱니바퀴와 구, 고리가 정밀하게 맞물려 돌며 세계와 별의 운행을 그대로 본뜬다."}
+{"k": "Furniture#object[Clockthing]/part[Render]@DisplayName", "h": "f13472b679", "ko": "바라스룸 시계"}
+{"k": "Furniture#object[Clockthing]/part[Description]@Short", "h": "893c97d7b6", "ko": "바라스룸의 발명품은 왕관 바퀴로 진행을 조절해 찰나의 똑딱임까지 시간을 기록한다. 그 쓰임새를 안 물 남작들은 하루 중 정해진 시각마다 저수지를 정밀하게 측량하려고 수십 대를 더 조립해 달라고 의뢰했다."}
+{"k": "Furniture#object[Bubblething]/part[Render]@DisplayName", "h": "7331a662ef", "ko": "황동 거품기계"}
+{"k": "Furniture#object[Bubblething]/part[Description]@Short", "h": "4961e05113", "ko": "발명에 매진하다 보면 형체 없는 회색 거품이 필요할 때가 있다. 적어도 언젠가는 필요해질지 모른다. 그리하여 어느 땜장이가 앞날을 내다보고 황동 거품기계를 발명했다. 받침에는 이렇게 새겨져 있다. '거품은 남김없이, 언젠가 거품이 필요할 때 없을지도 모른다는 슬픔은 한 점도 없이.'"}
+{"k": "Furniture#object[Bubblething]/part[ChargeSink]@NameForStatus", "h": "7e185060cc", "ko": "거품 시스템"}
+{"k": "Furniture#object[Telescope]/part[Render]@DisplayName", "h": "82f4516eee", "ko": "망원경"}
+{"k": "Furniture#object[Telescope]/part[Description]@Short", "h": "5e41156255", "ko": "유리 초승달이 빛을 굴절시켜 허구의 각크기로 상을 그려 낸다."}
+{"k": "Furniture#object[Bust of K4K5]/part[Render]@DisplayName", "h": "bd8d318648", "ko": "K4K5의 크롬 흉상"}
+{"k": "Furniture#object[Bust of Mehmet I]/part[Render]@DisplayName", "h": "e161e5128c", "ko": "메흐메트 1세의 크롬 흉상"}
+{"k": "Furniture#object[Bust of Mehmet I]/part[Description]@Short", "h": "39bc27077d", "ko": "단단한 크롬을 부드러운 뺨과 둥근 이마의 틀에 부어 주조했다. 학문의 후원 왕이 성인의 반열에 올랐다."}
+{"k": "Furniture#object[Ornate Potted Plant 1]/part[Render]@DisplayName", "h": "6cf25d9d2f", "ko": "화려한 화분의 식물"}
+{"k": "Furniture#object[Ornate Potted Plant 1]/part[Description]@Short", "h": "028b399343", "ko": "크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다."}
+{"k": "Furniture#object[Ornate Potted Plant 2]/part[Render]@DisplayName", "h": "6cf25d9d2f", "ko": "화려한 화분의 식물"}
+{"k": "Furniture#object[Ornate Potted Plant 2]/part[Description]@Short", "h": "028b399343", "ko": "크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다."}
+{"k": "Furniture#object[Ornate Potted Plant 3]/part[Render]@DisplayName", "h": "6cf25d9d2f", "ko": "화려한 화분의 식물"}
+{"k": "Furniture#object[Ornate Potted Plant 3]/part[Description]@Short", "h": "028b399343", "ko": "크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다."}
+{"k": "Furniture#object[Ornate Potted Plant 4]/part[Render]@DisplayName", "h": "6cf25d9d2f", "ko": "화려한 화분의 식물"}
+{"k": "Furniture#object[Ornate Potted Plant 4]/part[Description]@Short", "h": "028b399343", "ko": "크롬 새김이 들어간 고대 가마솥 화분에서 짙은 녹빛 식물 엽이 사방으로 뻗어 나온다. 흙에 뿌리내린 동족처럼 살아 숨 쉬지만, 생체 데이터에 불멸의 씨앗을 접합했다. 주변의 먹는 자들이 썩어 스러져도 이들은 죽지 않는다."}
+{"k": "Furniture#object[Chalkboard]/part[Render]@DisplayName", "h": "fc6daa7395", "ko": "칠판"}
+{"k": "Furniture#object[Chalkboard]/part[Description]@Short", "h": "b793202875", "ko": "깎아 낸 점판암 돌판 위에 바깥으로 꺼내 놓은 사유의 흐릿한 잔재가 가루처럼 내려앉아 있고, 괴물이 그 판을 높이 쳐들고 있다."}
+{"k": "Furniture#object[Chalkboard]/tag[HeroNameTitleDescriptor]@Value", "h": "9a96bac736", "ko": "현명한,궤변적인,지울 수 있는,먼지 쌓인"}
+{"k": "Furniture#object[Chalkboard]/tag[HeroNameTitleClientele]@Value", "h": "73bf69c7ed", "ko": "궤변가,땜장이,학자,제자"}
+{"k": "Furniture#object[Display Breadboard]/part[Render]@DisplayName", "h": "85e4e72af8", "ko": "전시용 브레드보드"}
+{"k": "Furniture#object[Display Breadboard]/part[Description]@Short", "h": "c13bb0363b", "ko": "나뭇결이 거친 목재 틀에 담긴 플라스틱 판에 접점이 격자 모양으로 촘촘히 뚫려 있다. 축전기와 유도자가 용수철 집게에 고정되어 꽃다발 같은 전선으로 엮여 있다."}
+{"k": "Furniture#object[Sewing Machine]/part[Render]@DisplayName", "h": "0b58a63979", "ko": "재봉틀"}
+{"k": "Furniture#object[Sewing Machine]/part[Description]@Short", "h": "aa54eb4091", "ko": "긁힌 금속 C자 안쪽에서 바늘과 북실이 두 가닥 실을 꿰어 박음질할 태세를 갖춘다. 받침대 둘레에는 머리글자가 빽빽이 새겨져 있다."}
+{"k": "Furniture#object[Mannequin]/part[Render]@DisplayName", "h": "6c83859bd1", "ko": "마네킹"}
+{"k": "Furniture#object[Mannequin]/part[Description]@Short", "h": "d74ed05de8", "ko": "나무와 유리섬유의 고치에서 두 발로 서는 형상이 모습을 드러낸다."}
+{"k": "Furniture#object[Mannequin]/tag[HeroNameTitleDescriptor]@Value", "h": "f20ed99e3f", "ko": "잘 빚어진,아름다운,고운,고요한,섬뜩한,생생한"}
+{"k": "Furniture#object[Mannequin]/tag[HeroNameTitleClientele]@Value", "h": "87ca2fc2b4", "ko": "조각가,잡화상,옷장수,갑옷장이"}
+{"k": "Furniture#object[HamilcrabMannequin]/part[Render]@DisplayName", "h": "206c07649d", "ko": "거대한 마네킹"}
+{"k": "Furniture#object[HamilcrabMannequin]/part[Description]@Short", "h": "5bb5612dd7", "ko": "나무와 유리섬유로 이루어진 거대한 고치에서 두 발로 서는 형상이 모습을 드러낸다."}
+{"k": "Furniture#object[Light Sculpture]/part[Render]@DisplayName", "h": "ad13f529c6", "ko": "빛 조각상"}
+{"k": "Furniture#object[Light Sculpture]/part[Description]@Short", "h": "2ea5f88c27", "ko": "푸른 레이저 빛이 기준 광선에서 터져 나와 빛 선반으로 조각한 파면을 새로이 그려 낸다. 공기가 거친 결을 한 겹 더한다."}
+{"k": "Furniture#object[Brain Sculpture]/part[Render]@DisplayName", "h": "29b039e68a", "ko": "뇌 조각상"}
+{"k": "Furniture#object[Brain Sculpture]/part[Description]@Short", "h": "339abb72a7", "ko": "폭신한 발포재를 뇌이랑과 뇌고랑 모양으로 빚어 뇌의 미로를 본떴다."}
+{"k": "Furniture#object[Unfinished Sculpture]/part[Render]@DisplayName", "h": "edcc49257f", "ko": "미완성 조각상"}
+{"k": "Furniture#object[Unfinished Sculpture]/part[Description]@Short", "h": "f9910afb95", "ko": "대지의 젖은 물감인 점토와 광재, 크롬과 염료가 물질의 무게를 실은 미완의 발상을 축 늘어뜨린다. 망설임이나 방치 탓에 변형은 도중에 멈춰 섰다."}
+{"k": "Furniture#object[Painted Column L]/part[Render]@DisplayName", "h": "6e8315a07f", "ko": "채화로 꾸민 기둥"}
+{"k": "Furniture#object[Painted Column L]/part[Description]@Short", "h": "df314e1e66", "ko": "윗부분에서 대리석이 나선형 소용돌이 장식으로 꽃핀다. 기둥에는 물감이 곳곳에 튀어 있다."}
+{"k": "Furniture#object[Painting]/part[Render]@DisplayName", "h": "36f2a10c9a", "ko": "그림"}
+{"k": "Furniture#object[Painting]/part[Description]@Short", "h": "6f439ba5e4", "ko": "진주빛 기름 물감이 미색 리넨을 적시고 이젤 위로 뚝뚝 흘러내렸다. 캔버스의 평면에서 형상 하나가 밀려 나온다."}
+{"k": "Furniture#object[Mushroom Case]/part[Render]@DisplayName", "h": "01b33cc244", "ko": "버섯 진열장"}
+{"k": "Furniture#object[Mushroom Case]/part[Description]@Short", "h": "3426d452cf", "ko": "반달 모양 유리 지붕이 지하 사육장을 덮어 안에서 번성한 시체 포식자들을 지킨다. 그들은 버섯 주름살의 아콜로지다."}
+{"k": "Furniture#object[Harp]/part[Render]@DisplayName", "h": "6ceb896244", "ko": "하프"}
+{"k": "Furniture#object[Harp]/part[Description]@Short", "h": "ecbe3041b1", "ko": "누 창자 줄이 공명판 위로 층을 이루며 뻗고, 장미금이 짙은 나무의 무릎과 머리를 덮는다.\n틀은 반쪽 심장 모양을 이루며, 먹는 자들이 가장 좋아하던 자취가 남아 있다."}
+{"k": "Furniture#object[Rectangular Bells]/part[Render]@DisplayName", "h": "2d8afb82f4", "ko": "직사각형 종"}
+{"k": "Furniture#object[Rectangular Bells]/part[Description]@Short", "h": "fd1ef362ee", "ko": "직사각형 건반이 비스듬한 사다리 아래로 배열되어 위로 갈수록 음정이 높아진다. 틀에는 음 망치가 걸려 있다."}
+{"k": "Furniture#object[Hammered Dulcimer]/part[Render]@DisplayName", "h": "9614e55ba7", "ko": "해머드 덜시머"}
+{"k": "Furniture#object[Hammered Dulcimer]/part[Description]@Short", "h": "fed8048a5c", "ko": "누 창자 줄이 사다리꼴 몸통 위로 팽팽히 당겨져 있다. 음 숟가락은 나무집에 걸려 있다."}
+{"k": "Furniture#object[Iron Maiden]/part[Render]@DisplayName", "h": "99cc87403a", "ko": "철의 처녀"}
+{"k": "Furniture#object[Iron Maiden]/part[Description]@Short", "h": "d02427d73d", "ko": "녹이 눌어붙은 가시가 철제 석관 내부를 따라 늘어서 있다. 이승의 형벌이 성에 차지 않았던 고안자는 영원의 고요한 잠마저 더럽히려 했다."}
+{"k": "Furniture#object[Iron Maiden]/tag[HeroNameTitleDescriptor]@Value", "h": "c60b86cfc6", "ko": "고통을 주는 자,피 뽑는 자,도축자,잔혹한 자,피 말리는 자,꿰뚫는 자,찌르는 자,고문자"}
+{"k": "Furniture#object[Iron Maiden]/tag[HeroNameTitleClientele]@Value", "h": "2f28054d60", "ko": "심문관,가학자,잔혹한 이들,참회자,고문자"}
+{"k": "Furniture#object[Iron Maiden]/xtagTextFragments@Skin", "h": "c4fb0314e7", "ko": "가시못"}
+{"k": "Furniture#object[Iron Maiden]/xtagTextFragments@PoeticFeatures", "h": "b793d5713a", "ko": "우뚝한 키,위협하는 가시못,숨 막히는 에워쌈"}
+{"k": "Furniture#object[Hookah]/part[Render]@DisplayName", "h": "2139fc33b1", "ko": "물담배"}
+{"k": "Furniture#object[Hookah]/part[Description]@Short", "h": "0bf356cd67", "ko": "수정 물담뱃대에서 연기 피우는 줄기가 꽃처럼 뻗어 나온다."}
+{"k": "Furniture#object[Cage]/part[Render]@DisplayName", "h": "895ff49d4e", "ko": "우리"}
+{"k": "Furniture#object[Cage]/part[Description]@Short", "h": "bfbd8f1b79", "ko": "갉아먹힌 철사와 찌그러진 철로 벼려 만든 상자다."}
+{"k": "Furniture#object[Forge]/part[Render]@DisplayName", "h": "52b7362eed", "ko": "대장간 화덕"}
+{"k": "Furniture#object[Forge]/part[Description]@Short", "h": "5b165b0162", "ko": "오래된 돌로 쌓은 관 달린 화덕 안에서 소금대가 쪼개지며 연기를 피워 올린다."}
+{"k": "Furniture#object[Anvil]/part[Render]@DisplayName", "h": "d4ee6b8b65", "ko": "돌모루"}
+{"k": "Furniture#object[Anvil]/part[Description]@Short", "h": "17c3a3d5b7", "ko": "거친 화강암 덩어리의 윗부분을 금속 작업에 알맞게 매끈히 다듬고, 옆면은 성형용 뿔로 둥글게 깎았다."}
+{"k": "Furniture#object[Random Statue]/part[Description]@Short", "h": "25e6a0e321", "ko": "이 *material* 조각상은 *creature.a**creature* 형상을 정교하게 묘사한다:\n"}
+{"k": "Furniture#object[Random Stone Statue]/part[Render]@DisplayName", "h": "496441d84e", "ko": "돌 조각상"}
+{"k": "Furniture#object[Random Marble Statue]/part[Render]@DisplayName", "h": "4b039e91fa", "ko": "대리석 조각상"}
+{"k": "Furniture#object[ImplantedEaterStatue]/part[Render]@DisplayName", "h": "00ce9aa6b0", "ko": "이식받은 먹는 자 조각상"}
+{"k": "Furniture#object[ImplantedEaterStatue]/part[Description]@Short", "h": "cc745a3487", "ko": "풍화가 형상을 추상으로 매끈히 지워 버렸으나, 한때는 기계와 민중의 결합을 기리는 기념비로 서 있었다."}
+{"k": "Furniture#object[EaterStatue]/part[Render]@DisplayName", "h": "18761b216f", "ko": "먹는 자 조각상"}
+{"k": "Furniture#object[EaterStatue]/part[Description]@Short", "h": "6758ead5e3", "ko": "돌의 캔버스에서 윤곽이 솟구쳐 아득한 옛 시대의 인물로 흩어져 빚어진다. 머리카락, 피부, 이마, 허벅지. 그 세부가 내면에서 낯설면서도 익숙한 감각이라는 새 감정을 부화시킨다. 석화된 형상 주위를 거닐며, 이 먹는 자가 어찌하여 시공간 가닥 속에 스스로를 새겨 넣었는지 경탄한다."}
+{"k": "Furniture#object[Oboroqoru Statue]/part[Render]@DisplayName", "h": "443ea12bb8", "ko": "오보로코루 조각상"}
+{"k": "Furniture#object[Oboroqoru Statue]/part[Description]@Short", "h": "5240981b92", "ko": "오보로코루의 이 돌 우상은 스무 뼘 높이로 우뚝 서 있다. 이름 모를 조각가는 유인원 신이 가부좌를 틀고 앉아 세 쌍의 거대한 팔로 서로를 맞잡은 모습을 새겼다. 우상은 덩굴에 휘감겨 있으며, 관리인들은 풀숲이 오보로코루의 온화한 용모를 가리려 드는 곳만 손대고 나머지는 자연에 내맡겼다. 숲이 낳은 온갖 빛깔의 꽃 화관, 곧 하늘빛과 연두빛, 남빛과 홍옥빛이 사당 받침에 어지러이 놓여 있다. 무심해 보이는 신에게 바치는 보잘것없는 공물이다."}
+{"k": "Furniture#object[Oboroqoru Statue]/tag[WorshippedAs]@Value", "h": "58aedf48e5", "ko": "오보로코루"}
+{"k": "Furniture#object[Keresh Statue]/part[Render]@DisplayName", "h": "ebeaea6604", "ko": "사슴 조각상"}
+{"k": "Furniture#object[Keresh Statue]/part[Description]@Short", "h": "c0a6068007", "ko": "베이 라 외곽의 구석진 오두막에 버려진 이 거대한 혼스펠 조각상은 시든 초목 아래에서 맥없이 방치되어 있다. 땅에서 발굽 하나를 들어 올린 위엄 있는 사슴의 모습으로, 사람 같은 눈이 주위를 재단하며 못마땅해하는 기색이다. 조각상 받침의 금속 명판은 수 세기를 견디지 못해, 겨우 알아볼 수 있는 문자는 'K', 'R', 'S', 'H'뿐이다."}
+{"k": "Furniture#object[Keresh Statue]/tag[WorshippedAs]@Value", "h": "43e9996b7b", "ko": "케레시"}
+{"k": "Furniture#object[statue of mason]/part[Render]@DisplayName", "h": "fa51e1eaa4", "ko": "니스로크 조각상"}
+{"k": "Furniture#object[statue of mason]/part[Description]@Short", "h": "2f2b079d83", "ko": "별의 석공 니스로크가 강대한 양다리로 대지를 딛고 선 모습으로 조각되어 있다. 가장 좋아하는 어깨띠를 두르고 있으며, 그 주름은 금으로 정교하게 빚어져 있다."}
+{"k": "Furniture#object[statue of mason]/tag[WorshippedAs]@Value", "h": "a62996c4d1", "ko": "니스로크"}
+{"k": "Furniture#object[statue of knight]/part[Render]@DisplayName", "h": "aaec78d91f", "ko": "벨 조각상"}
+{"k": "Furniture#object[statue of knight]/part[Description]@Short", "h": "88a34ec4dc", "ko": "벨 조각상은 윤이 나는 대리석으로 그 엄청난 무게를 감당하고 있다. 별빛 여명 속에서 소용돌이치는 가스 구름을 막아냈다고 전해지는 기념비적인 이지스를 휘두르고 있다."}
+{"k": "Furniture#object[statue of knight]/tag[WorshippedAs]@Value", "h": "8f4f722910", "ko": "벨"}
+{"k": "Furniture#object[statue of Shekhinah]/part[Render]@DisplayName", "h": "b03bee0d53", "ko": "셰키나 조각상"}
+{"k": "Furniture#object[statue of Shekhinah]/part[Description]@Short", "h": "1bfb36082d", "ko": "장엄한 감청색 대리석으로 셰키나를 영원히 새겨 두었다. 그 몸은 축복받은 완전함으로 깎아 다듬어졌고, 황금 관이 그를 '아버지들 중의 아버지'로 받들고 있다."}
+{"k": "Furniture#object[statue of Shekhinah]/tag[WorshippedAs]@Value", "h": "800f8ed2d0", "ko": "셰키나"}
+{"k": "Furniture#object[statue of wizard]/part[Render]@DisplayName", "h": "836f42ace6", "ko": "다곤 조각상"}
+{"k": "Furniture#object[statue of wizard]/part[Description]@Short", "h": "fb70c2b020", "ko": "웅변가 다곤이 대담한 자세로 서쪽 후진을 압도하고 있다. 황금 보관이 불빛을 받아 찬란하게 빛난다."}
+{"k": "Furniture#object[statue of wizard]/tag[WorshippedAs]@Value", "h": "462c0fe416", "ko": "다곤"}
+{"k": "Furniture#object[statue of athlete]/part[Render]@DisplayName", "h": "3d97bd03b0", "ko": "카르탁스 조각상"}
+{"k": "Furniture#object[statue of athlete]/part[Description]@Short", "h": "39918cb4e5", "ko": "경기자 카르탁스가 한창 걸음을 내딛는 순간이 새겨져 있다. 성계 전통에 따라 윤기 나는 은빛 머리칼을 머리 뒤로 묶은 채 궁창을 가로질러 도약하는 모습이다."}
+{"k": "Furniture#object[statue of athlete]/tag[WorshippedAs]@Value", "h": "90d20e8093", "ko": "카르탁스"}
+{"k": "Furniture#object[statue of scholar]/part[Render]@DisplayName", "h": "2f88b600ea", "ko": "레셰프 조각상"}
+{"k": "Furniture#object[statue of scholar]/part[Description]@Short", "h": "a2b5aaa4cf", "ko": "'위의 이'라 불리는 레셰프가 수수께끼 같은 손가락 하나를 들어 병든 자의 상처를 치유하고 있다."}
+{"k": "Furniture#object[statue of scholar]/tag[WorshippedAs]@Value", "h": "d9adadd7c2", "ko": "레셰프"}
+{"k": "Furniture#object[SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[JoppaSultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period1SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period2SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period3SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period4SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period5SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[Period6SultanShrine]/part[Render]@DisplayName", "h": "f6e8ca748c", "ko": "사당"}
+{"k": "Furniture#object[NephilimShrine]/part[Render]@DisplayName", "h": "b3b4d89a44", "ko": "네필림 사당"}
+{"k": "Furniture#object[AgolgotShrine]/part[Render]@DisplayName", "h": "c91e3a7da3", "ko": "기르시 아골고트 사당"}
+{"k": "Furniture#object[AgolgotShrine]/part[Description]@Short", "h": "2ba6fae794", "ko": "괴물의 머리가 낡은 돌 속에 축 늘어져 있고, 가운데 등마루를 따라 새겨진 낭종들이 돋아나 반신이라는 근원에서 질병이 퍼져 나가는 모습을 떠올리게 한다. 여러 세대에 걸쳐 자란 이끼가 짐승의 사마귀투성이 다리 밑을 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[AgolgotShrine]/tag[WorshippedAs]@Value", "h": "4a38cf5985", "ko": "아골고트"}
+{"k": "Furniture#object[BethsaidaShrine]/part[Render]@DisplayName", "h": "2e3fa37078", "ko": "기르시 벳사이다 사당"}
+{"k": "Furniture#object[BethsaidaShrine]/part[Description]@Short", "h": "0d921650de", "ko": "축 늘어진 어깨가 금이 간 돌 등의 골짜기를 이루고, 두 쌍의 짝지은 팔이 백 개의 마디로 맞물려 석공이 묘사한 반신의 태동을 드러낸다. 여러 세대에 걸쳐 자란 이끼가 짐승의 정맥이 불거진 다리 밑을 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[BethsaidaShrine]/tag[WorshippedAs]@Value", "h": "c355aa6bfd", "ko": "벳사이다"}
+{"k": "Furniture#object[RermadonShrine]/part[Render]@DisplayName", "h": "e651569227", "ko": "기르시 레르마돈 사당"}
+{"k": "Furniture#object[RermadonShrine]/part[Description]@Short", "h": "9bf272f46d", "ko": "가시 돋친 괴물 물고기가 돌로 깎은 물웅덩이에 앉아 있다. 그 아래에는 지느러미 꼬리가 보이는데, 시인들은 이 꼬리가 마콤의 관에서 거품 이는 염수를 쳐내어 힌놈 호수를 이루었다고 노래했다. 여러 세대에 걸쳐 자란 이끼가 배지느러미 밑을 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[RermadonShrine]/tag[WorshippedAs]@Value", "h": "31defb5ed8", "ko": "레르마돈"}
+{"k": "Furniture#object[ShugruithShrine]/part[Render]@DisplayName", "h": "4150d434ce", "ko": "굴 파는 슈그루이스 사당"}
+{"k": "Furniture#object[ShugruithShrine]/part[Description]@Short", "h": "70ff8e9c92", "ko": "정으로 깎은 가시들이 구불구불한 세계포식자를 화관처럼 두르고 있다. 말기 혈거인들이 거처하게 된 대지의 동굴을 파낸 존재다. 전설 속 백아홉 개의 눈이 시간을 넘어 응시하고, 여러 세대에 걸쳐 자란 이끼가 짐승의 띠무늬 아랫배를 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[ShugruithShrine]/tag[WorshippedAs]@Value", "h": "566dff5387", "ko": "슈그루이스"}
+{"k": "Furniture#object[QasShrine]/part[Render]@DisplayName", "h": "1bf0a759c7", "ko": "기르시 카스 사당"}
+{"k": "Furniture#object[QasShrine]/part[Description]@Short", "h": "2c956e89d8", "ko": "반신이 낡은 돌로 넓게 다듬은 뒷다리 위에 무릎을 꿇고 있다. 타일처럼 맞물린 다각형들이 조각상 받침에서 쏟아져 내려, 공간과 시간, 산과 마을을 바로잡은 카스의 권능을 떠올리게 한다. 여러 세대에 걸쳐 자란 이끼가 짐승의 나무꾼 발굽 밑을 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[QasShrine]/tag[WorshippedAs]@Value", "h": "b284d784bf", "ko": "카스"}
+{"k": "Furniture#object[QonShrine]/part[Render]@DisplayName", "h": "1a948d2ba7", "ko": "기르시 콘 사당"}
+{"k": "Furniture#object[QonShrine]/part[Description]@Short", "h": "0f598a609b", "ko": "신성한 백조가 돌의 우아함을 두르고 앉아 있으며, 거대한 연 꼬리가 어지러운 소용돌이로 말려 있다. 조각가가 그를 불확실성의 몽마로 여겼음을 드러내듯, 얼굴에는 텅 비어 읽을 수 없는 표정이 어려 있다. 여러 세대에 걸쳐 자란 이끼가 짐승의 솜깃 밑을 치맛자락처럼 두르고 있다."}
+{"k": "Furniture#object[QonShrine]/tag[WorshippedAs]@Value", "h": "48eeb55ad4", "ko": "콘"}
+{"k": "Furniture#object[RuinedNephilimShrime]/part[Render]@DisplayName", "h": "67f0d86fe8", "ko": "무너진 사당"}
+{"k": "Furniture#object[JoppaReshephShrine]/part[Render]@DisplayName", "h": "d790ea3bcc", "ko": "레셰프 사당"}
+{"k": "Furniture#object[JoppaReshephShrine]/part[Epithets]@Primary", "h": "bd30a0466f", "ko": ", 마지막 술탄"}
+{"k": "Furniture#object[JoppaReshephShrine]/part[ZoneLandmarkObject]@Preposition", "h": "408158643e", "ko": "곁"}
+{"k": "Furniture#object[JoppaReshephShrine]/tag[WorshippedAs]@Value", "h": "d9adadd7c2", "ko": "레셰프"}
+{"k": "Furniture#object[Eater Hologram]/part[Render]@DisplayName", "h": "b4c0621299", "ko": "먹는 자 홀로그램"}
+{"k": "Furniture#object[Eater Hologram]/part[Description]@Short", "h": "4dbecfc4e4", "ko": "그을린 빛이 크로뮴 판 위에서 터져 나와 아득한 과거의 인물 형상으로 산산이 빚어진다. 머리칼, 피부, 이마, 허벅지. 그 윤곽들이 마음속에 낯설면서도 익숙한 새로운 감정을 틔운다. 자리를 옮기면 보는 각도에 따라 형상의 위치도 달라져 보이며, 이 먹는 자가 어찌 스스로를 시공간의 땋은 결 속에 새겨 넣었는지 경이로움이 일어난다."}
+{"k": "Furniture#object[hologram of Shekhinah]/part[Render]@DisplayName", "h": "bc3ef966db", "ko": "셰키나 홀로그램"}
+{"k": "Furniture#object[hologram of Shekhinah]/part[Description]@Short", "h": "8371640ecb", "ko": "영광스러운 셰키나, 은빛 아도니스이자 첫째 아버지가 찬란한 환영극 속에 자태를 취하고 있다. 늙지 않는 별들처럼 고정되고 영원한 위엄으로 자신을 기려 세운 신전을 가늠하며 흡족한 듯 고개를 갸웃한다. 카사페센스와의 합일을 기리기에 합당하게, 비천한 식물과 진흙 대지의 청록빛과 적갈빛을 버리고 감청빛 음영으로 현현을 감싸고 있다."}
+{"k": "Furniture#object[hologram of Shekhinah]/part[Chat]@Says", "h": "538f1654cf", "ko": "[셰키나가 두 팔을 활짝 벌린 채 이쪽으로 돌아선다.]"}
+{"k": "Furniture#object[hologram of Shekhinah]/tag[WorshippedAs]@Value", "h": "800f8ed2d0", "ko": "셰키나"}
+{"k": "Furniture#object[Village Monument Obelisk]/part[Render]@DisplayName", "h": "f16dce3a19", "ko": "돌 오벨리스크"}
+{"k": "Furniture#object[Village Monument Obelisk]/part[Description]@Short", "h": "c7c53a766d", "ko": "돌은 가장 오래된 지혜가 꿈틀거리는 궁창을 향해 몸을 세움으로써 자신의 중요성을 주장한다."}
+{"k": "Furniture#object[Village Monument Amphora]/part[Render]@DisplayName", "h": "bc527eec69", "ko": "도자기 암포라"}
+{"k": "Furniture#object[Village Monument Amphora]/part[Description]@Short", "h": "444537515e", "ko": "그릇의 배는 신성하다. 생명의 물을 담을 뿐 아니라, 흐르는 과거를 볼록한 현재 위로 투영하기 때문이다."}
+{"k": "Furniture#object[Village Monument Birdhouse]/part[Render]@DisplayName", "h": "d8d7a8a2bf", "ko": "돌로 만든 새집"}
+{"k": "Furniture#object[Village Monument Birdhouse]/part[Description]@Short", "h": "1e0660f0f9", "ko": "작고 날개 달린 벗들을 위한 이 연회장에는 그들이 이해할 수 없는 이야기들이 새겨져 있다."}
+{"k": "Furniture#object[Village Monument Diptych]/part[Render]@DisplayName", "h": "b03ce9e2b7", "ko": "새긴 두 폭 조각판"}
+{"k": "Furniture#object[Village Monument Diptych]/part[Description]@Short", "h": "ecc467605b", "ko": "한 서사가 이 돌에 새겨진 경계와 그 형상의 환원적인 이중성 속에 갇혀 있다."}
+{"k": "Furniture#object[Village Monument Stele]/part[Render]@DisplayName", "h": "f4c740b631", "ko": "돌 비석"}
+{"k": "Furniture#object[Village Monument Stele]/part[Description]@Short", "h": "2fc49f1e97", "ko": "고대의 돌에 새겨진 문자가 현재로 굴절되어 들어온다."}
+{"k": "Furniture#object[Village Monument Monolith]/part[Render]@DisplayName", "h": "46c74eaa1c", "ko": "석조 돌기둥"}
+{"k": "Furniture#object[Village Monument Monolith]/part[Description]@Short", "h": "c4ea8c05f7", "ko": "이끼 덩어리가 조각된 바위가 불러낸 이야기 세계 속으로 스며든다."}
+{"k": "Furniture#object[Village Monument Sculpture]/part[Render]@DisplayName", "h": "890cc71db3", "ko": "크롬 조각품"}
+{"k": "Furniture#object[Village Monument Sculpture]/part[Description]@Short", "h": "4ee8c20485", "ko": "금속세공사의 손에서 막대와 띠가 솟구쳐 나와 식으며 형상을 이루었다."}
+{"k": "Furniture#object[Village Monument Orb]/part[Render]@DisplayName", "h": "4a26a582ac", "ko": "거대 구체"}
+{"k": "Furniture#object[Village Monument Orb]/part[Description]@Short", "h": "80f33667d8", "ko": "이상에 가깝게 매끈히 다듬어 황동 다리 위에 올려 둔 구체에 경의가 바쳐졌다."}
+{"k": "Furniture#object[Village Hologram 1]/part[Render]@DisplayName", "h": "878060ef9e", "ko": "역사 홀로그램"}
+{"k": "Furniture#object[Village Hologram 1]/part[Description]@Short", "h": "ec6b7acedc", "ko": "깜빡이는 빛의 간섭 무늬가 물결처럼 쏟아지는 모아레 장면을 이룬다."}
+{"k": "Furniture#object[Village Hologram 2]/part[Render]@DisplayName", "h": "878060ef9e", "ko": "역사 홀로그램"}
+{"k": "Furniture#object[Village Hologram 2]/part[Description]@Short", "h": "ec6b7acedc", "ko": "깜빡이는 빛의 간섭 무늬가 물결처럼 쏟아지는 모아레 장면을 이룬다."}
+{"k": "Furniture#object[Kyakukya Monument 1]/part[RulesDescription]@Text", "h": "46d2ae3fe8", "ko": "이것은 {{M|캬쿠캬}} 역사의 한 장면을 기리는 기념물이다.\n\n딱정벌레달 아래, 사람들이 유인원 사아드 오보로코루에게 바칠 통행 공물을 모으려 이곳에 정착했고, 그렇게 캬쿠캬가 세워졌다.\n"}
+{"k": "Furniture#object[Kyakukya Monument 2]/part[RulesDescription]@Text", "h": "77588e7720", "ko": "이것은 {{M|캬쿠캬}} 역사의 한 장면을 기리는 기념물이다.\n\n979년, 전설적인 백색증 유인원 눈투는 온갖 것을 때려죽이는 데 지쳐 스비 강변의 뿌리 얽힌 땅으로 여정을 떠났다. 그곳에서 캬쿠캬와 그 주민들을 만났다. 캬쿠캬 마을 사람들은 눈투에게 뛰어난 통솔력을 발휘해 마을을 이끌어 달라고 청했다.\n"}
+{"k": "Furniture#object[Yd Village Monument 1]/part[RulesDescription]@Text", "h": "1136b1a47f", "ko": "이것은 {{M|이드 자유령}} 역사의 한 장면을 기리는 기념물이다.\n\n소용돌이가 절정에 달한 뒤 수 세기가 지나, 스바르딤 고에크, 마크, 기우브는 산호초 해면 안에서 시들어 가던 중 갈갈 많은 눈을 만났다. 이들은 남은 생을 함께 보내기 위해 이드 자유령을 세웠다.\n"}
+{"k": "Furniture#object[Yd Village Monument 2]/part[RulesDescription]@Text", "h": "0430f5e9d7", "ko": "이것은 {{M|이드 자유령}} 역사의 한 장면을 기리는 기념물이다.\n\n901년, 이드 자유령의 마을 사람들과 창설자들은 정착지에서 모든 형태의 위계를 폐지했다. 그리하여 자유령 공동체 삶의 두 기둥은 무정부와 진정성이 되었다.\n"}
+{"k": "Furniture#object[Sign]/part[Description]@Short", "h": "29c9e023f3", "ko": "테라코타 판에 황토와 간 철로 채색되어 있다."}
+{"k": "Furniture#object[Sign]/part[Chat]@Says", "h": "a51f758411", "ko": "[알아볼 수 없는 낙서]"}
+{"k": "Furniture#object[AppleSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[AppleSign1]/part[Chat]@Says", "h": "a7bf3dfe5f", "ko": "별사과와 사과주"}
+{"k": "Furniture#object[AppleSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[AppleSign2]/part[Chat]@Says", "h": "3a9705efd5", "ko": "향신료 사과주"}
+{"k": "Furniture#object[AppleSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[AppleSign3]/part[Chat]@Says", "h": "ff271af32f", "ko": "사과. 맛있다."}
+{"k": "Furniture#object[BookSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BookSign1]/part[Chat]@Says", "h": "4a7fdd8c17", "ko": "책"}
+{"k": "Furniture#object[BookSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BookSign2]/part[Chat]@Says", "h": "89b016b87b", "ko": "지혜와 지식"}
+{"k": "Furniture#object[BookSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BookSign3]/part[Chat]@Says", "h": "7ad0303501", "ko": "잉크 얼룩"}
+{"k": "Furniture#object[BottleSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BottleSign1]/part[Chat]@Says", "h": "3cda74d008", "ko": "달콤한 꿀"}
+{"k": "Furniture#object[BottleSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BottleSign2]/part[Chat]@Says", "h": "f9249866eb", "ko": "벌꿀즙"}
+{"k": "Furniture#object[BottleSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BottleSign3]/part[Chat]@Says", "h": "9a0d35a2ba", "ko": "끈적한 꿀"}
+{"k": "Furniture#object[BootSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BootSign1]/part[Chat]@Says", "h": "ee1befac7f", "ko": "장화 여기 있다!"}
+{"k": "Furniture#object[BootSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BootSign2]/part[Chat]@Says", "h": "bfb4459dc2", "ko": "장화와 구두"}
+{"k": "Furniture#object[BootSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[BootSign3]/part[Chat]@Says", "h": "feecf0d2f0", "ko": "구두장이"}
+{"k": "Furniture#object[HatSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HatSign1]/part[Chat]@Says", "h": "dea6009f70", "ko": "모자와 챙모자"}
+{"k": "Furniture#object[HatSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HatSign2]/part[Chat]@Says", "h": "956f2174df", "ko": "연약한 머리를 가려라"}
+{"k": "Furniture#object[HatSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HatSign3]/part[Chat]@Says", "h": "af37c005a5", "ko": "멋진 모자"}
+{"k": "Furniture#object[GloveSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GloveSign1]/part[Chat]@Says", "h": "a771882e0e", "ko": "장갑과 벙어리장갑"}
+{"k": "Furniture#object[GloveSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GloveSign2]/part[Chat]@Says", "h": "40ea03dd96", "ko": "손가락 외투"}
+{"k": "Furniture#object[GloveSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GloveSign3]/part[Chat]@Says", "h": "d4c5883468", "ko": "지금 장갑을 껴라"}
+{"k": "Furniture#object[CloakSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[CloakSign1]/part[Chat]@Says", "h": "cb94745ae7", "ko": "망토와 짧은 망토"}
+{"k": "Furniture#object[CloakSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[CloakSign2]/part[Chat]@Says", "h": "0bec78df26", "ko": "숄, 망토옷, 그 밖에도"}
+{"k": "Furniture#object[CloakSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[CloakSign3]/part[Chat]@Says", "h": "a0505fa2df", "ko": "멋진 망토"}
+{"k": "Furniture#object[ArmorSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ArmorSign1]/part[Chat]@Says", "h": "f33cffa931", "ko": "조끼와 사슬 갑옷"}
+{"k": "Furniture#object[ArmorSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ArmorSign2]/part[Chat]@Says", "h": "2ffe1939dc", "ko": "각종 방어구"}
+{"k": "Furniture#object[ArmorSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ArmorSign3]/part[Chat]@Says", "h": "9b42df901e", "ko": "흉갑"}
+{"k": "Furniture#object[GunSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GunSign1]/part[Chat]@Says", "h": "b7f7624c15", "ko": "총과 탄약"}
+{"k": "Furniture#object[GunSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GunSign2]/part[Chat]@Says", "h": "18135f882d", "ko": "권총, 소총, 그 밖에도"}
+{"k": "Furniture#object[GunSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GunSign3]/part[Chat]@Says", "h": "b6cdd1724f", "ko": "총!"}
+{"k": "Furniture#object[DiscSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[DiscSign1]/part[Chat]@Says", "h": "0521ddc59b", "ko": "데이터 디스크"}
+{"k": "Furniture#object[DiscSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[DiscSign2]/part[Chat]@Says", "h": "c9414319b4", "ko": "설계도"}
+{"k": "Furniture#object[DiscSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[DiscSign3]/part[Chat]@Says", "h": "ad6abcf67b", "ko": "직접 만드는 유물"}
+{"k": "Furniture#object[LiquidSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[LiquidSign1]/part[Chat]@Says", "h": "fc4d83730f", "ko": "이국적인 액체"}
+{"k": "Furniture#object[LiquidSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[LiquidSign2]/part[Chat]@Says", "h": "fc4d83730f", "ko": "이국적인 액체"}
+{"k": "Furniture#object[LiquidSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[LiquidSign3]/part[Chat]@Says", "h": "fc4d83730f", "ko": "이국적인 액체"}
+{"k": "Furniture#object[JewelSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[JewelSign1]/part[Chat]@Says", "h": "80cb07333e", "ko": "보석과 장신구"}
+{"k": "Furniture#object[JewelSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[JewelSign2]/part[Chat]@Says", "h": "bb0104027c", "ko": "보석 박힌 물품"}
+{"k": "Furniture#object[JewelSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[JewelSign3]/part[Chat]@Says", "h": "5bb0e7befc", "ko": "보석 원석과 장신구"}
+{"k": "Furniture#object[HookahSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HookahSign1]/part[Chat]@Says", "h": "638b0bf047", "ko": "박하 연기와 포도주"}
+{"k": "Furniture#object[HookahSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HookahSign2]/part[Chat]@Says", "h": "0cae3cbb53", "ko": "물담배와 휴식"}
+{"k": "Furniture#object[HookahSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[HookahSign3]/part[Chat]@Says", "h": "e88d2b2c52", "ko": "연기 쉼터"}
+{"k": "Furniture#object[GrenadeSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GrenadeSign1]/part[Chat]@Says", "h": "4346928f23", "ko": "폭발물"}
+{"k": "Furniture#object[GrenadeSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GrenadeSign2]/part[Chat]@Says", "h": "66e8e92cf0", "ko": "폭발구"}
+{"k": "Furniture#object[GrenadeSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[GrenadeSign3]/part[Chat]@Says", "h": "d9fb5a335e", "ko": "수류탄과 그 밖에도"}
+{"k": "Furniture#object[PepperSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PepperSign1]/part[Chat]@Says", "h": "3edecdc8ee", "ko": "약제사"}
+{"k": "Furniture#object[PepperSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PepperSign2]/part[Chat]@Says", "h": "e9ec3d0a94", "ko": "약초와 강장제"}
+{"k": "Furniture#object[PepperSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PepperSign3]/part[Chat]@Says", "h": "6085424455", "ko": "단일 약재"}
+{"k": "Furniture#object[FoodSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[FoodSign1]/part[Chat]@Says", "h": "bd100859f4", "ko": "식료품"}
+{"k": "Furniture#object[FoodSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[FoodSign2]/part[Chat]@Says", "h": "1ec29f61ed", "ko": "달콤하고 짭짤한 맛"}
+{"k": "Furniture#object[FoodSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[FoodSign3]/part[Chat]@Says", "h": "bb2000a5c8", "ko": "매운 음식"}
+{"k": "Furniture#object[PreserveSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PreserveSign1]/part[Chat]@Says", "h": "b207c41edb", "ko": "저장 처리한 음식"}
+{"k": "Furniture#object[PreserveSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PreserveSign2]/part[Chat]@Says", "h": "5049ae6a74", "ko": "음식과 향신료"}
+{"k": "Furniture#object[PreserveSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PreserveSign3]/part[Chat]@Says", "h": "282df9546c", "ko": "요리 준비"}
+{"k": "Furniture#object[PigSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[PigSign]/part[Chat]@Says", "h": "a51f758411", "ko": "[알아볼 수 없는 낙서]"}
+{"k": "Furniture#object[WineSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[WineSign1]/part[Chat]@Says", "h": "80ed1492c7", "ko": "포도주"}
+{"k": "Furniture#object[WineSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[WineSign2]/part[Chat]@Says", "h": "45aa567b97", "ko": "포도마녀 양조주"}
+{"k": "Furniture#object[WineSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[WineSign3]/part[Chat]@Says", "h": "71b732a05c", "ko": "포도주 양조가"}
+{"k": "Furniture#object[ImplantSign1]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ImplantSign1]/part[Chat]@Says", "h": "3c39b2f93e", "ko": "사이버네틱스"}
+{"k": "Furniture#object[ImplantSign2]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ImplantSign2]/part[Chat]@Says", "h": "cd2a3cf989", "ko": "크롬 내장"}
+{"k": "Furniture#object[ImplantSign3]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ImplantSign3]/part[Chat]@Says", "h": "9e29eaa6a7", "ko": "기계와 민중을 위한 장기"}
+{"k": "Furniture#object[ArgyveSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[ArgyveSign]/part[Chat]@Says", "h": "93d3a379ef", "ko": "꺼져"}
+{"k": "Furniture#object[JoppaNorthSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[JoppaNorthSign]/part[Chat]@Says", "h": "483bf1a946", "ko": "묘지와 사당으로"}
+{"k": "Furniture#object[EzraSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[TamSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[TamSign]/part[Chat]@Says", "h": "d32be11e6a", "ko": "소금 잡화"}
+{"k": "Furniture#object[YurlSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YurlSign]/part[Chat]@Says", "h": "eb2885c9f2", "ko": "초목 연합의 고급 물품"}
+{"k": "Furniture#object[YlaSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YlaSign]/part[Chat]@Says", "h": "0d3841f433", "ko": "오몬포치 기기 수리"}
+{"k": "Furniture#object[SixshrewSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[SixshrewSign]/part[Chat]@Says", "h": "9c82ba7d56", "ko": "연합 교역소"}
+{"k": "Furniture#object[JoppaMillSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[JoppaMillSign]/part[Chat]@Says", "h": "42c3be6c2a", "ko": "공동 방앗간"}
+{"k": "Furniture#object[YdColumbariumSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdColumbariumSign]/part[Chat]@Says", "h": "8dd9079d97", "ko": "봉안소"}
+{"k": "Furniture#object[YdLivingQuartersSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdLivingQuartersSign]/part[Chat]@Says", "h": "501fe81b70", "ko": "거주 구역"}
+{"k": "Furniture#object[YdMedicalSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdMedicalSign]/part[Chat]@Says", "h": "250d09e9df", "ko": "요양"}
+{"k": "Furniture#object[YdKitchenSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdKitchenSign]/part[Chat]@Says", "h": "018618c0e1", "ko": "부엌"}
+{"k": "Furniture#object[YdLibrarySign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdLibrarySign]/part[Chat]@Says", "h": "b8100f5ba8", "ko": "도서관"}
+{"k": "Furniture#object[YdMarketSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdMarketSign]/part[Chat]@Says", "h": "569bbd757e", "ko": "시장"}
+{"k": "Furniture#object[YdWorkshopSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdWorkshopSign]/part[Chat]@Says", "h": "13b8fe38a9", "ko": "공방"}
+{"k": "Furniture#object[YdManyEyesSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdManyEyesSign]/part[Chat]@Says", "h": "e5c0dbb783", "ko": "많은 눈"}
+{"k": "Furniture#object[YdSalonSign]/part[Render]@DisplayName", "h": "81e9209e64", "ko": "표지판"}
+{"k": "Furniture#object[YdSalonSign]/part[Chat]@Says", "h": "24215794fc", "ko": "살롱"}
+{"k": "Furniture#object[CryptPlaqueTutor]/part[Render]@DisplayName", "h": "9155d2fc2d", "ko": "현판이 달린 화려한 새김 무늬 대리석 문"}
+{"k": "Furniture#object[Tombstone]/part[Render]@DisplayName", "h": "01645d0273", "ko": "묘비"}
+{"k": "Furniture#object[ReshephsCrypt]/part[Render]@DisplayName", "h": "8bfe65513a", "ko": "묘실"}
+{"k": "Furniture#object[Empty Urn]/part[Render]@DisplayName", "h": "df27f6e177", "ko": "유골함"}
+{"k": "Furniture#object[Empty Urn]/part[Description]@Short", "h": "e0110513f0", "ko": "화장장 그릇 둘레의 고리진 줄마다 별, 트리케트라, 구각형, 초승달 등 의미를 품은 기하학적 형상들이 빈틈없이 맞물려 있다."}
+{"k": "Furniture#object[Urn]/part[Render]@DisplayName", "h": "df27f6e177", "ko": "유골함"}
+{"k": "Furniture#object[Sarcophagus]/part[Render]@DisplayName", "h": "8e0d961373", "ko": "석관"}
+{"k": "Furniture#object[Sarcophagus]/part[Description]@Short", "h": "02705a93ab", "ko": "지하의 광활한 심연에서 캐낸 검은 대리석을 정으로 깎아 죽은 자를 덮는 돌 담요로 빚었다."}
+{"k": "Furniture#object[SultanSarcophagusW]/part[Render]@DisplayName", "h": "5ecb9ac894", "ko": "제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusW]/part[Description]@Short", "h": "5344d0a9ed", "ko": "유리 초승달 속에서 네온의 새털구름이 일렁이며, 미리 빚어 둔 술탄의 형상을 관통해 빛을 쏘아 낸다. 그리하여 흐릿한 모습이 별 없는 거대한 검은 바위 침상 위에 바로 누운 채 떠 있다. 예술가는 어두운 평원 위의 번개 폭풍이나 칠흑 같은 강물 위의 백합을 떠올리게 하려 했을지도 모른다. 움직이지 않는 몸 위를 떠도는 밝고 기체 같은 정신을 나타낼 무엇인가를."}
+{"k": "Furniture#object[SultanSarcophagusE]/part[Render]@DisplayName", "h": "5ecb9ac894", "ko": "제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusE]/part[Description]@Short", "h": "5344d0a9ed", "ko": "유리 초승달 속에서 네온의 새털구름이 일렁이며, 미리 빚어 둔 술탄의 형상을 관통해 빛을 쏘아 낸다. 그리하여 흐릿한 모습이 별 없는 거대한 검은 바위 침상 위에 바로 누운 채 떠 있다. 예술가는 어두운 평원 위의 번개 폭풍이나 칠흑 같은 강물 위의 백합을 떠올리게 하려 했을지도 모른다. 움직이지 않는 몸 위를 떠도는 밝고 기체 같은 정신을 나타낼 무엇인가를."}
+{"k": "Furniture#object[Golem Mound]/part[Render]@DisplayName", "h": "7ab0fe3e46", "ko": "고철과 점토 더미"}
+{"k": "Furniture#object[Golem Mound]/part[Description]@Short", "h": "ab66912116", "ko": "젖은 점토가 바퀴와 납땜판에 달라붙어 있다. 그 위로 다이오드, 회로, 날개판 펌프, 자석들이 꽃처럼 피어 있다."}
+{"k": "Furniture#object[VehicleGolemSupportColumn]/part[Render]@DisplayName", "h": "b8d5c8f7a2", "ko": "지지 보"}
+{"k": "Furniture#object[VehicleGolemSupportColumn]/part[Description]@Short", "h": "e835af15ae", "ko": "구조를 지탱하기 위해 강철 둘레에 점토를 구워 갈비뼈 우리 안에 세워 두었다."}
+{"k": "Furniture#object[VehicleGolemExit]/part[Render]@DisplayName", "h": "b9dc34a711", "ko": "출구 해치"}
+{"k": "Furniture#object[VehicleGolemExit]/part[Description]@Short", "h": "6144a23cc8", "ko": "접이식 크롬 판 한 쌍이 기름칠된 레일 위에 맞춰져 있다."}
+{"k": "Furniture#object[VehicleGolemSeat]/part[Render]@DisplayName", "h": "18e175802a", "ko": "조종석"}
+{"k": "Furniture#object[VehicleGolemSeat]/part[Description]@Short", "h": "a76570f9ba", "ko": "청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 굽은 팔걸이 위로 다이얼들이 늘어서 있다. 의자 전체는 사출 모터 위에서 회전한다."}
+{"k": "Furniture#object[VehicleGolemPassengerSeat]/part[Render]@DisplayName", "h": "5b58a33e2a", "ko": "승객석"}
+{"k": "Furniture#object[VehicleGolemPassengerSeat]/part[Description]@Short", "h": "5c7b5d223b", "ko": "청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 오른쪽 팔걸이에는 다이얼 하나가 달려 있다. 의자 전체는 사출 모터 위에서 회전한다."}
+{"k": "Furniture#object[VehicleConsole N]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "Furniture#object[VehicleConsole N]/part[Description]@Short", "h": "f9c5ba7322", "ko": "수프 이슬에 젖은 금속 틀 안쪽, 유리 초승달 면에 항법과 두 몸의 정렬을 위한 자료 문자가 그려져 있다. 큰 생물과 작은 생물의 3차원 모형이 수직축을 중심으로 회전하고, 정신전기 주사가 융합 상태를 표시한다."}
+{"k": "Furniture#object[VehicleConsole S]/part[Render]@DisplayName", "h": "7b590d25c4", "ko": "조종 콘솔"}
+{"k": "Furniture#object[MechExitHatch]/part[Render]@DisplayName", "h": "b9dc34a711", "ko": "출구 해치"}
+{"k": "Furniture#object[MechPilotSeat]/part[Description]@Short", "h": "a76570f9ba", "ko": "청록색 발포재가 등받이 안쪽과 깊은 좌석 홈을 감싸고, 굽은 팔걸이 위로 다이얼들이 늘어서 있다. 의자 전체는 사출 모터 위에서 회전한다."}
+{"k": "Furniture#object[Door]/tag[QuestableVerb]@Value", "h": "48217ebc2b", "ko": "을 열기,을 닫기"}
+{"k": "Furniture#object[WoodenMechanicalTransmission]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Furniture#object[Induction Charging Station]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Universal Charging Station]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Hydraulic Turbine]/tag[HeroNameTitleClientele]@Value", "h": "54d3d3ffa1", "ko": "전력망,펌프"}
+{"k": "Furniture#object[Hydraulic Press]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[Regen Tank]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[Psiamp Sarcophagus]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[BeltCurtains]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
+{"k": "Furniture#object[Air Well]/tag[HeroNameTitleClientele]@Value", "h": "83c702c429", "ko": "바싹 마른 이,메마른 이,소금에 절은 이,목마른 이"}
+{"k": "Furniture#object[Solar Still]/tag[HeroNameTitleClientele]@Value", "h": "83c702c429", "ko": "바싹 마른 이,메마른 이,소금에 절은 이,목마른 이"}
+{"k": "Furniture#object[Solar Condenser]/tag[HeroNameTitleClientele]@Value", "h": "83c702c429", "ko": "바싹 마른 이,메마른 이,소금에 절은 이,목마른 이"}
+{"k": "Furniture#object[GritGateChromeBeacon]/part[ZoneAdjust]@NoAdjustSpecFailureDescription", "h": "8bf233f217", "ko": "NeedsSignalTemplate"}
+{"k": "Furniture#object[NormCore]/part[Description]@Short", "h": "4ba778962c", "ko": "다이아몬드 매니폴드가 석영을 가압해 Ω 형태로 만들며, 인근 지역의 지맥을 따라 시공간을 결정화한다. 배기관에 맺힌 정상성 응축액 방울이 빛을 안쪽 차원으로 굴절시킨다."}
+{"k": "Furniture#object[BaseBookshelf]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[BaseBed]/tag[HeroNameTitleClientele]@Value", "h": "99de8e8271", "ko": "고단한 이,지친 이"}
+{"k": "Furniture#object[BaseBed]/tag[QuestableVerb]@Value", "h": "412e3f6f51", "ko": "에서 자기"}
+{"k": "Furniture#object[Folding Cot]/tag[QuestableVerb]@Value", "h": "47a7ab9955", "ko": "에서 자기"}
+{"k": "Furniture#object[BaseChair]/tag[QuestableVerb]@Value", "h": "e844ae5380", "ko": "에 앉기"}
+{"k": "Furniture#object[Kline]/tag[QuestableVerb]@Value", "h": "ad1d08f78f", "ko": "에 앉기,에서 자기"}
+{"k": "Furniture#object[Weapon Rack]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[CyberneticsRack]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[CyberneticsStationRack]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Woven Basket]/tag[QuestableVerb]@Value", "h": "7de13db595", "ko": "에 물건 넣기"}
+{"k": "Furniture#object[Vessel]/tag[QuestableVerb]@Value", "h": "1dce751b32", "ko": "에서 마시기"}
+{"k": "Furniture#object[Oven]/tag[QuestableVerb]@Value", "h": "4745f43b88", "ko": "에서 요리하기"}
+{"k": "Furniture#object[Table]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Table]/tag[QuestableVerb]@Value", "h": "2e2528b38c", "ko": "에 물건 올리기"}
+{"k": "Furniture#object[Low Table]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Low Table]/tag[QuestableVerb]@Value", "h": "2e2528b38c", "ko": "에 물건 올리기"}
+{"k": "Furniture#object[Octagonal Table]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Octagonal Table]/tag[QuestableVerb]@Value", "h": "2e2528b38c", "ko": "에 물건 올리기"}
+{"k": "Furniture#object[Dresser]/tag[QuestableVerb]@Value", "h": "7de13db595", "ko": "에 물건 넣기"}
+{"k": "Furniture#object[Book Table]/part[Container]@Preposition", "h": "db3d405b10", "ko": "위에"}
+{"k": "Furniture#object[Book Table]/tag[QuestableVerb]@Value", "h": "2e2528b38c", "ko": "에 물건 올리기"}
+{"k": "Furniture#object[Bust of K4K5]/part[Description]@Short", "h": "cfdc1fa871", "ko": "신탁을 품은 듯한 텅스텐 왕의 용모가 완벽한 규격대로 주조되어 크롬 속에 얼어붙어 있다."}
+{"k": "Furniture#object[Iron Maiden]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[Hookah]/tag[QuestableVerb]@Value", "h": "d7db9054c3", "ko": "에서 담배 피우기"}
+{"k": "Furniture#object[Cage]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[SultanShrine]/tag[QuestableVerb]@Value", "h": "05a3230b03", "ko": "에 기도하기,에서 신성 모독하기"}
+{"k": "Furniture#object[NephilimShrine]/tag[QuestableVerb]@Value", "h": "05a3230b03", "ko": "에 기도하기,에서 신성 모독하기"}
+{"k": "Furniture#object[EzraSign]/part[Chat]@Says", "h": "bf668fc976", "ko": "← 에즈라 방면"}
+{"k": "Furniture#object[Sarcophagus]/tag[QuestableVerb]@Value", "h": "3674951ec2", "ko": "에 들어가기"}
+{"k": "Furniture#object[SultanSarcophagusWPeriod1]/part[Render]@DisplayName", "h": "96a62daf73", "ko": "=sultan:1=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusWPeriod2]/part[Render]@DisplayName", "h": "a11d291411", "ko": "=sultan:2=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusWPeriod3]/part[Render]@DisplayName", "h": "e4fa75df8f", "ko": "=sultan:3=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusWPeriod4]/part[Render]@DisplayName", "h": "217a9c4ab1", "ko": "=sultan:4=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusWPeriod5]/part[Render]@DisplayName", "h": "965d4cf97f", "ko": "=sultan:5=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusEPeriod1]/part[Render]@DisplayName", "h": "96a62daf73", "ko": "=sultan:1=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusEPeriod2]/part[Render]@DisplayName", "h": "a11d291411", "ko": "=sultan:2=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusEPeriod3]/part[Render]@DisplayName", "h": "e4fa75df8f", "ko": "=sultan:3=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusEPeriod4]/part[Render]@DisplayName", "h": "217a9c4ab1", "ko": "=sultan:4=의 제국의 석관"}
+{"k": "Furniture#object[SultanSarcophagusEPeriod5]/part[Render]@DisplayName", "h": "965d4cf97f", "ko": "=sultan:5=의 제국의 석관"}

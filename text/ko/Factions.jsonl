@@ -1,0 +1,73 @@
+{"k": "Factions#faction[Prey]@DisplayName", "h": "54f163b13a", "ko": "풀 뜯는 쾌락주의자"}
+{"k": "Factions#faction[Joppa]@DisplayName", "h": "455667d4ab", "ko": "조파 마을 사람들"}
+{"k": "Factions#faction[Kyakukya]@DisplayName", "h": "f1ca2396b2", "ko": "캬쿠캬 마을 사람들"}
+{"k": "Factions#faction[Ezra]@DisplayName", "h": "80e3e8d420", "ko": "에즈라 마을 사람들"}
+{"k": "Factions#faction[Snapjaws]@DisplayName", "h": "1534178abc", "ko": "스냅조"}
+{"k": "Factions#faction[Baboons]@DisplayName", "h": "4e661bc7d5", "ko": "개코원숭이"}
+{"k": "Factions#faction[Apes]@DisplayName", "h": "015cf9f973", "ko": "유인원"}
+{"k": "Factions#faction[Crabs]@DisplayName", "h": "627ee0ce31", "ko": "게"}
+{"k": "Factions#faction[Bears]@DisplayName", "h": "77edabf877", "ko": "곰"}
+{"k": "Factions#faction[Winged Mammals]@DisplayName", "h": "0c554e69d8", "ko": "날개 달린 포유류"}
+{"k": "Factions#faction[Birds]@DisplayName", "h": "abe7e510fc", "ko": "새"}
+{"k": "Factions#faction[Fish]@DisplayName", "h": "64875fccca", "ko": "물고기"}
+{"k": "Factions#faction[Fish]/interests/interest@Description", "h": "31ef260f84", "ko": "물이 많은 곳"}
+{"k": "Factions#faction[Insects]@DisplayName", "h": "06327f4d53", "ko": "곤충"}
+{"k": "Factions#faction[Swine]@DisplayName", "h": "9e1c10c4d7", "ko": "돼지"}
+{"k": "Factions#faction[Unshelled Reptiles]@DisplayName", "h": "fb81ba0145", "ko": "껍데기 없는 파충류"}
+{"k": "Factions#faction[Cannibals]@DisplayName", "h": "3ab7cfca68", "ko": "식인종"}
+{"k": "Factions#faction[Arachnids]@DisplayName", "h": "29a44196ee", "ko": "거미류"}
+{"k": "Factions#faction[Cats]@DisplayName", "h": "8ebf601f8b", "ko": "고양이"}
+{"k": "Factions#faction[Dogs]@DisplayName", "h": "cc90fda9b1", "ko": "개"}
+{"k": "Factions#faction[Cragmensch]@DisplayName", "h": "b8241a7912", "ko": "크래그멘슈"}
+{"k": "Factions#faction[Mollusks]@DisplayName", "h": "549f9e12b6", "ko": "연체동물"}
+{"k": "Factions#faction[Tortoises]@DisplayName", "h": "dfe236c8d2", "ko": "거북"}
+{"k": "Factions#faction[Robots]@DisplayName", "h": "7f8a9b2b0f", "ko": "로봇"}
+{"k": "Factions#faction[Baetyls]@DisplayName", "h": "0612dd580e", "ko": "베틸"}
+{"k": "Factions#faction[Dromad]@DisplayName", "h": "9d06d10cc9", "ko": "드로마드 상인"}
+{"k": "Factions#faction[Entropic]@DisplayName", "h": "0f5aa51bdb", "ko": "엔트로피가 극도로 높은 존재"}
+{"k": "Factions#faction[Antelopes]@DisplayName", "h": "c4cfecf4e5", "ko": "영양"}
+{"k": "Factions#faction[Worms]@DisplayName", "h": "169aeac86b", "ko": "벌레"}
+{"k": "Factions#faction[Oozes]@DisplayName", "h": "1b2e0f0d57", "ko": "점액체"}
+{"k": "Factions#faction[Equines]@DisplayName", "h": "f1cc4335c0", "ko": "말"}
+{"k": "Factions#faction[Newly Sentient Beings]@DisplayName", "h": "77a1c49c84", "ko": "갓 지각을 얻은 존재"}
+{"k": "Factions#faction[Newly Sentient Beings]/interests@Blurb", "h": "a121fa6a5a", "ko": " 모두 아무것도 모른다"}
+{"k": "Factions#faction[Goatfolk]@DisplayName", "h": "747e00762d", "ko": "염소인"}
+{"k": "Factions#faction[Hermits]@DisplayName", "h": "33252918ee", "ko": "은둔자"}
+{"k": "Factions#faction[Frogs]@DisplayName", "h": "4155101c4e", "ko": "개구리"}
+{"k": "Factions#faction[Svardym]@DisplayName", "h": "4fea2b7998", "ko": "스바르딤"}
+{"k": "Factions#faction[Svardym]/interests/interest@Description", "h": "d9afa01906", "ko": "소용돌이의 역병"}
+{"k": "Factions#faction[Naphtaali]@DisplayName", "h": "072bcd10bc", "ko": "나프탈리 부족"}
+{"k": "Factions#faction[Trolls]@DisplayName", "h": "6af56b6789", "ko": "트롤"}
+{"k": "Factions#faction[Issachari]@DisplayName", "h": "189712b2e6", "ko": "이사카리 부족"}
+{"k": "Factions#faction[Strangers]@DisplayName", "h": "a4baefd458", "ko": "수수께끼의 이방인"}
+{"k": "Factions#faction[Pariahs]@DisplayName", "h": "ac7ce51a5f", "ko": "외톨이"}
+{"k": "Factions#faction[Hindren]@DisplayName", "h": "10a6ebf488", "ko": "베이 라의 힌드렌"}
+{"k": "Factions#faction[Mopango]@DisplayName", "h": "95a9d17921", "ko": "모팡고"}
+{"k": "Factions#faction[Girsh]@DisplayName", "h": "9354f938f7", "ko": "기르시"}
+{"k": "Factions#faction[Barathrumites]@DisplayName", "h": "0b421b660c", "ko": "바라스룸 문하"}
+{"k": "Factions#faction[Barathrumites]/ranks/rank[apprentice]@DisplayName", "h": "a6620a8f6d", "ko": "수습생"}
+{"k": "Factions#faction[Barathrumites]/ranks/rank[journeyfriend]@DisplayName", "h": "483b618634", "ko": "길동무"}
+{"k": "Factions#faction[Barathrumites]/ranks/rank[disciple]@DisplayName", "h": "7c98e91729", "ko": "문하생"}
+{"k": "Factions#faction[Barathrumites]/ranks/rank[meyvn]@DisplayName", "h": "107690546d", "ko": "메이븐"}
+{"k": "Factions#faction[Consortium]@DisplayName", "h": "2d4251c3d5", "ko": "초목 연합"}
+{"k": "Factions#faction[Templar]@DisplayName", "h": "d95ef68ebf", "ko": "푸투스 성전기사단"}
+{"k": "Factions#faction[Templar]/interests/interest@Description", "h": "d752e87316", "ko": "현대 세계"}
+{"k": "Factions#faction[Mechanimists]@DisplayName", "h": "db5526c0d8", "ko": "메카니미스트"}
+{"k": "Factions#faction[Gyre Wights]@DisplayName", "h": "022509aaab", "ko": "소용돌이 망령"}
+{"k": "Factions#faction[Mamon]@DisplayName", "h": "f6bd281ff7", "ko": "마몬의 아이들"}
+{"k": "Factions#faction[Seekers]@DisplayName", "h": "0fd41d1d79", "ko": "눈먼 길의 구도자"}
+{"k": "Factions#faction[Wardens]@DisplayName", "h": "329a877df4", "ko": "파수꾼 동지회"}
+{"k": "Factions#faction[Water]@DisplayName", "h": "5682907b89", "ko": "물 남작"}
+{"k": "Factions#faction[Flowers]@DisplayName", "h": "de57efa1b1", "ko": "꽃"}
+{"k": "Factions#faction[Roots]@DisplayName", "h": "e2b4a430f4", "ko": "뿌리"}
+{"k": "Factions#faction[Fungi]@DisplayName", "h": "98883b97e3", "ko": "균류"}
+{"k": "Factions#faction[Vines]@DisplayName", "h": "66fd9a7e91", "ko": "덩굴"}
+{"k": "Factions#faction[Urchins]@DisplayName", "h": "a4e2284784", "ko": "성게"}
+{"k": "Factions#faction[Succulents]@DisplayName", "h": "ac6b41c7d0", "ko": "다육식물"}
+{"k": "Factions#faction[Trees]@DisplayName", "h": "e6d7a4c138", "ko": "나무"}
+{"k": "Factions#faction[Merchants]@DisplayName", "h": "a1a9ec70dc", "ko": "상인 길드"}
+{"k": "Factions#faction[Farmers]@DisplayName", "h": "4c9963c16f", "ko": "농부 길드"}
+{"k": "Factions#faction[Resheph]@DisplayName", "h": "c9ed7e26e6", "ko": "똬리 튼 어린양 교단"}
+{"k": "Factions#faction[Daughters]@DisplayName", "h": "72bcab81ad", "ko": "추방의 딸들"}
+{"k": "Factions#faction[YdFreehold]@DisplayName", "h": "89434ce9b0", "ko": "이드 자유령 주민"}
+{"k": "Factions#faction[Chavvah]@DisplayName", "h": "a2b4269089", "ko": "생명의 나무 하바"}

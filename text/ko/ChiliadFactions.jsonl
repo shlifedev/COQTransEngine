@@ -1,0 +1,77 @@
+{"k": "ChiliadFactions#faction[Sludges]@DisplayName", "h": "291f9adf2e", "ko": "곤죽"}
+{"k": "ChiliadFactions#faction[Soups]@DisplayName", "h": "0cee3930da", "ko": "수프"}
+{"k": "ChiliadFactions#faction[Soups]/interests/interest@Description", "h": "0cee3930da", "ko": "수프"}
+{"k": "ChiliadFactions#faction[Soups]/interests/interest@Description~2", "h": "b25695da3b", "ko": "스튜"}
+{"k": "ChiliadFactions#faction[Soups]/interests/interest@Description~3", "h": "ffb8225c3f", "ko": "온갖 뒤죽박죽 음식"}
+{"k": "ChiliadFactions#faction[Gelatinous Polyhedra]@DisplayName", "h": "b97cd665c7", "ko": "젤라틴 다면체"}
+{"k": "ChiliadFactions#faction[Gelatinous Polyhedra]/interests/interest@Description", "h": "455b467182", "ko": "이론상의 도형과 부피"}
+{"k": "ChiliadFactions#faction[Jellies]@DisplayName", "h": "ed9206864c", "ko": "젤리"}
+{"k": "ChiliadFactions#faction[Jellies]/interests/interest@Description", "h": "b37b317e5d", "ko": "젤라틴으로 만든 식사"}
+{"k": "ChiliadFactions#faction[Slimes]@DisplayName", "h": "43bdeb88a8", "ko": "점액"}
+{"k": "ChiliadFactions#faction[Amoeba]@DisplayName", "h": "ae1fce2e7f", "ko": "아메바"}
+{"k": "ChiliadFactions#faction[Amoeba]/interests/interest@Description", "h": "adaed148e3", "ko": "세포 부착"}
+{"k": "ChiliadFactions#faction[Algae]@DisplayName", "h": "52169aa4ea", "ko": "조류(藻類)"}
+{"k": "ChiliadFactions#faction[Algae]/interests/interest@Description", "h": "e4745cbd6c", "ko": "호수와 강의 위치"}
+{"k": "ChiliadFactions#faction[Cocci]@DisplayName", "h": "d07718a921", "ko": "구균"}
+{"k": "ChiliadFactions#faction[Cocci]/interests/interest@Description", "h": "2cefacac4a", "ko": "축축하고 단백질이 풍부한 환경의 위치"}
+{"k": "ChiliadFactions#faction[Cocci]/interests/interest@Description~2", "h": "9646e40664", "ko": "피부와 콧속"}
+{"k": "ChiliadFactions#faction[Bacilli]@DisplayName", "h": "082c4369db", "ko": "간균"}
+{"k": "ChiliadFactions#faction[Bacilli]/interests/interest@Description", "h": "2cefacac4a", "ko": "축축하고 단백질이 풍부한 환경의 위치"}
+{"k": "ChiliadFactions#faction[Bacilli]/interests/interest@Description~2", "h": "79394b14e3", "ko": "포자 퍼뜨리기"}
+{"k": "ChiliadFactions#faction[Spirilla]@DisplayName", "h": "2da2218448", "ko": "나선균"}
+{"k": "ChiliadFactions#faction[Spirilla]/interests/interest@Description", "h": "2cefacac4a", "ko": "축축하고 단백질이 풍부한 환경의 위치"}
+{"k": "ChiliadFactions#faction[Spirilla]/interests/interest@Description~2", "h": "56fb300e22", "ko": "나선"}
+{"k": "ChiliadFactions#faction[Vibrios]@DisplayName", "h": "743b9f38ab", "ko": "비브리오균"}
+{"k": "ChiliadFactions#faction[Vibrios]/interests/interest@Description", "h": "2cefacac4a", "ko": "축축하고 단백질이 풍부한 환경의 위치"}
+{"k": "ChiliadFactions#faction[Vibrios]/interests/interest@Description~2", "h": "34b18207fa", "ko": "후미와 하구의 위치"}
+{"k": "ChiliadFactions#faction[Spirochaetes]@DisplayName", "h": "0379d16fef", "ko": "스피로헤타"}
+{"k": "ChiliadFactions#faction[Spirochaetes]/interests/interest@Description", "h": "2cefacac4a", "ko": "축축하고 단백질이 풍부한 환경의 위치"}
+{"k": "ChiliadFactions#faction[Spirochaetes]/interests/interest@Description~2", "h": "56fb300e22", "ko": "나선"}
+{"k": "ChiliadFactions#faction[Methanogens]@DisplayName", "h": "5b6cd7b9a2", "ko": "메탄 생성균"}
+{"k": "ChiliadFactions#faction[Methanogens]/interests/interest@Description", "h": "ecb23a025a", "ko": "메탄 늪의 위치"}
+{"k": "ChiliadFactions#faction[Thermoacidophiles]@DisplayName", "h": "5c296ee8fc", "ko": "호열산성균"}
+{"k": "ChiliadFactions#faction[Halophiles]@DisplayName", "h": "8cfd708e01", "ko": "호염균"}
+{"k": "ChiliadFactions#faction[Molds]@DisplayName", "h": "c474d61728", "ko": "곰팡이"}
+{"k": "ChiliadFactions#faction[Molds]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Molds]/interests/interest@Description~2", "h": "d9d76bfc35", "ko": "그물망의 위상 구조"}
+{"k": "ChiliadFactions#faction[Mushrooms]@DisplayName", "h": "986e64ff88", "ko": "버섯"}
+{"k": "ChiliadFactions#faction[Mushrooms]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Mushrooms]/interests/interest@Description~2", "h": "9b8190434f", "ko": "모자장이의 위치"}
+{"k": "ChiliadFactions#faction[Rusts]@DisplayName", "h": "551825d94b", "ko": "녹병균"}
+{"k": "ChiliadFactions#faction[Rusts]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Smuts]@DisplayName", "h": "a6de4f2e5d", "ko": "깜부기균"}
+{"k": "ChiliadFactions#faction[Smuts]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Smuts]/interests/interest@Description~2", "h": "90e74ee5a4", "ko": "식물 소굴의 위치"}
+{"k": "ChiliadFactions#faction[Mildews]@DisplayName", "h": "4f740eaf95", "ko": "흰가루곰팡이"}
+{"k": "ChiliadFactions#faction[Mildews]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Mildews]/interests/interest@Description~2", "h": "ce7c1201bb", "ko": "곰팡이 스승의 위치"}
+{"k": "ChiliadFactions#faction[Yeasts]@DisplayName", "h": "6c7345c235", "ko": "효모"}
+{"k": "ChiliadFactions#faction[Yeasts]/interests/interest@Description", "h": "a3d29eaa48", "ko": "죽은 것들의 위치"}
+{"k": "ChiliadFactions#faction[Yeasts]/interests/interest@Description~2", "h": "25a5478273", "ko": "맥주와 빵과 포도주"}
+{"k": "ChiliadFactions#faction[Crystal]@DisplayName", "h": "59ce352fe2", "ko": "벌어져 반짝이는 수정 같은 것"}
+{"k": "ChiliadFactions#faction[Crystal]/interests/interest@Description", "h": "0de5edbca7", "ko": "남들이 도저히 알 수 없는 것"}
+{"k": "ChiliadFactions#faction[Snailfolk]@DisplayName", "h": "f01a815356", "ko": "달팽이인"}
+{"k": "ChiliadFactions#faction[Snailfolk]/interests/interest@Description", "h": "0cee3930da", "ko": "수프"}
+{"k": "ChiliadFactions#faction[Snailfolk]/interests/interest@Description~2", "h": "b25695da3b", "ko": "스튜"}
+{"k": "ChiliadFactions#faction[Snailfolk]/interests/interest@Description~3", "h": "ac531422c6", "ko": "차"}
+{"k": "ChiliadFactions#faction[Walking Ibes]@DisplayName", "h": "daef73137a", "ko": "걷는 따오기"}
+{"k": "ChiliadFactions#faction[Walking Ibes]/interests/interest@Description", "h": "13f4f09df4", "ko": "키 큰 나무의 위치"}
+{"k": "ChiliadFactions#faction[Walking Ibes]/interests/interest@Description~2", "h": "16f1ec7122", "ko": "음악 연주"}
+{"k": "ChiliadFactions#faction[Elephantines]@DisplayName", "h": "fd89c25c32", "ko": "코끼리인"}
+{"k": "ChiliadFactions#faction[Yanshufim]@DisplayName", "h": "45b37d0233", "ko": "얀슈핌"}
+{"k": "ChiliadFactions#faction[Yanshufim]/interests/interest@Description", "h": "d20dba14e5", "ko": "성계가 약해진 곳의 위치"}
+{"k": "ChiliadFactions#faction[Foxen]@DisplayName", "h": "b3b33976c0", "ko": "여우족"}
+{"k": "ChiliadFactions#faction[Foxen]/interests/interest@Description", "h": "3f677d2f94", "ko": "운에 맡기는 놀이"}
+{"k": "ChiliadFactions#faction[Foxen]/interests/interest@Description~2", "h": "d2cdf01608", "ko": "강의 위치"}
+{"k": "ChiliadFactions#faction[Batfolk]@DisplayName", "h": "fcb9046494", "ko": "박쥐인"}
+{"k": "ChiliadFactions#faction[Batfolk]/interests/interest@Description", "h": "dd1e6aadf4", "ko": "동굴"}
+{"k": "ChiliadFactions#faction[Batfolk]/interests/interest@Description~2", "h": "ba565fab7b", "ko": "둥근 천장의 위치"}
+{"k": "ChiliadFactions#faction[Nephilim]/interests/interest@Description", "h": "6611336e29", "ko": "분별과 목적을 지닌 존재가 되는 길"}
+{"k": "ChiliadFactions#faction[Nephilim]/interests/interest@Description~2", "h": "d1c513427a", "ko": "숭배자를 다스리는 법"}
+{"k": "ChiliadFactions#faction[Knight Liminal]@DisplayName", "h": "9278c091ab", "ko": "문턱의 기사단"}
+{"k": "ChiliadFactions#faction[Knight Liminal]/interests/interest@Description", "h": "03d72e39f0", "ko": "문턱"}
+{"k": "ChiliadFactions#faction[Quetzal Council]@DisplayName", "h": "9de2398ca8", "ko": "케찰 평의회"}
+{"k": "ChiliadFactions#faction[Quetzal Council]/interests/interest@Description", "h": "93826b2a77", "ko": "자기 주권"}
+{"k": "ChiliadFactions#faction[Quetzal Council]/interests/interest@Description~2", "h": "8f2414f3ee", "ko": "역병의 완화"}
+{"k": "ChiliadFactions#faction[Chiliad Mamon]@DisplayName", "h": "11d15a66a0", "ko": "마몬의 손주들"}
+{"k": "ChiliadFactions#faction[Chiliad Mamon]/interests/interest@Description", "h": "1df988d57d", "ko": "대물림되는 상처의 아픔"}

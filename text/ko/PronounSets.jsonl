@@ -1,0 +1,25 @@
+{"k": "PronounSets#pronounset[player]@Subjective", "h": "8af56de682", "ko": "당신"}
+{"k": "PronounSets#pronounset[player]@Objective", "h": "8af56de682", "ko": "당신"}
+{"k": "PronounSets#pronounset[player]@PossessiveAdjective", "h": "4dc73741b9", "ko": "당신의"}
+{"k": "PronounSets#pronounset[player]@SubstantivePossessive", "h": "922cce49ed", "ko": "당신 것"}
+{"k": "PronounSets#pronounset[player]@Reflexive", "h": "20770554c8", "ko": "당신 자신"}
+{"k": "PronounSets#pronounset[plural/player]@Subjective", "h": "8af56de682", "ko": "당신들"}
+{"k": "PronounSets#pronounset[plural/player]@Objective", "h": "8af56de682", "ko": "당신들"}
+{"k": "PronounSets#pronounset[plural/player]@PossessiveAdjective", "h": "4dc73741b9", "ko": "당신들의"}
+{"k": "PronounSets#pronounset[plural/player]@SubstantivePossessive", "h": "922cce49ed", "ko": "당신들 것"}
+{"k": "PronounSets#pronounset[plural/player]@Reflexive", "h": "bc64c1a92b", "ko": "당신들 자신"}
+{"k": "PronounSets#pronounset[sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor]@Reflexive", "h": "7ef0ef7b82", "ko": "자신"}
+{"k": "PronounSets#pronounset[xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor]@Reflexive", "h": "4a764979e0", "ko": "자신"}
+{"k": "PronounSets#pronounset[ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor]@Reflexive", "h": "97bdccfcdd", "ko": "자신"}
+{"k": "PronounSets#pronounset[sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor]@Subjective", "h": "8d78e8e149", "ko": "그이"}
+{"k": "PronounSets#pronounset[sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor]@Objective", "h": "ed9851f07a", "ko": "그이"}
+{"k": "PronounSets#pronounset[sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor]@PossessiveAdjective", "h": "ed9851f07a", "ko": "그이의"}
+{"k": "PronounSets#pronounset[sie/hir/hir/hirs/hirself/human/child/friend/child/sib/progenitor]@SubstantivePossessive", "h": "2db823b60e", "ko": "그이의 것"}
+{"k": "PronounSets#pronounset[xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor]@Subjective", "h": "e1ba923420", "ko": "그이"}
+{"k": "PronounSets#pronounset[xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor]@Objective", "h": "b91fa55ca5", "ko": "그이"}
+{"k": "PronounSets#pronounset[xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor]@PossessiveAdjective", "h": "94201b244a", "ko": "그이의"}
+{"k": "PronounSets#pronounset[xe/xem/xyr/xyrs/xemself/human/child/friend/child/sib/progenitor]@SubstantivePossessive", "h": "facac7fd87", "ko": "그이의 것"}
+{"k": "PronounSets#pronounset[ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor]@Subjective", "h": "2a30b5bdc3", "ko": "그이"}
+{"k": "PronounSets#pronounset[ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor]@Objective", "h": "3513bda292", "ko": "그이"}
+{"k": "PronounSets#pronounset[ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor]@PossessiveAdjective", "h": "3513bda292", "ko": "그이의"}
+{"k": "PronounSets#pronounset[ze/zir/zir/zirs/zirself/human/child/friend/child/sib/progenitor]@SubstantivePossessive", "h": "b48a3f0466", "ko": "그이의 것"}

@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<mutations Lang="ko" Encoding="utf-8">
+  <category Name="Morphotypes" DisplayName="{{W|형태 유형}}">
+    <mutation Name="Chimera" DisplayName="키메라">
+      <description>
+<p>신체 변이만 발현하며, 새 변이를 발현할 때 주어지는 선택지도 모두 신체 변이다.</p>
+<br />
+<p>새 변이를 발현할 때마다 선택지 하나에는 무작위로 새 사지가 자라는 효과가 함께 붙는다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Esper" DisplayName="에스퍼">
+      <description>
+<p>정신 변이만 발현하며, 새 변이를 발현할 때 주어지는 선택지도 모두 정신 변이다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Unstable Genome" DisplayName="불안정한 유전체">
+      <description>
+<p>이 변이를 구매할 때마다 변이를 하나 더 얻지만, 바로 발현하지는 않는다.</p>
+<p>레벨이 오를 때마다 33% 확률로 유전체가 불안정해져 무작위 변이 3가지 중 하나를 고를 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+  </category>
+  <category Name="Physical" DisplayName="{{G|육체 변이}}">
+    <mutation Name="Adrenal Control" DisplayName="부신 제어" BearerDescription="부신을 다스리는 자들">
+      <description>
+<p>체내 아드레날린 분비를 조절한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 체내 아드레날린 분비를 늘릴 수 있다.</p>
+<p>아드레날린이 흐르는 동안 신속이 <stat Name="QuicknessBonus" /> 증가하고, 다른 신체 변이가 <stat Name="MutationBonus" Unit="등급" /> 오른다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Beak" DisplayName="부리" BearerDescription="부리를 지닌 자들">
+      <description>
+<p>얼굴에 보기 좋은 <stat Name="BeakName" Filters="이" /> 돋아 있다.</p>
+<br />
+<p>자아 +1</p>
+<p>가끔 상대를 쫀다.</p>
+<p><gametext>{{w|=faction:Birds=}} 평판 +200</gametext></p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Burrowing Claws" DisplayName="굴착 발톱" BearerDescription="굴을 파는 자들">
+      <description>
+<p>땅을 파고들 수 있는 삽 모양 발톱이 돋아 있다.</p></description>
+      <leveltext>
+<p><gametext>=weapon.name=</gametext>의 벽 관통: <stat Name="WallPenetration" /></p>
+<p><gametext>=weapon.name|은=</gametext> <stat Name="WallHits" Unit="회 관통 타격" /> 후에 벽을 부순다.</p>
+<switch Name="PrereleaseContent"><case Value="true"><p>전투 중이 아닐 때 위나 아래로 통로를 팔 수 있다.</p></case></switch>
+<p><gametext>=weapon.name|은= =weaponClass.name= 계열 자연 무기이기도 하며, 벽이 아닌 대상에게 기본 <stat Name="Damage" /> 피해를 입힌다.</gametext></p></leveltext>
+    </mutation>
+    <mutation Name="Carapace" DisplayName="갑각" BearerDescription="갑각을 두른 자들">
+      <description>
+<p>견고한 등딱지가 몸을 보호한다.</p></description>
+      <leveltext>
+<p>AV <stat Name="AV" Filters="signed" /></p>
+<p>DV <stat Name="DV" Filters="signed" /></p>
+<p>열 저항 <stat Name="HeatResist" Filters="signed" /></p>
+<p>냉기 저항 <stat Name="ColdResist" Filters="signed" /></p>
+<switch Name="AddsRep"><case Value="" /><default><p><stat Name="AddsRep" /></p></default></switch>
+<p><stat Name="CarapaceName" Filters="을" /> 단단히 조여, 움직이지 않는 동안 DV -2 불이익을 감수하고 AV 보너스를 두 배로 받을 수 있다.</p>
+<p>몸통 방어구를 착용할 수 없다.</p></leveltext>
+    </mutation>
+    <mutation Name="Corrosive Gas Generation" DisplayName="부식 가스 생성" BearerDescription="부식 가스를 내뿜는 자들">
+      <description>
+<p>주변에 <stat Name="GasName" Filters="을" /> 분출한다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 방출한다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Double-muscled" DisplayName="이중 근육" BearerDescription="근육이 두 겹인 자들">
+      <description>
+<p>거대한 완력을 지닌다.</p></description>
+      <leveltext>
+<p>힘 +<stat Name="Strength" /></p>
+<p>근접 공격에 성공하면 <stat Name="DazeChance" />% 확률로 상대를 2-3라운드 동안 혼미 상태로 만든다.</p></leveltext>
+    </mutation>
+    <mutation Name="Electrical Generation" DisplayName="발전" BearerDescription="전기를 일으키는 자들">
+      <description>
+<p>전하를 축적해 사용하거나, 방전해 피해를 입힐 수 있다.</p></description>
+      <leveltext>
+<p>최대 전하: <stat Name="MaxCharge" /></p>
+<p>매 턴 기본 전하 <stat Name="BaseChargePerTurn" Filters="을" /> 축적한다.</p>
+<p>보유한 전하를 모두 방전해 전하 <stat Name="DischargeChunk" />마다 1d4 피해를 입힐 수 있다.</p>
+<p>방전은 인접한 대상으로 튀어 줄어든 피해를 입힐 수 있으며, 전하 <stat Name="DischargeChunk" />마다 최대 1개 대상까지 번진다.</p>
+<p>전자기 펄스에 노출되면 비자발적으로 방전된다(난이도 18 의지 내성 굴림).</p>
+<switch Name="CanDrinkTransient">
+<case Value="true"><p>전기 동력원에서 전하를 마실 수 있다.</p></case>
+<default><p>에너지 전지와 축전기에서 전하를 마실 수 있다.</p></default>
+</switch>
+<p>전기 피해를 1점 입을 때마다 전하 <stat Name="DamageAbsorbFactor" Filters="을" /> 얻는다.</p>
+<p>통합 전력을 갖춘 장착 장치에 전하를 공급할 수 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Electromagnetic Pulse" DisplayName="전자기 펄스" BearerDescription="전자기 펄스를 내뿜는 자들">
+      <description>
+<p>주변의 유물과 기계를 무력화하는 전자기 펄스를 발생시킨다.</p></description>
+      <leveltext>
+<p>범위: 자신 중심 <stat Name="Area" /></p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Flaming Ray" DisplayName="화염 광선" BearerDescription="손이 불타는 자들">
+      <description>
+<p><switch Name="BodyPartName"><case Value="" /><default><stat Name="BodyPartName" />에서 </default></switch>화염 광선을 내뿜는다.</p></description>
+      <leveltext>
+<p>고른 방향으로 <stat Name="Range" />칸 길이의 화염 광선을 내뿜는다.</p>
+<statline Name="Damage" DisplayName="피해" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>근접 공격 시 상대 온도 <stat Name="HeatOnHit" Unit="도" /></p></leveltext>
+    </mutation>
+    <mutation Name="Freezing Ray" DisplayName="빙결 광선" BearerDescription="손이 얼어붙은 자들">
+      <description>
+<p><switch Name="BodyPartName"><case Value="" /><default><stat Name="BodyPartName" />에서 </default></switch>서리 광선을 내뿜는다.</p></description>
+      <leveltext>
+<p>고른 방향으로 <stat Name="Range" />칸 길이의 서리 광선을 내뿜는다.</p>
+<statline Name="Damage" DisplayName="피해" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>근접 공격 시 상대 온도 <stat Name="CoolOnHit" Unit="도" /></p></leveltext>
+    </mutation>
+    <mutation Name="Heightened Hearing" DisplayName="예민한 청각" BearerDescription="청각이 예민한 자들">
+      <description>
+<p>기이할 만큼 예민한 청각을 지니고 있다.</p></description>
+      <leveltext>
+<p>반경 <stat Name="Radius" /> 이내에서 생물의 기척을 감지한다.</p>
+<switch Name="LevelMatch">
+<case Value="true"><p>근처에서 감지한 생물을 일정 확률로 감정한다.</p></case>
+<default><p>{{rules|근처에서 감지한 생물을 감정할 확률 증가}}</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Heightened Quickness" DisplayName="비상한 신속" BearerDescription="날쌘 자들">
+      <description>
+<p>엄청난 속도를 타고났다.</p></description>
+      <leveltext>
+<p>신속 +<stat Name="SpeedBonus" /></p></leveltext>
+    </mutation>
+    <mutation Name="Horns" DisplayName="뿔" BearerDescription="뿔 돋은 자들">
+      <description>
+<p><gametext>머리에서 =horns.name|이= 솟아 나와 있다.</gametext></p></description>
+      <leveltext>
+<p>근접 공격 시 20% 확률로 상대를 들이받는다.</p>
+<statline Name="Damage" DisplayName="피해 증가분" />
+<statline Name="ToHitBonus" DisplayName="명중 보너스" />
+<switch Name="LevelMode">
+<case Value="BleedBonus"><p>{{rules|출혈 내성 굴림 난이도와 출혈 강도 증가}}</p></case>
+<case Value="LevelUp"><p>{{rules|출혈 내성 굴림 난이도 증가}}</p></case>
+<default><p>들이받기 공격은 출혈을 일으킬 수 있다.</p></default>
+</switch>
+<p><gametext>=horns.name|은= 단검 계열 자연 무기다.</gametext></p>
+<p>AV +<stat Name="AV" /></p>
+<p>투구를 착용할 수 없다.</p>
+<p><gametext>{{w|=faction:Antelopes|과=}} {{w|=faction:Goatfolk=}} 평판 +100</gametext></p></leveltext>
+    </mutation>
+    <mutation Name="Metamorphosis" DisplayName="변신" BearerDescription="모습을 바꾸는 자들">
+      <description>
+<p>손이 닿은 어떤 생물의 모습으로든 변한다.</p></description>
+      <leveltext>
+<p>레벨 <stat Name="MaxLevel" /> 이하인 생물의 모습으로만 변할 수 있다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Multiple Arms" DisplayName="여러 개의 팔" BearerDescription="팔이 여럿인 자들">
+      <description>
+<p>팔이 한 쌍 더 달려 있다.</p></description>
+      <leveltext>
+<p>근접 공격을 할 때마다 여분의 팔이 각각 <stat Name="AttackChance" />% 확률로 추가 근접 공격을 가한다.</p></leveltext>
+    </mutation>
+    <mutation Name="Multiple Legs" DisplayName="여러 개의 다리" BearerDescription="다리가 여럿인 자들">
+      <description>
+<p>다리가 한 쌍 더 달려 있다.</p></description>
+      <leveltext>
+<p>이동 속도 +<stat Name="MoveSpeed" /></p>
+<p>운반 한도 +<stat Name="CarryCapacity" />%</p></leveltext>
+    </mutation>
+    <mutation Name="Night Vision" DisplayName="밤눈" BearerDescription="어둠을 꿰뚫어 보는 자들">
+      <description>
+<p>어둠 속에서도 앞이 보인다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Phasing" DisplayName="위상 이동" BearerDescription="위상을 넘나드는 자들">
+      <description>
+<p>잠시 동안 위상을 바꿔 단단한 물체를 통과할 수 있다.</p></description>
+      <leveltext>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Photosynthetic Skin" DisplayName="광합성 피부" BearerDescription="살갗이 푸른 자들">
+      <description>
+<p>건강한 초록빛 피부로 햇빛을 흡수해 기력을 채운다.</p></description>
+      <leveltext>
+<p>식사 대신 햇빛을 쬐어 <stat Name="DurationDay" Unit="일" /> 동안 특별한 소화 효과를 얻을 수 있다: 자연 치유 속도 +<stat Name="BonusRegen" />, 신속 +<stat Name="BonusQuickness" /></p>
+<p>햇빛 아래에 있으면 요리 재료로 쓸 수 있는 녹말과 리그닌이 쌓인다 (각각 최대 <stat Name="StarchServings" Unit="회분" />).</p>
+<p>초목과 같은 칸에 있을 때 DV +<stat Name="BonusCamoflage" /></p>
+<p>{{w|뿌리}}, {{w|나무}}, {{w|덩굴}}, {{w|초목 연합}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Quills" DisplayName="가시털" BearerDescription="가시털을 두른 자들">
+      <description>
+<p>바늘처럼 뾰족한 가시털 수백 개가 온몸을 뒤덮고 있다.</p></description>
+      <leveltext>
+<switch Name="LevelMatch">
+<case Value="true"><p><stat Name="Quills" /> <stat Name="MaxQuills" />개</p></case>
+<default><p><stat Name="Quills" /> +{{rules|80-120}}개</p></default>
+</switch>
+<p><stat Name="Quills" />의 10%를 주위로 일제히 쏘아낼 수 있다 (<gametext>=pv=<stat Name="QuillPen" /> =damage=<stat Name="QuillDamage" /></gametext>).</p>
+<p>턴당 약 <stat Name="RegenRate" />개씩 <stat Name="Quills" Filters="을" /> 재생한다.</p>
+<p><stat Name="Quills" Filters="이" /> 절반 이상 남아 있으면 AV +<stat Name="AV" /> (그렇지 않으면 AV +<stat Name="AVWithPenalty" />)</p>
+<p>근접 공격하는 생물이 <stat Name="Quills" />에 찔릴 수 있다. 이때 약 1%가 부러지며, 부러진 <stat Name="Quill" /> 하나당 피해의 3%를 반사한다.</p>
+<p>몸 방어구 착용 불가</p>
+<p>다른 생물의 <stat Name="Quills" />에 면역</p></leveltext>
+    </mutation>
+    <mutation Name="Regeneration" DisplayName="재생" BearerDescription="몸이 되살아나는 자들">
+      <description>
+<p>상처가 매우 빠르게 아문다.</p></description>
+      <leveltext>
+<p>전투 중에도 자연 치유 속도가 온전히 적용된다.</p>
+<p>자연 치유 속도 +<stat Name="RegenBonus" />%</p>
+<p>매 턴 <stat Name="RegenChance" />% 확률로 잃은 사지가 다시 자란다.</p>
+<switch Name="NoDecapitate">
+<case Value="false" />
+<default><p>{{rules|머리가 잘리지 않는다.}}</p></default>
+</switch>
+<switch Name="LevelBelow5">
+<case Value="true"><p>매 턴 <stat Name="DebuffChance" />% 확률로 {{rules|경미한 신체 약화 효과}} 하나를 무작위로 제거한다.</p></case>
+<default><p>매 턴 <stat Name="DebuffChance" />% 확률로 {{rules|신체 약화 효과}} 하나를 무작위로 제거한다.</p></default>
+</switch></leveltext>
+    </mutation>
+    <mutation Name="Sleep Gas Generation" DisplayName="수면 가스 생성" BearerDescription="수면 가스를 내뿜는 자들">
+      <description>
+<p>주위로 <stat Name="GasName" Filters="을" /> 한꺼번에 내뿜는다.</p></description>
+      <leveltext>
+<p><stat Name="Duration" /> 동안 가스를 내뿜는다.</p>
+<switch Name="LevelMatch">
+<case Value="raise"><p>{{rules|<stat Name="LevelEffectDescription" /> 증가}}</p></case>
+<case Value="lower"><p>{{rules|<stat Name="LevelEffectDescription" /> 감소}}</p></case>
+<default />
+</switch>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Slime Glands" DisplayName="점액샘" BearerDescription="점액을 뱉는 자들">
+      <description>
+<p>끈적한 점액을 만들어 내어 대상을 향해 뱉을 수 있다.</p>
+<br />
+<p>일정 범위를 점액으로 뒤덮는다.</p>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Area" DisplayName="범위" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>점액 위를 미끄러지지 않고 걸을 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spinnerets" DisplayName="방적돌기" BearerDescription="거미줄을 잣는 자들">
+      <description>
+<p>끈적한 비단 거미줄을 자아낼 수 있다.</p></description>
+      <leveltext>
+<p>실을 자아내는 동안 움직이면 지나간 자리에 거미줄을 남긴다.</p>
+<switch Name="LevelMatch">
+<case Value="true" />
+<default><p>{{rules|거미줄 강도 증가}}</p></default>
+</switch>
+<statline Name="SpinDuration" DisplayName="지속 시간" Unit="이동 행동" />
+<saveline Name="MoveSave" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>발이 묶이지 않는다.</p>
+<p>{{w|거미류}} 평판 +300</p></leveltext>
+    </mutation>
+    <mutation Name="Stinger (Confusing Venom)" DisplayName="독침 (혼란 독액)" BearerDescription="독침에 혼란 독이 맺힌 자들">
+      <description>
+<p>독침이 달린 꼬리가 있어 적에게 <stat Name="VenomType" /> 독을 주입한다.</p></description>
+      <leveltext>
+<p>근접 공격 시 20% 확률로 상대를 독침으로 찌른다 (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>).</p>
+<p>독침은 장검으로 취급되며 한 번만 관통한다.</p>
+<p>돌진이나 찌르기 시 항상 독침으로 공격한다.</p>
+<p>독침으로 피해를 주면 독을 주입한다 (독침이 주 무기이면 20% 확률로만 주입).</p>
+<p>'독침 찌르기' 사용 능력으로 상대를 독침으로 공격할 수 있으며, 자동으로 명중하고 관통한다.</p>
+<statline Name="Cooldown" DisplayName="독침 찌르기 재사용 대기시간" />
+<p>독이 <stat Name="Duration" /> 동안 상대를 혼란에 빠뜨린다.</p>
+<p>{{w|거미류}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Stinger (Paralyzing Venom)" DisplayName="독침 (마비 독액)" BearerDescription="독침에 마비 독이 맺힌 자들">
+      <description>
+<p>독침이 달린 꼬리가 있어 적에게 <stat Name="VenomType" /> 독을 주입한다.</p></description>
+      <leveltext>
+<p>근접 공격 시 20% 확률로 상대를 독침으로 찌른다 (<gametext>=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>).</p>
+<p>독침은 장검으로 취급되며 한 번만 관통한다.</p>
+<p>돌진이나 찌르기 시 항상 독침으로 공격한다.</p>
+<p>독침으로 피해를 주면 독을 주입한다 (독침이 주 무기이면 20% 확률로만 주입).</p>
+<p>'독침 찌르기' 사용 능력으로 상대를 독침으로 공격할 수 있으며, 자동으로 명중하고 관통한다.</p>
+<statline Name="Cooldown" DisplayName="독침 찌르기 재사용 대기시간" />
+<p>독이 <stat Name="Duration" /> 동안 상대를 마비시킨다.</p>
+<p>{{w|거미류}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Stinger (Poisoning Venom)" DisplayName="독침 (맹독)" BearerDescription="독침에 맹독이 맺힌 자들">
+      <description>
+<p>독침이 달린 꼬리가 있어 적에게 <stat Name="VenomType" /> 독을 주입한다.</p></description>
+      <leveltext>
+<p>근접 공격 시 20% 확률로 상대를 독침<gametext>(=pv=<stat Name="StingerPen" /> =damage=<stat Name="StingerDamage" /></gametext>)으로 찌른다.</p>
+<p>독침은 장검이며 한 번만 관통한다.</p>
+<p>돌진이나 찌르기 시에는 항상 독침으로 공격한다.</p>
+<p>독침으로 피해를 입히면 독을 주입한다(독침이 주 무기일 때는 20% 확률).</p>
+<p>'독침 찌르기' 사용 능력을 쓰면 독침으로 공격해 자동으로 명중하고 관통한다.</p>
+<statline Name="Cooldown" DisplayName="독침 찌르기 재사용 대기시간" />
+<p>독은 상대를 <stat Name="Duration" /> 동안 중독시킨다(피해 증가량 <stat Name="PoisonDamage" />).</p>
+<p>{{w|거미류}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Thick Fur" DisplayName="두꺼운 털" BearerDescription="털이 두꺼운 자들">
+      <description>
+<p>두꺼운 털이 온몸을 덮어 혹독한 날씨를 막아 준다.</p>
+<p />
+<p>열 저항 +5</p>
+<p>냉기 저항 +5</p>
+<p>{{w|유인원}}, {{w|개코원숭이}}, {{w|곰}}, {{w|풀 뜯는 쾌락주의자}} 평판 +100</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Triple-jointed" DisplayName="삼중 관절" BearerDescription="관절이 세 겹인 자들">
+      <description>
+<p>관절이 보통보다 훨씬 멀리까지 늘어난다.</p></description>
+      <leveltext>
+<p>민첩 +<stat Name="Agility" /></p>
+<p>전력 질주와 민첩을 요구하는 기술을 사용한 뒤 <stat Name="Chance" />% 확률로 재사용 대기시간이 적용되지 않는다.</p></leveltext>
+    </mutation>
+    <mutation Name="Two-headed" DisplayName="두 개의 머리" BearerDescription="머리가 둘인 자들">
+      <description>
+<p>머리가 둘이다.</p></description>
+      <leveltext>
+<p>정신 행동의 행동 비용이 <stat Name="MentalActionDiscount" />% 줄어든다.</p>
+<p>처음 걸렸을 때와 매 턴 <stat Name="ShakeOff" />% 확률로 해로운 정신 상태 이상을 떨쳐 낸다.</p></leveltext>
+    </mutation>
+    <mutation Name="Two-hearted" DisplayName="두 개의 심장" BearerDescription="심장이 둘인 자들">
+      <description>
+<p>심장이 둘이다.</p></description>
+      <leveltext>
+<p>건강 +<stat Name="Toughness" /></p>
+<p><stat Name="SprintBonus" />% 더 오래 전력 질주할 수 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Wings" DisplayName="날개" BearerDescription="날개 달린 자들">
+      <description>
+<p>하늘을 난다.</p></description>
+      <leveltext>
+<p>세계 지도에서 <stat Name="WorldMapTravelSpeed" />배 속도로 이동한다.</p>
+<p>길을 잃을 확률이 <stat Name="LostSaveBonus" />% 줄어든다.</p>
+<p>야외에서는 날 수 있다. 비행 중에는 지상 생물의 근접 공격에 맞지 않는다.</p>
+<p><stat Name="CrashChance" />% 확률로 어설프게 땅에 떨어진다.</p>
+<p>전력 질주 시 이동 속도 <stat Name="SprintingMoveSpeedBonus" Filters="signed" />%</p>
+<p><stat Name="JumpDistanceBonus" Unit="칸" /> 더 멀리 도약할 수 있다.</p>
+<p><stat Name="ChargeDistanceBonus" Unit="칸" /> 더 멀리 돌진할 수 있다.</p>
+<p>{{w|새}}와 {{w|날개 달린 포유류}} 평판 +300</p></leveltext>
+    </mutation>
+  </category>
+  <category Name="PhysicalDefects" DisplayName="{{R|신체 결함}}">
+    <mutation Name="Albino" DisplayName="백색증" BearerDescription="몸이 새하얀 자들">
+      <description>
+<p>피부와 머리카락, 눈에 색소가 없다.</p>
+<br />
+<p>햇빛 아래에서는 체력을 평소의 5분의 1 속도로 재생한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Amphibious" DisplayName="양서성" BearerDescription="물과 뭍에 함께 사는 자들">
+      <description>
+<p>맑은 물로 피부를 촉촉하게 유지해야 한다.</p>
+<br />
+<p>물을 마시는 대신 몸에 부어 갈증을 푼다.</p>
+<p>평소보다 물이 약 3분의 2 더 필요하다.</p>
+<p>{{w|개구리}} 평판 +100</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Brittle Bones" DisplayName="부서지기 쉬운 뼈" BearerDescription="뼈가 무른 자들">
+      <description>
+<p>뼈가 쉽게 부서진다.</p>
+<br />
+<p>타격 공격이나 추락을 비롯한 충격 피해를 50% 더 입는다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Nerve Poppy" DisplayName="신경 양귀비" BearerDescription="아픔을 모르는 자들">
+      <description>
+<p>통각이 발달하지 않았다.</p>
+<br />
+<p>정확한 체력 수치 대신 대략적인 몸 상태만 알 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Carnivorous" DisplayName="육식성" BearerDescription="고기만 먹는 자들">
+      <description>
+<p>오직 고기만 먹는다.</p>
+<br />
+<p>고기가 아닌 음식으로는 배가 차지 않는다.</p>
+<p>고기가 아닌 날음식을 먹으면 50% 확률로 2시간 동안 앓음 상태가 된다.</p>
+<p>식물이나 균류 재료로는 요리할 수 없다.</p>
+<p>날고기를 먹어도 앓음 상태가 되지 않는다.</p>
+<p>굶주림 상태가 아니어도 날고기를 먹을 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Cold-Blooded" DisplayName="냉혈" BearerDescription="피가 차가운 자들">
+      <description>
+<p>활력이 온도에 따라 달라진다. 온도가 높을수록 생기가 돌고, 낮을수록 무기력해진다.</p>
+<br />
+<p>기본 신속이 10 감소한다.</p>
+<p>온도가 올라갈수록 신속이 증가하고, 내려갈수록 감소한다.</p>
+<p>{{w|껍데기 없는 파충류}} 평판 +100</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Electromagnetic Impulse" DisplayName="전자기 충동" BearerDescription="전자기 펄스를 다스리지 못하는 자들">
+      <description>
+<p>의지와 상관없이 전자기 펄스를 방출해 주변의 로봇과 유물을 비활성화한다.</p>
+<br />
+<p>전투 중 매 턴 낮은 확률로 반경 3의 전자기 펄스를 방출해 로봇과 유물(소지한 것 포함)을 11-20턴 동안 비활성화한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Hooks for Feet" DisplayName="갈고리 발" BearerDescription="발이 갈고리인 자들">
+      <description>
+<p>발 대신 <stat Name="BlueprintName" Filters="이" /> 달려 있다.</p>
+<br />
+<p>신발을 신을 수 없다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Irritable Genome" DisplayName="과민한 유전체" BearerDescription="유전체가 과민한 자들">
+      <description>
+<p>유전체가 과민하고 예측할 수 없다.</p>
+<br />
+<p>변이 점수를 쓸 때마다 다음에 얻는 변이 점수가 무작위로 쓰인다.</p>
+<p>새 변이를 구매할 때마다 셋 중 하나를 고르는 대신 무작위 변이를 얻는다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Myopic" DisplayName="근시" BearerDescription="눈이 어두운 자들">
+      <description>
+<p>근시가 있다.</p>
+<br />
+<p>반경 10까지만 볼 수 있다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spontaneous Combustion" DisplayName="자연 발화" BearerDescription="저절로 불타는 자들">
+      <description>
+<p>저절로 불길에 휩싸인다.</p>
+<br />
+<p>전투 중 매 턴 낮은 확률로 저절로 불길에 휩싸인다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Tonic Allergy" DisplayName="강장제 알레르기" BearerDescription="강장제가 몸에 받지 않는 자들">
+      <description>
+<p>강장제 알레르기가 있다.</p>
+<br />
+<p>돌연변이 체질이 강장제에 이상 반응을 일으킬 확률이 33%로 높아진다.</p>
+<p>연고나 우버노스트럼 강장제에 이런 이상 반응이 일어나면 다른 강장제 효과 중 하나가 무작위로 적용된다. 치유 효과는 그대로 받는다.</p></description>
+      <leveltext />
+    </mutation>
+  </category>
+  <category Name="Mental" DisplayName="{{G|정신 변이}}">
+    <mutation Name="Beguiling" DisplayName="홀리기" BearerDescription="홀리는 자들" BiomeEpithet="찬가">
+      <description>
+<p>가까운 생물을 홀려 충실히 따르게 한다.</p></description>
+      <leveltext>
+<p>의식이 있는 생물 대상 정신 공격</p>
+<p>성공 판정: {{rules|변이 등급}} 또는 자아 보정치(더 높은 값) + 캐릭터 레벨 + 1d8 vs. 방어자 MA + 캐릭터 레벨</p>
+<statline Name="Range" DisplayName="사거리" />
+<p>홀린 생물: 추가 체력 +<stat Name="BonusHP" /></p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Burgeoning" DisplayName="무성한 발아" BearerDescription="심령 정원사들" BiomeAdjective="움트는">
+      <description>
+<p>가까운 구역에 식물이 저절로 자라나게 해 적을 방해한다.</p></description>
+      <leveltext>
+<statline Name="Range" DisplayName="사거리" />
+<p>범위: <stat Name="Area" /> + 인접한 칸으로 자라남</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<switch Name="LevelMatch">
+<case Value="true" />
+<default><p>{{rules|더 강력한 식물 소환}}</p></default>
+</switch>
+<p>{{w|초목 연합}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Clairvoyance" DisplayName="투시" BearerDescription="멀리 꿰뚫어 보는 자들" BiomeEpithet="판옵티콘">
+      <description>가까운 지역을 잠시 꿰뚫어 본다.</description>
+      <leveltext>
+<statline Name="VisionRadius" DisplayName="시야 반경" />
+<statline Name="VisionDuration" DisplayName="시야 지속 시간" Unit="턴" />
+<statline Name="Cooldown" Unit="턴" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Confusion" DisplayName="혼란" BearerDescription="수수께끼를 내는 자들" BiomeEpithet="심령의 미로">
+      <description>주변의 적을 혼란시킨다.</description>
+      <leveltext>
+<p>영향을 받은 생물은 반쯤 무작위로 행동하며 정신 능력에 -<stat Name="Penalty" /> 페널티를 받는다.</p>
+<statline Name="ConeAngle" DisplayName="부채꼴 각도" Unit="도" />
+<statline Name="ConeLength" DisplayName="부채꼴 길이" />
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Cryokinesis" DisplayName="냉기 조작" BearerDescription="냉기술사들" BiomeEpithet="서리 초원">
+      <description>정신력으로 주변 구역을 차갑게 식힌다.</description>
+      <leveltext>
+<switch Name="LevelMatch">
+<case Value="true"><p><stat Name="Duration" /> 동안 해당 구역을 차갑게 식혀 피해를 주고 얼어붙게 한다.</p></case>
+<case Value="raise"><p>{{rules|온도 냉각 강도 증가}}</p></case>
+<default><p>{{rules|온도 냉각 강도 감소}}</p></default>
+</switch>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Area" DisplayName="범위" />
+<statline Name="DamageRound1" DisplayName="1턴째 피해" />
+<statline Name="DamageRound2" DisplayName="2턴째 피해" />
+<statline Name="DamageRound3" DisplayName="3턴째 피해" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Disintegration" DisplayName="붕괴" BearerDescription="몸을 흩뜨리는 자들" BiomeAdjective="빠르게 공명하는">
+      <description>주변의 물질을 분해한다.</description>
+      <leveltext>
+<statline Name="Area" DisplayName="범위" />
+<statline Name="DamageNonStructural" DisplayName="비구조물 피해" />
+<statline Name="DamageStructural" DisplayName="구조물 피해" />
+<p>이 능력을 사용한 뒤 3턴 동안 탈진 상태가 된다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Domination" DisplayName="지배" BearerDescription="남의 의지를 지배하는 자들" BiomeEpithet="의지의 극장">
+      <description>
+<p>자신의 몸이 휴면 상태에 놓인 동안 인접한 생물의 정신을 옥죄어 행동을 조종한다.</p></description>
+      <leveltext>
+<p>의식이 있는 생물 대상 정신 공격</p>
+<p>성공 판정: {{rules|변이 등급}} 또는 자아 보정치(더 높은 값) + 캐릭터 레벨 + 1d8 vs. 방어자 MA + 캐릭터 레벨</p>
+<p>사거리: 1</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Ego Projection" DisplayName="자아 투사" BearerDescription="물질계에 자아를 투사하는 자들" BiomeAdjective="심령이 굴절하는">
+      <description>순수한 의지의 힘만으로 기이한 육체적 기량을 발휘한다.</description>
+      <leveltext>
+<p>신체 능력치 하나를 자아 보너스의 두 배만큼 높인다.</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Force Bubble" DisplayName="역장 방울" BearerDescription="방울 속에 사는 자들" BiomeAdjective="방울이 이는">
+      <description>주변에 역장을 생성한다.</description>
+      <leveltext>
+<p>자신을 중심으로 3x3 크기의 역장을 생성한다.</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>역장 너머로 원거리 무기를 쏠 수 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Force Wall" DisplayName="역장 벽" BearerDescription="역장 벽을 쌓는 자들" BiomeEpithet="역장의 보루">
+      <description>적으로부터 몸을 지키는 역장 벽을 생성한다.</description>
+      <leveltext>
+<p>이어진 9칸에 고정된 역장을 생성한다.</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>역장 너머로 원거리 무기를 쏠 수 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Kindle" DisplayName="점화" BearerDescription="불을 붙이는 자들" BiomeAdjective="불씨가 이는">
+      <description>
+<p>정신력으로 작은 불을 지핀다.</p>
+<br />
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Light Manipulation" DisplayName="빛 조작" BearerDescription="빛을 다루는 자들" BiomeAdjective="빛이 밝힌">
+      <description>
+<p>빛을 유리하게 다룬다.</p></description>
+      <leveltext>
+<p>반경 <stat Name="Radius" />칸 이내에 주변광을 발산한다.</p>
+<p>빛을 레이저 광선으로 모아 쏠 수 있으며, 이때 주변광의 반경이 일시적으로 1칸 줄어든다.</p>
+<statline Name="LaserDamageInc" DisplayName="레이저 피해 증가분" />
+<statline Name="LaserPen" DisplayName="레이저 관통" />
+<p>주변광은 최대치에 이를 때까지 <stat Name="AmbientRegrowthDuration" Unit="턴" />마다 1씩 충전된다.</p>
+<p><stat Name="ReflectChance" />% 확률로 빛 계열 피해를 반사한다.</p></leveltext>
+    </mutation>
+    <mutation Name="Mass Mind" DisplayName="집단 정신" BearerDescription="집단 정신에 닿은 자들" BiomeEpithet="정신의 집회">
+      <description>
+<p>집합 정신에 접속해 다른 에스퍼의 힘을 훔친다.</p></description>
+      <leveltext>
+<p>모든 정신 변이의 재사용 대기시간을 초기화한다.</p>
+<statline Name="CooldownNoWillpower" DisplayName="재사용 대기시간" Unit="턴" />
+<p>재사용 대기시간은 의지의 영향을 받지 않는다.</p>
+<p>사용할 때마다 심령 침입자의 주의를 조금씩 더 끈다.</p>
+<switch Name="LevelMatch">
+<case Value="true"><p>매 턴 낮은 확률로 다른 에스퍼에게 능력을 빼앗긴다.</p></case>
+<default><p>{{rules|다른 에스퍼에게 능력을 빼앗길 확률 감소}}</p></default>
+</switch>
+<p>{{w|눈먼 길의 구도자}} 평판 -200</p></leveltext>
+    </mutation>
+    <mutation Name="Mental Mirror" DisplayName="정신 거울" BearerDescription="정신으로 되비추는 자들" BiomeEpithet="거울 초원">
+      <description>
+<p>정신 공격을 공격자에게 반사한다.</p></description>
+      <leveltext>
+<p>정신 거울의 재사용 대기시간이 아닐 때 정신 공격을 받으면 정신 방어도(MA)를 +<stat Name="BonusMA" /> 얻는다.</p>
+<p>이때 공격이 MA를 관통하지 못하면 공격자에게 반사된다.</p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Precognition" DisplayName="예지" BearerDescription="앞날을 아는 자들" BiomeEpithet="미래의 터">
+      <description>
+<p>가까운 미래를 들여다본다.</p></description>
+      <leveltext>
+<p>이 능력을 발동한 뒤 나중에 발동 시점으로 되돌아갈 수 있다.</p>
+<p>발동부터 되돌아가기까지의 지속 시간: <stat Name="Duration" /></p>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Psychometry" DisplayName="사이코메트리" BearerDescription="물건의 기억을 읽는 자들" BiomeAdjective="지난날이 비치는">
+      <description>
+<p>유물에 손을 대어 내력을 읽고, 쓰임새와 제작법을 알아낸다.</p></description>
+      <leveltext>
+<p>복잡도 <stat Name="IdentifyComplexity" />등급 이하의 유물을 실수 없이 감정한다.</p>
+<p>복잡도 <stat Name="ConstructComplexity" />등급 이하의 감정된 유물 제작법을 익힌다. (알맞은 땜장이 기술 필요)</p>
+<p>손을 대어 보안문을 열거나 일부 보안 장치를 사용할 수 있다.</p></leveltext>
+    </mutation>
+    <mutation Name="Pyrokinesis" DisplayName="화염 조작" BearerDescription="화염술사들" BiomeEpithet="불꽃 초원">
+      <description>
+<p>정신력으로 가까운 구역을 달군다.</p></description>
+      <leveltext>
+<switch Name="LevelMatch">
+<case Value="true"><p>3턴에 걸쳐 대상 구역을 뜨겁게 달군다.</p></case>
+<case Value="raise"><p>{{rules|가열 온도 세기 증가}}</p></case>
+<default><p>{{rules|가열 온도 세기 감소}}</p></default>
+</switch>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Area" DisplayName="범위" />
+<statline Name="DamageRound1" DisplayName="1턴째 피해" />
+<statline Name="DamageRound2" DisplayName="2턴째 피해" />
+<statline Name="DamageRound3" DisplayName="3턴째 피해" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Sense Psychic" DisplayName="심령 감지" BearerDescription="심령을 느끼는 자들" BiomeAdjective="벌거벗은">
+      <description>
+<p>심령 에테르로 다른 정신 변이자를 느낄 수 있다.</p>
+<br />
+<p>반경 <stat Name="Radius" />칸 이내에서 심령 능력을 지닌 적의 기척을 감지한다.</p>
+<p>일정 확률로 감지한 적을 식별한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Spacetime Vortex" DisplayName="시공간 와류" BearerDescription="공간을 접는 자들" BiomeAdjective="뒤틀린">
+      <description>
+<p>시공간을 갈라 우주의 직물에 난 틈 너머로 주변의 모든 것을 거칠게 내던진다.</p></description>
+      <leveltext>
+<p>지나가는 길의 모든 것을 삼키는 와류를 소환한다.</p>
+<statline Name="BonusDuration" DisplayName="추가 지속 시간" Unit="턴" HideValue="0" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" />
+<p>와류 안으로 들어가 쿼드의 무작위 위치로 순간이동할 수 있다.</p>
+<p>{{w|엔트로피가 극도로 높은 존재}} 평판 +200</p></leveltext>
+    </mutation>
+    <mutation Name="Stunning Force" DisplayName="기절 역장" BearerDescription="염력을 쓰는 자들" BiomeAdjective="염력이 감도는">
+      <description>
+<p>가까운 영역에 충격 역장을 불러내 적을 뒤로 날려 보내고 기절시킨다.</p></description>
+      <leveltext>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Area" DisplayName="범위" />
+<switch Name="LevelMatch">
+<case Value="true"><p>생물은 폭발 중심에서 밀려나고 기절하며, 최대 3회분의 분쇄 피해를 입는다.</p></case>
+<default><p>{{rules|기절 내성 굴림 난이도 증가}}</p></default>
+</switch>
+<statline Name="DamageIncrement" DisplayName="피해 증가분" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Sunder Mind" DisplayName="정신 파열" BearerDescription="정신을 찢는 자들" BiomeEpithet="심령의 묘지">
+      <description>
+<p>적의 정신을 파열시켜 고통에 휘청이게 한다.</p></description>
+      <leveltext>
+<p>최대 10턴 동안 상대와 심령 전투를 벌이며 매 턴 피해를 입힌다.</p>
+<p>턴 넘기기 외의 행동을 하면 연결이 끊긴다.</p>
+<p>매 턴 정신 방어도(MA)를 상대로 정신 공격을 가한다.</p>
+<statline Name="DamageIncrement" DisplayName="피해 증가분" />
+<p>10턴이 끝나면 지금까지 입힌 총 피해만큼 추가 피해를 준다.</p>
+<statline Name="Range" DisplayName="사거리" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Syphon Vim" DisplayName="생기 흡수" BearerDescription="생명을 빠는 자들" BiomeEpithet="도살의 들판">
+      <description>
+<p>가까운 유기 생물과 결속해 생명력을 빨아들인다.</p></description>
+      <leveltext>
+<p>유기 생물 대상 정신 공격</p>
+<p>매 턴 <stat Name="HP" Unit="HP" Filters="을" /> 흡수한다.</p>
+<p>대상은 매 턴 정신 내성 굴림으로 피해에 저항할 수 있다.</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Telepathy" DisplayName="텔레파시" BearerDescription="생각을 나누는 자들" BiomeAdjective="생각이 오가는">
+      <description>
+<p>심령 에테르로 타인과 교신할 수 있다.</p>
+<br />
+<p>시야 안의 누구와도 대화할 수 있다.</p>
+<p>동료에게 명령을 내릴 때 시간이 훨씬 적게 든다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Teleportation" DisplayName="순간이동" BearerDescription="순간이동하는 자들" BiomeEpithet="시공간 카르스트">
+      <description>
+<p>가까운 곳으로 순간이동한다.</p></description>
+      <leveltext>
+<p>지정한 영역 안의 무작위 위치로 순간이동한다.</p>
+<statline Name="UncertaintyRadius" DisplayName="불확실성 반경" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Teleport Other" DisplayName="타인 순간이동" BearerDescription="남을 순간이동시키는 자들" BiomeEpithet="은둔처">
+      <description>
+<p>인접한 생물을 가까운 무작위 위치로 순간이동시킨다.</p></description>
+      <leveltext>
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Time Dilation" DisplayName="시간 팽창" BearerDescription="시간을 늘이는 자들" BiomeEpithet="시간의 프리즘">
+      <description>
+<p>자신 주변의 시간을 왜곡해 적을 느리게 만든다.</p></description>
+      <leveltext>
+<p><stat Name="Range" />칸 이내의 생물은 거리가 가까울수록 더 느려진다.</p>
+<p>거리 1: 생물의 신속 <stat Name="QuicknessPenalty1" />% 감소</p>
+<p>거리 4: 생물의 신속 <stat Name="QuicknessPenalty4" />% 감소</p>
+<p>거리 7: 생물의 신속 <stat Name="QuicknessPenalty7" />% 감소</p>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+    <mutation Name="Temporal Fugue" DisplayName="시간 둔주" BearerDescription="시간의 도망자들" BiomeEpithet="시공간의 중추">
+      <description>
+<p>시간을 빠르게 오가며 자신의 분신을 여럿 만들어 낸다.</p></description>
+      <leveltext>
+<statline Name="Duration" DisplayName="지속 시간" />
+<statline Name="Copies" DisplayName="분신 수" />
+<statline Name="Cooldown" DisplayName="재사용 대기시간" /></leveltext>
+    </mutation>
+  </category>
+  <category Name="MentalDefects" DisplayName="{{R|정신 결함}}">
+    <mutation Name="Amnesia" DisplayName="기억상실" BearerDescription="기억하지 못하는 자들" BiomeAdjective="과거 없는">
+      <description>
+<p>알던 일과 장소를 잊어버린다.</p>
+<br />
+<p>새 비밀을 알게 될 때마다 낮은 확률로 비밀 하나를 잊어버린다.</p>
+<p>이전에 방문한 구역으로 돌아갈 때마다 낮은 확률로 지형 구조를 잊어버린다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Blinking Tic" DisplayName="점멸 틱" BearerDescription="순간이동을 참지 못하는 자들" BiomeAdjective="점멸하는">
+      <description>
+<p>제어할 수 없이 여기저기 순간이동한다.</p>
+<br />
+<p>전투 중 매 턴 낮은 확률로 가까운 무작위 위치로 순간이동한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Dystechnia" DisplayName="기술 난독증" BearerDescription="복잡한 기술 앞에서 얼이 빠지는 자들" BiomeAdjective="퇴행하는">
+      <description>
+<p>복잡한 기술 앞에서 갈피를 잡지 못한다.</p>
+<br />
+<p>유물 조사에 훨씬 서투르다.</p>
+<p>설명을 이해하지 못해 다른 이에게 유물 감정을 맡길 수 없다.</p>
+<p>유물을 조사하다 크게 실패하면 유물이 폭발한다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Evil Twin" DisplayName="사악한 쌍둥이" BearerDescription="도플갱어가 있는 자들" BiomeEpithet="자아의 집회">
+      <description>
+<p>헤아릴 수 없는 충동에 이끌려 평행 세계의 또 다른 당신이 시간과 공간을 넘어 당신을 파멸시키러 찾아온다.</p>
+<br />
+<p>새로운 곳에 발을 디딜 때마다 낮은 확률로 사악한 쌍둥이가 그곳까지 뒤쫓아 와 당신을 죽이려 든다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Narcolepsy" DisplayName="기면증" BearerDescription="시도 때도 없이 잠드는 자들" BiomeAdjective="졸음에 겨운">
+      <description>
+<p>때때로 의지와 상관없이 잠든다.</p>
+<br />
+<p>전투 중 매 턴 낮은 확률로 20-29턴 동안 잠든다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Psionic Migraines" DisplayName="사이오닉 편두통" BearerDescription="사이오닉 편두통을 앓는 자들" BiomeAdjective="귀청을 찢는">
+      <description>
+<p>강렬한 사이오닉 편두통에 시달려 머리가 극도로 예민하다.</p>
+<br />
+<p>모자나 투구를 쓸 수 없다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Quantum Jitters" DisplayName="양자 떨림" BearerDescription="양자적으로 불확실한 자들" BiomeAdjective="파르르 떨리는">
+      <description>
+<p>의지가 담긴 행동이 때때로 시공간을 찌그러뜨린다.</p>
+<br />
+<p>사용 능력을 쓸 때마다 낮은 확률로 집중이 흐트러져 주변 지역의 시공간이 찌그러지면서 시공간 소용돌이 1-2개가 나타난다. 사용 능력을 쓰지 않고 오래 지낼수록 이 확률이 높아진다.</p></description>
+      <leveltext />
+    </mutation>
+    <mutation Name="Socially Repugnant" DisplayName="사회적 혐오" BearerDescription="누구에게나 미움받는 자들" BiomeEpithet="비참한 자들의 집회">
+      <description>
+<p>다른 이들은 사교의 자리에서 당신을 견디기 힘들어한다.</p>
+<br />
+<p>모든 세력 평판 -50</p></description>
+      <leveltext />
+    </mutation>
+  </category>
+</mutations>

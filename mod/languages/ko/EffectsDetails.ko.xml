@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
+<templates Lang="ko" Encoding="utf-8">
+  <template ID="Effect.AdrenalControl2Boosted.Details">
+<p>신속 +<stat Name="QuicknessBonus" /></p>
+<p>신체 변이 +<stat Name="MutationBonus" Unit="등급" /></p></template>
+  <template ID="Effect.AnemoneEffect.Details">
+<switch Name="DamageBonus">
+<case Value="0" />
+<default><p>매 턴 추가 출혈 피해 <stat Name="DamageBonus" /></p></default>
+</switch>
+<saveline Name="BleedingSave" HideValue="0" /></template>
+  <template ID="Effect.AshPoison.Details">
+<p>매 턴 피해 <stat Name="Damage" /></p></template>
+  <template ID="Effect.Asleep.Details">
+<switch Name="UsesSleepMode">
+<case Value="true"><p>절전 모드 중이다.</p></case>
+<default><p>의식을 잃은 상태다.</p></default>
+</switch>
+<p>DV -12</p>
+<p>공격자는 관통 굴림에 +4를 얻는다.</p>
+<switch Name="UsesSleepMode">
+<case Value="true"><p>피해를 입으면 멍함 상태로 정상 작동을 재개한다.</p></case>
+<default><p>피해를 입으면 멍함 상태로 깨어난다.</p></default>
+</switch></template>
+  <template ID="Effect.AxonsDeflated.Details">
+<p>신속 <stat Name="QuicknessPenalty" Filters="signed" /></p></template>
+  <template ID="Effect.AxonsInflated.Details">
+<p>신속 <stat Name="QuicknessBonus" Filters="signed" /></p>
+<p>곧 굼뜸 상태가 된다.</p></template>
+  <template ID="Effect.BasiliskPoison.Details">
+<p>14-18턴 동안 매 턴 이동 속도 -1d6</p>
+<p>[합계: 이동 속도 <stat Name="MovementDebuff" Filters="signed" />]</p></template>
+  <template ID="Effect.Beguiled.Details">
+<p>다른 생명체에게 홀려 뒤를 따른다.</p>
+<switch Name="HitpointBonus">
+<case Value="0" />
+<default><p>체력 <stat Name="HitpointBonus" Filters="signed" /></p></default>
+</switch></template>
+  <template ID="Effect.Berserk.Details">
+<p>도끼로 공격하면 100% 확률로 사지를 절단한다.</p></template>
+  <template ID="Effect.Blaze_Tonic.Details">
+<p>열 저항 +100</p>
+<p>얼어붙지 않는다.</p>
+<p>가하는 열 피해 +25%</p>
+<p>냉기 저항 -50</p>
+<switch Name="IsTrueKin">
+<case Value="true"><p>신속 +20</p></case>
+<default><p>신속 +10</p></default>
+</switch>
+<p>외부 열원으로는 온도가 오르지 않는다.</p>
+<p>계속 움직이지 않으면 불이 붙고 강장제 효과가 사라진다.</p></template>
+  <template ID="Effect.Blind.Details">
+<p>앞을 볼 수 없다.</p></template>
+  <template ID="Effect.BlinkingTicSickness.Details">
+<p>전투 중 매 턴 낮은 확률로 근처의 무작위 위치로 순간이동한다.</p></template>
+  <template ID="Effect.BoostStatistic.Details">
+<p><gametext>=stat.title=</gametext> <stat Name="Bonus" Filters="signed" /></p></template>
+  <template ID="Effect.BoostedImmunity.Details">
+<saveline Name="DiseaseOnsetSave" Type="Disease Onset" /></template>
+  <template ID="Effect.Broken.Details">
+<p>장착하거나 사용할 수 없다.</p></template>
+  <template ID="Effect.Budding.Details">
+<p>곧 복제체를 만들어 낸다.</p></template>
+  <template ID="Effect.Burning.Details">
+<p>턴마다 <stat Name="BurningDamage" />의 피해를 입는다.</p></template>
+  <template ID="Effect.Burrowed.Details">
+<p>땅속을 이동하고 있다.</p></template>
+  <template ID="Effect.CoatedInPlasma.Details">
+<p>열 저항 -100</p>
+<p>냉기 저항 -100</p>
+<p>전기 저항 -100</p>
+<p>온도가 저절로 주변 온도로 돌아오지 않는다.</p>
+<p>두드리거나 굴러서 불을 끄는 효과가 평소의 25%에 그친다.</p>
+<p>묻은 액체를 제거한다.</p></template>
+  <template ID="Effect.Confused.Details">
+<p>반쯤 무작위로 행동한다.</p>
+<p>DV <stat Name="DVChange" Filters="signed" /></p>
+<p>MA <stat Name="MAChange" Filters="signed" /></p>
+<switch Name="MentalChange">
+<case Value="0" />
+<default>
+<p>모든 정신 능력치 <stat Name="MentalChange" Filters="signed" /></p>
+</default>
+</switch></template>
+  <template ID="Effect.ContainedAcidEating.Details">
+<switch Name="HasValidVolume">
+<case Value="true">
+<p>산에 녹고 있다.</p>
+<p>턴마다 <stat Name="MinDamage" />-<stat Name="MaxDamage" />의 피해를 입는다.</p>
+</case>
+<default><p>피해를 입지 않는다.</p></default>
+</switch></template>
+  <template ID="Effect.CorpseTethered.Details">
+<p>현재 안식의 종이 울릴 때 일어나는 순간이동으로부터 안전한 칸에 머물고 있다.</p></template>
+  <template ID="Effect.Crackling.Details">
+<p>전자기적으로 불안정하다.</p></template>
+  <template ID="Effect.Cudgel_SmashingUp.Details">
+<p>밀어치기는 재사용 대기시간이 없다.</p>
+<p>곤봉으로 공격하면 100% 확률로 상대를 멍하게 만든다.</p></template>
+  <template ID="Effect.Dashing.Details">
+<p>어느 방향으로든 이동하면 가장 가까운 장애물까지 내달린다.</p></template>
+  <template ID="Effect.Dazed.Details">
+<p>민첩 -4</p>
+<p>지능 -4</p>
+<p>이동 속도 -10</p></template>
+  <template ID="Effect.Disguised.Details">
+<switch Name="Appearance">
+<case Value=""><p>다른 생물의 모습을 하고 있다.</p></case>
+<default><p><stat Name="Appearance" />의 모습을 하고 있다.</p></default>
+</switch></template>
+  <template ID="Effect.Disoriented.Details">
+<p>DV <stat Name="DVChange" Filters="signed" /></p>
+<p>MA <stat Name="MAChange" Filters="signed" /></p></template>
+  <template ID="Effect.Distracted.Details">
+<p><gametext>미끼를 표적으로 삼고 있다.</gametext></p></template>
+  <template ID="Effect.Dominated.Details">
+<p>다른 이의 지배를 받고 있다.</p></template>
+  <template ID="Effect.Dominating.Details">
+<p>이 생물은 반응이 없다.</p>
+<p>DV가 0이 된다.</p></template>
+  <template ID="Effect.Ecstatic.Details">
+<p>신속 +10</p></template>
+  <template ID="Effect.ElectromagneticPulsed.Details">
+<p>로봇이면 비활성화된다.</p>
+<p>유물이면 활성화할 수 없다.</p></template>
+  <template ID="Effect.Emboldened.Details">
+<p><gametext>=stat.title=</gametext> <stat Name="Bonus" Filters="signed" /></p></template>
+  <template ID="Effect.EmptyTheClips.Details">
+<p>권총을 두 배 빠르게 발사한다.</p></template>
+  <template ID="Effect.Exhausted.Details">
+<p>행동할 수 없다.</p></template>
+  <template ID="Effect.Famished.Details">
+<switch Name="IsWilted">
+<case Value="true">
+<p>신속 -5</p>
+<p>자연 치유 속도 -10%</p>
+</case>
+<default><p>신속 -10</p></default>
+</switch></template>
+  <template ID="Effect.Flagging.Details">
+<p>곧 잠든다.</p></template>
+  <template ID="Effect.Flying.Details">
+<p>비행 중이 아닌 생물에게 근접 공격을 받지 않는다.</p>
+<p>지형의 영향을 받지 않는다.</p></template>
+  <template ID="Effect.Frenzied.Details">
+<switch Name="QuicknessBonus">
+<case Value="0" />
+<default><p>신속 <stat Name="QuicknessBonus" Filters="signed" /></p></default>
+</switch>
+<p>주변 대상을 공격할 가능성이 높아진다.</p>
+<switch Name="PreferBleedingTarget">
+<case Value="true"><p>출혈 중인 생물을 우선 공격한다.</p></case>
+<default />
+</switch>
+<switch Name="BerserkOnDealDamage">
+<case Value="true"><p><gametext>다음에 전투에서 피해를 입히면 광분 상태가 된다.</gametext></p></case>
+<default />
+</switch></template>
+  <template ID="Effect.Frozen.Details">
+<p>물리적 행동을 할 수 없다.</p></template>
+  <template ID="Effect.FungalSporeInfection.Details">
+<p>피부가 벗겨지고 가렵다. 그 자리에 무언가 자라고 있는 걸까?</p></template>
+  <template ID="Effect.FungalVisionary.Details">
+<p>신속 -60</p>
+<p>반걸음 비켜선 차원을 들여다볼 수 있다.</p></template>
+  <template ID="Effect.GeometricHeal.Details">
+<p><stat Name="Duration" Unit="턴" />에 걸쳐 체력을 <stat Name="TotalHeal" /> 회복한다.</p></template>
+  <template ID="Effect.Glotrot.Details">
+<switch Name="TongueRotting">
+<case Value="true">
+<p>혀가 썩어 들어가고 있다.</p>
+<p>먹거나 마시면 출혈 상태가 된다.</p>
+</case>
+<default>
+<p>혀가 썩어 없어졌다.</p>
+<p>말할 수 없다.</p>
+</default>
+</switch></template>
+  <template ID="Effect.GlotrotOnset.Details">
+<p>목이 따갑고 혀가 부었다.</p></template>
+  <template ID="Effect.Greased.Details">
+<p>거미줄에 걸리지 않고 지나갈 수 있다.</p></template>
+  <template ID="Effect.Hampered.Details">
+<p>중화기 장착으로 이동 속도 <stat Name="MoveSpeedChange" Filters="signed" /></p></template>
+  <template ID="Effect.Healing.Details">
+<p>턴마다 HP를 5% 회복한다.</p>
+<p>다른 행동을 하거나 피해를 입으면 치유가 멈춘다.</p></template>
+  <template ID="Effect.Hobbled.Details">
+<p>이동 속도 -50%</p></template>
+  <template ID="Effect.Hooked.Details">
+<p>끌려가고 있다.</p>
+<p>먼저 벗어나지 않으면 움직일 수 없다.</p></template>
+  <template ID="Effect.Ill.Details">
+<p>체력이 자연 회복되지 않는다.</p>
+<p>외부 치유 효과가 절반으로 줄어든다.</p></template>
+  <template ID="Effect.Immobilized.Details">
+<p>움직이거나 일어설 수 없다.</p></template>
+  <template ID="Effect.Incommunicado.Details">
+<p>지도자와 다시 합류할 방법을 모른다.</p></template>
+  <template ID="Effect.Inspired.Details">
+<p>다음에 재료를 골라 식사를 요리할 때 즉석에서 생성된 효과 세 가지 중 하나를 선택해 적용할 수 있다. 선택한 효과를 내는 요리법을 만든다.</p></template>
+  <template ID="Effect.Interdicted.Details">
+<p>이동 속도 -10</p></template>
+  <template ID="Effect.IrisdualCallow.Details">
+<switch Name="AVShift">
+<case Value="0" />
+<default><p><gametext>=statistics[AV].title=</gametext> <stat Name="AVShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="DVShift">
+<case Value="0" />
+<default><p><gametext>=statistics[DV].title=</gametext> <stat Name="DVShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="MAShift">
+<case Value="0" />
+<default><p><gametext>=statistics[MA].title=</gametext> <stat Name="MAShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="SpeedShift">
+<case Value="0" />
+<default><p><gametext>=statistics[Speed].title=</gametext> <stat Name="SpeedShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="HeatResistanceShift">
+<case Value="0" />
+<default><p><gametext>=statistics[HeatResistance].title=</gametext> <stat Name="HeatResistanceShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="ColdResistanceShift">
+<case Value="0" />
+<default><p><gametext>=statistics[ColdResistance].title=</gametext> <stat Name="ColdResistanceShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="ElectricResistanceShift">
+<case Value="0" />
+<default><p><gametext>=statistics[ElectricResistance].title=</gametext> <stat Name="ElectricResistanceShift" Filters="signed" /></p></default>
+</switch>
+<switch Name="AcidResistanceShift">
+<case Value="0" />
+<default><p><gametext>=statistics[AcidResistance].title=</gametext> <stat Name="AcidResistanceShift" Filters="signed" /></p></default>
+</switch></template>
+  <template ID="Effect.Ironshank.Details">
+<p>다리뼈가 관절에서 굳어 붙고 있다.</p>
+<p>이동 속도 <stat Name="MoveSpeedChange" Filters="signed" /></p>
+<p>AV <stat Name="AVChange" Filters="signed" /></p>
+<p>이동 속도 페널티가 -80에 이를 때까지 이동 속도는 계속 떨어지고 AV는 계속 오른다.</p></template>
+  <template ID="Effect.IronshankOnset.Details">
+<p>다리 관절이 쑤신다.</p></template>
+  <template ID="Effect.Lovesick.Details">
+<p>지능 -6</p>
+<p>의지 -6</p>
+<p>이동 속도 -5</p></template>
+  <template ID="Effect.MemberOfPsychicBattle.Details">
+<p>적과 심령전을 벌이고 있다. (<stat Name="Turns" Unit="턴" /> 남음)</p>
+<switch Name="BloodyNose"><case Value="true"><p>코피를 흘리고 있다.</p></case></switch></template>
+  <template ID="Effect.Metamorphed.Details">
+<p>다른 생물의 모습으로 변해 있다.</p></template>
+  <template ID="Effect.Monochrome.Details">
+<p>단 한 가지 색의 명암만 보인다.</p></template>
+  <template ID="Effect.MonochromeOnset.Details">
+<p>시야가 흐릿하다.</p></template>
+  <template ID="Effect.Phased.Details">
+<p>위상 이탈 상태가 아닌 생물이나 물체와는 물리적으로 상호작용할 수 없다.</p>
+<p>고체를 통과할 수 있다.</p></template>
+  <template ID="Effect.Rebuked.Details">
+<p>다른 생물에게 책망받아 복종하고 있다.</p></template>
+  <template ID="Effect.WakingDream.Details">
+<p>이 생물로 레벨을 올리면 기분 좋게 깨어난다.</p>
+<p>죽거나 캐릭터를 포기하면 불안하게 깨어난다.</p></template>
+</templates>
