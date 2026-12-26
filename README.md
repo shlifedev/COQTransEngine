@@ -4,9 +4,9 @@
 
 [Caves of Qud](https://store.steampowered.com/app/333640/Caves_of_Qud/)를 한국어로 플레이 할 수 있는 모드입니다.
 
-## 조사를 미리 적을 수 없다
+## 조사(Josa) 문제
 
-COQ는 문장을 만들어두는 경우가 없이 미리 문장을 조립합니다. 
+COQ는 문장을 만들어두는 경우가 없습니다.
 
 ![고정된 문장과 조립되는 문장](docs/images/02-blank.png)
 
