@@ -1075,7 +1075,7 @@
 {"k": "Items#object[BaseNephilimLightCircle]/part[RulesDescription]@Text", "h": "64659e8d86", "ko": "모든 변이 레벨 +1\n사이버네틱스 면허 등급 +6"}
 {"k": "Items#object[LightCircleAgolgot]/part[Render]@DisplayName", "h": "bd1c9bc67f", "ko": "{{agolgot|아골고트}} 화음의 빛의 고리"}
 {"k": "Items#object[LightCircleAgolgot]/part[Description]@Short", "h": "c7b3f93ce0", "ko": "날 담즙빛, 검은 부패, 독비취 빛깔의 첨탑들이 영점을 중심으로 선회하며 무지갯빛으로 번져 질병의 무지개를 이룬다."}
-{"k": "Items#object[LightCircleAgolgot]/part[ArmsOnEquip]@BaseHands", "h": "3dafb8d67f", "ko": "양 집게발"}
+{"k": "Items#object[LightCircleAgolgot]/part[ArmsOnEquip]@BaseHands", "h": "3dafb8d67f", "ko": "Pincers"}
 {"k": "Items#object[LightCircleBethsaida]/part[Render]@DisplayName", "h": "999c0419a3", "ko": "{{bethsaida|벳사이다}} 화음의 빛의 고리"}
 {"k": "Items#object[LightCircleBethsaida]/part[Description]@Short", "h": "a38b8bc464", "ko": "내장빛, 모발과 손톱의 아마빛, 핏덩이 홍옥 빛깔의 첨탑들이 영점을 중심으로 선회하며 무지갯빛으로 번져 생명 진창의 무지개를 이룬다."}
 {"k": "Items#object[LightCircleQas]/part[Render]@DisplayName", "h": "946b01a3e0", "ko": "{{qas|카스}} 화음의 빛의 고리"}
@@ -2093,7 +2093,7 @@
 {"k": "Items#object[Desalination Pellet]/part[DesalinationPellet]@ConvertMessage", "h": "b0dcf59723", "ko": "=subject.name|이= =object.name|과= 기이하게 반응해 =volume.drams.of.liquid|strip|로= 변했다."}
 {"k": "Items#object[Metamorphic Polygel]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
 {"k": "Items#object[Grave Goods]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
-{"k": "Items#object[Random Figurine]/part[Description]@Short", "h": "22389a620b", "ko": "=material|로= 세공한 이 작은 조각상은 =creature.name:withTitles|strip|을= 정교하게 묘사한다:\n\n=creature.description.very.short="}
+{"k": "Items#object[Random Figurine]/part[Description]@Short", "h": "22389a620b", "ko": "=material|로= 세공한 이 작은 조각상은 =creature.a.name:withTitles|strip|을= 정교하게 묘사한다:\n\n=creature.description.very.short="}
 {"k": "Items#object[Random Copper Figurine]/part[Render]@DisplayName", "h": "963c73894d", "ko": "{{w|구리}} {{|=creature.name|strip=}} 작은 조각상"}
 {"k": "Items#object[Rhinox figure]/part[Render]@DisplayName", "h": "963c73894d", "ko": "{{w|구리}} {{|=creature.name|strip=}} 작은 조각상"}
 {"k": "Items#object[Random Silver Figurine]/part[Render]@DisplayName", "h": "7f353deade", "ko": "{{silvery|은}} {{|=creature.name|strip=}} 작은 조각상"}

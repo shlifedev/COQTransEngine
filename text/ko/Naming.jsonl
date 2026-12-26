@@ -355,7 +355,7 @@
 {"k": "Naming#namestyles/namestyle[Mayor Honorific]/templatevars/templatevar[mayorSyn]/value@Name", "h": "e6a04b67d2", "ko": "촌장"}
 {"k": "Naming#namestyles/namestyle[Mayor Honorific]/templatevars/templatevar[mayorSyn]/value@Name~2", "h": "f429030cf5", "ko": "장로"}
 {"k": "Naming#namestyles/namestyle[Mayor Title]/templates/template@Name", "h": "16d57b4721", "ko": "마을 =mayorSyn="}
-{"k": "Naming#namestyles/namestyle[Mayor Title]/templates/template@Name~2", "h": "554e602e90", "ko": "마을 =mayorSyn="}
+{"k": "Naming#namestyles/namestyle[Mayor Title]/templates/template@Name~2", "h": "554e602e90", "ko": "마을의 =mayorSyn="}
 {"k": "Naming#namestyles/namestyle[Mayor Title]/templatevars/templatevar[mayorSyn]/value@Name", "h": "e6a04b67d2", "ko": "촌장"}
 {"k": "Naming#namestyles/namestyle[Mayor Title]/templatevars/templatevar[mayorSyn]/value@Name~2", "h": "f429030cf5", "ko": "장로"}
 {"k": "Naming#namestyles/namestyle[King Honorific]/templatevars/templatevar[monarchSyn]/value@Name", "h": "481902ec14", "ko": "왕"}
@@ -385,12 +385,12 @@
 {"k": "Naming#namestyles/namestyle[Warden Two-Headed Honorific]/templates/template@Name", "h": "e4fc3c4acb", "ko": "파수꾼"}
 {"k": "Naming#namestyles/namestyle[Warden Plural Honorific]/templates/template@Name", "h": "e4fc3c4acb", "ko": "파수꾼"}
 {"k": "Naming#namestyles/namestyle[Merchant Title]/templates/template@Name", "h": "f2fccd8c5b", "ko": "마을 상인"}
-{"k": "Naming#namestyles/namestyle[Merchant Title]/templates/template@Name~2", "h": "de34bdc6cf", "ko": "마을 상인"}
+{"k": "Naming#namestyles/namestyle[Merchant Title]/templates/template@Name~2", "h": "de34bdc6cf", "ko": "마을의 상인"}
 {"k": "Naming#namestyles/namestyle[Dromad Merchant Title]/templates/template@Name", "h": "892d2e4292", "ko": "드로마드 상인"}
 {"k": "Naming#namestyles/namestyle[Tinker Title]/templates/template@Name", "h": "804e70b8ca", "ko": "마을 땜장이"}
-{"k": "Naming#namestyles/namestyle[Tinker Title]/templates/template@Name~2", "h": "4bd94124c2", "ko": "마을 땜장이"}
+{"k": "Naming#namestyles/namestyle[Tinker Title]/templates/template@Name~2", "h": "4bd94124c2", "ko": "마을의 땜장이"}
 {"k": "Naming#namestyles/namestyle[Apothecary Title]/templates/template@Name", "h": "85e208c467", "ko": "마을 약제사"}
-{"k": "Naming#namestyles/namestyle[Apothecary Title]/templates/template@Name~2", "h": "57eb908ef0", "ko": "마을 약제사"}
+{"k": "Naming#namestyles/namestyle[Apothecary Title]/templates/template@Name~2", "h": "57eb908ef0", "ko": "마을의 약제사"}
 {"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name", "h": "bd4b01946d", "ko": "으아"}
 {"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~2", "h": "e7acd25ca0", "ko": "바악"}
 {"k": "Naming#namestyles/namestyle[FuriousConfused]/prefixes/prefix@Name~3", "h": "7fddc36c34", "ko": "가르"}

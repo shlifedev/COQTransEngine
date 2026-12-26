@@ -215,7 +215,7 @@
 {"k": "HiddenObjects#object[Earth Gate E]/xtagGrammar@iArticle", "h": "bbccdf2efb", "ko": ""}
 {"k": "HiddenObjects#object[Sheva Bell]/part[Render]@DisplayName", "h": "1c45060309", "ko": "노래하는 종"}
 {"k": "HiddenObjects#object[Sheva Bell]/part[Description]@Short", "h": "3b3be03052", "ko": "번들거리는 별 청동 울림테를 로탁톤의 완전한 입에 맞추어 주조하고 제타크롬 종추를 달았다. 종을 울리면 음파가 청자의 주관적 경험과 맞물려 변조되며 존재와 떠남의 의례를 알린다."}
-{"k": "HiddenObjects#object[Sheva Bell]/part[Interactable]@Action", "h": "11d56afd27", "ko": "울렸다"}
+{"k": "HiddenObjects#object[Sheva Bell]/part[Interactable]@Action", "h": "11d56afd27", "ko": "chime"}
 {"k": "HiddenObjects#object[Blueshifted Chrome]/part[Render]@DisplayName", "h": "2b6963de85", "ko": "청색편이 크롬"}
 {"k": "HiddenObjects#object[Blueshifted Chrome]/part[Description]@Short", "h": "bfac17a5fd", "ko": "액체를 신선하고 유동적으로 간직하도록 우물 모양으로 조각한 장식 수조에 빛이 번들거린다. 수조를 빚은 크롬 광석은 관찰자의 기준틀 쪽으로 밀어낸 뒤 정지장 기관으로 그 빛깔을 고정한 것이다."}
 {"k": "HiddenObjects#object[BaseMoverChute]/part[Render]@DisplayName", "h": "70ea8e3ab6", "ko": "역장 난간"}
@@ -442,8 +442,8 @@
 {"k": "HiddenObjects#object[Chiliad Oven]/part[Description]@Short", "h": "d585eb2f9b", "ko": "두꺼운 점토 화덕에서 타닥거리는 불길과 함께 온기가 퍼져 나오고, 먹음직스러운 음식 냄새가 따라온다. 높다란 차양에는 새 계절의 꿀과 잼으로 그림이 그려져 있다."}
 {"k": "HiddenObjects#object[Chiliad Torchpost]/part[Description]@Short", "h": "5dc5a8aa61", "ko": "말린 나무와 오목한 철로 이룬 불타는 두 갈래 기둥이 거처를 밝힌다."}
 {"k": "HiddenObjects#object[Chiliad Unlit Torchpost]/part[Description]@Short", "h": "5dc5a8aa61", "ko": "말린 나무와 오목한 철로 이룬 불타는 두 갈래 기둥이 거처를 밝힌다."}
-{"k": "HiddenObjects#object[Mechanical Golem]/part[Description]@Short", "h": "46d3721106", "ko": "원소 주기율표 저편에서 온 고철 조각을 용접해 신화적 형상을 빚어냈다: =body.features=. 오래된 수프와 흘러내린 =catalyst|이= 녹슨 몸통에 얼룩져 있으며, 어스름한 불빛 아래 취한 자세는 죽어 가는 =atzmus.creature=의 존재감을 자아낸다. 철제 사지는 =armament.skill.snippet=의 형태로 두드려 만들었고, 몸의 중심에는 =hamsa.an=의 부서진 인장이 걸려 있다."}
-{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Message", "h": "b5a2529538", "ko": "=object.Does:are= 너무 낡고 녹슬어 들어갈 수 없다."}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Description]@Short", "h": "46d3721106", "ko": "원소 주기율표 저편에서 온 고철 조각을 용접해 신화적 형상을 빚어냈다: =body.features=. 녹슨 몸통 곳곳에 오래된 수프와 =catalyst= 자국이 남아 있고, 어스름한 불빛 아래 취한 자세는 죽어 가는 =atzmus.creature=의 존재감을 자아낸다. 철제 사지는 =armament.skill.snippet=의 형태로 두드려 만들었고, 몸의 중심에는 =hamsa=의 부서진 인장이 걸려 있다."}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Message", "h": "b5a2529538", "ko": "=object.name|은= 너무 낡고 녹슬어서 안에 들어갈 수 없다."}
 {"k": "HiddenObjects#object[Mechanical Golem]/part[ChargeSink]@NameForStatus", "h": "f656a223dc", "ko": "원동기"}
 {"k": "HiddenObjects#object[Chiliad Slynth Joppa]/part[Render]@DisplayName", "h": "0a8d555fd8", "ko": "슬린스 물대는 이"}
 {"k": "HiddenObjects#object[Chiliad Slynth Joppa]/part[Description]@Short", "h": "9dc5327019", "ko": "챙처럼 뻗은 잎이 낡은 모자처럼 축 늘어져 한낮의 소금 태양으로부터 빛나는 눈을 가려 준다. 베이기 쉬운 연약한 뿌리를 다치지 않도록 숙련된 조심스러움으로 덩굴낫을 휘두른다."}
@@ -650,7 +650,7 @@
 {"k": "HiddenObjects#object[Star Orchid Limestone]/xtagGrammar@massNoun", "h": "5ffe533b83", "ko": "true"}
 {"k": "HiddenObjects#object[Ring of Moss]/part[Description]@Short", "h": "8d9addf0b1", "ko": "솜털 돋은 성소초가 죽은 풀줄기 고리 위로 자라나 신전의 그늘을 들이마신다."}
 {"k": "HiddenObjects#object[Chiliad Village Monument Orb]/part[Render]@DisplayName", "h": "3a7ccb2053", "ko": "유리질 구체"}
-{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Action", "h": "3674951ec2", "ko": "들어가기"}
+{"k": "HiddenObjects#object[Mechanical Golem]/part[Interactable]@Action", "h": "3674951ec2", "ko": "enter"}
 {"k": "HiddenObjects#object[Chiliad Creature Chavvah]/xtagTextFragments@PoeticFeatures", "h": "1a7434527e", "ko": "굴절하는 피부,프리즘 손가락,맑은 광채"}
 {"k": "HiddenObjects#object[Chiliad Creature Goatfolk]/xtagTextFragments@PoeticFeatures", "h": "9325527847", "ko": "근육질 가슴,나선형 뿔,낮은 그르렁거림"}
 {"k": "HiddenObjects#object[Chiliad Creature Strangers]/part[Description]@Short", "h": "a015009c6c", "ko": "술 달린 짧은 망토(잊힌 강가에서 땋아 만든 것)는 신중한 고요가 깃든 호리호리한 자태를 돋보이게 한다."}

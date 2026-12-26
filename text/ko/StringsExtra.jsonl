@@ -48,3 +48,5 @@
 {"k": "StringsExtra#ModSirocco Techscanning NameForStatus|Sirocco@#", "h": "28d54f8c74", "ko": "시로코"}
 {"k": "StringsExtra#ModWeightless Techscanning NameForStatus|Weightless@#", "h": "64cf2c3855", "ko": "무중력"}
 {"k": "StringsExtra#Waldopack Techscanning NameForStatus|ServoSystems@#", "h": "1524df2ac4", "ko": "서보 시스템"}
+{"k": "StringsExtra#Interactable Action|chime@#", "h": "11d56afd27", "ko": "울리기"}
+{"k": "StringsExtra#Interactable Action|enter@#", "h": "3674951ec2", "ko": "들어가기"}

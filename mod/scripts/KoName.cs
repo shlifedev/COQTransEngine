@@ -28,7 +28,7 @@ public static class KoName {
   static bool IsV(char c) => Jung.IndexOf(c) >= 0;
   static char Map(char v, string from, string to) { int i = from.IndexOf(v); return i < 0 ? v : to[i]; }
 
-  public static string Convert(string text) {
+  public static string Convert(string text, bool qudishSite = false) {
     if (string.IsNullOrEmpty(text)) return text;
     var sb = new StringBuilder(text.Length);
     int i = 0;
@@ -45,7 +45,7 @@ public static class KoName {
         if (text[i] != '\'') word.Append(char.ToLowerInvariant(text[i]));
         i++;
       }
-      Word(word.ToString(), sb);
+      Word(word.ToString(), sb, qudishSite);
     }
     return sb.ToString();
   }
@@ -62,9 +62,16 @@ public static class KoName {
     return false;
   }
 
-  static void Word(string w, StringBuilder sb) {
+  static void Word(string w, StringBuilder sb, bool qudishSite) {
     var t = new List<char>();
     for (int i = 0; i < w.Length;) {
+      // 위치 이름은 중복되면 원작이 다시 뽑는다. Qudish Site의 서로 다른 음절을 합치지 않는다.
+      if (qudishSite && i + 1 < w.Length) {
+        if (i == 0 && w[0] == 'q' && w[1] == 'a') { t.Add('ㅋ'); t.Add('W'); i++; continue; }
+        if (w[i] == 'g' && w[i+1] == 'g') { t.Add('ㄲ'); i += 2; continue; }
+        if (w[i] == 'r' && w[i+1] == 'r') { t.Add('L'); i += 2; continue; }
+        if (w[i] == 'a' && w[i+1] == 'a') { t.Add('ㅏ'); t.Add('ㅏ'); i += 2; continue; }
+      }
       int run = 0;
       while (i + run < w.Length && w[i + run] == 'a') run++;
       if (run >= 3) {

@@ -286,12 +286,14 @@ public static class StoryPostOverrides {
 
   [VariablePostProcessor("randomMeaningfulWord")]
   public static void RandomMeaningfulWord(VariableContext C) {
+    if (HistoryWords.Select(C, false) || VillageWords.Select(C)) return;
     string raw = StoryIdea.Root(C.Value.ToString());
     if (string.IsNullOrEmpty(raw)) return;
     var parts = raw.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
     if (parts.Length == 0) return;
     string pick = parts[Stat.Random(0, parts.Length - 1)];
-    for (int tries = 0; tries < 50 && IsSkipWord(pick); tries++)
+    // 후보가 하나면 다시 뽑아도 같은 단어다. 첫 추첨만 원작과 같이 남긴다.
+    for (int tries = 0; parts.Length > 1 && tries < 50 && IsSkipWord(pick); tries++)
       pick = parts[Stat.Random(0, parts.Length - 1)];
     // 명사 끝(아이·메이스잡이 등)을 깎지 않도록 의·에서·으로만 뗀다.
     if (pick.Length >= 3 && (pick.EndsWith("에서", StringComparison.Ordinal) || pick.EndsWith("으로", StringComparison.Ordinal)))
@@ -302,7 +304,7 @@ public static class StoryPostOverrides {
   }
 
   [VariablePostProcessor("wordRoot")]
-  public static void WordRoot(VariableContext C) => RandomMeaningfulWord(C);
+  public static void WordRoot(VariableContext C) { if (!HistoryWords.Select(C, true)) RandomMeaningfulWord(C); }
 
   [VariableReplacer("makeThirdPerson")]
   public static string MakeThirdPerson(VariableContext C, GameObject Actor, string Message) {

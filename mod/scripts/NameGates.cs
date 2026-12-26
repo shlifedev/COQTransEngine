@@ -2,10 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
-using HistoryKit;
-using Newtonsoft.Json.Linq;
 using XRL;
-using XRL.Annals;
 using XRL.Language;
 using XRL.Names;
 using XRL.World;
@@ -13,10 +10,9 @@ using XRL.World.Parts;
 using XRL.World.Text;
 using XRL.World.Text.Attributes;
 using XRL.World.Text.Delegates;
-using XRL.World.ZoneBuilders;
 
 namespace CavesOfKod {
-/// 이름 완성·직함 어순·중복 정리·차원 말투·규칙 비교 보호(Resheph, SultanDungeonArgs, 세력 관사).
+/// 이름 완성·직함 어순·중복 정리·차원 말투. 세력 관사는 Strings.ko.xml의 Faction FormattedName에서 처리한다.
 [HasModSensitiveStaticCache]
 public static class NameGates {
   static bool done;
@@ -35,12 +31,10 @@ public static class NameGates {
         new[] { typeof(GameObject), typeof(string[]), typeof(string[]), typeof(int), typeof(string) }, post: nameof(PostHero));
       Patch(h, typeof(Translator), nameof(Translator.Weirdify),
         new[] { typeof(TextBuilder), typeof(int), typeof(int) }, post: nameof(PostWeirdify));
-      Patch(h, typeof(Faction), nameof(Faction.GetFormattedName), Type.EmptyTypes, pre: nameof(PreFactionName));
       Patch(h, typeof(SultanShrine), nameof(SultanShrine.ShrineInitialize), post: nameof(PostShrineInit));
       Patch(h, typeof(Qud.API.HistoryAPI), "GetSultanTerm", post: nameof(PostSultanTerm));
       Patch(h, typeof(Qud.API.HistoryAPI), "GetEntityName", post: nameof(PostEntityName));
       Patch(h, typeof(XRL.UI.JournalScreen), "GetSultansDisplayName", post: nameof(PostSultansTab));
-      Patch(h, typeof(SultanDungeonArgs), nameof(SultanDungeonArgs.translateArg), post: nameof(PostDungeonArg));
     } catch (Exception e) { UnityEngine.Debug.LogWarning("[NameGates] " + e); }
   }
 
@@ -58,7 +52,7 @@ public static class NameGates {
     if (LanguageLoader.ActiveLanguage != "ko" || string.IsNullOrEmpty(__result)) return;
     if (!__instance.Base.IsNullOrEmpty() || __instance.Name == "Robot") return;
     if (__instance.Prefixes.Count == 0 && __instance.Infixes.Count == 0 && __instance.Postfixes.Count == 0) return;
-    string s = __instance.Name == "Issachari" ? KoName.Issachari(__result) : KoName.Convert(__result.Trim(' ', '-'));
+    string s = __instance.Name == "Issachari" ? KoName.Issachari(__result) : KoName.Convert(__result.Trim(' ', '-'), __instance.Name == "Qudish Site");
     if (KoName.HasBadWord(s)) s = KoName.Sanitize(s);
     __result = s;
   }
@@ -110,13 +104,6 @@ public static class NameGates {
     KoName.Weirdify(Content, bits);
   }
 
-  // Faction.cs:839-843 — 세력 이름 앞 영어 관사("the ")를 뺀다. 마을·교단 세력 표시와 기록에 모두 쓰인다.
-  static bool PreFactionName(Faction __instance, ref string __result) {
-    if (LanguageLoader.ActiveLanguage != "ko") return true;
-    __result = __instance.DisplayName;
-    return false;
-  }
-
   // HistoryAPI.cs:249 — 술탄을 부르는 말. 저장된 값은 두고 문장에 끼우는 값만 바꾼다(EndGame.cs:692,700 의 결말 두 가지 포함).
   // HistoryAPI.cs:21-36 — 정해진 마을 셋만 코드에 박힌 영어로 나온다. 지도 위치는 VillageID 로 찾으므로(JournalLineData.cs:64-80) 이름은 표시에만 쓰인다.
   static void PostEntityName(ref string __result) {
@@ -141,46 +128,6 @@ public static class NameGates {
       int comma = rest.IndexOf(", ", StringComparison.Ordinal);
       r.DisplayName = comma >= 0 ? rest.Substring(0, comma) + "의 사당, " + rest.Substring(comma + 2) : rest + "의 사당";
     }
-  }
-
-  // SultanDungeonArgs.cs:11-84,139-145 — HistorySpice 의 government/guildhall 이 번역돼도 원작 던전 주제와 1:1 로 맞춘다.
-  [ModSensitiveStaticCache(false)]
-  static Dictionary<string, string> dungeonMap;
-
-  static Dictionary<string, string> DungeonMap() {
-    if (dungeonMap != null) return dungeonMap;
-    var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-    try {
-      var root = HistoricSpice.root;
-      if (root?["history"]?["regions"]?["government"] is JObject govs) {
-        void Gov(string key, int idx, string cluster) {
-          if (govs[key]?["name"] is JArray arr && arr.Count > idx) {
-            string v = arr[idx]?.ToString()?.ToLowerInvariant();
-            if (!string.IsNullOrEmpty(v)) map[v] = cluster;
-          }
-        }
-        Gov("city-states", 2, "City-States");
-        Gov("precincts", 0, "Precincts");
-        Gov("districts", 0, "Districts");
-        Gov("quarters", 0, "Quarters");
-        Gov("provinces", 0, "Provinces");
-      }
-      if (root?["professions"] is JObject profs) {
-        (string, string)[] guilds = {
-          ("scholar","Scholarship"), ("scribe","Scholarship"), ("philosopher","Scholarship"), ("historian","Scholarship"), ("scientist","Scholarship"),
-          ("cook","Salt"), ("geologist","Jewels"), ("astrologist","Stars"), ("astronomer","Stars"), ("winter eremite","Ice"), ("gladiator","Warrior") };
-        foreach (var (prof, cluster) in guilds) {
-          string gh = profs[prof]?["guildhall"]?.ToString()?.ToLowerInvariant();
-          if (!string.IsNullOrEmpty(gh)) map[gh] = cluster;
-        }
-      }
-    } catch { }
-    return dungeonMap = map;
-  }
-
-  static void PostDungeonArg(string input, ref string __result) {
-    if (LanguageLoader.ActiveLanguage != "ko" || __result != input || string.IsNullOrEmpty(input)) return;
-    if (DungeonMap().TryGetValue(input, out var cluster)) __result = cluster;
   }
 }
 

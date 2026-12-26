@@ -132,31 +132,31 @@
   </damage>
   <deathCategory Name="Default">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 목숨을 잃었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 목숨을 잃었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 목숨을 잃었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Acid">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 녹아 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 녹아 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 녹아 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Asphyxiation">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 질식해 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 질식해 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 질식해 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Cold">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 얼어 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 얼어 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 얼어 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Disintegration">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 산산이 붕괴했다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 산산이 붕괴했다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 산산이 붕괴했다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Drain">
     <deathMessage>=target.name=의 생명력이 =reflected.if:반사 피해로= 남김없이 고갈되었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =responsible.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 생명력을 남김없이 빼앗겼다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =responsible.a.damage.source:long:withTitles=에게 =reflected.if:반사 피해로= 생명력을 남김없이 빼앗겼다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Electric">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 감전되어 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 감전되어 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 감전되어 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Falling">
     <deathMessage>=target.name|은= 높은 곳에서 추락했다.</deathMessage>
@@ -164,23 +164,23 @@
   </deathCategory>
   <deathCategory Name="Heat">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 불타 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 불타 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 불타 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="HeatNoBurn">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 익어 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 익어 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 익어 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Laser">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 레이저에 맞아 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 레이저에 맞아 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 레이저에 맞아 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Poison">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 중독되어 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 중독되어 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:long:withTitles|로= 인해 =reflected.if:피해가 반사되어= 중독되어 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Plasma">
     <deathMessage>=target.name|은= =accidental.if:실수로= =reflected.if:반사 피해로= 플라스마에 타 죽었다.</deathMessage>
-    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.damage.source:withTitles|로= 인해 =reflected.if:피해가 반사되어= 플라스마에 타 죽었다.</deathMessageWithOrigin>
+    <deathMessageWithOrigin>=target.name|은= =accidental.if:실수로= =responsible.a.damage.source:withTitles|로= 인해 =reflected.if:피해가 반사되어= 플라스마에 타 죽었다.</deathMessageWithOrigin>
   </deathCategory>
   <deathCategory Name="Slam">
     <deathMessage>=target.name|은= =attacker.name:single=의 밀어치기로 =intoWalls#totalWalls= 내동댕이쳐져 죽었다.</deathMessage>

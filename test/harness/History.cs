@@ -14,8 +14,10 @@ using XRL.Language;
 using XRL.Rules;
 using XRL.World;
 using XRL.World.Parts;
+using XRL.World.WorldBuilders;
 using XRL.World.ZoneBuilders;
 using GO = XRL.World.GameObject;
+using QudHistoryFactory = XRL.Annals.QudHistoryFactory;
 
 namespace KoHarnessMod {
 [HarmonyPatch(typeof(Harness), "Run")]
@@ -25,11 +27,12 @@ public static class HistoryHarness {
     int sp = line.IndexOf(' ');
     string op = sp < 0 ? line : line.Substring(0, sp);
     string arg = sp < 0 ? "" : line.Substring(sp + 1);
-    if (op == "histdump") {
+    if (op == "histdump" || op == "historyseeds") {
       string dir = __instance.Dir;
       GameManager.Instance.gameQueue.queueTask(delegate {
         string r;
-        try { r = Dump(Path.Combine(dir, arg)); } catch (Exception e) { r = "ERR " + e; }
+        try { r = op == "historyseeds" ? GenerateSeeds(dir, int.Parse(arg)) : Dump(Path.Combine(dir, arg)); }
+        catch (Exception e) { r = "ERR " + e; }
         File.AppendAllText(Path.Combine(dir, "out.txt"), line + " done " + r + "\n");
       });
       __result = "queued";
@@ -56,25 +59,172 @@ public static class HistoryHarness {
     sb.Append('\n');
   }
 
+  static void GroupHistory(History hist, out List<HistoricEntity> sultans,
+                           out List<HistoricEntity> regions, out List<HistoricEntity> villages) {
+    sultans = new List<HistoricEntity>();
+    regions = new List<HistoricEntity>();
+    villages = new List<HistoricEntity>();
+    foreach (var e in hist.entities) {
+      string t = e.GetCurrentSnapshot().GetProperty("type", "");
+      if (t == "sultan") sultans.Add(e);
+      else if (t == "region") regions.Add(e);
+      else if (t == "village") villages.Add(e);
+    }
+  }
+
+  // history-seeds.sh가 만든 전용 프로세스의 마지막 명령이다. 이 뒤에는 플레이하거나 저장하지 않는다.
+  static string GenerateSeeds(string dir, int count) {
+    string save = Path.GetFullPath(Path.Combine(dir, "..", "save"));
+    if (Environment.GetEnvironmentVariable("QUDKO_HISTORY_TEST") != dir ||
+        !Environment.GetCommandLineArgs().Contains("-batchmode") ||
+        Path.GetFullPath(DataManager.SavePath("")).TrimEnd('/', '\\') != save ||
+        count < 1 || count > 64)
+      throw new InvalidOperationException("격리된 시드 시험에서만 실행해요.");
+    for (int i = 1; i <= count; i++) {
+      string seed = "#" + (3153 + 13157 * i);
+      try {
+        TinkerItem.BitCostMap = new Dictionary<string, string>();
+        RandomLoot.Deaths = 0;
+        The.Game.SetStringGameState("OriginalWorldSeed", seed);
+        The.Game.RemoveIntGameState("WorldSeed");
+        Stat.ReseedFrom("sample" + i, true);
+        The.Game.RemoveIntGameState("WorldSeed");
+        Stat.ReseedFrom("HISTORYINIT");
+        The.Game.sultanHistory = QudHistoryFactory.GenerateNewSultanHistory();
+        QudHistoryFactory.GenerateVillageEraHistory(The.Game.sultanHistory);
+        // 판정 자료를 읽기 전에 세 난수열의 다음 값을 하나씩 기록한다.
+        var sb = new StringBuilder();
+        Row(sb, "SEED", seed, LanguageLoader.ActiveLanguage);
+        Row(sb, "RNG", "Rand", Stat.Rand.Next().ToString());
+        Row(sb, "RNG", "Rnd", Stat.Rnd.Next().ToString());
+        Row(sb, "RNG", "Rnd4", Stat.Rnd4.Next().ToString());
+        GroupHistory(The.Game.sultanHistory, out var sultans, out var regions, out var villages);
+        if (sultans.Count != 6 || regions.Count == 0 || villages.Count == 0)
+          throw new InvalidDataException("역사 데이터 누락");
+        World(sb, sultans, regions, villages, null, historyOnly: true);
+        File.WriteAllText(Path.Combine(dir, "sample" + i + ".tsv"), sb.ToString(), Encoding.UTF8);
+      } catch (Exception e) {
+        throw new InvalidOperationException("역사 생성 실패 " + seed, e);
+      }
+    }
+    return "complete " + count;
+  }
+
+  // 생성된 자료만 읽는다. GUID는 지형과 역사 레코드를 연결할 때만 쓰고 비교에는 생성 순서를 쓴다.
+  static void World(StringBuilder sb, List<HistoricEntity> sultans, List<HistoricEntity> regions,
+                    List<HistoricEntity> villages, Zone map, bool historyOnly = false) {
+    void Put(string key, string value) => Row(sb, "WORLD", key, value);
+    if (!historyOnly) {
+      foreach (var category in MutationFactory.GetCategories())
+        Put("mutation-pool/" + category.Name, string.Join("|", category.Entries.Select(e => e.Name)));
+    }
+    void Events(string path, HistoricEntity entity) {
+      int index = 0;
+      foreach (var ev in entity.events) {
+        string type = ev.GetType().Name;
+        // 번역 후처리도 SetEntityProperty와 MutateListProperty를 남긴다. 실제 사건만 비교한다.
+        if (type == "SetEntityProperty" || type == "SetEntityProperties" || type == "MutateListProperty") continue;
+        Put(path + "event/" + ++index, type + "@" + ev.year);
+      }
+      Put(path + "count", index.ToString());
+    }
+    for (int i = 0; i < sultans.Count; i++) {
+      string path = "sultan/" + (i + 1) + "/";
+      var snap = sultans[i].GetCurrentSnapshot();
+      Events(path, sultans[i]);
+      foreach (var field in new[] { "period", "@era", "@gender", "highlyEntropicBeingWorshipAttitude" })
+        Put(path + field, snap.GetProperty(field, ""));
+      Put(path + "elements", string.Join(",", snap.GetList("@elements")));
+    }
+    for (int i = 0; i < regions.Count; i++) {
+      string path = "region/" + (i + 1) + "/";
+      var snap = regions[i].GetCurrentSnapshot();
+      Put(path + "period", snap.GetProperty("period"));
+      Put(path + "locations", snap.GetList("locations").Count.ToString());
+      Put(path + "clusters", string.Join(",", snap.GetList("parameters")
+        .Select(p => SultanDungeonArgs.translateArg(p.ToLowerInvariant()))));
+      if (historyOnly) continue; // 반복 시험에서는 첫 게임의 던전과 지도를 섞지 않는다.
+      // 생성기가 실제로 선택한 테이블 키를 읽는다. UpdateFromEntity를 재호출하면 다시 추첨한다.
+      var args = The.Game.GetObjectGameState("sultanDungeonArgs_" + snap.GetProperty("newName")) as SultanDungeonArgs;
+      if (args == null) continue;
+      Put(path + "walls", string.Join("|", args.wallTypes));
+      Put(path + "primary", string.Join("|", args.primaryTemplate));
+      Put(path + "secondary", string.Join("|", args.secondaryTemplate));
+      Put(path + "detail", string.Join("|", args.detailTemplate));
+      Put(path + "encounters", string.Join("|", args.encounters));
+    }
+    for (int i = 0; i < villages.Count; i++) {
+      string path = "village/" + (i + 1) + "/";
+      var snap = villages[i].GetCurrentSnapshot();
+      Events(path, villages[i]);
+      foreach (var field in new[] { "region", "tier", "techTier", "baseFaction", "baseFactionMember", "abandoned", "villageZero", "@government" })
+        Put(path + field, snap.GetProperty(field, ""));
+      foreach (var field in new[] { "sharedMutations", "immigrant_role", "immigrant_type", "pet_petSpecies", "pet_number" })
+        Put(path + field, string.Join("|", snap.GetList(field)));
+    }
+
+    if (historyOnly) return;
+    var info = The.Game.GetObjectGameState("JoppaWorldInfo") as WorldInfo;
+    if (info == null || map == null) throw new InvalidDataException("월드 지도 누락");
+    Put("map/size", map.Width + "x" + map.Height);
+    // 목록의 순서와 비밀 ID는 비교하지 않는다. 겹친 좌표는 개수로 남긴다.
+    void Points(string group, IEnumerable<string> points) {
+      string path = "map/" + group + "/";
+      var counts = new SortedDictionary<string, int>(StringComparer.Ordinal);
+      int total = 0;
+      foreach (var point in points) {
+        counts.TryGetValue(point, out int n);
+        counts[point] = n + 1;
+        total++;
+      }
+      Put(path + "count", total.ToString());
+      foreach (var pair in counts) Put(path + pair.Key, pair.Value.ToString());
+    }
+    string Position(GeneratedLocationInfo item) {
+      var pos = item.zoneLocation;
+      if (pos == null) throw new InvalidDataException("월드 좌표 누락");
+      return pos.X + "," + pos.Y;
+    }
+    Points("ruins", info.ruins.Select(Position));
+    Points("lairs", info.lairs.Select(Position));
+    Points("villages", info.villages.Select(Position));
+    Points("friendly", info.friendlySettlements.Select(Position));
+    Points("enemy", info.enemySettlements.Select(Position));
+    var sites = new List<string>();
+    var settlements = new List<string>();
+    foreach (var cell in map.GetCells()) {
+      foreach (var obj in cell.Objects) {
+        string region = obj.GetPart<SultanRegion>()?.RegionEntityID;
+        string village = obj.GetPart<VillageTerrain>()?.VillageEntityID;
+        if (!string.IsNullOrEmpty(region))
+          sites.Add((regions.FindIndex(e => e.id == region) + 1) + "/" + cell.X + "," + cell.Y);
+        if (!string.IsNullOrEmpty(village))
+          settlements.Add((villages.FindIndex(e => e.id == village) + 1) + "/" + cell.X + "," + cell.Y);
+      }
+    }
+    Points("sites", sites);
+    Points("settlements", settlements);
+  }
+
   static string Dump(string file) {
+    // 아래 번역 표본은 책·비문 등을 새로 만든다. 실패해도 플레이 중인 게임의 난수 상태를 복원한다.
+    Stat.PushState("QUDKO_HISTDUMP", true);
+    try { return DumpSamples(file); }
+    finally { Stat.PopState(); }
+  }
+
+  static string DumpSamples(string file) {
     var sb = new StringBuilder(1 << 20);
     var hist = The.Game.sultanHistory;
     string seed = The.Game.GetStringGameState("OriginalWorldSeed", "");
     string lang = LanguageLoader.ActiveLanguage;
 
-    var sultans = new List<HistoricEntity>();
-    var regions = new List<HistoricEntity>();
-    var villages = new List<HistoricEntity>();
-    foreach (var e in hist.entities) {
-      var s = e.GetCurrentSnapshot();
-      string t = s.GetProperty("type", "");
-      if (t == "sultan") sultans.Add(e);
-      else if (t == "region") regions.Add(e);
-      else if (t == "village") villages.Add(e);
-    }
+    GroupHistory(hist, out var sultans, out var regions, out var villages);
 
     var gossips = JournalAPI.Observations.Where(o => o.category == "Gossip").ToList();
     Row(sb, "META", seed, lang, sultans.Count.ToString(), regions.Count.ToString(), villages.Count.ToString(), gossips.Count.ToString());
+    The.ZoneManager.CachedZones.TryGetValue("JoppaWorld", out var wm);
+    World(sb, sultans, regions, villages, wm);
 
     // 1. 술탄 역사
     foreach (var e in sultans) {
@@ -94,7 +244,6 @@ public static class HistoryHarness {
     // 2. 지역·던전 클러스터·세계지도 설명
     var regionDescs = new Dictionary<string, string>();
     var villageDescs = new Dictionary<string, string>();
-    var wm = The.ZoneManager.GetZone("JoppaWorld");
     if (wm != null) {
       foreach (var cell in wm.GetCells()) {
         foreach (var obj in cell.Objects) {
@@ -119,6 +268,7 @@ public static class HistoryHarness {
     }
 
     // 3. 마을 역사·속담·촌장 인사·세계지도 설명
+    int villageIndex = 0;
     foreach (var e in villages) {
       var snap = e.GetCurrentSnapshot();
       string evTypes = string.Join(",", e.events.Select(ev => ev.GetType().Name));
@@ -132,7 +282,7 @@ public static class HistoryHarness {
         Row(sb, "VILLAGE_GOSPEL", e.id, bar >= 0 ? g.Substring(0, bar) : g);
       }
       // 촌장 인사말 1회 표본 (시드 결정적)
-      Stat.ReseedFrom(seed + ":mayor:" + e.id);
+      Stat.ReseedFrom(seed + ":mayor:" + villageIndex++);
       string intro = XRL.Language.Strings._T("Village mayor conversation welcome message", "=spice:villages.mayor.introDialog.!random=").AddSpiceEntity(snap).ToString();
       Row(sb, "VILLAGE_MAYOR", e.id, intro);
     }
@@ -175,6 +325,26 @@ public static class HistoryHarness {
     // 6. 마르코프 책(8) + 시드 안전성 점검
     MarkovBook.EnsureCorpusLoaded("LibraryCorpus.json");
     var corpus = MarkovBook.CorpusData["LibraryCorpus.json"];
+    // 추첨된 문장 표본만으로는 공백이 들어간 술탄 이름을 놓친다. 실제 치환 후 그래프 전체를 검사한다.
+    if (lang == "ko") {
+      int transitions = 0;
+      if (corpus.order != 2 || corpus.OpeningWords.Count == 0 || corpus.Chain.Count == 0)
+        throw new InvalidDataException("한국어 말뭉치 형식 오류");
+      foreach (var key in corpus.OpeningWords)
+        if (!corpus.Chain.ContainsKey(key)) throw new InvalidDataException("도입부 누락 " + key);
+      foreach (var entry in corpus.Chain) {
+        int space = entry.Key.IndexOf(' ');
+        if (space <= 0 || entry.Key.LastIndexOf(' ') != space || entry.Value.Count == 0)
+          throw new InvalidDataException("단어 경계 오류 " + entry.Key);
+        string suffix = entry.Key.Substring(space + 1) + " ";
+        foreach (string next in entry.Value) {
+          transitions++;
+          if (!next.Contains(".") && !corpus.Chain.ContainsKey(suffix + next))
+            throw new InvalidDataException("연결 누락 " + entry.Key + " / " + next);
+        }
+      }
+      Row(sb, "CORPUS", corpus.Chain.Count.ToString(), corpus.OpeningWords.Count.ToString(), transitions.ToString());
+    }
     for (int i = 0; i < 8; i++) {
       int bseed = (seed + ":book:" + i).GetHashCode();
       var o = GO.Create("StandaloneMarkovBook");

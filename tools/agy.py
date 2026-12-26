@@ -3,8 +3,14 @@
 import sys, json, re, os, subprocess, concurrent.futures as cf, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import importlib.util as iu
 sp = iu.spec_from_file_location('kotext', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'text.py')); T = iu.module_from_spec(sp); sp.loader.exec_module(T)
-AGY = os.path.expanduser('~/.local/libexec/antigravity/agy'); GUIDE = open(T.R + '/text/GUIDE.md').read(); GLUE = open(T.R + '/text/GLUE-GUIDE.md').read(); BLOCK = open(T.R + '/text/BLOCK-GUIDE.md').read()
-GL = [l.rstrip('\n').split('\t')[:2] for l in open(os.path.join(os.path.dirname(T.R), 'qud-ko/docs/GLOSSARY.tsv'))][1:]
+AGY = os.environ.get('AGY_BIN', os.path.expanduser('~/.local/libexec/antigravity/agy')); GUIDE = open(T.R + '/text/GUIDE.md').read(); GLUE = open(T.R + '/text/GLUE-GUIDE.md').read(); BLOCK = open(T.R + '/text/BLOCK-GUIDE.md').read()
+glossary = os.environ.get('QUDKO_GLOSSARY', os.path.join(os.path.dirname(T.R), 'qud-ko/docs/GLOSSARY.tsv'))
+GL = []
+if os.path.isfile(glossary):
+    with open(glossary, encoding='utf-8') as src:
+        GL = [l.rstrip('\n').split('\t')[:2] for l in src][1:]
+elif 'QUDKO_GLOSSARY' in os.environ:
+    sys.exit('지정한 용어집이 없어요. ' + glossary)
 env = {k: v for k, v in os.environ.items() if k not in ('GEMINI_API_KEY', 'GOOGLE_GEMINI_BASE_URL', 'AGY_GATEWAY_API_KEY')}
 def terms(rows):
     t = ' '.join(r['en'] + ' ' + r['k'] for r in rows).lower()
@@ -39,6 +45,7 @@ def one(rows):
         rows = [b[0] for b in bad]
     return good, bad, notes
 if __name__ == '__main__':
+    if not GL: print('용어집 없이 번역 지침만 적용해요.', file=sys.stderr)
     f, size, par = sys.argv[1], int((sys.argv + ['', '80'])[2] or 80) if len(sys.argv) > 2 else 80, int(sys.argv[3]) if len(sys.argv) > 3 else 6
     led = T.ledger(); rows = [r for r in map(json.loads, open(f)) if (r['k'], r['en']) not in led]; t0 = time.time(); print('할 줄', len(rows), flush=True)
     B = [rows[i:i + size] for i in range(0, len(rows), size)]; fails = []; notes = []

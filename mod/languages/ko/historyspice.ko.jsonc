@@ -166,8 +166,8 @@
           "별빛"
         ],
         "adjectives=": [
-          "빛나는",
-          "찬란한",
+          "반짝이는",
+          "눈부신",
           "은은히 빛나는",
           "어슴푸레 빛나는",
           "하얗게 달아오른"
@@ -4432,9 +4432,9 @@
     },
     "advertisements": {
       "merchants=": [
-        "최고급 물건을 찾는다면 $workshop으로 오라.\n\n위치: $location.",
-        "$workshop에서 만나는 가장 훌륭한 물건.\n\n찾아오는 길: $location.",
-        "오라!\n\n$location."
+        "최고급 물건을 찾는다면 =mapnote.text|initLower|colorSafe|로= 오라.\n\n위치: =mapnote.location=.",
+        "=mapnote.text|initLower|colorSafe=에서 만나는 가장 훌륭한 물건.\n\n찾아오는 길: =mapnote.location=.",
+        "오라!\n\n=mapnote.location=."
       ]
     },
     "tombstones": {
@@ -5082,7 +5082,7 @@
             "=spice:quests.FindaSpecificItem.personal.intro.!random="
           ],
           "cameToOurVillage=": [
-            "며칠 전에 =spice:commonPhrases.traveling.!random= *=spice:personNouns.!random=* 무리가 우리 마을에 들렀네"
+            "며칠 전에 =spice:commonPhrases.traveling.!random= =spice:personNouns.!random= 무리가 우리 마을에 들렀네"
           ],
           "spokeOfPlace=": [
             "=sample.fragment:GuestActivity:함께 빵을 나누는= 동안 그들이 =spice:commonPhrases.interesting.!random= 곳 이야기를 꺼내더군. =siteName|이다=라는 곳일세"
@@ -5112,7 +5112,7 @@
             "기록을 파고들다가",
             "서로 옛이야기를 나누다가",
             "마을 연대기를 읽다가",
-            "*=spice:personNouns.!random=*와 이야기하다가"
+            "=spice:personNouns.!random|과= 이야기하다가"
           ],
           "weHaveLearned=": [
             "=spice:commonPhrases.learnedOf.!random="
@@ -8342,9 +8342,9 @@
       },
       "relics": {
         "names=": [
-          "=spice.set:itemTypes.$itemType.!random:$it==spice:adjectives.!random= =spice:elements.$element.nouns.!random=의 =spice:$it=",
-          "=spice.set:itemTypes.$itemType.!random:$it==spice:elements.$element.adjectives.!random= =spice:nouns.!random=의 =spice:$it=",
-          "=spice.set:itemTypes.$itemType.!random:$it==spice:adjectives.!random= =spice.set:elements.$element.@professions.!random:$prof==spice:professions.$prof.singular=의 =spice:$it=",
+          "=spice:itemTypes.$itemType.!random|담기:relicItem==spice:adjectives.!random= =spice:elements.$element.nouns.!random=의 =spice.ko:relicItem=",
+          "=spice:itemTypes.$itemType.!random|담기:relicItem==spice:elements.$element.adjectives.!random= =spice:nouns.!random=의 =spice.ko:relicItem=",
+          "=spice:itemTypes.$itemType.!random|담기:relicItem==spice:adjectives.!random= =spice.set:elements.$element.@professions.!random:$prof==spice:professions.$prof.singular=의 =spice.ko:relicItem=",
           "=person=의 =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random=",
           "=creature.name|strip=의 =spice:elements.$element.adjectives.!random= =spice:itemTypes.$itemType.!random=",
           "=creature.name|strip=의 =spice:itemTypes.$itemType.!random=",

@@ -1,12 +1,47 @@
 #!/bin/bash
-# test/start.sh 이름 언어 [모드폴더…] : run/이름 에 따로 저장하며 시험 게임을 띄운다(창 없이).
-R="$(cd "$(dirname "$0")/.." && pwd)"; N=$1; LANG_=$2; shift 2; D="$R/run/$N"; mkdir -p "$D/save/Local" "$D/save/Mods" "$D/t"
-pkill -f -- "-savepath $D/save" && sleep 1
-rm -rf "$D/save/Mods"/*; for m in "${HARNESS:-$R/test/harness}" "$@"; do cp -R "$m" "$D/save/Mods/"; done
+# test/start.sh 이름 언어 [모드폴더…] — 사용자의 세이브와 분리해 소리와 창 없이 실행한다.
+set -eu
+R="$(cd "$(dirname "$0")/.." && pwd)"
+N=${1:?실행 이름 필요}; LANG_=${2:?언어 필요}; shift 2
+[[ "$N" =~ ^[a-zA-Z0-9][a-zA-Z0-9_-]*$ && "$N" != play && "$N" != CoQ ]] || { echo "잘못된 시험 이름: $N" >&2; exit 1; }
+D="$R/run/$N"
+[[ ! -L "$D" && ! -L "$D/save" && ! -L "$D/save/Mods" && ! -L "$D/save/Local" ]] || exit 1
+if pgrep -f -- "-savepath $D/save " >/dev/null; then
+  echo "이미 실행 중인 시험 이름이에요: $N" >&2; exit 1
+fi
+mkdir -p "$D/save/Local" "$D/t"
+if [ -d "$D/save/Mods" ]; then
+  mv "$D/save/Mods" "$(mktemp -d "$D/prev.XXXXXX")/Mods"
+fi
+mkdir -p "$D/save/Mods"
+for m in "${HARNESS:-$R/test/harness}" "$@"; do cp -R "$m" "$D/save/Mods/"; done
+legacy=
+if [[ "${QUDKO_LEGACY_OPTIONS:-0}" == 1 ]]; then
+  legacy='"OptionDisplayResolution":"지정 안 함", "OptionAutosaveInterval":"", "OptionAutoexploreRate":"",'
+fi
 cat > "$D/save/Local/PlayerOptions.json" <<J
-{ "Language":"$LANG_", "OptionAllowCSMods":"Yes", "OptionDebugExampleLanguage":"Yes", "OptionDebugTranslations":"Yes", "OptionModernUI":"Yes", "OptionModernCharacterSheet":"Yes", "OptionDisplayFullscreen":"No", "OptionPrereleaseStageScale":"auto x1.25", "OptionMasterVolume":"0", "OptionSound":"No", "OptionMusic":"No", "OptionAmbient":"No" }
+{ $legacy "Language":"$LANG_", "OptionAllowCSMods":"Yes", "OptionDebugExampleLanguage":"Yes", "OptionDebugTranslations":"Yes",
+  "OptionModernUI":"Yes", "OptionModernCharacterSheet":"Yes", "OptionDisplayFullscreen":"No",
+  "OptionPrereleaseStageScale":"auto x1.25", "OptionAnalytics":"No", "OptionDisableAchievements":"Yes",
+  "OptionMasterVolume":"0", "OptionMusicVolume":"0", "OptionAmbientVolume":"0", "OptionSoundVolume":"0",
+  "OptionInterfaceVolume":"0", "OptionCombatVolume":"0", "OptionUseInterfaceSounds":"No", "OptionUseCombatSounds":"No",
+  "OptionPlayFireSounds":"No", "OptionSound":"No", "OptionMusic":"No", "OptionAmbient":"No" }
 J
 : > "$D/t/out.txt"; rm -f "$D/t/cmd.txt"; : > "$D/player.log"
-QUDKO_TEST="$D/t" nohup "$R/run/CoQ.app/Contents/MacOS/CoQ" -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen 0 -screen-width 1600 -screen-height 900 -logFile "$D/player.log" -batchmode > "$D/stdout.log" 2>&1 < /dev/null & disown
-for i in $(seq 1 60); do sleep 0.5; grep -q 'MODERROR.*error CS' "$D/player.log" && { grep 'MODERROR' "$D/player.log" | cut -c1-300; exit 1; }; grep -q 'Starting Game' "$D/player.log" && break; done
-for i in $(seq 1 8); do "$R/test/t.sh" $N view | grep MainMenu && exit 0; sleep 0.5; done; echo "메인 메뉴를 못 봄"; tail -3 "$D/player.log"; exit 1
+QUDKO_TEST="$D/t" nohup nice -n 12 "$R/run/CoQ.app/Contents/MacOS/CoQ" -batchmode -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen 0 -screen-width 1600 -screen-height 900 -logFile "$D/player.log" > "$D/stdout.log" 2>&1 < /dev/null &
+pid=$!; echo "$pid" > "$D/test.pid"
+trap 'kill "$pid" 2>/dev/null || true' EXIT
+for i in $(seq 1 100); do
+  if ! kill -0 "$pid" 2>/dev/null || grep -qE 'MODERROR|error CS[0-9]|Exception compiling|Exception applying harmony patches' "$D/player.log"; then
+    tail -12 "$D/player.log"; exit 1
+  fi
+  if grep -q 'Starting Game' "$D/player.log"; then
+    if "$R/test/t.sh" "$N" view audio | grep -E "MainMenu.*lang=$LANG_|audio => silent"; then
+      if grep -q "MainMenu.*lang=$LANG_" "$D/t/out.txt" && grep -q 'audio => silent' "$D/t/out.txt"; then
+        trap - EXIT; exit 0
+      fi
+    fi
+  fi
+  sleep 0.5
+done
+echo "메인 메뉴 또는 음소거 확인 실패"; tail -8 "$D/player.log"; exit 1

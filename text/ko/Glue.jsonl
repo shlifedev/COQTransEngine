@@ -231,8 +231,8 @@
 {"k": "Glue#XRL.World.Effects/LatchedOnto.cs:FireEvent/4@log", "h": "4b40904435", "ko": "=a|이= =b=에 붙잡혀 움직이지 못했다!"}
 {"k": "Glue#XRL.World.Effects/LatchedOnto.cs:FireEvent/5@log", "h": "1e6333ca5f", "ko": "=a|이= 당신의 =b=에 붙잡혀 움직이지 못했다!"}
 {"k": "Glue#XRL.World.Effects/LatchedOnto.cs:FireEvent/6@log", "h": "2da20d3a72", "ko": "=a|이= =b=의 =c=에 붙잡혀 움직이지 못했다!"}
-{"k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/1@log", "h": "be4032d29c", "ko": "=a==b|이==c= 당신을 놓았다."}
-{"k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/2@log", "h": "434084d513", "ko": "=a==b|이==c= =d|을==e= 놓았다."}
+{"k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/1@log", "h": "704b125950", "ko": "=b|이= 당신을 놓았다."}
+{"k": "Glue#XRL.World.Effects/LatchedOnto.cs:Expired/2@log", "h": "c560cb89ab", "ko": "=b|이= =d|을= 놓았다."}
 {"k": "Glue#XRL.World.Effects/LifeDrain.cs:LifeDrain/1@name", "h": "ca7af7698a", "ko": "생기를 빨림"}
 {"k": "Glue#XRL.World.Effects/LifeDrain.cs:GetDetails/1@desc", "h": "0283604060", "ko": "매 턴 생기를 =a= 빼앗긴다."}
 {"k": "Glue#XRL.World.Effects/LifeDrain.cs:Apply/1@log", "h": "8ab2da6d50", "ko": "=a|이= =b|과= 이어졌다."}
@@ -1788,11 +1788,11 @@
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/1@log", "h": "7dd1ae3b86", "ko": "=a|이= =b=의 급소를 맞혔다."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/3@log", "h": "c11c707c8a", "ko": "=a=의 급소를 맞혔다."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/5@log", "h": "c3dc720ed4", "ko": "=a|이= =d|로= =b=의 방어구를 관통하지 못했다!"}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/6@log", "h": "519763ec45", "ko": "=a|이= =d|로= =b=의 방어구를 관통하지 못했다=e=!"}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/6@log", "h": "052c8c277a", "ko": "=a|이= =d|로= =b=의 방어구를 관통하지 못했다. =e=!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/9@log", "h": "4f3229e6c5", "ko": "=a=의 =b|이= =c=의 방어구를 관통하지 못했다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/10@log", "h": "8049d25cca", "ko": "=a=의 =b|이= =c=의 방어구를 관통하지 못했다=d=!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/13@log", "h": "053a6f7a0b", "ko": "=a|이= =c|로= 당신의 방어구를 관통하지 못했다!"}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/14@log", "h": "69cbfb66dc", "ko": "=a|이= =c|로= 당신의 방어구를 관통하지 못했다=d=!"}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/14@log", "h": "aae36a25f5", "ko": "=a|이= =c|로= 당신의 방어구를 관통하지 못했다. =d=!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/17@log", "h": "5bc029a176", "ko": "=a=의 =b|이= 당신의 방어구를 관통하지 못했다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/18@log", "h": "4268bb4941", "ko": "=a=의 =b|이= 당신의 방어구를 관통하지 못했다=c=!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/21@log", "h": "7f5536b662", "ko": "=a=의 제압 사격이 =b|을= 제자리에 묶어 두었다."}
@@ -1802,11 +1802,11 @@
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/28@log", "h": "33d5862ef3", "ko": "=a|이= =b=의 방향 감각을 흐트러뜨렸다."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/29@log", "h": "5c6c7f6bce", "ko": "=a=의 방향 감각을 흐트러뜨렸다."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/32@log", "h": "c647d115c3", "ko": ". 하지만 정신 공격은 효과가 없었다=a="}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/34@log", "h": "b34c8467b3", "ko": "=a|이= =c|로= =b=에게 치명타를 적중시켰다=d=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/35@log", "h": "df4f0571f1", "ko": "=a|이= =c|로= =b|을= 맞혔다=d=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/38@log", "h": "4e6989ffda", "ko": "무언가가 =b|로= =a|을= 맞혔다=c=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/40@log", "h": "9bf7beeb39", "ko": "=b|로= =a=에게 치명타를 적중시켰다=c=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/41@log", "h": "f1d94512eb", "ko": "=b|로= =a|을= 맞혔다=c=."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/34@log", "h": "8ae63e12ab", "ko": "=a|이= =c|로= =b=에게 치명타를 적중시켰다[outcome?. 하지만 =d=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/35@log", "h": "483467e3dc", "ko": "=a|이= =c|로= =b|을= 맞혔다[outcome?. 하지만 =d=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/38@log", "h": "00818b296e", "ko": "무언가가 =b|로= =a|을= 맞혔다[outcome?. 하지만 =c=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/40@log", "h": "5fdf9d319b", "ko": "=b|로= =a=에게 치명타를 적중시켰다[outcome?. 하지만 =c=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/41@log", "h": "732f0f55e0", "ko": "=b|로= =a|을= 맞혔다[outcome?. 하지만 =c=:]."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/44@log", "h": "6e3afc4c71", "ko": "=a|이= =c|로= =b=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/45@log", "h": "4f7bd50e6b", "ko": "=a|이= =c|로= =b|을= 맞혀 (x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/48@log", "h": "78f60b8fd3", "ko": "무언가가 =b|로= =a|을= 맞혀 (x=n=) 피해를 =n2= 입혔다!"}
@@ -1814,12 +1814,12 @@
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/52@log", "h": "69d75503f7", "ko": "=b|로= =a=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/53@log", "h": "5aecf8f3af", "ko": "=b|로= =a|을= 맞혀 (x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/56@log", "h": "53defaf7a9", "ko": "=a= 있는 무언가를 맞혔다!"}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/58@log", "h": "a6e523b946", "ko": "=a|이= =b|로= 당신에게 치명타를 적중시켰다=c=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/59@log", "h": "7448ed78bf", "ko": "=a|이= =b|로= 당신을 맞혔다=c=."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/58@log", "h": "9b54d18b1a", "ko": "=a|이= =b|로= 당신에게 치명타를 적중시켰다[outcome?. 하지만 =c=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/59@log", "h": "d030737365", "ko": "=a|이= =b|로= 당신을 맞혔다[outcome?. 하지만 =c=:]."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/62@log", "h": "a4a0d9085e", "ko": "=a|이= 당신에게 치명타로 명중했다=b=."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/63@log", "h": "9f80c4db9a", "ko": "=a|이= 당신에게 명중했다=b=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/70@log", "h": "7c7ad4c3a8", "ko": "=a|이= =b= 날아와 당신에게 치명타로 명중했다=c=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/71@log", "h": "ffc7143ea6", "ko": "=a|이= =b= 날아와 당신에게 명중했다=c=."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/70@log", "h": "90ebd63148", "ko": "=a|이= =b=에서 날아와 당신에게 치명타로 명중했다[outcome?. 하지만 =c=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/71@log", "h": "918dfe73f9", "ko": "=a|이= =b=에서 날아와 당신에게 명중했다[outcome?. 하지만 =c=:]."}
 {"k": "Glue#XRL.World.Parts/Food.cs:HandleEvent/5@popup", "h": "1b956d3ce8", "ko": "=a|을= 먹었다.\n=b=\n이제 {{|=c=}}, {{|=d=}} 상태다."}
 {"k": "Glue#XRL.World.Parts/Food.cs:HandleEvent/6@popup", "h": "062259e2cf", "ko": "=a|을= 먹었다.\n\n이제 {{|=b=}}, {{|=c=}} 상태다."}
 {"k": "Glue#XRL.World.Parts/Food.cs:HandleEvent/7@popup", "h": "82fe739576", "ko": "=a|을= 먹었다.\n=b=. 이제 {{|=c=}}, {{|=d=}} 상태다."}
@@ -2004,8 +2004,8 @@
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/75@log", "h": "530f170f03", "ko": "=a|이= =b|로= 당신을 맞혀(x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/78@log", "h": "ebe92ba7d3", "ko": "=a|이= =b= 당신에게 치명타로 명중해(x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/79@log", "h": "6c4e672274", "ko": "=a|이= =b= 당신에게 명중해(x=n=) 피해를 =n2= 입혔다!"}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/94@log", "h": "9346e0b7d1", "ko": "=a|이= =c= =b=에게 치명타로 명중했다=d=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/95@log", "h": "103a84b6c1", "ko": "=a|이= =c= =b=에게 명중했다=d=."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/94@log", "h": "b8932386c5", "ko": "=a|이= =c=에서 =b=에게 치명타로 명중했다[outcome?. 하지만 =d=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/95@log", "h": "ebe39bd111", "ko": "=a|이= =c=에서 =b=에게 명중했다[outcome?. 하지만 =d=:]."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/110@log", "h": "1cd3a94137", "ko": "=a|이= =c= =b=에게 치명타로 명중해(x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/111@log", "h": "7f24c945a7", "ko": "=a|이= =c= =b=에게 명중해(x=n=) 피해를 =n2= 입혔다!"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/134@log", "h": "03da477d8d", "ko": "=a|이= =c|로= =b=에게 치명타를 가했다(x=n=)!"}
@@ -2020,8 +2020,8 @@
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/171@log", "h": "b3bf56151d", "ko": "=a|이= =b= 당신에게 명중했다! (x=n=)"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/174@log", "h": "c0f53d3c33", "ko": "=a|이= 당신에게 치명타를 가했다! (x=n=)"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/175@log", "h": "0672c168fb", "ko": "=a|이= 당신을 맞혔다! (x=n=)"}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/182@log", "h": "c96ed0e4d8", "ko": "=a|이= =b=에게 치명타를 가했다=c=."}
-{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/183@log", "h": "1cead04a23", "ko": "=a|이= =b|을= 맞혔다=c=."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/182@log", "h": "2590b76ce6", "ko": "=a|이= =b=에게 치명타를 가했다[outcome?. 하지만 =c=:]."}
+{"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/183@log", "h": "6152cab41c", "ko": "=a|이= =b|을= 맞혔다[outcome?. 하지만 =c=:]."}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/198@log", "h": "b7e911eb95", "ko": "=a|이= =b=에게 치명타를 가했다! (x=n=)"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/199@log", "h": "0c733027b7", "ko": "=a|이= =b|을= 맞혔다! (x=n=)"}
 {"k": "Glue#XRL.World.Parts/MissileWeapon.cs:MissileHit/202@log", "h": "e49f015c31", "ko": "=a|이= =c= =b=에게 치명타로 명중했다(x=n=)!"}
@@ -2341,7 +2341,7 @@
 {"k": "Glue#XRL.World/Gender.cs:CustomizeProcess/2@popup", "h": "9575641fd5", "ko": "이미 사용 중인 이름이다."}
 {"k": "Glue#XRL.World/Gender.cs:ResetModSensitiveStaticCache/1@label", "h": "27ae06759e", "ko": "성별 불러오는 중"}
 {"k": "Glue#XRL.World/IExamineEvent.cs:ProcessIdentify/1@popup", "h": "07961c0742", "ko": "=a|이= =b|이다=라는 것을 깨달았다!"}
-{"k": "Glue#XRL.World/IExamineEvent.cs:ProcessIdentify/2@popup", "h": "b82aa1cccc", "ko": "=a|이= =c|이다=라는 것을 깨달았다!"}
+{"k": "Glue#XRL.World/IExamineEvent.cs:ProcessIdentify/2@popup", "h": "8f8d4e1630", "ko": "=a|이= 사실 =c|이다=라는 걸 깨달았다!"}
 {"k": "Glue#XRL.World/PointOfInterest.cs:NavigateTo/1@popup", "h": "83c754b36e", "ko": "이미 =a=에 있다."}
 {"k": "Glue#XRL.World/PointOfInterest.cs:NavigateTo/2@popup", "h": "07144accb2", "ko": "이미 =a=에 있다."}
 {"k": "Glue#XRL.World/PointOfInterest.cs:NavigateTo/3@popup", "h": "606f72b2af", "ko": "어찌 된 일인지 =a=의 위치가 없는 것 같다."}
@@ -3407,3 +3407,46 @@
 {"k": "Glue#XRL.World.Effects/Poisoned.cs:Poisoned/9101@name", "h": "0abe202c80", "ko": "중독"}
 {"k": "Glue#XRL.World.Effects/Prone.cs:Prone/9101@name", "h": "e6fc1d9c31", "ko": "넘어짐"}
 {"k": "Glue#Qud.API/JournalObservation.cs:Reveal/9001@log", "h": "1fd2a5abbf", "ko": "이 정보를 일지의 {{W|=a=}} 항목에 기록했다."}
+{"k": "Glue#XRL.World.Parts/MentalShield.cs:HandleEvent/9101@log", "h": "30128a75a7", "ko": "정신 공격은 통하지 않았다"}
+{"k": "Glue#XRL.World.Parts/LongBladesCore.cs:ChangeStance/9201@log", "h": "573d7e8ba0", "ko": "=a|이= 공격 자세로 전환했다."}
+{"k": "Glue#XRL.World.Parts/LongBladesCore.cs:ChangeStance/9202@log", "h": "930535a8e8", "ko": "=a|이= 방어 자세로 전환했다."}
+{"k": "Glue#XRL.World.Parts/LongBladesCore.cs:ChangeStance/9203@log", "h": "2093b1b861", "ko": "=a|이= 결투 자세로 전환했다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9201@desc", "h": "d80e0467a7", "ko": "전력망의 일부로, 지점 간에 전력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9202@desc", "h": "abd9dff319", "ko": "배선 덕분에 전력망의 일부로 작동하며 전력을 생산한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9203@desc", "h": "c5f7341538", "ko": "배선 덕분에 전력망의 일부로 작동하며 전력을 소비한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9204@desc", "h": "8243ce8ea0", "ko": "배선 덕분에 전력망의 일부로 작동하며 지점 간에 전력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9205@desc", "h": "161bd19303", "ko": "유압 계통의 일부로, 지점 간에 유압 동력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9206@desc", "h": "2674556b47", "ko": "배관 덕분에 유압 계통의 일부로 작동하며 유압 동력을 생산한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9207@desc", "h": "777db6a2d8", "ko": "배관 덕분에 유압 계통의 일부로 작동하며 유압 동력을 소비한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9208@desc", "h": "163b291bd4", "ko": "배관 덕분에 유압 계통의 일부로 작동하며 지점 간에 유압 동력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9209@desc", "h": "94dda42262", "ko": "기계식 동력 전달 계통의 일부로, 지점 간에 기계 동력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9210@desc", "h": "625886fcf5", "ko": "기계 장치 덕분에 기계식 동력 전달 계통의 일부로 작동하며 기계 동력을 생산한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9211@desc", "h": "a6a2a580dd", "ko": "기계 장치 덕분에 기계식 동력 전달 계통의 일부로 작동하며 기계 동력을 소비한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9212@desc", "h": "0f58cafb9a", "ko": "기계 장치 덕분에 기계식 동력 전달 계통의 일부로 작동하며 지점 간에 기계 동력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9213@desc", "h": "1613485b99", "ko": "생체 기계 동력 전달 계통의 일부로, 지점 간에 생체 기계 동력을 전달한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9214@desc", "h": "94f4099d76", "ko": "생체 기계 장치 덕분에 생체 기계 동력 전달 계통의 일부로 작동하며 생체 기계 동력을 생산한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9215@desc", "h": "0804d5df66", "ko": "생체 기계 장치 덕분에 생체 기계 동력 전달 계통의 일부로 작동하며 생체 기계 동력을 소비한다."}
+{"k": "Glue#XRL.World.Parts/IPowerTransmission.cs:GetBehaviorDescription/9216@desc", "h": "1f7ef29596", "ko": "생체 기계 장치 덕분에 생체 기계 동력 전달 계통의 일부로 작동하며 지점 간에 생체 기계 동력을 전달한다."}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualBegin.cs:HandleEvent/9201@label", "h": "cd4712868a", "ko": "[물의 의식 시작 · =liquid= =amount=드램]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualBuyItem.cs:HandleEvent/9201@label", "h": "da93d59c2a", "ko": "[평판 =rep=[points?, 기술 점수 {{C|=sp=}}:]]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualLearnSkill.cs:HandleEvent/9201@label", "h": "5d27723aa3", "ko": "[{{W|=skill=[withParent? (=parent=):]}} 배우기 · 평판 =rep=[points?, 기술 점수 {{C|=sp=}}:]]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualGainMutation.cs:HandleEvent/9201@label", "h": "1a897f1e7b", "ko": "[{{M|=mutation=}} 획득 · 평판 =rep=]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualSkillPoint.cs:HandleEvent/9201@label", "h": "641fee72be", "ko": "[{{W|기술 점수}} =points=점 획득 · 평판 =rep=]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualCookingRecipe.cs:HandleEvent/9201@label", "h": "7cfe83b57f", "ko": "[{{W|=recipe=}} 요리법 배우기 · 평판 =rep=]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualFungusColonize.cs:HandleEvent/9201@label", "h": "5cf6945023", "ko": "[=fungus=에 감염되기 · 평판 =rep=]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitual.cs:HandleEvent/9201@popup", "h": "2a7e647060", "ko": "\n\n{{C|-----}}\n{{y|=faction= 평판은 {{C|=rep=}}이다.\n=speaker=에게서 평판을 {{C|=more=}} 더 얻을 수 있다.}}"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualSellSecret.cs:SellEntry/9201@label", "h": "69cf6249d3", "ko": " {{K|-=faction=에게 알려 줌}}"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualBuySecret.cs:RevealEntry/9201@label", "h": "0e763581dc", "ko": " {{K|-=faction=에게서 들음}}"}
+{"k": "Glue#XRL.World.Conversations.Parts/RequireReputation.cs:HandleEvent/9201@label", "h": "cac6ca2594", "ko": "[=faction= 평판 · 사랑]"}
+{"k": "Glue#XRL.World.Conversations.Parts/RequireReputation.cs:HandleEvent/9202@label", "h": "0de35fed59", "ko": "[=faction= 평판 · 호감]"}
+{"k": "Glue#XRL.World.Conversations.Parts/RequireReputation.cs:HandleEvent/9203@label", "h": "77372d1ba5", "ko": "[=faction= 평판 · 무관심]"}
+{"k": "Glue#XRL.World.Conversations.Parts/RequireReputation.cs:HandleEvent/9204@label", "h": "02020d147d", "ko": "[=faction= 평판 · 반감]"}
+{"k": "Glue#XRL.World.Conversations.Parts/RequireReputation.cs:HandleEvent/9205@label", "h": "69a9642b53", "ko": "[=faction= 평판 · 증오]"}
+{"k": "Glue#XRL.World.Parts/HiredGuard.cs:HiredGuard/9201@name", "h": "c7cc68188e", "ko": "호위 용병"}
+{"k": "Glue#XRL.World.Parts/PsychicThrall.cs:PsychicThrall/9201@name", "h": "a7d8ecb631", "ko": "정신 지배를 받는 하수인"}
+{"k": "Glue#XRL.World.Parts/DomesticatedSlave.cs:DomesticatedSlave/9201@name", "h": "fed175e9e1", "ko": "길들인"}
+{"k": "Glue#XRL.World.AI.GoalHandlers/DustAnUrnGoal.cs:MoveToAndDustUrn/9201@log", "h": "03a680eef4", "ko": "=actor|이= =item=의 먼지를 털었다."}
+{"k": "Glue#XRL.World.AI.GoalHandlers/PaxKlanqMadness.cs:TakeAction/9201@log", "h": "f821863059", "ko": "=actor|이= =item|을= 옆으로 내던졌다."}
+{"k": "Glue#Qud.UI/NearbyItemsWindow.cs:UpdateGameContext/9201@label", "h": "ee7ac81ef4", "ko": "=weight= 파운드[pad? :]"}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualRandomMutation.cs:HandleEvent/9201@popup", "h": "24794fc8bf", "ko": "육체 변이를 얻을 수 없다."}
+{"k": "Glue#XRL.World.Conversations.Parts/WaterRitualRandomMutation.cs:HandleEvent/9202@popup", "h": "a6f4eaa4da", "ko": "정신 변이를 얻을 수 없다."}

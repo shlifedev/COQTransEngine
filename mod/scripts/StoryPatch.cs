@@ -39,9 +39,9 @@ public static class StoryPatch {
       Patch(h, typeof(NewGovernment), "Generate", post: nameof(PostNewGov));
       Patch(h, typeof(Worships), "PostProcessEvent", post: nameof(PostVillageSlug));
       Patch(h, typeof(Despises), "PostProcessEvent", post: nameof(PostVillageSlug));
-      Patch(h, typeof(RelicGenerator), "CheckInit", post: nameof(PostRelicInit));
-      // 한글 짧은 글자 수로 Ansify 색 강조 루프의 난수 횟수가 줄어들지 않게 막는다.
-      Patch(h, typeof(QudHistoryHelpers), "DoHighlighting", new[] { typeof(string), typeof(List<char>), typeof(SolidColor), typeof(char), typeof(int), typeof(int), typeof(int), typeof(int) }, pre: nameof(PreDoHighlighting));
+      Patch(h, typeof(RelicGenerator), nameof(RelicGenerator.Init), post: nameof(PostRelicInit));
+      PostRelicInit(); // 모드 초기화 순서에 따라 유물 표를 먼저 읽기도 한다.
+      Patch(h, typeof(RelicGenerator), nameof(RelicGenerator.TranslateAdjective), post: nameof(PostRelicAdjective));
       Patch(h, typeof(MarkovChain), "GenerateSeedFromWord", pre: nameof(PreMarkovSeed));
       Patch(h, typeof(MarkovChain), "GenerateTitle", post: nameof(PostMarkovTitle));
       Patch(h, typeof(MarkovBook), "PostprocessLoadedCorpus", pre: nameof(PreCorpus));
@@ -103,29 +103,24 @@ public static class StoryPatch {
     r.DisplayName = MinerName.Replace(r.DisplayName, m => m.Groups[1].Value + (m.Groups[2].Value == "miner" ? " 지뢰꾼 " : " 폭탄꾼 ") + __instance.Mark + "형");
   }
 
-  // 1. SultanDungeonArgs: 한국어 관청·길드홀·정체 명칭도 원작과 같은 던전 클러스터로 매핑한다.
-  static readonly Dictionary<string, string> KoClusters = new Dictionary<string, string> {
-    ["학문"] = "Scholarship", ["학자"] = "Scholarship", ["학술원"] = "Scholarship", ["학당"] = "Scholarship",
-    ["서기관"] = "Scholarship", ["필사실"] = "Scholarship", ["철학자"] = "Scholarship", ["대학"] = "Scholarship",
-    ["역사가"] = "Scholarship", ["과학자"] = "Scholarship", ["실험실"] = "Scholarship", ["연구실"] = "Scholarship",
-    ["땜장이"] = "Circuitry", ["전기공"] = "Circuitry", ["회로"] = "Circuitry",
-    ["여행"] = "Travel", ["탐험가"] = "Travel", ["유목민"] = "Travel",
-    ["무력"] = "Warrior", ["병사"] = "Warrior", ["전초 기지"] = "Warrior", ["병영"] = "Warrior", ["투기장"] = "Warrior", ["검투사"] = "Warrior",
-    ["별"] = "Stars", ["점성술사"] = "Stars", ["천문대"] = "Stars", ["천문학자"] = "Stars", ["별지기"] = "Stars", ["빛"] = "Stars",
-    ["유리"] = "Glass", ["창문장인"] = "Glass", ["유리공"] = "Glass",
-    ["보석"] = "Jewels", ["보석세공사"] = "Jewels", ["지질학자"] = "Jewels", ["발굴장"] = "Jewels", ["발굴지"] = "Jewels",
-    ["시간"] = "Time", ["소금"] = "Salt", ["요리사"] = "Salt", ["선술집"] = "Salt", ["주막"] = "Salt",
-    ["얼음"] = "Ice", ["겨울 은자"] = "Ice", ["암자"] = "Ice",
-    ["우연"] = "Chance", ["도박꾼"] = "Chance", ["도박장"] = "Chance",
-    ["도시국가"] = "City-States", ["자치국"] = "autarchy", ["공화국"] = "republic", ["왕국"] = "monarchy",
+  // 1. FoundGuild의 guildhall과 InitializeRegion의 governmentType을 원래 키로 복원한다.
+  // 판정은 원작에 맡긴다. outpost와 gambling den은 barracks와 gambling hall과 달리 테마가 없다.
+  // 세이브에 번역된 값이 남으므로 표시 언어와 무관하게 이 키를 읽는다.
+  static readonly Dictionary<string, string> DungeonKeys = new Dictionary<string, string> {
+    ["공방"] = "workshop", ["학술원"] = "academy", ["필사실"] = "scriptorium", ["대학"] = "college",
+    ["실험실"] = "laboratory", ["선술집"] = "tavern", ["발굴장"] = "dig site", ["천문대"] = "observatory",
+    ["기도 유르트"] = "prayer yurt", ["암자"] = "hermitage", ["전초 기지"] = "outpost", ["투기장"] = "arena",
+    ["도박장"] = "gambling den", ["유르트"] = "yurt",
+    ["도시국가"] = "city-state", ["자치국"] = "autarchy", ["공화국"] = "republic", ["왕국"] = "monarchy",
     ["귀족국"] = "aristocracy", ["과두국"] = "oligarchy", ["민주국"] = "democracy", ["신정국"] = "theocracy",
-    ["관구"] = "Precincts", ["속주"] = "Provinces", ["구역"] = "Districts", ["지구"] = "Quarters"
+    ["관구"] = "precinct", ["속주"] = "province", ["구역"] = "district", ["지구"] = "quarter",
+    // orgPrincipleStash도 UpdateFromEntity가 읽는다. @organizingPrincipleType 자체는 영어 ID다.
+    ["술탄"] = "sultans", ["허무"] = "nothing", ["유리"] = "glass", ["보석"] = "jewel", ["회로"] = "circuit"
   };
-  static bool PreDungeonArg(string input, ref string __result) {
-    if (IsKo && input != null && KoClusters.TryGetValue(input, out var mapped)) { __result = mapped; return false; }
-    return true;
+  static void PreDungeonArg(ref string input) {
+    if (input != null && DungeonKeys.TryGetValue(input, out var key) && !SultanDungeonArgs.sultanArgumentClusters.ContainsKey(input))
+      input = key;
   }
-  static void PreDoHighlighting(ref string text) { if (IsKo) text = null; }
 
   // 2. SultanShrine: "Resheph"를 번역해도 성소 평판·권능·조각상이 원작과 같게 유지한다.
   static void PreReshephStatue(ref string SultanName) {
@@ -193,7 +188,7 @@ public static class StoryPatch {
       village.MutateListPropertyAtCurrentYear("Gospels", fix);
   }
 
-  // 7. RelicGenerator: Relics.ko.xml 반영 전에도 한국어 유물 종류가 매핑되게 보강한다.
+  // 7. 이전 세이브의 itemType은 언어 변경 후에도 한국어다. XML이 지정한 매핑을 우선한다.
   static readonly Dictionary<string, string> KoRelicMap = new Dictionary<string, string> {
     ["도끼"] = "Axe", ["단검"] = "ShortBlade", ["비수"] = "ShortBlade", ["검"] = "LongBlade",
     ["망치"] = "Cudgel", ["메이스"] = "Cudgel", ["철퇴"] = "Cudgel", ["곤봉"] = "Cudgel", ["투구"] = "Head", ["철모"] = "Head",
@@ -204,7 +199,7 @@ public static class StoryPatch {
     ["소총"] = "Rifle", ["장총"] = "Rifle", ["권총"] = "Pistol", ["총"] = "Pistol", ["단총"] = "Pistol",
     ["논문"] = "Book", ["연대기"] = "Book", ["철학"] = "Book", ["철학서"] = "Book", ["가설"] = "Book", ["가설서"] = "Book",
     ["기록"] = "Book", ["기록서"] = "Book", ["별점"] = "Book", ["점성술서"] = "Book", ["우화"] = "Book", ["우화집"] = "Book",
-    ["겨울의 진실"] = "Book",
+    ["겨울의 진실"] = "Book", ["겨울의 진리"] = "Book",
     ["끼니"] = "Food", ["잔칫상"] = "Food", ["만찬"] = "Food", ["방패"] = "Shield",
     ["해골"] = "Curio", ["두개골"] = "Curio", ["동전"] = "Curio",
     ["1면체 주사위"] = "Curio", ["2면체 주사위"] = "Curio", ["3면체 주사위"] = "Curio", ["4면체 주사위"] = "Curio",
@@ -212,9 +207,46 @@ public static class StoryPatch {
     ["9면체 주사위"] = "Curio", ["10면체 주사위"] = "Curio", ["12면체 주사위"] = "Curio", ["20면체 주사위"] = "Curio"
   };
   static void PostRelicInit() {
-    if (!IsKo) return;
+    var map = RelicGenerator.TypeMap;
+    if (map == null) return;
     foreach (var kv in KoRelicMap)
-      if (!RelicGenerator.TypeMap.ContainsKey(kv.Key)) RelicGenerator.TypeMap[kv.Key] = kv.Value;
+      if (!map.ContainsKey(kv.Key)) map[kv.Key] = kv.Value;
+  }
+
+  // descriptionAdj도 저장된다. 현재 언어 표가 모르는 옛 표현만 보완하고 저장 필드는 건드리지 않는다.
+  // shining, radiant는 jewels와 stars에 겹쳐 원작이 먼저 찾는 jewels로 판정한다.
+  static readonly Dictionary<string, string> SavedAdjectives = BuildSavedAdjectives();
+  static Dictionary<string, string> BuildSavedAdjectives() {
+    var map = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+    void Add(string element, params string[] words) {
+      foreach (var word in words) map.Add(word, element);
+    }
+    Add("glass", "유약 바른", "색 입힌", "맑은", "무지갯빛",
+        "glazed", "stained", "clear", "prismatic");
+    Add("jewels", "보석 박힌", "반짝이는", "눈부신", "윤기 흐르는", "투명하게 빛나는", "번쩍이는",
+        "shining", "radiant", "jeweled", "lustrous", "lucent", "glittering", "빛나는", "찬란한");
+    Add("stars", "은은히 빛나는", "어슴푸레 빛나는", "하얗게 달아오른",
+        "luminous", "gleaming", "white-hot");
+    Add("time", "끝없이 이어지는", "가없는", "되풀이되는", "박자 맞춘", "궤도를 도는",
+        "perpetual", "boundless", "periodic", "rhythmic", "orbital");
+    Add("salt", "짭짤한", "소금 결정 맺힌", "바싹 마른", "briny", "salt-spangled", "desiccated");
+    Add("ice", "혹한의", "서리 낀", "얼음장 같은", "얼어붙은", "빙하의", "겨울의",
+        "frigid", "frosty", "icy", "freezing", "glacial", "wintry");
+    Add("scholarship", "철학적인", "빈틈없는", "캐묻기 좋아하는", "philosophical", "shrewd", "inquisitive");
+    Add("might", "힘센", "거대한", "군림하는", "막강한", "호령하는",
+        "mighty", "colossal", "dominant", "potent", "commanding");
+    Add("chance", "운 좋은", "무작위의", "제멋대로인", "숙명의", "뜻밖의", "부적 지닌", "몰래 추를 넣은", "재수 없는", "복 받은",
+        "lucky", "random", "arbitrary", "fateful", "fortuitous", "charmed", "weighted", "cursed", "blessed");
+    Add("circuitry", "아날로그", "디지털", "논리적인", "볼타의", "전산화된", "전기", "배선된", "구리 도금한", "코일 감긴",
+        "analog", "digital", "logical", "voltaic", "computerized", "electric", "wired", "copper-plated", "coiled");
+    Add("travel", "이국의", "낯선", "기이한 땅의", "세월에 닳은", "세상 물정에 밝은", "길 떠난", "떠도는", "다른 세상의",
+        "foreign", "unfamiliar", "strange", "timeworn", "worldly", "traveling", "wandering", "otherworldly");
+    return map;
+  }
+  static void PostRelicAdjective(string Input, ref string __result) {
+    if (__result != null || string.IsNullOrEmpty(Input)) return;
+    if ((IsKo || (Input[0] >= '가' && Input[0] <= '힣')) && SavedAdjectives.TryGetValue(Input, out var element))
+      __result = element;
   }
 
   // 8. 마르코프 시드 무한 루프 방지 및 한국어 책 제목·비밀 정리.
@@ -225,6 +257,7 @@ public static class StoryPatch {
     ["have"] = "우리는", ["say"] = "우리는", ["go"] = "우리는", ["take"] = "우리는"
   };
   static bool PreMarkovSeed(MarkovChainData Data, string word, ref string __result) {
+    if (!IsKo) return true;
     if (Data?.Chain == null || Data.Chain.Count == 0) { __result = ""; return false; }
     string[] keys = Data.Chain.Keys.ToArray();
     int n = keys.Length;
@@ -232,7 +265,7 @@ public static class StoryPatch {
     if (word == "0") { __result = keys[start]; return false; }
     string w = word ?? "";
     if (TryFindSeed(keys, n, start, w, out __result)) return false;
-    if (IsKo && EnToKoSeed.TryGetValue(w, out var ko) && TryFindSeed(keys, n, start, ko, out __result)) return false;
+    if (EnToKoSeed.TryGetValue(w, out var ko) && TryFindSeed(keys, n, start, ko, out __result)) return false;
     // 시드가 말뭉치에 없어도 절대 멈추지 않고 시작 지점의 여는 키로 빠져나온다.
     __result = keys[start];
     return false;
@@ -277,6 +310,7 @@ public static class StoryPatch {
     return w;
   }
   static void PostMarkovTitle(ref string __result) {
+    if (BookTitleOrder.readingOriginal) return;
     if (!IsKo || string.IsNullOrEmpty(__result)) return;
     string s = Regex.Replace(__result, @"[""'‘’“”\(\)\[\]\{\}.,;:!?…]", "").Trim();
     s = Regex.Replace(s, @"\s+", " ");
@@ -321,14 +355,17 @@ public static class StoryPatch {
   }
 
   static bool PreCorpus(MarkovChainData Corpus) {
+    if (BookTitleOrder.readingOriginal) return true;
     if (!IsKo || The.Game == null) return true;
     var sultans = new string[6];
     for (int i = 0; i < 5; i++) {
       string tok = "*Sultan" + (i + 1) + "Name*";
-      sultans[i] = The.Game.GetStringGameState(tok);
+      // MarkovChain.GenerateSentence는 시작 키를 ASCII 공백으로 나눈다.
+      // "다힘 I의 시대"에서 왕의 이름 전체가 한 토큰으로 남아야 한다. 세이브의 이름은 보존한다.
+      sultans[i] = (The.Game.GetStringGameState(tok) ?? "").Replace(' ', '\u00a0');
       Corpus.Replace(tok, sultans[i]);
     }
-    sultans[5] = Strings._S("Last Sultan Name", "Resheph");
+    sultans[5] = Strings._S("Last Sultan Name", "Resheph").Replace(' ', '\u00a0');
     Corpus.Replace("*sultan*", sultans);
 
     if (The.Game.IntGameState.TryGetValue("RuinofHouseIsner_xCoordinate", out int ix) &&

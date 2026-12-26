@@ -16,6 +16,7 @@ public class Harness : MonoBehaviour {
   static XRL.CharacterBuilds.EmbarkBuilder B() => XRL.CharacterBuilds.EmbarkBuilder.gameObject.GetComponent<XRL.CharacterBuilds.EmbarkBuilder>();
   string Run(string line) { int sp = line.IndexOf(' '); string op = sp < 0 ? line : line.Substring(0, sp), arg = sp < 0 ? "" : line.Substring(sp + 1);
     switch (op) { case "": return "";
+      case "audio": return !XRL.UI.Options.Sound && !XRL.UI.Options.Music && !XRL.UI.Options.Ambient && AudioListener.pause && AudioListener.volume == 0 && SoundManager.MasterVolume == 0 && XRL.UI.Options.MasterVolume == 0 ? "silent" : "ERR audio";
       case "view": return GameManager.Instance.CurrentGameView + " player=" + (XRLCore.Core?.Game?.Player?.Body != null) + " lang=" + LanguageLoader.ActiveLanguage;
       case "mode": B().GetModule<XRL.CharacterBuilds.Qud.QudGamemodeModule>().SelectMode(arg); return "ok";
       case "type": B().GetModule<XRL.CharacterBuilds.Qud.QudChartypeModule>().selectType(arg); return "ok";
@@ -35,7 +36,14 @@ public class Harness : MonoBehaviour {
       case "notes": Game(line, () => { var sb = new StringBuilder(); foreach (var n in Qud.API.JournalAPI.GetAllNotes()) { sb.Append(n.GetType().Name + "\t" + n.GetDisplayText().Replace("\n", "\\n") + "\n"); } File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return "ok"; }); return "queued";
       case "history": Game(line, () => { var sb = new StringBuilder(); foreach (var e in The.Game.sultanHistory.events) { if (e.eventProperties != null) foreach (var p in e.eventProperties) sb.Append(e.GetType().Name + "\t" + p.Key + "\t" + (p.Value ?? "").Replace("\n", "\\n") + "\n"); } File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return sb.Length + ""; }); return "queued";
       case "fight": Game(line, () => { var c = The.Player.CurrentCell.GetLocalAdjacentCells().First(x => x.IsEmpty()); var e = c.AddObject(arg == "" ? "Snapjaw" : arg); for (int i = 0; i < 6 && GO.Validate(e) && e.hitpoints > 0; i++) { XRL.World.Parts.Combat.PerformMeleeAttack(The.Player, e); if (GO.Validate(e) && e.hitpoints > 0) XRL.World.Parts.Combat.PerformMeleeAttack(e, The.Player); } return "ok"; }); return "queued";
-      case "desc": Game(line, () => { var sb = new StringBuilder(); foreach (var bp in arg.Split(',')) { var o = GO.Create(bp); sb.Append("== " + bp + "\n이름: " + o.DisplayName + "\n짧은 이름: " + o.ShortDisplayName + "\nthe: " + o.the + o.ShortDisplayName + "\n설명: " + XRL.UI.Look.GenerateTooltipInformation(o).LongDescription + "\n"); o.Obliterate(); } File.WriteAllText(Path.Combine(Dir, "desc.txt"), sb.ToString()); return "ok"; }); return "queued";
+      case "desc": Game(line, () => { var sb = new StringBuilder(); foreach (var bp in arg.Split(',')) { var o = GO.Create(bp);
+          // 골렘은 원작의 생성 단계에서 별도의 문자열 치환을 거친다.
+          if (bp == "Tortoise Golem" || bp == "Mechanical Golem") {
+            o.SetStringProperty("BodyBlueprint", "Snapjaw");
+            o.SetStringProperty("CatalystLiquid", "water");
+            XRL.World.Quests.GolemQuest.GolemQuestSelection.ProcessDescription(o);
+          }
+          sb.Append("== " + bp + "\n이름: " + o.DisplayName + "\n짧은 이름: " + o.ShortDisplayName + "\nthe: " + o.the + o.ShortDisplayName + "\n설명: " + XRL.UI.Look.GenerateTooltipInformation(o).LongDescription + "\n"); o.RemovePart<XRL.World.Parts.Reconstitution>(); o.Obliterate(); } File.WriteAllText(Path.Combine(Dir, "desc.txt"), sb.ToString()); return "ok"; }); return "queued";
       case "didx": Game(line, () => { var o = The.Player.CurrentCell.GetLocalAdjacentCells().First(x => x.IsEmpty()).AddObject("Snapjaw"); The.Player.Physics.DidX("dig", "a passage down", null, null, null, The.Player); o.Physics.DidX("chirp"); o.Physics.DidXToY("toss", The.Player, "aside"); The.Player.Physics.DidXToY("dust", o); o.Obliterate(); return "ok"; }); return "queued";
       case "glue": { int i = arg.IndexOf('¦'); if (i < 1) return "glue 문¦영어문장";
         var method = HarmonyLib.AccessTools.TypeByName("CavesOfKod.Glue")?.GetMethod("Translate");
@@ -47,6 +55,27 @@ public class Harness : MonoBehaviour {
           foreach (var end in new[] { "Marooned", "Covenant", "Accede", "Launch", "Return" }) { The.Game.SetStringGameState("EndType", end); if (Qud.API.JournalAPI.NotesByID.TryGetValue("CodaSultanEndEvent", out var old)) { Qud.API.JournalAPI.NotesByID.Remove("CodaSultanEndEvent"); Qud.API.JournalAPI.SultanNotes.Remove((Qud.API.JournalSultanNote)old); } var v = new XRL.World.ZoneBuilders.VillageCoda { villageName = "조파", region = "Saltmarsh" }; var o = GO.Create("Snapjaw"); v.SetStatueDescription(o); sb.Append(end + "\t" + o.GetPart<XRL.World.Parts.Description>().Short.Replace("\n", "/") + "\n"); o.Obliterate(); }
           foreach (var b in new[] { "Miner Mk I", "Miner Mk II", "Miner Mk III" }) for (int k = 0; k < 4; k++) { var o = GO.Create(b); o.GetPart<XRL.World.Parts.Miner>().SetupMinerConfiguration(); sb.Append(b + "\t" + o.DisplayName + "\n"); if (k == 3) { var q = GO.Create(b); var mp = q.GetPart<XRL.World.Parts.Miner>(); mp.MineTimer = "5"; mp.MineType = null; mp.SetupMinerConfiguration(); sb.Append(b + "\t" + q.DisplayName + "\n"); } }
           File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return "ok"; }); return "queued";
+      case "logsample": Game(line, Gameplay.InsertHistory); return "queued";
+      case "logsearch": {
+        var screen = Resources.FindObjectsOfTypeAll<Qud.UI.MessageLogStatusScreen>().First(x => x.isActiveAndEnabled);
+        screen.OnSearchTextChange(arg);
+        var lines = screen.controller.choices.OfType<Qud.UI.MessageLogLineData>().Where(x => x.sortText.Contains(arg));
+        return lines.Any() ? lines.First().text : "ERR search";
+      }
+      case "options": return XRL.UI.Options.FullscreenResolution + "/" + XRL.UI.Options.GetOption("OptionAutosaveInterval") + "/" + XRL.UI.Options.GetOption("OptionAutoexploreRate");
+      case "compat": return Gameplay.Compatibility();
+      case "choicetag": {
+        var choice = new XRL.World.Conversations.Choice();
+        choice.AddPart(new XRL.World.Conversations.Parts.Tag { Text = arg });
+        return choice.GetTag();
+      }
+      case "companiontitles": {
+        var e = new XRL.World.GetDisplayNameEvent();
+        e.AddTitle("hired guard");
+        e.AddTitle("psychic thrall");
+        return string.Join("/", e.DB.Titles);
+      }
+      case "gameplay": Game(line, () => Gameplay.Dump(Path.Combine(Dir, "gameplay.tsv"), arg == "late")); return "queued";
       case "rules": return Rules.Dump(Path.Combine(Dir, arg));
       case "quest": { int xp=0,opt=0,steps=0,giver=0; foreach (var q in QuestLoader.Loader.QuestsByID.Values) { if (q.QuestGiverName != null) giver++; foreach (var st in q.StepsByID.Values) { steps++; xp += st.XP; if (st.Optional) opt++; } } return $"퀘스트 {QuestLoader.Loader.QuestsByID.Count} 단계 {steps} 경험치 합 {xp} 선택 단계 {opt} 의뢰인 {giver}"; }
       case "t": { var a = arg.Split('¦'); var o = GO.Create("Snapjaw"); return Strings._T(a.Length > 1 ? a[0] : null, a[a.Length - 1]).SetSubject(The.Player).SetObject(o).ToString(); }

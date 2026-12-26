@@ -7,7 +7,7 @@
   text.py todo 파일이름 [개수]   아직 번역이 없는 줄을 jsonl 로 뽑는다
 장부 한 줄: {"k": 파일#경로@속성, "h": 영어 원문의 지문, "ko": 번역}. 영어 원문은 장부에 싣지 않고 각자 가진 게임 파일에서 읽어 지문으로 맞춘다.
 게임이 바뀌어 원문이 달라지면 지문이 어긋나서 그 줄은 자동으로 "안 됨"이 된다."""
-import sys, re, json, hashlib, glob, os, collections, copy, xml.etree.ElementTree as ET
+import sys, re, json, hashlib, glob, os, collections, shutil, tempfile, xml.etree.ElementTree as ET
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BASE = R + '/reference/base/'; EX = BASE + 'ExampleLanguage/'; LED = R + '/text/ko/'; OUT = R + '/mod/languages/ko/'
 OLD = os.path.join(os.path.dirname(R), 'qud-ko/tm/'); IDS = ('ID', 'Name', 'Context', 'Command', 'Type', 'Key', 'Title')
 norm = lambda s: re.sub(r'\s+', ' ', s).strip()
@@ -69,7 +69,7 @@ def extra(stem):
     keep(root); return root
 def strings_extra():
     """게임 코드가 찾는데 개발사 예시 표에는 없는 문장(text/extra-strings.jsonl)"""
-    root = ET.Element('strings')
+    root = ET.Element('strings', Encoding='utf-8')
     for r in map(json.loads, open(R + '/text/extra-strings.jsonl', encoding='utf-8')): e = ET.SubElement(root, 'string', **({'Context': r['context']} if r['context'] else {}), ID=r['id']); e.text = '▶' + r['id']
     return root
 def files():
@@ -86,7 +86,14 @@ def source():
         _SRC.update(((r['k'], mark(r['en'])), r['en']) for r in glue_rows())
     return _SRC
 def ledger():
-    S = source(); return {(o['k'], S.get((o['k'], o['h']), '#' + o['h'])): o['ko'] for f in sorted(glob.glob(LED + '*.jsonl')) for o in map(json.loads, open(f, encoding='utf-8'))}
+    S = source(); rows = {}
+    for f in sorted(glob.glob(LED + '*.jsonl')):
+        with open(f, encoding='utf-8') as src:
+            for number, o in enumerate(map(json.loads, src), 1):
+                key = o['k'], S.get((o['k'], o['h']), '#' + o['h'])
+                if key in rows: raise ValueError(f"{f}:{number} 장부 키와 지문 중복 {o['k']}")
+                rows[key] = o['ko']
+    return rows
 def save(rows):
     os.makedirs(LED, exist_ok=True); by = collections.defaultdict(list)
     for (k, en), ko in rows.items(): by[k.split('#')[0]].append({'k': k, 'h': en[1:] if lost(en) else mark(en), 'ko': ko})
@@ -109,7 +116,7 @@ def glue_problems(en, ko):
     if used - names: r.append('원문에 없는 칸 ' + ' '.join(sorted(used - names)) + ' (쓸 수 있는 칸: ' + ' '.join(sorted(names)) + ')')
     lost = [m[0] or m[2] for m in GSLOT.findall(en) if (m[1] == '#' or m[2]) and (m[0] or m[2]) not in used]
     if lost: r.append('숫자나 가지 칸이 빠짐 ' + ' '.join(lost))
-    if re.search(r"=v:|'s=|#=|=\[", ko): r.append('영어 쪽 표시(=v:=, \'s, #, [ ])가 남음')
+    if re.search(r"=v:|'s=|#=|=\[\w+\]=", ko): r.append('영어 쪽 표시(=v:=, \'s, #, [ ])가 남음')
     if '.if:' in ko: r.append('=이름.if:..= 대신 [이름?있을 때:없을 때] 를 쓴다')
     if re.search(r'\[\w+\?(?![^\[\]:]*:[^\[\]]*\])', ko): r.append('[이름?A:B] 꼴이 깨짐')
     if ko.count('{{') - ko.count('}}') != en.count('{{') - en.count('}}'): r.append('색 괄호 짝')
@@ -122,12 +129,32 @@ def problems(en, ko, k=''):
     r = []; a, b = collections.Counter(V.findall(en)), collections.Counter(map(base_var, V.findall(ko)))
     name = lambda v: v[1:].split('|')[0].rstrip('='); root = {re.split(r'[.:]', name(v))[0].lower() for v in a}
     x = [v for v in b if v not in a and not v.startswith(('=ifplayerplural', '=spice')) and '.if' not in v and re.split(r'[.:]', name(v))[0].lower() not in root]
-    if any(re.search(r'\.(does|verb)\b|^=verb:|\.(are|is|have)\b', v, re.I) for v in b): r.append('영어 동사 치환자')
+    # 원작은 pet.is를 평가하며 성별을 처음 결정하기도 한다. 같은 치환자를 평가만 하는 경우는 허용한다.
+    if any(re.search(r'\.(does|verb)\b|^=verb:|\.(are|is|have)\b', v, re.I)
+           and not (v.endswith('|버림=') and v[:-4] + '=' in a) for v in b):
+        r.append('영어 동사 치환자')
+    if k.startswith(('HiddenObjects#object[Mechanical Golem]/', 'Creatures#object[BaseVehicleGolem]/')):
+        if any(v.startswith(('=body.', '=atzmus.', '=armament.', '=hamsa', '=catalyst')) and '|' in v for v in V.findall(ko)):
+            r.append('골렘 직접 치환자에 후처리기 사용')
+    if k.startswith('DamageTypes#') and '/deathMessageWithOrigin@' in k:
+        # a.damage.source 전체가 치환자 이름이다. 관사처럼 a.를 지우면 사망 화면에 원문 토큰이 남는다.
+        if sum('responsible.a.damage.source' in v for v in a) != sum('responsible.a.damage.source' in v for v in b):
+            r.append('피해 출처 치환자 불일치')
     if x: r.append('원문에 없는 치환자 ' + ' '.join(x[:3]))
     if ko.count('{{') - ko.count('}}') != en.count('{{') - en.count('}}'): r.append('색 괄호 짝')
     if re.search(r'은\(는\)|이\(가\)|을\(를\)|과\(와\)|\(으\)로|\(이\)', ko): r.append('조사 표기 남음')
     if '▶' in ko: r.append('▶')
     if en.count('~') != ko.count('~') and '~' in en: r.append('~ 갈래 수')
+    # 예시 표에서 번역 표시가 붙었어도 게임은 이 값으로 비교·조회하거나 단축키를 만든다.
+    if en != ko and (k.startswith('Strings#GetJumpingBehaviorEvent - Default AbilityName|')
+                     or re.search(r'/part\[ArmsOnEquip\]@(?:BaseArm|BaseHand|BaseHands|Category)$', k)
+                     or k.endswith('/part[Interactable]@Action')
+                     or k.startswith('InventoryActions#') and k.endswith('/key@#')):
+        r.append(f'게임이 쓰는 원문 값 유지 필요 ({en!r})')
+    if '/tag[staticFaction' in k and en.split(',', 2)[:2] != ko.split(',', 2)[:2]:
+        r.append('세력 ID 또는 관계 변경')
+    if '/tag[QuestableVerb]' in k and en.count(',') != ko.count(','):
+        r.append('퀘스트 동사와 이벤트 수 불일치')
     return r
 
 def move():
@@ -145,17 +172,41 @@ def move():
             t = k.split('#', 1)[1]; c = exact[norm(en)]; how = '같은 자리' if t in c else '같은 문장 하나' if len(bytext[norm(en)]) == 1 else '여럿 중 많이 쓴 것'
             v = josa(c.get(t) or bytext[norm(en)].most_common(1)[0][0])
             v = re.match(r'\s*', en)[0] + v.strip() + re.search(r'\s*$', en)[0] if en.strip() else en
-            p = problems(en, v)
+            p = problems(en, v, k)
             if p: bad.append((k, en, v, p)); n['걸러냄'] += 1; continue
             led[k, en] = v; n[how] += 1
     save(led); print(dict(n)); json.dump(bad, open(R + '/text/move-rejected.json', 'w'), ensure_ascii=False, indent=1)
     print(collections.Counter(p.split(' ')[0] + p.split(' ')[1] if ' ' in p else p for b in bad for p in b[3]).most_common(8))
 
-def build():
-    led = ledger(); used = 0
-    for f in glob.glob(OUT + '*.ko.xml'):
-        if open(f, encoding='utf-8').read(200).find('장부에서 만든 파일') > 0: os.remove(f)
+def option_keys(values):
+    return [pair.split('|', 1)[0] for pair in values.split(',')]
+
+def validate_options(root, raw):
+    for o in root.iter('option'):
+        if o.get('Values') is None: continue
+        name = o.get('ID')
+        if not raw.get(name) or option_keys(o.get('Values')) != option_keys(raw[name]):
+            raise ValueError(f"설정 저장값 또는 순서 변경 {name} (원작 {raw.get(name)!r})")
+
+def validate_names(root):
+    # NameStyles merges duplicate template names, removing a draw when two titles translate identically.
+    for style in root.iter('namestyle'):
+        for group in ('prefixes', 'infixes', 'postfixes', 'templates', 'templatevars/templatevar'):
+            for node in style.findall(group):
+                values = [child.get('Name') for child in node]
+                if len(set(values)) != len(values):
+                    raise ValueError(f"이름 후보가 겹칩니다. {style.get('Name')} {group}")
+
+def documents(led):
+    """검사와 빌드가 같은 결과를 보도록 메모리에서 완성한 XML을 한 파일씩 넘긴다."""
+    used = 0
+    required = {'Quests', 'Items', 'HiddenObjects', 'Options', 'InventoryActions', 'Strings', 'Bodies'}
     for stem, root in files():
+        if stem == 'Options':
+            raw = {o.get('ID'): o.get('Values') for o in ET.parse(BASE + 'Options.xml').iter('option')}
+            for o in root.iter('option'):
+                if o.get('Values') and option_keys(o.get('Values')) != option_keys(raw.get(o.get('ID')) or ''):
+                    print(f"경고 {o.get('ID')} 예시 표와 원작의 저장값이 달라 Options.xml 기준으로 검사해요.", file=sys.stderr)
         miss = set(); hit = 0; blocks = []; words = {}
         for k, e, a, en in list(slots(root, stem)):
             v = led.get((k, en)); hit += v is not None; used += v is not None; v = en if v is None else v
@@ -175,17 +226,68 @@ def build():
             for c in [c for c in root if c in miss]: root.remove(c)
         if stem == 'Quests': quest_rules(root)
         if stem.endswith('Factions'): faction_rules(root, stem)
+        if stem == 'Options': validate_options(root, raw)
+        if stem == 'Naming': validate_names(root)
+        if stem == 'InventoryActions':
+            keys = {e.get('Name'): e.findtext('key') for e in ET.parse(BASE + 'InventoryActions.xml').iter('inventoryaction')}
+            for e in root.iter('inventoryAction'):
+                if keys[e.get('Name')] != e.findtext('key'):
+                    raise ValueError(f"원작 단축키 변경 {e.get('Name')}")
+        if stem == 'Items':
+            types = {e.get('Type') for e in ET.parse(BASE + 'Bodies.xml').iter() if e.tag in ('bodyparttype', 'bodyparttypevariant')}
+            for part in root.iter('part'):
+                if part.get('Name') != 'ArmsOnEquip': continue
+                for attr in ('BaseArm', 'BaseHand', 'BaseHands'):
+                    if part.get(attr) and part.get(attr) not in types:
+                        raise ValueError(f"존재하지 않는 신체 부위 ArmsOnEquip.{attr}={part.get(attr)!r}")
         if not hit: continue
+        required.discard(stem)
         root.set('Lang', 'ko'); ET.indent(root, ' ') if root.tag == 'strings' else None
-        open(f'{OUT}{stem}.ko.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="utf-8"?>\n<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->\n' + ET.tostring(root, encoding='unicode') + '\n')
-    print('모드에 넣은 번역', used); glue(led)
+        yield stem, root
+    if required: raise ValueError('필수 번역표 누락 ' + ', '.join(sorted(required)))
+    print('모드에 넣은 번역', used)
+    yield 'Glue', glue(led)
+
+def build():
+    """원작과 장부를 검사한 뒤 기존 폴더 옆에서 생성한다. 실패하면 기존 파일을 유지한다."""
+    target = os.path.normpath(OUT)
+    backup = target + '.previous'
+    if os.path.lexists(backup):
+        raise RuntimeError(f'이전 빌드 백업이 남아 있어요. 확인해 주세요. {backup}')
+    completed = dict(checked_documents())
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(target), prefix='.ko-') as temp:
+        stage = os.path.join(temp, 'ko')
+        if os.path.isdir(target):
+            shutil.copytree(target, stage)
+        else:
+            os.mkdir(stage)
+        for path in glob.glob(os.path.join(stage, '*.ko.xml')):
+            with open(path, encoding='utf-8') as f: generated = '장부에서 만든 파일' in f.read(200)
+            if generated: os.remove(path)
+        for stem, xml in completed.items():
+            with open(os.path.join(stage, stem + '.ko.xml'), 'w', encoding='utf-8') as f: f.write(xml)
+        existed = os.path.isdir(target)
+        if existed: os.replace(target, backup)
+        try:
+            os.replace(stage, target)
+        except BaseException:
+            if existed: os.replace(backup, target)
+            raise
+        if existed: shutil.rmtree(backup)
+
 def glue_rows(): return [json.loads(l) for f in ('hand', 'hand2', 'found') for l in open(f'{R}/text/glue/{f}.jsonl', encoding='utf-8')]
 NARROW = re.compile(r'Achievement\.cs|EnergyStorage\.cs') # 업적 이름(He, Then)과 충전 상태(Full, Dark)의 한 낱말은 다른 화면의 같은 낱말을 바꾸지 않게 자기 문에서만 쓴다
 def glue(led):
     """코드에 박힌 영어(docs/glue.md). 고정 글자가 많은 줄부터 적어 자세한 문장이 먼저 맞게 하고, 같은 영어는 문이 달라도 번역을 같이 쓴다."""
-    rows = glue_rows(); by = {}; wide = {(r['at'], r['en']) for r in map(json.loads, open(R + '/text/glue/broad.jsonl', encoding='utf-8'))}
+    rows = glue_rows()
+    ambiguous = [r['k'] for r in rows if re.search(r'=\w+==\w+=', r['en'])]
+    if ambiguous:
+        raise ValueError(f'경계가 없는 연속 자유 칸 {len(ambiguous)}건. 예시 {ambiguous[0]}')
+    by = {}
+    with open(R + '/text/glue/broad.jsonl', encoding='utf-8') as stream:
+        wide = {(r['at'], r['en']) for r in map(json.loads, stream)}
     for (k, en), ko in led.items():
-        if k.startswith('Glue#'): by.setdefault(en, ko)
+        if k.startswith('Glue#') and not lost(en): by.setdefault(en, ko)
     root = ET.Element('kodglue', Lang='ko', Encoding='utf-8'); fixed = lambda en: len(re.sub(r'=[^=\s]+=|\[[^\[\]]*:\w+\]|\{\{[^|{}]*\||\}\}', '', en))
     for r in sorted(rows, key=lambda r: (-fixed(r['en']), r['k'])):
         v = led.get((r['k'], r['en']), by.get(r['en']))
@@ -195,6 +297,7 @@ def glue(led):
     # 이름만 따로 떠 있는 낱말(화면 제목, 능력치, 기술, 변이, 신체 부위, 도움말 제목)은 이미 있는 번역을 가져다 쓴다
     word = {}
     for (k, en), ko in led.items():
+        if lost(en): continue
         if re.match(r'(Skills|Mutations)#.*@DisplayName(~\d+)?$|Bodies#.*@Description$|Manual#topic@DisplayName|Statistics#statistic\[\w+\]/displayTitle@#', k) and re.search('[A-Za-z]{2}', en) and ko:
             word.setdefault(en, ko)
             if k.startswith('Manual#'): word.setdefault(en.upper(), ko)
@@ -203,10 +306,11 @@ def glue(led):
     for en, ko in word.items():
         if ('label', en) not in have: ET.SubElement(root, 't', at='label', en=en, ko=ko)
     for (k, en), ko in led.items(): # 신체 부위 이름("left hand"의 hand). 뜻이 여럿인 낱말(back, side)이라 부위 이름에만 쓴다
-        if re.match(r'Bodies#.*@Description$', k) and ko: ET.SubElement(root, 't', at='part', en=en.lower(), ko=ko)
+        if not lost(en) and re.match(r'Bodies#.*@Description$', k) and ko: ET.SubElement(root, 't', at='part', en=en.lower(), ko=ko)
     print('화면 낱말', len(root) - n0)
-    ET.indent(root, ' '); open(OUT + 'Glue.ko.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="utf-8"?>\n<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->\n' + ET.tostring(root, encoding='unicode') + '\n')
+    ET.indent(root, ' ')
     print('코드에 박힌 영어', len(root), '/', len(rows))
+    return root
 def faction_rules(root, stem):
     """세력을 합칠 때 Parent(상위 세력)를 기본값 없이 다시 읽어 지워 버린다. 다시 적으면 평판까지 상위 세력 값으로 덮이므로 원작 평판도 같이 적는다.
     ChiliadFactions.xml 에도 나오는 세력은 원작에서도 Parent 가 지워진 상태라 그대로 둔다."""
@@ -219,12 +323,19 @@ def faction_rules(root, stem):
 def quest_rules(root):
     """개발사 표에는 경험치, 선택 단계 같은 규칙 값이 빠져 있는데 불러올 때 단계를 새로 만들기 때문에 원작 값을 같이 적는다."""
     key = lambda e: e.get('ID') or e.get('Name'); base = {key(q): q for q in ET.parse(BASE + 'Quests.xml').getroot().iter('quest')}
+    if collections.Counter(q.get('ID') for q in root.iter('quest')) != collections.Counter(base.keys()):
+        raise ValueError('원작과 퀘스트 ID 목록이 달라요.')
     for q in root.iter('quest'):
         o = base[key(q)]; st = {key(s): s for s in o.iter('step')}
-        assert [key(s) for s in q.iter('step')] == list(st), key(q)
+        if [s.get('ID') for s in q.iter('step')] != list(st):
+            raise ValueError(f'퀘스트 단계 ID 또는 순서 변경 {key(q)}')
         for x, y in [(q, o), *((s, st[key(s)]) for s in q.iter('step'))]:
             for a, v in y.attrib.items():
                 if a not in x.attrib and not (a == 'Name' and x.get('ID')): x.set(a, v)
+            display = {'Name', 'Accomplishment', 'Hagiograph', 'Gospel'} if x is q else {'Name'}
+            for a, v in x.attrib.items():
+                if a not in display and a != 'ID' and y.get(a) != v:
+                    raise ValueError(f'퀘스트 규칙 변경 {key(q)}/{key(x)}@{a} {y.get(a)!r} → {v!r}')
 
 def stats():
     led = ledger(); T = collections.Counter(); H = collections.Counter(); c = [0, 0]
@@ -236,12 +347,27 @@ def stats():
             if (k, en) in led: H[stem] += 1; c[1] += len(en)
     for s, n in T.most_common(): print(f'{s:24}{H[s]:6}/{n:<6}{H[s]/n:.0%}')
     print(f'합계 {sum(H.values())}/{sum(T.values())} {sum(H.values())/sum(T.values()):.0%} (글자 수로 {c[1]/c[0]:.0%})')
-def check():
+def checked_documents():
+    led = ledger()
     n = 0
-    for (k, en), ko in ledger().items():
+    for (k, en), ko in led.items():
         if lost(en): continue
         for p in problems(en, ko, k): n += 1; print(k[:90], '|', p) if n <= 40 else None
-    print('문제', n)
+    if n: raise SystemExit(f'장부 문제 {n}건')
+    seen = set()
+    for stem, root in documents(led):
+        if root.tag in ('strings', 'kodglue'):
+            for e in root:
+                key = ('string', e.get('Context', ''), e.get('ID')) if e.tag == 'string' else ('glue', e.get('at'), e.get('en'))
+                if key in seen: raise ValueError(f'{stem} 중복 키 {key!r}')
+                seen.add(key)
+        xml = '<?xml version="1.0" encoding="utf-8"?>\n<!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->\n' + ET.tostring(root, encoding='unicode') + '\n'
+        ET.fromstring(xml)
+        yield stem, xml
+
+def check():
+    for _ in checked_documents(): pass
+    print('문제 0')
 def merge(part, only_new=''):
     """text/parts/이름.jsonl 을 검사해 장부에 넣는다"""
     led = ledger(); n = bad = 0
@@ -265,4 +391,6 @@ def todo(stem, lim=10**9):
         if s != stem: continue
         for k, e, a, en in slots(root, s):
             if (k, en) not in led and need(en) and n < int(lim): n += 1; print(json.dumps({'k': k, 'en': en}, ensure_ascii=False))
-if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
+if __name__ == '__main__':
+    try: globals()[sys.argv[1]](*sys.argv[2:])
+    except (ValueError, ET.ParseError) as exc: sys.exit(str(exc))

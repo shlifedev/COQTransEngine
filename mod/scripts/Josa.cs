@@ -6,9 +6,14 @@ public static class Josa {
   /// 마지막 글자의 받침. 0 없음, 8 ㄹ. 색 표시와 문장부호는 건너뛴다.
   static int Final(TextBuilder s) {
     for (int i = s.Length - 1; i >= 0; i--) { char c = s[i];
+      // TextBuilder가 색을 펼친 뒤에는 &W검&y, ^k 같은 두 글자 코드가 남는다.
+      if (i > 0 && (s[i - 1] == '&' || s[i - 1] == '^') &&
+          (c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z')) { i--; continue; }
       if (c >= '가' && c <= '힣') return (c - '가') % 28;
       if (c >= '0' && c <= '9') return c == '1' || c == '7' || c == '8' ? 8 : c == '3' || c == '6' || c == '0' ? 1 : 0;
       if (c == ']' || c == ')') { char open = c == ']' ? '[' : '('; int j = i; while (j > 0 && s[j] != open) j--; if (j > 0) i = j; continue; } // "횃불 [꺼짐]" 은 "횃불"로 본다
+      // HP, XP, SP는 마지막 글자를 '피'로 읽는다.
+      if (c == 'P' && i > 0 && (s[i - 1] == 'H' || s[i - 1] == 'X' || s[i - 1] == 'S')) return 0;
       char l = char.ToLowerInvariant(c); if (l >= 'a' && l <= 'z') return l == 'l' ? 8 : l == 'm' || l == 'n' || l == 'b' || l == 'p' || l == 'k' || l == 't' || l == 'g' || l == 'c' ? 1 : 0; }
     return 0; }
   static void Add(VariableContext C, string yes, string no, bool rieulAsNone = false) => Put(C.Value, yes, no, rieulAsNone);

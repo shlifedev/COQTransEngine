@@ -68,7 +68,8 @@ def main():
                 resolved.update(row["src"])
             counts[at]+=1
         print(name, sum(counts.values()), dict(counts))
-    for item in read("manual"):
+    # 새로 추출한 경우에만 원작 코드에서 따로 분류한 후보가 있다.
+    for item in (read("manual") if (args.dir / "manual.jsonl").exists() else ()):
         if item["src"] not in resolved:
             errors+=1
             print("미처리", item["src"], item["reason"])

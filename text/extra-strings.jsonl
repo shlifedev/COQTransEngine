@@ -57,3 +57,5 @@
 {"context": "ModSirocco Techscanning NameForStatus", "id": "Sirocco", "src": "ModSirocco.cs"}
 {"context": "ModWeightless Techscanning NameForStatus", "id": "Weightless", "src": "ModWeightless.cs"}
 {"context": "Waldopack Techscanning NameForStatus", "id": "ServoSystems", "src": "Waldopack.cs"}
+{"context": "Interactable Action", "id": "chime", "src": "GameplayRules.cs"}
+{"context": "Interactable Action", "id": "enter", "src": "GameplayRules.cs"}

@@ -9,8 +9,14 @@ mkdir -p "$D/save/Mods/qud-ko"; cp -R "$R/mod/." "$D/save/Mods/qud-ko/"; [ -n "$
 read -r W H < <(osascript -l JavaScript -e 'ObjC.import("AppKit"); var s=$.NSScreen.screens.objectAtIndex(0), f=s.frame.size, k=s.backingScaleFactor; Math.round(f.width*k)+" "+Math.round((s.safeAreaInsets.top>0 ? s.visibleFrame.origin.y+s.visibleFrame.size.height : f.height)*k)')
 for try in 1 2 3; do
   [ -f "$D/player.log" ] && cp "$D/player.log" "$D/player-prev.log"; : > "$D/player.log"
-  open -n -a "$R/run/CoQ.app" --args -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen ${FULL:-1} -screen-width ${W:-1920} -screen-height ${H:-1080} -logFile "$D/player.log" -NSAppSleepDisabled YES
+  open -n -a "$R/run/CoQ.app" --args -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen ${FULL:-1} -screen-width ${W:-1920} -screen-height ${H:-1080} -logFile "$D/player.log" -NSAppSleepDisabled YES || exit 1
   for i in $(seq 1 40); do sleep 0.5; grep "error CS" "$D/player.log" && { pkill -f -- "-savepath $D/save"; exit 1; }; grep -q 'Starting Game' "$D/player.log" && break; done; sleep 1
-  grep -q "Exception compiling" "$D/player.log" || { echo "켜짐 ${W}x${H} (시도 $try)"; exit 0; }
+  if ! grep -q 'Exception compiling' "$D/player.log"; then
+    if ! grep -q 'Starting Game' "$D/player.log" || grep -qE 'MODERROR|Exception applying harmony patches' "$D/player.log"; then
+      echo "게임 시작 또는 모드 적용을 확인하지 못했어요. $D/player.log" >&2
+      exit 1
+    fi
+    echo "켜짐 ${W}x${H} (시도 $try)"; exit 0
+  fi
   echo "모드가 안 붙어서 다시 켬"; pkill -f -- "-savepath $D/save"; sleep 1.5
 done; echo "세 번 모두 모드가 안 붙음"; exit 1

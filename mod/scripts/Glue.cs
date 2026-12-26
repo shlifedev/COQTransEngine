@@ -88,10 +88,10 @@ public static class Glue {
     return result;
   }
 
-  static readonly Regex Span = new Regex(@"(?<=\{\{[^|{}]+\||\()[^{}|()]*[A-Za-z][^{}|()]*(?=\}\}|\))");
+  static readonly Regex Span = new Regex(@"(?<=\{\{[^|{}]+\||\()[^{}|()]+(?=\}\}|\))", RegexOptions.None, TimeSpan.FromMilliseconds(25));
   /// 문장이 통째로 맞지 않을 때, 색이 칠해지거나 괄호에 든 낱말만이라도 표에서 찾는다: "[150sp] {{G|Strength}}, {{R|Cleave}}"
   static string Spans(string at, string s) {
-    string ko = Span.Replace(s, m => { if (at == "name" && Tables[at].Narrow.TryGetValue(m.Value, out var n)) return n; foreach (var t in Tables.Values) if (t.Exact.TryGetValue(m.Value, out var v)) return v; return m.Value; });
+    string ko = Span.Replace(s, m => { if (!English(m.Value)) return m.Value; if (at == "name" && Tables[at].Narrow.TryGetValue(m.Value, out var n)) return n; foreach (var t in Tables.Values) if (t.Exact.TryGetValue(m.Value, out var v)) return v; return m.Value; });
     return ko == s ? null : ko;
   }
 
@@ -245,11 +245,32 @@ public static class Glue {
   }
   static readonly Regex Legacy = new Regex(@"&([A-Zb-xz])([^&\n]+?)&y");
 
+  // 저장된 로그의 맨 바깥 색은 닫는 코드가 없기도 한다. &gYou hit &r(x2)&g … 형태를 복원한다.
+  static readonly Regex LogColor = new Regex(@"&([a-zA-Z])([^&\n]+)&([a-zA-Z])");
+  internal static string HistoryText(string text) {
+    if (text.Length > 2 && text[0] == '&' && char.IsLetter(text[1])) {
+      char color = text[1];
+      string body = text.Substring(2);
+      if (body.EndsWith("&y", StringComparison.Ordinal)) body = body.Substring(0, body.Length - 2);
+      body = LogColor.Replace(body, m => m.Groups[3].Value[0] == color ? "{{" + m.Groups[1].Value + "|" + m.Groups[2].Value + "}}" : m.Value);
+      string wrapped = "{{" + color + "|" + body + "}}";
+      string ko = Translate("log", wrapped);
+      if (ko != wrapped) return ko;
+    }
+    return Translate("log", text);
+  }
+
   public static string Translate(string at, string s) {
     try {
       if (LanguageLoader.ActiveLanguage != "ko" || !English(s) || s == The.Game?.PlayerName) return s;
       lock (Sync) {
         if (!s.Contains("\n")) return Line(at, s);
+        if (at == "label" && Tables.TryGetValue(at, out var labels)) {
+          // 여러 줄짜리 UI 문구는 전체가 일치할 때만 교체한다. 일반 빈칸이 다른 줄까지 삼키면 안 된다.
+          string key = s.Replace("\r\n", "\n");
+          if (labels.Exact.TryGetValue(key, out var exact) || labels.Narrow.TryGetValue(key, out exact))
+            return key == s ? exact : exact.Replace("\n", "\r\n");
+        }
         if (at != "desc" && at != "label") { // 통째로 먼저 찾고, 영어 문장이 남으면 문단마다 다시 찾는다: "소문 본문\n\nYou note this piece…"
           s = Line(at, s);
           if (!Phrase.IsMatch(s)) return s;

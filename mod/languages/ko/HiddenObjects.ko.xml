@@ -423,7 +423,7 @@
   <object Name="Sheva Bell" Load="Merge">
     <part Name="Render" DisplayName="노래하는 종" />
     <part Name="Description" Short="번들거리는 별 청동 울림테를 로탁톤의 완전한 입에 맞추어 주조하고 제타크롬 종추를 달았다. 종을 울리면 음파가 청자의 주관적 경험과 맞물려 변조되며 존재와 떠남의 의례를 알린다." />
-    <part Name="Interactable" Action="울렸다" />
+    <part Name="Interactable" Action="chime" />
   </object>
   <object Name="Blueshifted Chrome" Load="Merge">
     <part Name="Render" DisplayName="청색편이 크롬" />
@@ -892,8 +892,8 @@
     <part Name="Description" Short="말린 나무와 오목한 철로 이룬 불타는 두 갈래 기둥이 거처를 밝힌다." />
   </object>
   <object Name="Mechanical Golem" Load="Merge">
-    <part Name="Description" Short="원소 주기율표 저편에서 온 고철 조각을 용접해 신화적 형상을 빚어냈다: =body.features=. 오래된 수프와 흘러내린 =catalyst|이= 녹슨 몸통에 얼룩져 있으며, 어스름한 불빛 아래 취한 자세는 죽어 가는 =atzmus.creature=의 존재감을 자아낸다. 철제 사지는 =armament.skill.snippet=의 형태로 두드려 만들었고, 몸의 중심에는 =hamsa.an=의 부서진 인장이 걸려 있다." />
-    <part Name="Interactable" Action="들어가기" Message="=object.Does:are= 너무 낡고 녹슬어 들어갈 수 없다." />
+    <part Name="Description" Short="원소 주기율표 저편에서 온 고철 조각을 용접해 신화적 형상을 빚어냈다: =body.features=. 녹슨 몸통 곳곳에 오래된 수프와 =catalyst= 자국이 남아 있고, 어스름한 불빛 아래 취한 자세는 죽어 가는 =atzmus.creature=의 존재감을 자아낸다. 철제 사지는 =armament.skill.snippet=의 형태로 두드려 만들었고, 몸의 중심에는 =hamsa=의 부서진 인장이 걸려 있다." />
+    <part Name="Interactable" Action="enter" Message="=object.name|은= 너무 낡고 녹슬어서 안에 들어갈 수 없다." />
     <part Name="ChargeSink" NameForStatus="원동기" />
   </object>
   <object Name="Chiliad Slynth Joppa" Load="Merge">

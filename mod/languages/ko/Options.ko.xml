@@ -121,8 +121,8 @@
   <option ID="OptionUseTextAutowalkThreatIndicator" DisplayText="깜빡이는 빨간 상자 대신 글자로 자동 행동 중단 표시" Category="자동화" />
   <option ID="OptionAutoexploreChests" DisplayText="자동 탐험 중 보관함 탐색" Category="자동화" />
   <option ID="OptionDigOnMove" DisplayText="채굴 도구를 든 채 벽으로 이동하면 자동으로 파내기" Category="자동화" />
-  <option ID="OptionAutosaveInterval" DisplayText="다른 구역으로 이동할 때 자동 저장" Category="자동화" Values="|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
-  <option ID="OptionAutoexploreRate" DisplayText="초당 최대 자동 이동 칸 수 및 자동 공격 행동 수" Category="자동화" SearchKeywords="자동 행동 자동 탐험 프레임 속도" Values="1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,60|60,|∞" />
+  <option ID="OptionAutosaveInterval" DisplayText="다른 구역으로 이동할 때 자동 저장" Category="자동화" Values="0|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40" />
+  <option ID="OptionAutoexploreRate" DisplayText="초당 최대 자동 이동 칸 수 및 자동 공격 행동 수" Category="자동화" SearchKeywords="자동 행동 자동 탐험 프레임 속도" Values="1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,60|60,0|∞" />
   <option ID="OptionAutogetAmmo" DisplayText="탄약 자동 줍기" Category="자동 줍기" />
   <option ID="OptionAutogetPrimitiveAmmo" DisplayText="원시 탄약 자동 줍기" Category="자동 줍기" />
   <option ID="OptionAutogetNuggets" DisplayText="구리, 은, 금 덩이 자동 줍기" Category="자동 줍기" />

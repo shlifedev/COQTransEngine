@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
-<strings Lang="ko">
+<strings Encoding="utf-8" Lang="ko">
  <string Context="MentalScreen RulesPostfix PercentageReduction Inclusive" ID="Provides =min.range#max=% of resistance to some forms of mental intrusion.">일부 정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
  <string Context="MentalScreen RulesPostfix PercentageReduction All" ID="Provides =min.range#max=% of resistance to mental intrusion.">정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
  <string Context="MentalScreen RulesPostfix PercentageReduction Exclusive" ID="Provides =min.range#max=% of resistance to most forms of mental intrusion.">대부분의 정신 침투에 =min.range#max=%의 저항이 생긴다.</string>
@@ -51,4 +51,6 @@
  <string Context="ModSirocco Techscanning NameForStatus" ID="Sirocco">시로코</string>
  <string Context="ModWeightless Techscanning NameForStatus" ID="Weightless">무중력</string>
  <string Context="Waldopack Techscanning NameForStatus" ID="ServoSystems">서보 시스템</string>
+ <string Context="Interactable Action" ID="chime">울리기</string>
+ <string Context="Interactable Action" ID="enter">들어가기</string>
 </strings>

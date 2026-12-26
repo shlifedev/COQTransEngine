@@ -3281,7 +3281,7 @@
   </object>
   <object Name="BaseVehicleGolem" Load="Merge">
     <part Name="Render" DisplayName="골렘" />
-    <part Name="Description" Short="자화된 점토가 거대하면서도 낯익은 형상을 그리는 회로로 엮여 있다: =body.features=. 원시 수프와 =catalyst=의 밝은 혼합물이 유리 동맥을 따라 흐르며, 그 부드러운 빛 속에서 자세는 =atzmus.creature.an=의 존재감을 불러일으킨다. 다이아몬드 같은 메타크롬 사지는 =armament.skill.snippet=의 방식대로 조각되어 있으며, 몸의 눈에 띄는 자리에 =hamsa.an=의 성스러운 부적을 지니고 있다." />
+    <part Name="Description" Short="자화된 점토가 거대하면서도 낯익은 형상을 그리는 회로로 엮여 있다: =body.features=. 원시 수프와 =catalyst=의 밝은 혼합물이 유리 동맥을 따라 흐르며, 그 부드러운 빛 속에서 자세는 =atzmus.creature=의 존재감을 불러일으킨다. 다이아몬드 같은 메타크롬 사지는 =armament.skill.snippet=의 방식대로 조각되어 있으며, 몸의 눈에 띄는 자리에 =hamsa=의 성스러운 부적을 지니고 있다." />
   </object>
   <object Name="Antelope Golem" Load="Merge">
     <part Name="Render" DisplayName="영양 골렘" />

@@ -420,7 +420,7 @@
 {"k": "Options#option[OptionAutoSipLevel]@Values", "h": "7dd65307ee", "ko": "Dehydrated|탈수,Parched|목이 탐,Thirsty|목마름,Quenched|해갈됨,Tumescent|물로 부풂"}
 {"k": "Options#option[OptionAutoexploreIgnoreEasyEnemies]@Values", "h": "0b8e48459a", "ko": "None|없음,Easy|쉬움,Average|보통,Tough|어려움,Very Tough|매우 어려움,Impossible|불가능"}
 {"k": "Options#option[OptionAutoexploreIgnoreDistantEnemies]@Values", "h": "cf46e5df9e", "ko": "None|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
-{"k": "Options#option[OptionAutosaveInterval]@Values", "h": "3c8f74e963", "ko": "|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
+{"k": "Options#option[OptionAutosaveInterval]@Values", "h": "3c8f74e963", "ko": "0|없음,1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,40|40"}
 {"k": "Options#option[OptionAutomationAdvancedOptions]@DisplayText", "h": "18340bcc51", "ko": "메뉴에 고급 자동 줍기 옵션 표시"}
 {"k": "Options#option[OptionAutomationAdvancedOptions]@SearchKeywords", "h": "deedc1bd10", "ko": "자동 행동 자동 탐험 프레임레이트 옵션"}
 {"k": "Options#option[OptionPromptFavoriteRecipe]@DisplayText", "h": "db2b91830d", "ko": "새 요리법을 즐겨찾기에 추가할지 묻기"}
@@ -446,3 +446,4 @@
 {"k": "Options#option[OptionDebugExampleLanguage]@DisplayText", "h": "397c5b66d3", "ko": "예제 언어 선택 활성화"}
 {"k": "Options#option[OptionDebugExampleLanguage]@Category", "h": "21d3cad674", "ko": "디버그 (번역)"}
 {"k": "Options#option[OptionDebugExampleLanguage]/helptext@#", "h": "cc318e378b", "ko": "언어 선택 창에서 Examples 언어 파일을 선택할 수 있게 한다."}
+{"k": "Options#option[OptionAutoexploreRate]@Values", "h": "82999258b5", "ko": "1|1,2|2,3|3,5|5,7|7,10|10,15|15,20|20,30|30,60|60,0|∞"}

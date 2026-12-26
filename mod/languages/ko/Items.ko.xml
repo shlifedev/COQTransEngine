@@ -2085,7 +2085,7 @@
   <object Name="LightCircleAgolgot" Load="Merge">
     <part Name="Render" DisplayName="{{agolgot|아골고트}} 화음의 빛의 고리" />
     <part Name="Description" Short="날 담즙빛, 검은 부패, 독비취 빛깔의 첨탑들이 영점을 중심으로 선회하며 무지갯빛으로 번져 질병의 무지개를 이룬다." />
-    <part Name="ArmsOnEquip" BaseHands="양 집게발" Category="Arthropod" />
+    <part Name="ArmsOnEquip" BaseHands="Pincers" Category="Arthropod" />
   </object>
   <object Name="LightCircleBethsaida" Load="Merge">
     <part Name="Render" DisplayName="{{bethsaida|벳사이다}} 화음의 빛의 고리" />
@@ -3671,7 +3671,7 @@
     <part Name="Description" Short="검은 바위에 박힌 채 공허를 가로질러 날아와, 빛나며 굴레에서 풀려난 몸으로 이 세계에 내리꽂혔다. 거친 모서리를 모두 갈아내어 윤이 난다." />
   </object>
   <object Name="Random Figurine" Load="Merge">
-    <part Name="Description" Short="=material|로= 세공한 이 작은 조각상은 =creature.name:withTitles|strip|을= 정교하게 묘사한다:&#10;&#10;=creature.description.very.short=" />
+    <part Name="Description" Short="=material|로= 세공한 이 작은 조각상은 =creature.a.name:withTitles|strip|을= 정교하게 묘사한다:&#10;&#10;=creature.description.very.short=" />
   </object>
   <object Name="Random Copper Figurine" Load="Merge">
     <part Name="Render" DisplayName="{{w|구리}} {{|=creature.name|strip=}} 작은 조각상" />

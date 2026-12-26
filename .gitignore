@@ -14,7 +14,6 @@ text/glue/manual.jsonl
 # 방식을 고를 때 만든 시험 모드
 test/poc/
 test/poc-official/
-test/desc-list.txt
 # 한 번 쓰고 끝난 집계 스크립트
 /churn.py
 /count.py

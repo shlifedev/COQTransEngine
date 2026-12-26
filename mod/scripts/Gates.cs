@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection.Emit;
 using System.Text.RegularExpressions;
 using HarmonyLib;
 using Qud.UI;
@@ -12,9 +13,11 @@ using ConsoleLib.Console;
 
 namespace CavesOfKod {
 [HasModSensitiveStaticCache]
+[HasGameBasedStaticCache]
 public static class Gates {
   // [HarmonyPatch] 가 붙은 클래스는 게임이 모드를 읽을 때 스스로 건다(ModInfo.cs:745-757). 여기서 또 걸면 두 번 실행된다.
   [ModSensitiveCacheInit] public static void Init() {
+    ClearHistory();
     try { Glue.Load(); } catch (Exception e) { UnityEngine.Debug.LogWarning(e); }
   }
 
@@ -33,24 +36,58 @@ public static class Gates {
     static void Postfix(string __state) { pending = __state; }
   }
 
-  // MessageLogWindow.cs:104-117, MessageLogStatusScreen.cs:96-100 — 화면에 넘긴 구조체 복사본과 기록 탭의 줄만 바꾼다.
+  // 실시간 로그에서는 색을 입히기 전 번역한 결과를 재사용한다. 저장 파일에는 원문만 남긴다.
   static readonly Dictionary<string,string> History = new Dictionary<string,string>();
+  [GameBasedCacheInit] public static void ClearHistory() {
+    lock (History) History.Clear();
+  }
+  static void Remember(string text, string ko) {
+    lock (History) {
+      if (History.Count >= 4096) History.Clear();
+      History[text] = ko;
+    }
+  }
   [HarmonyPatch(typeof(MessageLogWindow), "AddMessage")]
   static class Window {
     static void Prefix(ref MessageEntry Message) {
       if (pending == null || Message.Text == null) return;
-      lock (History) {
-        if (History.Count >= 4096) History.Clear();
-        History[Message.Text] = pending;
-        Message.Text = pending;
-      }
+      Remember(Message.Text, pending);
+      Message.Text = pending;
     }
   }
-  [HarmonyPatch(typeof(MessageLogLineData), "set")]
-  static class HistoryLine {
-    static void Prefix(ref string text) {
-      if (text == null || LanguageLoader.ActiveLanguage != "ko") return;
-      lock (History) if (History.TryGetValue(text, out var ko)) text = ko;
+  // 기록 탭은 메시지를 줄로 나눈 뒤 검색어를 만든다. 분리하기 전에 UI가 읽는 목록만 번역한다.
+  [HarmonyPatch]
+  static class HistoryLines {
+    static IEnumerable<System.Reflection.MethodBase> TargetMethods() {
+      yield return AccessTools.Method(typeof(MessageLogStatusScreen), "UpdateViewFromData");
+      yield return AccessTools.Method(typeof(MessageLogStatusScreen), "HandleNavigationXAxis");
+    }
+    static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions) {
+      bool found = false;
+      foreach (var c in instructions) {
+        yield return c;
+        if (c.opcode != OpCodes.Ldfld || !(c.operand is System.Reflection.FieldInfo f) ||
+            f.DeclaringType != typeof(MessageQueue) || f.Name != nameof(MessageQueue.Messages) || f.FieldType != typeof(List<string>)) continue;
+        found = true;
+        yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(HistoryLines), nameof(Display)));
+      }
+      if (!found) UnityEngine.Debug.LogWarning("[Glue] 기록 탭에서 메시지 목록을 찾지 못했습니다.");
+    }
+    static List<string> Display(List<string> messages) {
+      if (messages == null || LanguageLoader.ActiveLanguage != "ko") return messages;
+      List<string> display = null;
+      for (int i = 0; i < messages.Count; i++) {
+        string text = messages[i];
+        if (!Glue.English(text)) continue;
+        string ko;
+        lock (History) History.TryGetValue(text, out ko);
+        if (ko == null) { // 재시작하거나 캐시를 비웠을 때도 원문에서 다시 만든다.
+          ko = Glue.HistoryText(text);
+          Remember(text, ko);
+        }
+        if (ko != text) (display ??= new List<string>(messages))[i] = ko;
+      }
+      return display ?? messages;
     }
   }
 
@@ -61,6 +98,51 @@ public static class Gates {
       message = Glue.Translate("popup", message);
       title = Glue.Translate("popup", title);
       contextTitle = Glue.Translate("popup", contextTitle);
+    }
+  }
+
+  // 선택지 본문에 붙이기 전에 태그만 바꾼다. 선택 결과, 평판 계산, 방문 기록은 그대로 둔다.
+  [HarmonyPatch(typeof(XRL.World.Conversations.Choice), "GetTag")]
+  static class ChoiceTag {
+    static void Postfix(ref string __result) {
+      if (Glue.English(__result)) __result = Glue.Translate("label", __result);
+    }
+  }
+
+  // 은둔자마다 정한 호칭이 있으면 원작에 맡기고, 영어 기본 호칭만 바꾼다.
+  [HarmonyPatch(typeof(XRL.World.Conversations.Parts.WaterRitualHermitOath), "HandleEvent", new[] { typeof(XRL.World.Conversations.PrepareTextEvent) })]
+  static class RitualAddress {
+    static void Prefix(XRL.World.Conversations.PrepareTextEvent E) {
+      if (LanguageLoader.ActiveLanguage == "ko" && The.Speaker?.GetPropertyOrTag("HermitOathAddressAs") == null)
+        E.Text.Replace("=hermit=", "은둔자여");
+    }
+  }
+
+  // 물의 의식 본문에는 대화마다 다른 글이 앞에 온다. 원작이 덧붙인 평판 안내만 번역한다.
+  [HarmonyPatch(typeof(XRL.World.Conversations.Parts.WaterRitual), "HandleEvent", new[] { typeof(XRL.World.Conversations.DisplayTextEvent) })]
+  static class RitualStatus {
+    static void Prefix(XRL.World.Conversations.DisplayTextEvent E, out int __state) {
+      __state = E.Text.Length;
+    }
+    static void Postfix(XRL.World.Conversations.DisplayTextEvent E, int __state) {
+      if (LanguageLoader.ActiveLanguage != "ko" || E.Text.Length <= __state) return;
+      string added = E.Text.ToString(__state, E.Text.Length - __state);
+      string ko = Glue.Translate("popup", added);
+      if (ko != added) E.Text.Remove(__state, added.Length).Append(ko);
+    }
+  }
+
+  // 동료의 Title과 Honorific은 세이브에도 남는다. 표시용 인자 중 원작의 고정 직함만 번역한다.
+  [HarmonyPatch(typeof(GetDisplayNameEvent), "AddTitle")]
+  static class CompanionTitle {
+    static void Prefix(ref string Title) {
+      if (Title == "hired guard" || Title == "psychic thrall") Title = Glue.Translate("name", Title);
+    }
+  }
+  [HarmonyPatch(typeof(GetDisplayNameEvent), "AddHonorific")]
+  static class CompanionHonorific {
+    static void Prefix(ref string Honorific) {
+      if (Honorific == "domesticated") Honorific = Glue.Translate("name", Honorific);
     }
   }
 

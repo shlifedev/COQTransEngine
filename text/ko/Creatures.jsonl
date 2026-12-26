@@ -1671,7 +1671,7 @@
 {"k": "Creatures#object[Nephal_CordedTail]/part[Render]@DisplayName", "h": "c671d5217f", "ko": "밧줄 꼬리"}
 {"k": "Creatures#object[BaseGirshCresh]/part[Render]@DisplayName", "h": "83f6580142", "ko": "기르시링 크레시"}
 {"k": "Creatures#object[BaseVehicleGolem]/part[Render]@DisplayName", "h": "8caf03772d", "ko": "골렘"}
-{"k": "Creatures#object[BaseVehicleGolem]/part[Description]@Short", "h": "7764cd7617", "ko": "자화된 점토가 거대하면서도 낯익은 형상을 그리는 회로로 엮여 있다: =body.features=. 원시 수프와 =catalyst=의 밝은 혼합물이 유리 동맥을 따라 흐르며, 그 부드러운 빛 속에서 자세는 =atzmus.creature.an=의 존재감을 불러일으킨다. 다이아몬드 같은 메타크롬 사지는 =armament.skill.snippet=의 방식대로 조각되어 있으며, 몸의 눈에 띄는 자리에 =hamsa.an=의 성스러운 부적을 지니고 있다."}
+{"k": "Creatures#object[BaseVehicleGolem]/part[Description]@Short", "h": "7764cd7617", "ko": "자화된 점토가 거대하면서도 낯익은 형상을 그리는 회로로 엮여 있다: =body.features=. 원시 수프와 =catalyst=의 밝은 혼합물이 유리 동맥을 따라 흐르며, 그 부드러운 빛 속에서 자세는 =atzmus.creature=의 존재감을 불러일으킨다. 다이아몬드 같은 메타크롬 사지는 =armament.skill.snippet=의 방식대로 조각되어 있으며, 몸의 눈에 띄는 자리에 =hamsa=의 성스러운 부적을 지니고 있다."}
 {"k": "Creatures#object[Antelope Golem]/part[Render]@DisplayName", "h": "dc97463bd5", "ko": "영양 골렘"}
 {"k": "Creatures#object[Ape Golem]/part[Render]@DisplayName", "h": "37cf0d85e9", "ko": "유인원 골렘"}
 {"k": "Creatures#object[Baboon Golem]/part[Render]@DisplayName", "h": "20f2aa33ff", "ko": "개코원숭이 골렘"}

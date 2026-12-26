@@ -3618,7 +3618,7 @@
     <namestyle Name="Mayor Title" Load="Merge">
       <templates Load="Replace">
         <template Name="마을 =mayorSyn=" />
-        <template Name="마을 =mayorSyn=" />
+        <template Name="마을의 =mayorSyn=" />
       </templates>
       <templatevars Load="Replace">
         <templatevar Name="mayorSyn">
@@ -3753,7 +3753,7 @@
     <namestyle Name="Merchant Title" Load="Merge">
       <templates Load="Replace">
         <template Name="마을 상인" Weight="2" />
-        <template Name="마을 상인" />
+        <template Name="마을의 상인" />
       </templates>
     </namestyle>
     <namestyle Name="Dromad Merchant Title" Load="Merge">
@@ -3764,13 +3764,13 @@
     <namestyle Name="Tinker Title" Load="Merge">
       <templates Load="Replace">
         <template Name="마을 땜장이" Weight="2" />
-        <template Name="마을 땜장이" />
+        <template Name="마을의 땜장이" />
       </templates>
     </namestyle>
     <namestyle Name="Apothecary Title" Load="Merge">
       <templates Load="Replace">
         <template Name="마을 약제사" Weight="2" />
-        <template Name="마을 약제사" />
+        <template Name="마을의 약제사" />
       </templates>
     </namestyle>
     <namestyle Name="GeneralGenderName" Format="TitleCase" Load="Merge">
