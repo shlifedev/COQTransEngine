@@ -4,10 +4,11 @@
 게임 코드는 그대로 두고, **완성된 영어 문장이 화면으로 나가기 직전의 몇 군데(문)** 에서 영어 문장 모양을 알아보고 한국어 문장으로 바꾼다. 규칙, 저장값, ID는 한 글자도 건드리지 않는다.
 
 ## 문장표 형식
-장부 `text/ko/Glue.jsonl`, 한 줄에 하나. 문법은 게임의 공식 치환자와 같다.
+영어 틀은 `text/glue/*.jsonl` 에, 번역은 장부 `text/ko/Glue.jsonl` 에 한 줄씩 적고 `k` 로 잇는다. 장부의 `h` 는 영어 틀의 지문이다. 문법은 게임의 공식 치환자와 같다.
 
 ```json
-{"k": "Glue#XRL.World.Parts/Combat.cs:MeleeAttackWithWeaponInternal/3@log", "en": "You don't penetrate =a's= armor with =b's= =c=. {{y|[=roll=]}}", "ko": "=a=의 방어구를 뚫지 못했다. {{y|[=roll=]}}", "hint": "a: Defender, b: Attacker, c: Weapon, roll: value"}
+{"k": "Glue#XRL.World.Parts/Combat.cs:MeleeAttackWithWeaponInternal/14@log", "at": "log", "en": "=a= =v:don't= penetrate your armor with =b's= =c=! [=n#=]", "hint": "a: Attacker, b: Attacker, c: Weapon, n: value"}
+{"k": "Glue#XRL.World.Parts/Combat.cs:MeleeAttackWithWeaponInternal/14@log", "h": "f5c3b205b6", "ko": "=a|이= =c|로= 공격했지만 방어구를 뚫지 못했다! [=n=]"}
 ```
 
 - `=이름=` 은 빈칸이다. 한국어에서는 `=이름|을=` 처럼 조사(`은 이 을 과 로 이다`)를 붙인다. 순서를 바꾸거나 빼도 된다.

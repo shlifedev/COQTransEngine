@@ -1,5 +1,7 @@
 # 코드 문장표
 
+`reference/`, `research/`, `text/glue/manual.jsonl` 로 가는 링크는 저장소에 올리지 않은 파일이라 열리지 않아요. 해독한 게임 코드와 거기서 옮겨 적은 자료예요.
+
 프로젝트 루트에서 실행해요. [문장표 문법](../../docs/glue.md)을 따르고, 설치된 .NET SDK의 Roslyn을 써요. 이번 검증 환경은 SDK 11.0.101이에요.
 
 ```sh
