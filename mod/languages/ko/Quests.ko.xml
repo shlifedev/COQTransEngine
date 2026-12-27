@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- 장부에서 만든 파일. 고치려면 text/ko 를 고치고 tools/text.py build -->
 <quests Lang="ko" Encoding="utf-8">
-  <quest ID="What's Eating the Watervine?" Name="무엇이 물덩굴을 갉아먹는가?" Accomplishment="갉아먹힌 물덩굴의 수수께끼를 풀고 조파 마을 사람들에게 기르시의 위협을 경고했다." Hagiograph="=year=년 =month=의 달, =name|은= 크롬 아치 아래로 걸어 들어가 기르시링 무리를 물리치고 시들어 가는 작물을 치유했다." Gospel="피로 물든 붉은 바위 전투에서 =name|은= 조파 마을 사람들을 해방하고자 기르시링과 개코원숭이 연합군에 맞서 싸웠다. 마을 사람들은 =name|을= 기리며 =spice:history.gospels.Celebration.LateSultanate.!random=." Factions="Joppa" Reputation="200" Level="1" Achievement="ACH_COMPLETE_WATERVINE" HagiographCategory="DoesSomethingRad">
+  <quest ID="What's Eating the Watervine?" Name="무엇이 물덩굴을 갉아먹는가?" Accomplishment="갉아먹힌 물덩굴의 수수께끼를 풀고 조파 마을 사람들에게 기르시의 위협을 경고했다." Hagiograph="=year= =month=의 달, =name|은= 크롬 아치 아래로 걸어 들어가 기르시링 무리를 물리치고 시들어 가는 작물을 치유했다." Gospel="피로 물든 붉은 바위 전투에서 =name|은= 조파 마을 사람들을 해방하고자 기르시링과 개코원숭이 연합군에 맞서 싸웠다. 마을 사람들은 =name|을= 기리며 =spice:history.gospels.Celebration.LateSultanate.!random=." Factions="Joppa" Reputation="200" Level="1" Achievement="ACH_COMPLETE_WATERVINE" HagiographCategory="DoesSomethingRad">
     <step ID="Travel to Red Rock" Name="붉은 바위로 가기" XP="50">
       <text>조파에서 북쪽으로 두 파라상 떨어진 붉은 바위로 가라.</text>
     </step>
@@ -102,7 +102,7 @@
       <text>대소금사막을 가로질러 상인 장터와 메카니미스트 대성당을 찾아가라. 개종자가 그곳에서 장신구를 바치라고 권했다.</text>
     </step>
   </quest>
-  <quest ID="The Earl of Omonporch" Name="오몬포치의 백작" Accomplishment="아스포델의 일을 처리하고 스핀들 기슭의 터를 확보했다." Hagiograph="=year= =month=에, =name|은= 사랑스러운 아스포델을 오몬포치의 백작이자 스핀들 쟈우스의 수호자로 임명했다." Gospel="=year=년에 =name|은= 부패한 행정관 아스포델을 오몬포치의 백작이자 대신으로 임명했다. 그곳에서 아스포델은 =name=의 이름으로 =spice:elements.entity@elements[random].practices.!random|을= 시행하도록 명했다." Level="20" System="OmonporchEarlSystem" Factions="Barathrumites" Reputation="100" Achievement="ACH_OMONPORCH_EARL" HagiographCategory="Treats">
+  <quest ID="The Earl of Omonporch" Name="오몬포치의 백작" Accomplishment="아스포델의 일을 처리하고 스핀들 기슭의 터를 확보했다." Hagiograph="=year= =month=에, =name|은= 사랑스러운 아스포델을 오몬포치의 백작이자 스핀들 쟈우스의 수호자로 임명했다." Gospel="=year=에 =name|은= 부패한 행정관 아스포델을 오몬포치의 백작이자 대신으로 임명했다. 그곳에서 아스포델은 =name=의 이름으로 =spice:elements.entity@elements[random].practices.!random|을= 시행하도록 명했다." Level="20" System="OmonporchEarlSystem" Factions="Barathrumites" Reputation="100" Achievement="ACH_OMONPORCH_EARL" HagiographCategory="Treats">
     <step ID="Travel to Omonporch" Name="오몬포치로 가기" XP="1000">
       <text>북쪽 오몬포치의 스핀들로 이동하라.</text>
     </step>

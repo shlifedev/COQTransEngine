@@ -64,6 +64,20 @@ public static class StoryPost {
   [VariablePostProcessor("버림")]
   public static void Drop(VariableContext C) => C.Value.Clear();
 
+  // 세력이 자체 명칭을 정하지 않아도 RankTerm의 초기값 "rank"가 남는다.
+  [VariablePostProcessor("등급명")]
+  public static void RankTerm(VariableContext C) {
+    if (C.Value.ToString() == "rank") C.Value.Rebase(XRL.Language.Strings._S("Faction Default Rank Term", "rank"));
+  }
+
+  // 이미 영문 관사를 붙여 전달하는 이름은 조사를 고르기 전에 관사를 걷어 낸다.
+  [VariablePostProcessor("관사제거")]
+  public static void NoArticle(VariableContext C) {
+    var s = C.Value.ToString();
+    if (s.StartsWith("a ", StringComparison.Ordinal)) C.Value.Rebase(s.Substring(2));
+    else if (s.StartsWith("an ", StringComparison.Ordinal)) C.Value.Rebase(s.Substring(3));
+  }
+
   /// 원작 난수 순서대로 먼저 평가해 두고 출력은 비운다 (=spice:...|담기:키=).
   [VariablePostProcessor("담기")]
   public static void Hold(VariableContext C) {
@@ -344,7 +358,13 @@ public static class StoryPostOverrides {
       if (inTag && c == '}' && i + 1 < line.Length && line[i + 1] == '}') {
         inTag = false; i++; continue;
       }
-      w += (c >= 0x1100 && (c <= 0x11FF || (c >= 0x3000 && c <= 0x9FFF) || (c >= 0xAC00 && c <= 0xD7AF) || (c >= 0xFF01 && c <= 0xFF60))) ? 2 : 1;
+      w += c switch {
+        >= '\u1100' and <= '\u11FF' => 2, // 한글 자모
+        >= '\u3000' and <= '\u9FFF' => 2, // CJK 기호·가나·한자
+        >= '\uAC00' and <= '\uD7AF' => 2, // 한글 음절
+        >= '\uFF01' and <= '\uFF60' => 2, // 전각 문자
+        _ => 1
+      };
     }
     return w;
   }

@@ -12,6 +12,61 @@ else:
 
 
 class RuleTests(unittest.TestCase):
+    def test_ambiguous_glue_fields(self):
+        def compile_fields(en, hint):
+            return text.glue_fields({'k':'Glue#X/Garbage.cs:Check', 'en':en, 'hint':hint})
+        self.assertEqual(compile_fields('=a= =b=', 'a: item, b: Directions.GetDirectionDescription(actor, dir)'),
+                         '=a= =b@dir=')
+        self.assertEqual(compile_fields('=a= =b=', 'a: =subject.T=, b: =subject.T='), '=a= =b@same=')
+        self.assertEqual(compile_fields('=a= killed =b=.', 'a: ParentObject.It, b: ParentObject.itself'),
+                         '=a= killed =b@self=.')
+        self.assertEqual(compile_fields('=a= =b=', 'a: name, b: petName'), '=a= =b=')
+
+    def test_more_specific_death_reason_first(self):
+        short = dict(k='1', at='label', en='You died[ by =a=:owner].')
+        long = dict(k='3', at='label', en='You died[ by colliding with =a=:owner].')
+        other = dict(k='2', at='log', en=short['en'])
+        self.assertEqual(text.ordered_glue_rows([short, other, long]), [long, other, short])
+        simple = dict(k='0', at='label', en='=a= were killed by =b=.', hint='a: Actor, b: LastDamagedBy')
+        self.assertEqual(text.ordered_glue_rows([simple, short, long]), [long, short, simple])
+
+    def test_windup_only_matches_its_own_verb(self):
+        led = {('Strings#Windup default verb|wind@#', 'wind'): '감'}
+        row = {'hint': 'a: _ActionVerb, b: ParentObject', 'en': 'You =a= =b=.'}
+        self.assertEqual(text.windup_rule(row, '=b|을= =a=았다.', led), ('You 감 =b=.', '=b|을= 감았다.'))
+        row = {'hint': 'a: E.Actor, b: _ActionVerb, c: ParentObject', 'en': '=a= =v:try= to =b= =c=.'}
+        self.assertEqual(text.windup_rule(row, '=a|이= =c|을= =b=으려 했다.', led),
+                         ('=a= =v:try= to 감 =c=.', '=a|이= =c|을= 감으려 했다.'))
+
+    def test_village_arguments(self):
+        key = 'Strings.Conversations#Conversation DynamicVillageMayor.SlynthRequest.Text|'
+        en = 'At =village.name=, =village.activity=.'
+        self.assertFalse(text.problems(en, '=village.name|이= 함께 =village.activity|동사:며= 살아가오.', key))
+        self.assertTrue(text.problems(en, '=village.activity.청유=', key))
+        self.assertTrue(text.problems(en, '=village.name=에서 =village.activity.함께=', key))
+        self.assertTrue(text.problems(en, '=village.activity=', key))
+        source = '=village.name=, =spice.commonPhrases.adventurer.!random='
+        self.assertTrue(text.problems(source, source, key))
+        self.assertFalse(text.problems(source, '=spice:commonPhrases.adventurer.!random|꼴:여=, =village.name=', key))
+
+    def test_endgame_confirmations(self):
+        for word in ('ENTOMB', 'ASCEND', 'CROSS', 'RETURN'):
+            en = f"Type '{word}' to confirm."
+            self.assertFalse(text.problems(en, f"'{word}' 입력", 'Glue#confirm'))
+            self.assertTrue(text.problems(en, "승천 입력", 'Glue#confirm'))
+        en = 'End game?\n\nType =a= to confirm.'
+        self.assertTrue(text.problems(en, '게임 종료?\n\n계속', 'Glue#confirm'))
+        self.assertFalse(text.problems(en, '게임 종료?\n\n=a= 입력', 'Glue#confirm'))
+        key = 'Strings#CodaSystem - Prompt to leave village|'
+        self.assertFalse(text.problems('Type =prompt=', '=prompt|을= 입력', key))
+        self.assertTrue(text.problems('Type =prompt=', '입력', key))
+
+    def test_mural_year(self):
+        for key in ('Quests#quest[X]@Gospel', 'Items#object[X]@Hagiograph', 'Strings#Cloning muralText|'):
+            self.assertFalse(text.problems('In =year=', '=year=에', key))
+            self.assertIn('달력 연도에 년 중복', text.problems('In =year=', '=year=년에', key))
+        self.assertFalse(text.problems('=year= AR', 'AR =year=년', 'Strings#Calendar Year|'))
+
     def test_runtime_fields(self):
         for key in ('물건/Item/part/ArmsOnEquip[BaseHands]', '물건/Item/part/Interactable[Action]',
                     '퀘스트/Q.StepsByID[S].XP', '퀘스트/Q.StepsByID[S].Optional', '세력/F.Parent',

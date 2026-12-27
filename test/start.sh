@@ -27,21 +27,45 @@ cat > "$D/save/Local/PlayerOptions.json" <<J
   "OptionInterfaceVolume":"0", "OptionCombatVolume":"0", "OptionUseInterfaceSounds":"No", "OptionUseCombatSounds":"No",
   "OptionPlayFireSounds":"No", "OptionSound":"No", "OptionMusic":"No", "OptionAmbient":"No" }
 J
-: > "$D/t/out.txt"; rm -f "$D/t/cmd.txt"; : > "$D/player.log"
-QUDKO_TEST="$D/t" nohup nice -n 12 "$R/run/CoQ.app/Contents/MacOS/CoQ" -batchmode -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen 0 -screen-width 1600 -screen-height 900 -logFile "$D/player.log" > "$D/stdout.log" 2>&1 < /dev/null &
-pid=$!; echo "$pid" > "$D/test.pid"
-trap 'kill "$pid" 2>/dev/null || true' EXIT
-for i in $(seq 1 100); do
-  if ! kill -0 "$pid" 2>/dev/null || grep -qE 'MODERROR|error CS[0-9]|Exception compiling|Exception applying harmony patches' "$D/player.log"; then
-    tail -12 "$D/player.log"; exit 1
-  fi
-  if grep -q 'Starting Game' "$D/player.log"; then
-    if "$R/test/t.sh" "$N" view audio | grep -E "MainMenu.*lang=$LANG_|audio => silent"; then
-      if grep -q "MainMenu.*lang=$LANG_" "$D/t/out.txt" && grep -q 'audio => silent' "$D/t/out.txt"; then
-        trap - EXIT; exit 0
+# 게임 안의 Roslyn이 시험 하니스를 컴파일할 때 간헐적으로 두 위치에서 실패한다.
+# 하니스 예외와 해당 스택 프레임이 모두 있을 때만 재시도한다. 번역 모드 오류는 바로 실패한다.
+failures='MODERROR|error CS[0-9]|Exception compiling|Exception applying harmony patches'
+retryable_harness_error() {
+  local marker='^MODERROR \[KoHarness\] - Exception compiling mod assembly: System\.(NullReference|Aggregate)Exception:'
+  grep -Eq "$marker" "$D/player.log" &&
+    grep -Fq -e 'Microsoft.CodeAnalysis.CSharp.Symbols.Metadata.PE.PEModuleSymbol.OnNewTypeDeclarationsLoaded' \
+             -e 'Microsoft.CodeAnalysis.CSharp.Binder.CheckViability' "$D/player.log" &&
+    ! grep -E "$failures" "$D/player.log" | grep -Ev "$marker" >/dev/null
+}
+
+for attempt in 1 2 3; do
+  : > "$D/t/out.txt"; rm -f "$D/t/cmd.txt"; : > "$D/player.log"
+  QUDKO_TEST="$D/t" nohup nice -n 12 "$R/run/CoQ.app/Contents/MacOS/CoQ" -batchmode -savepath "$D/save" STEAM:NO GALAXY:NO -screen-fullscreen 0 -screen-width 1600 -screen-height 900 -logFile "$D/player.log" > "$D/stdout.log" 2>&1 < /dev/null &
+  pid=$!; echo "$pid" > "$D/test.pid"
+  trap 'kill "$pid" 2>/dev/null || true' EXIT
+  # 부하가 높을 때는 데이터 로드만 50초 가까이 걸린다. 실제 메뉴와 음소거를
+  # 확인하기 전에는 후속 명령을 보내지 않는다. 컴파일 실패는 즉시 처리한다.
+  for i in $(seq 1 300); do
+    if ! kill -0 "$pid" 2>/dev/null || grep -qE "$failures" "$D/player.log"; then
+      grep -E "$failures" "$D/player.log" >&2 || true
+      if [[ "${QUDKO_STRICT_START:-0}" != 1 ]] && ((attempt < 3)) && retryable_harness_error; then
+        "$R/test/stop.sh" "$N"
+        trap - EXIT
+        prev=$(mktemp -d "$D/compile-error.XXXXXX")
+        mv "$D/player.log" "$D/stdout.log" "$prev/"
+        echo "시험 하니스 컴파일 재시도 $((attempt+1))/3. 이전 로그 $prev" >&2
+        continue 2
+      fi
+      tail -12 "$D/player.log" >&2; exit 1
+    fi
+    if grep -q 'Starting Game' "$D/player.log"; then
+      if "$R/test/t.sh" "$N" view audio | grep -E "MainMenu.*lang=$LANG_|audio => silent"; then
+        if grep -q "MainMenu.*lang=$LANG_" "$D/t/out.txt" && grep -q 'audio => silent' "$D/t/out.txt"; then
+          trap - EXIT; exit 0
+        fi
       fi
     fi
-  fi
-  sleep 0.5
+    sleep 0.5
+  done
+  echo "메인 메뉴 또는 음소거 확인 실패"; tail -8 "$D/player.log"; exit 1
 done
-echo "메인 메뉴 또는 음소거 확인 실패"; tail -8 "$D/player.log"; exit 1

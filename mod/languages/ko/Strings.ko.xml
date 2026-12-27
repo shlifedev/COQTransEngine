@@ -285,7 +285,7 @@
  <string Context="SaveManagment - Delete Game Popup Message" ID="Are you sure you want to delete the save game for =gameName=?">정말 =gameName=의 저장 파일을 삭제하겠습니까?</string>
  <string Context="SaveManagment - Deleted Game Popup" ID="Game Deleted!">게임을 삭제했다!</string>
  <string Context="SaveManagementRow - Line 2" ID="{{C|Location:}} =location=">{{C|위치:}} =location=</string>
- <string Context="SaveManagementRow - Line 3" ID="{{C|Last saved:}} =saveTime=">{{C|마지막 저장:}} =saveTime=</string>
+ <string Context="SaveManagementRow - Line 3" ID="{{C|Last saved:}} =saveTime=">{{C|마지막 저장:}} =saveTime|저장시각=</string>
  <string Context="Character Status Screen Tab Name (Short)" ID="Attributes">능력치</string>
  <string Context="Character Status Screen Tab Name (Long)" ID="Attributes &amp;&amp; Powers">능력치 &amp;&amp; 권능</string>
  <string Context="CharacterStatusScreen mutationsTerm" ID="=term|pluralize|title=">=term=</string>
@@ -418,7 +418,7 @@
  <string Context="TradeScreen player free drams and weight" ID="{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= lbs.}}">{{W|$=drams=}} | {{=weightcolor=|=weight=/=maxweight= 파운드}}</string>
  <string Context="TradeScreen choose sort mode" ID="Choose Sort Mode">정렬 방식 선택</string>
  <string Context="Chargen Worldgen Title" ID="{{W|Creating World}}">{{W|세계 생성 중}}</string>
- <string Context="Ability Bar effects line" ID="{{W|ACTIVE EFFECTS:}} =effects.commaList=">{{W|활성 효과:}} =effects.commaList=</string>
+ <string Context="Ability Bar effects line" ID="{{W|ACTIVE EFFECTS:}} =effects.commaList=">{{W|활성 효과:}} =effects.koEffects=</string>
  <string Context="Ability Bar target details" ID="{{C|{{B|TARGET:}} =target.name=}}">{{C|{{B|대상:}} =target.name=}}</string>
  <string Context="Ability Bar no target message" ID="{{K|TARGET: [none]}}">{{K|대상: [없음]}}</string>
  <string Context="AbilityBar disabled tag" ID="{{K|[disabled]}}">{{K|[비활성화]}}</string>
@@ -498,7 +498,7 @@
  <string Context="Region Discovery Popup" ID="You discover the location of =region=.">=region=의 위치를 발견했다.</string>
  <string Context="Region Discovery Accomplishment" ID="You discovered the location of =region=.">=region=의 위치를 발견했다.</string>
  <string Context="Region Discovery mural text" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered the location of =region=, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random= =name|이= 한때 시간의 모래 속에 묻힌 줄 알았던 =region=의 위치를 발견했다.</string>
- <string Context="Region Discovery gospel text" ID="In =year=, =name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =spice:elements.$domain.practices.!random= in =player.possessiveAdjective= name.">=year=년에 =name|은= 부패한 행정관을 =region=의 대신으로 임명했다. =person.Subjective|은= =name=의 이름으로 =spice:elements.$domain.practices.!random|을= 시행하도록 명했다.</string>
+ <string Context="Region Discovery gospel text" ID="In =year=, =name= appointed a corrupt administrator as minister of =region=. =person.Subjective= mandated the practice of =spice:elements.$domain.practices.!random= in =player.possessiveAdjective= name.">=year=에 =name|은= 부패한 행정관을 =region=의 대신으로 임명했다. =person.Subjective|은= =name=의 이름으로 =spice:elements.$domain.practices.!random|을= 시행하도록 명했다.</string>
  <string Context="HistoricEvent AddQuestsForRegion Step Name" ID="Travel to the historical site of =region=">유적지 =region= 방문</string>
  <string Context="HistoricEvent AddQuestsForRegion Quest Name" ID="Visit =region=">=region= 방문</string>
  <string Context="HistoricEvent AddQuestsForRelic Step 1 Name" ID="Locate =region=">=region= 찾기</string>
@@ -883,7 +883,7 @@
  <string Context="MarkOfDeathSecret" ID="The lost Mark of Death from the late sultanate was =MarkOfDeath=.">후기 술탄국의 사라진 죽음의 표식은 =MarkOfDeath= 문양이었다.</string>
  <string Context="Core MarkOfDeathReveal" ID="You recover the Mark of Death of the late sultanate.">후기 술탄국의 죽음의 표식을 되찾았다.</string>
  <string Context="Core GameEnd Summary Title" ID="=decor= Game summary for {{W|=player.name=}} =decor=">=decor= {{W|=player.name=}}의 게임 요약 =decor=</string>
- <string Context="Core GameEnd DateTime" ID="This game ended on =longDate= at =longTime=.">이 게임은 =longDate= =longTime=에 종료되었다.</string>
+ <string Context="Core GameEnd DateTime" ID="This game ended on =longDate= at =longTime=.">=longDate|종료날짜= =longTime|종료시간=에 게임이 끝났다.</string>
  <string Context="Core GameEnd Level" ID="You were level {{C|=level=}}.">{{C|=level=}}레벨이었다.</string>
  <string Context="Core GameEnd Score" ID="You scored {{C|=score=}} =score.pluralize:point=.">{{C|=score=}}점을 기록했다.</string>
  <string Context="Core GameEnd Turns" ID="You survived for {{C|=turns=}} =turns.pluralize:turn=.">{{C|=turns=}}턴 동안 살아남았다.</string>
@@ -905,7 +905,7 @@
  <string Context="Chargen EmbarkBuilder MenuOption Randomize" ID="Randomize Selection">무작위 선택</string>
  <string Context="Chargen EmbarkBuilder MenuOption Reset" ID="Reset Selection">선택 초기화</string>
  <string Context="Chargen EmbarkBuilder BigHeader" ID="{{W|character creation}}">{{W|캐릭터 만들기}}</string>
- <string Context="Chargen EmbarkBuilder MenuOption Back" ID="Back">등</string>
+ <string Context="Chargen EmbarkBuilder MenuOption Back" ID="Back">뒤로</string>
  <string Context="Chargen EmbarkBuilder MenuOption Next" ID="Next">다음</string>
  <string Context="Chargen Attributes DataWarning Unspent" ID="You have unspent attribute points.">남은 능력치 포인트가 있다.</string>
  <string Context="Chargen Attributes DataError Overspent" ID="You have spent too many attribute points!">능력치 포인트를 너무 많이 사용했다!</string>
@@ -1391,7 +1391,7 @@
  <string Context="BuyRandomMutation IrritableGenome picked for you" ID="=subject.The.name's= irritable genome acts up. =spentPointsReport.join: =">=subject.name=의 과민한 유전체가 발동했다. =spentPointsReport.join: =</string>
  <string Context="QudAPISaves CorrupteInfoFile" ID="{{R|Corrupt info file}}">{{R|손상된 정보 파일}}</string>
  <string Context="QudAPISaves InfoTotalSize" ID="Total size: =size=mb">총 크기: =size=MB</string>
- <string Context="QudAPISaves InfoDescription" ID="Level =level= =subtype= =gamemode=">레벨 =level= =subtype= =gamemode=</string>
+ <string Context="QudAPISaves InfoDescription" ID="Level =level= =subtype= =gamemode=">레벨 =level= =subtype= =gamemode|게임모드=</string>
  <string Context="QudAPISaves InfoInfo" ID="=location=, =ingametime= turn =turn=">=location=, =ingametime=, =turn=턴</string>
  <string Context="QudAPISaves InfoOlderVersion" ID="{{R|Older Version (=version=)}} =savename=">{{R|이전 버전 (=version=)}} =savename=</string>
  <string Context="QudAPISaves PermissionError" ID="There was a permission error while trying to access your save directory.">저장 폴더에 접근하는 중 권한 오류가 발생했다.</string>
@@ -1564,7 +1564,7 @@
  <string Context="Faction Feeling" ID="{{C|=faction.formattedName|capitalize=}} =faction.ifPlural:don't:doesn't= care about you, but aggressive =faction.ifPlural:ones:members= will attack you.">{{C|=faction.formattedName|은=}} 당신에게 무관심하지만, 공격적인 =faction.ifPlural:개체는:구성원은= 당신을 공격한다.</string>
  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} will usually let you pet them.">{{C|=faction.formattedName|은=}} 대개 쓰다듬게 해 준다.</string>
  <string Context="Faction Pet Text" ID="{{C|=faction.formattedName|capitalize=}} won't usually let you pet them.">{{C|=faction.formattedName|은=}} 대개 쓰다듬게 해 주지 않는다.</string>
- <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =faction.rank#rank= among them.">이 세력 내 =faction.rankTerm|은= =faction.rank#rank|이다=다.</string>
+ <string Context="Faction Rank Text" ID="You hold the =faction.rankTerm= of =faction.rank#rank= among them.">이 세력 내 =faction.rankTerm|등급명|은= =faction.rank#rank|이다=다.</string>
  <string Context="Faction Holy Place Text" ID="You are welcome in their holy places.">성지에서 환영받는다.</string>
  <string Context="Faction Holy Place Text" ID="You aren't welcome in their holy places.">성지에서 환영받지 못한다.</string>
  <string Context="Faction Secret Description (fragment)" ID="the =sultanTerm= they worship">숭배하는 =sultanTerm=</string>
@@ -1668,7 +1668,7 @@
  <string Context="FactionInterest" ID="the locations of humanoid merchants">인간형 상인의 위치</string>
  <string Context="FactionInterest (should never be used except mods, and tagList is untranslated)" ID="the locations of =@tagList.join: |pluralize=">=@tagList.join: =의 위치</string>
  <string Context="Factions Loading Status Bar" ID="Loading Factions.xml">Factions.xml 불러오는 중</string>
- <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">=faction.rank#rank= =faction.rankTerm|로= 승격되었다.</string>
+ <string Context="Reputation SetFactionRank Promoted capitalize" ID="You are promoted to the =faction.rankTerm= of =faction.rank#rank|capitalize.if#capitalize=.">=faction.rank#rank= =faction.rankTerm|등급명|로= 승격되었다.</string>
  <string Context="Reputation Modify WithBecauseTarget" ID="Because they =becauseVerb= =object.refname:long:withTitles:withIndefiniteArticle|strip=, your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">=faction.name|color:C|이= =object.refname:long:withTitles|strip|을= =becauseVerb= 평판이 =amount.abs|color.sign#amount= =amount.sign:떨어져:올라= =newRep|color#repColor|이= 되었다.</string>
  <string Context="Reputation Modify NoBecauseTarget" ID="Your reputation with =faction.the.name|color:C= =amount.sign:decreased:increased= by =amount.abs|color.sign#amount= to =newRep|color#repColor=.">=faction.name|color:C= 평판이 =amount.abs|color.sign#amount= =amount.sign:떨어져:올라= =newRep|color#repColor|이= 되었다.</string>
  <string Context="Reputation Modify BecameLoved" ID="You are now {{=repColor=|loved}} by =faction.the.name|color:C=.">이제 =faction.name|color:C=에게 {{=repColor=|사랑받는다}}.</string>
@@ -1741,8 +1741,8 @@
  <string Context="Cloning - Renaming a proper name" ID="clone of =subject.refname:withIndefiniteArticle=">=subject.refname=의 복제체</string>
  <string Context="Cloning detach message log" ID="=subject.A.name= =subject.verb:detach= from =object.the.name=!">=subject.name|이= =object.name=에게서 떨어져 나왔다!</string>
  <string Context="Cloning Accomplishment" ID="On the =day= of =month=, you multiplied.">=month= =day=, 증식했다.</string>
- <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">=year=년 =month=의 달에, =player.name|은= 티 없이 스스로를 낳았다.</string>
- <string Context="Cloning Accomplishment gospelText" ID="In =year=, while traveling near =landmark.nearest=, =name= created a simulacrum of =player.reflexive= for the purpose of faking chariot accidents.">=year=년, =landmark.nearest= 근처를 여행하던 중, =name|은= 전차 사고를 꾸며 낼 목적으로 자신의 복제체를 만들어 냈다.</string>
+ <string Context="Cloning Accomplishment muralText" ID="In the month of =month= of =year=, =player.name= immaculately birthed =player.reflexive=.">=year= =month=의 달에, =player.name|은= 티 없이 스스로를 낳았다.</string>
+ <string Context="Cloning Accomplishment gospelText" ID="In =year=, while traveling near =landmark.nearest=, =name= created a simulacrum of =player.reflexive= for the purpose of faking chariot accidents.">=year=, =landmark.nearest= 근처를 여행하던 중, =name|은= 전차 사고를 꾸며 낼 목적으로 자신의 복제체를 만들어 냈다.</string>
  <string Context="ComputePower Rules Line - Increases" ID="Compute power on the local lattice increases this item's effectiveness.">지역 격자의 연산력이 이 아이템의 성능을 높인다.</string>
  <string Context="ComputePower Rules Line - Decreases" ID="Compute power on the local lattice decreases this item's effectiveness.">지역 격자의 연산력이 이 아이템의 성능을 떨어뜨린다.</string>
  <string Context="Cybernetics Chargen uninstall warning" ID="{{rules|Destroyed when uninstalled}}">{{rules|제거 시 파괴됨}}</string>
@@ -2196,7 +2196,7 @@
  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="A bilge hose painted with mucus undulates out of your lower body. It spews the amniotic broth of its birth from its sputtering mouth.">점액이 발린 구정물 관이 하반신에서 꿈틀대며 뻗어 나왔다. 푸르륵거리는 입에서 탄생의 양수 국물을 토해 냈다.</string>
  <string Context="CookingDomainSpecial_UnitSlogTransform Popups" ID="You gained the mutation {{w|Bilge Sphincter}}!">{{w|구정물 괄약근}} 변이를 얻었다!</string>
  <string Context="CookingDomainSpecial_UnitSlogTransform Accomplishment" ID="You ate the Cloaca Surprise.">배설강의 깜짝 요리를 먹었다.</string>
- <string Context="CookingDomainSpecial_UnitSlogTransform muralText" ID="Slugform! Slugform! On the =day= of =month= in the year =year=, =subject.name= underwent the divine transformation and assumed the Slugform.">민달팽이 형상이여! 민달팽이 형상이여! =year=년 =month= =day=에 =subject.name|은= 신성한 변이를 거쳐 민달팽이 형상을 취하였다.</string>
+ <string Context="CookingDomainSpecial_UnitSlogTransform muralText" ID="Slugform! Slugform! On the =day= of =month= in the year =year=, =subject.name= underwent the divine transformation and assumed the Slugform.">민달팽이 형상이여! 민달팽이 형상이여! =year= =month= =day=에 =subject.name|은= 신성한 변이를 거쳐 민달팽이 형상을 취하였다.</string>
  <string Context="CookingDomainSpecial_UnitSlogTransform gospelText" ID="Deep in the bowels of Golgotha, =subject.name= came upon a giant slug performing a secret ritual. Because of =subject.name's|strip= =spice:elements.$element.quality.!random=, the slug taught =subject.name= the secret to being a slug.">골고타 깊은 배 속에서 =subject.name|은= 비밀 의식을 치르는 거대 민달팽이와 마주쳤다. =subject.name|strip=의 =spice:elements.$element.quality.!random= 덕분에, 민달팽이는 =subject.name=에게 민달팽이가 되는 비법을 가르쳐 주었다.</string>
  <string Context="CookingDomainSpecial_UnitCrystalTransform Description" ID="=subject.they= became a crystal being permanently.">영구히 수정 존재가 되었다.</string>
  <string Context="CookingDomainSpecial_UnitCrystalTransform Failure" ID="Your genome has already undergone this transformation.">유전체가 이미 이 변이를 겪었다.</string>
@@ -2206,8 +2206,8 @@
  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="A quartet of prisms shatter out of you and grow. Each quinfurcates at the tip into five finger prisms.">네 개의 프리즘이 몸을 깨고 솟아나 자라났다. 각 프리즘의 끝이 다섯 갈래로 갈라져 손가락 프리즘을 이루었다.</string>
  <string Context="CookingDomainSpecial_UnitCrystalTransform Popups" ID="You gained the mutation {{C|Crystallinity}}!">{{C|결정질}} 변이를 얻었다!</string>
  <string Context="CookingDomainSpecial_UnitCrystalTransform Accomplishment" ID="You ate some Crystal Delight and became a crystalline being.">수정의 기쁨을 먹고 수정 존재가 되었다.</string>
- <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.name= underwent the divine transformation and became a crystal being.">수정 형상이여! 수정 형상이여! =year=년 =month= =day=에 =subject.name|은= 신성한 변이를 거쳐 수정 존재가 되었다.</string>
- <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.">=year=년=spice:instancesOf.inYear.!random=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name|strip=의 신하들은 술탄 자리에서 =spice:instancesOf.abdicate.!random= 권했다. 그러나 =subject.name|strip|은= 그 대신 식사를 하고 수정 존재로 변이했다.</string>
+ <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="Crystalform! Crystalform! On the =day= of =month=, in the year =year=, =subject.name= underwent the divine transformation and became a crystal being.">수정 형상이여! 수정 형상이여! =year= =month= =day=에 =subject.name|은= 신성한 변이를 거쳐 수정 존재가 되었다.</string>
+ <string Context="CookingDomainSpecial_UnitCrystalTransform muralText" ID="=spice:instancesOf.inYear.!random|capitalize= =year=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name's|strip= counselors suggested =subject.subjective= =spice:instancesOf.abdicate.!random= as sultan. Instead, =subject.subjective= ate a meal and underwent a transformation into a crystalline being.">=year==spice:instancesOf.inYear.!random=, =spice:instancesOf.afterTumultuousYears.!random=, =subject.name|strip=의 신하들은 술탄 자리에서 =spice:instancesOf.abdicate.!random= 권했다. 그러나 =subject.name|strip|은= 그 대신 식사를 하고 수정 존재로 변이했다.</string>
  <string Context="CookingDomainStrength_LargeStrengthBuff_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:gain= +8 Strength for 50 turns.">50턴 동안 힘 +8을 얻는다.</string>
  <string Context="CookingDomainStrength_LargeStrengthBuff_ProceduralCookingTriggeredAction Notification" ID="=subject.the.name's= muscles bulge.">=subject.name=의 근육이 부풀어 올랐다.</string>
  <string Context="CookingDomainStrength_DismemberOrSlam_ProceduralCookingTriggeredAction Description" ID="=subject.it.does:have= a 50% chance to Dismember or Slam =subject.their= opponent.">50% 확률로 상대에게 사지 절단이나 밀어치기를 가한다.</string>
@@ -2257,16 +2257,16 @@
  <string Context="Glotrot Effect Eating/Drinking Player Popup" ID="You tear open the tender muscle fibers of your tongue.">혀의 여린 근섬유가 찢어져 벌어졌다.</string>
  <string Context="Glotrot Effect Remove Player Popup" ID="You are cured of glotrot. Your tongue regrows.">혀썩음병이 완치되었다. 혀가 다시 자라났다.</string>
  <string Context="Glotrot Effect Remove Accomplishment" ID="You were cured of glotrot and your tongue regrew.">혀썩음병이 완치되고 혀가 다시 자랐다.</string>
- <string Context="Glotrot Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of the rotting tongue!">=year=년 =month= =day|은= 축복받은 날이었으니, 그날 =name|은= 혀 썩는 병에서 완치되었다!</string>
- <string Context="Glotrot Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted glotrot. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year=년 무렵, =name|은= 자신을 사로잡아 혀썩음병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
+ <string Context="Glotrot Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of the rotting tongue!">=year= =month= =day|은= 축복받은 날이었으니, 그날 =name|은= 혀 썩는 병에서 완치되었다!</string>
+ <string Context="Glotrot Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted glotrot. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year= 무렵, =name|은= 자신을 사로잡아 혀썩음병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
  <string Context="Glotrot Effect Regrow Tongue Player Popup" ID="Your tongue regrows.">혀가 다시 자라났다.</string>
  <string Context="Glotrot Effect Regrow Tongue Accomplishment" ID="Your tongue regrew.">혀가 다시 자랐다.</string>
- <string Context="Glotrot Effect Regrow Tongue Accomplishment Mural" ID="Remember the =day= of =month=, in the year of =year=, when through sheer strength of will =name= regrew =player.their= tongue.">=year=년 =month= =day|을= 기억하라. 그날 =name|은= 오직 굳건한 의지만으로 혀를 다시 자라게 하였다.</string>
+ <string Context="Glotrot Effect Regrow Tongue Accomplishment Mural" ID="Remember the =day= of =month=, in the year of =year=, when through sheer strength of will =name= regrew =player.their= tongue.">=year= =month= =day|을= 기억하라. 그날 =name|은= 오직 굳건한 의지만으로 혀를 다시 자라게 하였다.</string>
  <string Context="Glotrot Effect Regrow Tongue Accomplishment Gospel" ID="One auspicious eve while exploring the chutes of Golgotha, =name= dreamed that =player.subjective= contracted a rotting disease and that =player.their= tongue festered and fell out. From then on, =name= vowed to always keep =player.their= tongue on =player.their= person.">골고타의 투하로를 탐험하던 어느 상서로운 저녁, =name|은= 썩는 병에 걸려 혀가 곪아 떨어지는 꿈을 꾸었다. 그날 이후로 =name|은= 언제나 혀를 몸에 잘 간수하겠다고 맹세했다.</string>
  <string Context="Glotrot Effect Tongue Rotting Player Popup" ID="Your tongue begins to bleed as the muscle rots away.">혀의 근육이 썩어 들어가며 피가 나기 시작했다.</string>
  <string Context="Glotrot Effect Tongue Rotted Player Popup" ID="Your tongue has rotted away.">혀가 썩어 없어졌다.</string>
  <string Context="Glotrot Effect Tongue Rotted Accomplishment" ID="Your tongue rotted away.">혀가 썩어 없어졌다.</string>
- <string Context="Glotrot Effect Tongue Rotted Accomplishment Mural" ID="On =day= of =month=, in the year of =year=, =name= took a vow of silence and removed =player.their= own tongue.">=year=년 =month= =day=에 =name|은= 침묵의 서약을 맺고 스스로 혀를 떼어 냈다.</string>
+ <string Context="Glotrot Effect Tongue Rotted Accomplishment Mural" ID="On =day= of =month=, in the year of =year=, =name= took a vow of silence and removed =player.their= own tongue.">=year= =month= =day=에 =name|은= 침묵의 서약을 맺고 스스로 혀를 떼어 냈다.</string>
  <string Context="Glotrot Effect Tongue Rotted Accomplishment Gospel" ID="One auspicious eve while exploring the chutes of Golgotha, =name= dreamed that =player.subjective= contracted a rotting disease and that =player.their= tongue festered and fell out. From then on, =name= vowed to always keep =player.their= tongue on =player.their= person.">골고타의 투하로를 탐험하던 어느 상서로운 저녁, =name|은= 썩는 병에 걸려 혀가 곪아 떨어지는 꿈을 꾸었다. 그날 이후로 =name|은= 언제나 혀를 몸에 잘 간수하겠다고 맹세했다.</string>
  <string Context="Glotrot Effect World Map Question" ID="Do you want to stop travelling?">이동을 멈추겠습니까?</string>
  <string Context="Glotrot Effect Flaming Ick Drink Message" ID="It tastes even worse than you had imagined -- like a dead turtle boiled in phlegm.">상상했던 것보다 훨씬 끔찍한 맛이다. 마치 가래에 삶은 죽은 거북 같다.</string>
@@ -2284,8 +2284,8 @@
  <string Context="Ironshank Effect Remission Player Popup" ID="The pain in your joints subsides.">관절의 통증이 가라앉았다.</string>
  <string Context="Ironshank Effect Remove Player Popup" ID="You are cured of ironshank.">쇠다리병이 완치되었다.</string>
  <string Context="Ironshank Effect Remove Accomplishment" ID="You were cured of ironshank and your leg bones softened.">쇠다리병이 완치되고 다리뼈가 부드러워졌다.</string>
- <string Context="Ironshank Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of ironing leg!">=year=년 =month= =day|은= 축복받은 날이었으니, 그날 =name|은= 다리가 쇠로 굳는 병에서 완치되었다!</string>
- <string Context="Ironshank Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted ironshank. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year=년 무렵, =name|은= 자신을 사로잡아 쇠다리병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
+ <string Context="Ironshank Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of ironing leg!">=year= =month= =day|은= 축복받은 날이었으니, 그날 =name|은= 다리가 쇠로 굳는 병에서 완치되었다!</string>
+ <string Context="Ironshank Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted ironshank. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year= 무렵, =name|은= 자신을 사로잡아 쇠다리병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
  <string Context="Ironshank Effect Max Penalty Player Popup" ID="Your legs bones are nearly fused at the joints.">다리뼈가 관절에서 거의 하나로 붙었다.</string>
  <string Context="Ironshank Effect Worsen Player Message" ID="You feel the cartilage stretch as your leg bones grind together at the joints.">다리뼈가 관절에서 서로 갈리며 연골이 늘어나는 느낌이 든다.</string>
  <string Context="MonochromeOnset Effect Display Name" ID="blurry vision">흐린 시야</string>
@@ -2302,8 +2302,8 @@
  <string Context="Monochrome Effect Remove Player Message" ID="Color starts to seep into the world.">세상에 색채가 스며들기 시작했다.</string>
  <string Context="Monochrome Effect Remove Player Popup" ID="You are cured of monochrome.">흑백병이 완치되었다.</string>
  <string Context="Monochrome Effect Remove Accomplishment" ID="You were cured of monochrome and your vision returned to color.">흑백병이 나아 시야에 색채가 돌아왔다.</string>
- <string Context="Monochrome Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of greying eye!">=name=의 잿빛 눈이 나은 =year=년 =month= =day|은= 복된 날이었다!</string>
- <string Context="Monochrome Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted monochrome. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year=년 무렵, =name|은= 자신을 사로잡아 흑백병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
+ <string Context="Monochrome Effect Remove Accomplishment Mural" ID="Blessed was the =day= of =month=, in the year of =year=, when =name= was cured of greying eye!">=name=의 잿빛 눈이 나은 =year= =month= =day|은= 복된 날이었다!</string>
+ <string Context="Monochrome Effect Remove Accomplishment Gospel" ID="Some time in =year=, =name= came upon the bandits who had captured =player.objective= and let =player.objective= languish in captivity until =player.subjective= contracted monochrome. =name= murdered their leader =spice:elements.$domain.murdermethods.!random= and cured =player.reflexive= of the disease.">=year= 무렵, =name|은= 자신을 사로잡아 흑백병에 걸릴 때까지 가두어 두었던 도적들과 다시 마주쳤다. =name|은= 그들의 두목을 =spice:elements.$domain.murdermethods.!random= 살해하고 병을 고쳤다.</string>
  <string Context="Disguise Blueprint Default Display" ID="creature of some kind">어떤 생물</string>
  <string Context="Disguised Effect DisplayName" ID="{{K|disguised}}">{{K|변장}}</string>
  <string Context="Disoriented Effect DisplayName" ID="{{r|disoriented}}">{{r|방향 상실}}</string>
@@ -2612,7 +2612,7 @@
  <string Context="EskhindSonnetBook Verse 3 Line 4" ID="Our village shall not =f2=">우리 마을은 =f2=</string>
  <string Context="MarkovBook Popup Legible Excerpt" ID="You read one of the few legible excerpts from =title|color:Y=:&#10;&#10;&quot;=sentence=&quot;" Value="=title|color:Y=에서 알아볼 수 있는 몇 안 되는 구절 하나를 읽었다:&#10;&#10;&quot;=sentence=&quot;" />
  <string Context="MarkovBook Accomplishment text" ID="You read =title=.">=title|을= 읽었다.</string>
- <string Context="MarkovBook Accomplishment mural text" ID="In the month of =month= of =year=, =name= penned the influential book, =title=.">=year=년 =month=의 달에 =name|은= 큰 영향을 미친 저서 =title|을= 저술했다.</string>
+ <string Context="MarkovBook Accomplishment mural text" ID="In the month of =month= of =year=, =name= penned the influential book, =title=.">=year= =month=의 달에 =name|은= 큰 영향을 미친 저서 =title|을= 저술했다.</string>
  <string Context="MarkovBook Accomplishment gospel text" ID="At a remote library near =landmark.nearest=, =name= met with a group of blind scribes and together they penned the beloved codex =title=.">=landmark.nearest= 인근 외딴 도서관에서, =name|은= 눈먼 서기관 무리를 만나 함께 사랑받는 고서 =title|을= 집필했다.</string>
  <string Context="MarkovBook Decorate Title - (Volume #Roman)" ID="=title=, Vol. =volume.roman=">=title=, 제=volume.roman=권</string>
  <string Context="MarkovBook Decorate Title - (Unabridged)" ID="=title=: Unabridged">=title=: 완본</string>
@@ -2652,7 +2652,7 @@
  <string Context="activated ability classes" ID="Tonics">강장제</string>
  <string Context="activated ability classes" ID="Vehicle">탈것</string>
  <string Context="ActivatedAbilities Popup Text CannotDoOnWorldMap" ID="You cannot do that on the world map.">세계 지도에서는 할 수 없다.</string>
- <string Context="ActivatedAbilities - Gained new ability" ID="You have gained the activated ability {{Y|=abilityName=}}.">사용 능력 {{Y|=abilityName|을=}} 얻었다.</string>
+ <string Context="ActivatedAbilities - Gained new ability" ID="You have gained the activated ability {{Y|=abilityName=}}.">사용 능력 {{Y|=abilityName|능력명|을=}} 얻었다.</string>
  <string Context="ActivatedAbilities - Gained new ability - Hasn't used ability menu much appendix" ID="(press =commandKey:CmdAbilities= to use activated abilities)">(=commandKey:CmdAbilities= 키를 누르면 사용 능력을 쓸 수 있다)</string>
  <string Context="ActivatedAbilityEntry cant be used" ID="{{C|=ability.name=}} can't be used at this time.">지금은 {{C|=ability.name|을=}} 사용할 수 없다.</string>
  <string Context="ActivatedAbilityEntry cant be used - cooldown" ID="You must wait {{C|=ability.cooldown.rounds=}} before using {{C|=ability.name=}}.">{{C|=ability.name|을=}} 사용하려면 {{C|=ability.cooldown.rounds=}} 기다려야 한다.</string>
@@ -2716,10 +2716,10 @@
  <string Context="GivesRep Death Curse (fragment, appends PlayerReputation Modify Fragments)" ID="You violated the covenant of the water ritual and killed your bonded kith. You are cursed.&#10;&#10;" Value="물의 의식의 언약을 깨뜨리고 서약으로 맺어진 피붙이를 죽였다. 저주받았다.&#10;&#10;" />
  <string Context="GivesRep DeathCurse Accomplishment" ID="You slew your bonded kith =object.refname:withIndefiniteArticle:withTitles=, violating the covenant of the water ritual and earning the enmity of all.">서약으로 맺어진 피붙이 =object.refname:withTitles|을= 죽여 물의 의식의 언약을 깨뜨리고 만인의 적의를 샀다.</string>
  <string Context="GivesRep DeathCurse Mural Text" ID="Blasphemously, the traitor =object.refname:withIndefiniteArticle:withTitles= attacked =name=, =object.its= water-sib, and =name= was forced to slay =object.them=. Deep in grief, =name= wept for one year.">불경하게도 배신자 =object.refname:withTitles|이= 물의 피붙이인 =name|을= 공격했고, =name|은= 어쩔 수 없이 배신자를 죽였다. 깊은 슬픔에 잠긴 =name|은= 한 해 동안 울었다.</string>
- <string Context="GivesRep DeathCurse Gospel Text" ID="In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.">=year=년 =month=의 달, =spice:commonPhrases.pretender.!random|이= =mostLikedFaction.formattedName=의 권리를 두고 =name=에게 결투를 청했다. =name|은= 승리하여 그자를 살해했으나, 비극적이게도 =spice:pronouns.subject.!random|버림=상대가 자신의 물의 피붙이였음을 뒤늦게 깨달았다.</string>
+ <string Context="GivesRep DeathCurse Gospel Text" ID="In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender before tragically realizing =spice:pronouns.subject.!random= was =player.possessiveAdjective= water-sib.">=year= =month=의 달, =spice:commonPhrases.pretender.!random|이= =mostLikedFaction.formattedName=의 권리를 두고 =name=에게 결투를 청했다. =name|은= 승리하여 그자를 살해했으나, 비극적이게도 =spice:pronouns.subject.!random|버림=상대가 자신의 물의 피붙이였음을 뒤늦게 깨달았다.</string>
  <string Context="GivesRep Death Accomplishment" ID="You slew =object.refname:withIndefiniteArticle:withTitles=.">=object.refname:withTitles|을= 죽였다.</string>
- <string Context="GivesRep Death Mural Text" ID="In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.">=year=년 =month=의 달, 용맹한 =name|이= =spice:commonPhrases.odious.!random= =object.refname:withTitles|을= 일대일 결투에서 죽였다.</string>
- <string Context="GivesRep Death Gospel Text" ID="In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.">=year=년 =month=의 달, =spice:commonPhrases.pretender.!random|이= =mostLikedFaction.formattedName=의 권리를 두고 =name=에게 결투를 청했다. =name|은= 승리하여 그자를 =spice:elements.$domain.murdermethods.!random= 살해했다.</string>
+ <string Context="GivesRep Death Mural Text" ID="In the month of =month= of =year=, brave =name= slew =spice:commonPhrases.odious.!random= =object.refname:withIndefiniteArticle:withTitles= in single combat.">=year= =month=의 달, 용맹한 =name|이= =spice:commonPhrases.odious.!random= =object.refname:withTitles|을= 일대일 결투에서 죽였다.</string>
+ <string Context="GivesRep Death Gospel Text" ID="In the month of =month= of =year=, =name= was challenged by =spice:commonPhrases.pretender.!random|article= to a duel over the rights of =mostLikedFaction.formattedName=. =name= won and murdered the pretender =spice:elements.$domain.murdermethods.!random=.">=year= =month=의 달, =spice:commonPhrases.pretender.!random|이= =mostLikedFaction.formattedName=의 권리를 두고 =name=에게 결투를 청했다. =name|은= 승리하여 그자를 =spice:elements.$domain.murdermethods.!random= 살해했다.</string>
  <string Context="GivesRep Description Suffix Loved List" ID="Loved by =list.andList=.">=list.andList=에게 사랑받는다.</string>
  <string Context="GivesRep Description Suffix" ID="Loved by {{C|=faction.factionName=}}=repDebugOption= for =reason=">{{C|=faction.factionName=}}=repDebugOption=에게 =reason|로= 사랑받는다</string>
  <string Context="GivesRep Description Suffix" ID="Admired by {{C|=faction.factionName=}}=repDebugOption= for =reason=">{{C|=faction.factionName=}}=repDebugOption=에게 =reason|로= 존경받는다</string>
@@ -4421,7 +4421,7 @@
  <string Context="Photosynthetic Skin Bask HostilesNearby" ID="You can't bask with hostiles nearby.">근처에 적대적인 존재가 있으면 일광욕할 수 없다.</string>
  <string Context="Photosynthetic Skin Bask NoSunlight" ID="You need sunlight to bask in.">일광욕하려면 햇빛이 필요하다.</string>
  <string Context="Photosynthetic Skin Bask Success" ID="=subject.Does:bask= in the sunlight and =subject.verb:absorb= the nourishing rays.">=subject.name|이= 햇볕을 쬐며 자양분이 담긴 빛줄기를 흡수했다.</string>
- <string Context="Photosynthetic Skin Bask Metabolize popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=effect.details=}}" Value="식사를 대사하기 시작해 남은 하루 동안 다음 효과를 얻는다:&#10;&#10;{{W|=effect.details=}}" />
+ <string Context="Photosynthetic Skin Bask Metabolize popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=effect.details=}}" Value="음식이 소화되면서 오늘 남은 시간 동안 다음 효과를 얻는다.&#10;&#10;{{W|=effect.details=}}" />
  <string Context="Photosynthetic Skin DV Bonus Description" ID="camouflage">위장</string>
  <string Context="Photosynthetic Skin ActivatedAbility Name" ID="Bask">일광욕</string>
  <string Context="Quills ActivatedAbility Name" ID="=abilityName= [=quillsAmount.things#quillsSingular#quillsName= left]">=abilityName= [=quillsAmount.things#quillsSingular#quillsName= 남음]</string>
@@ -4684,7 +4684,7 @@
  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Cook">요리하기</string>
  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Rename">이름 바꾸기</string>
  <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Forget">잊기</string>
- <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Back">등</string>
+ <string Context="Campfire CookFromRecipe Menu Action Menu" ID="Back">뒤로</string>
  <string Context="Campfire CookFromRecipe Confirm Forget" ID="Are you sure you want to forget this recipe?">정말 이 요리법을 잊겠습니까?</string>
  <string Context="Campfire Cook Error" ID="You can't cook with hostile creatures nearby.">근처에 적대적인 생물이 있어 요리할 수 없다.</string>
  <string Context="Campfire Cook Error" ID="=subject.Does:are= turned off.">=subject.name|이= 꺼져 있다.</string>
@@ -4749,7 +4749,7 @@
  <string Context="Campfire Extinguish (no actor)" ID="=subject.Does:are= extinguished by =object.the.name=.">=subject.name|이= =object.name=에 꺼졌다.</string>
  <string Context="Cookbook Chef Name" ID="=subject.a.name|strip=">=subject.name|strip=</string>
  <string Context="Cookbook Accomplishment" ID="You read =object.refname=.">=object.refname|을= 읽었다.</string>
- <string Context="Cookbook Mural Text" ID="In the month of =month= of =year=, =subject.name= penned the influential cookbook, =object.refname=.">=year=년 =month=의 달에 =subject.name|은= 영향력 있는 요리책 =object.refname|을= 저술했다.</string>
+ <string Context="Cookbook Mural Text" ID="In the month of =month= of =year=, =subject.name= penned the influential cookbook, =object.refname=.">=year= =month=의 달에 =subject.name|은= 영향력 있는 요리책 =object.refname|을= 저술했다.</string>
  <string Context="Cookbook Gospel Text" ID="At a remote library near =landmark.nearest=, =subject.name= met with a group of tongueless kippers and together they penned the beloved cookbook =object.refname=.">=landmark.nearest= 인근 외딴 도서관에서, =subject.name|은= 혀 없는 훈제 요리사 무리를 만나 함께 사랑받는 요리책 =object.refname|을= 집필했다.</string>
  <string Context="Cookbook DisplayName" ID="Chef =chefName|'s= =spice:cooking.cookbooks.genericName.!random=">요리사 =chefName=의 =spice:cooking.cookbooks.genericName.!random=</string>
  <string Context="Cookbook Focus Name, not preserve or liquid" ID="=spice:cooking.cookbooks.focalName.!random|plural=">=spice:cooking.cookbooks.focalName.!random=</string>
@@ -4758,7 +4758,7 @@
  <string Context="CarbideChef Inspired Effect DisplayName" ID="{{M|inspired}}">{{M|영감에 참}}</string>
  <string Context="CarbideChef Inspired applied" ID="You swell with inspiration to cook a mouthwatering meal.">군침 도는 식사를 만들 영감이 차올랐다.</string>
  <string Context="Harvestry Ability Name" ID="Harvest Plants">식물 수확</string>
- <string Context="CookingRecipe ApplyEffects Popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=messages.join:&#10;=}}" Value="식사를 대사하기 시작해 남은 하루 동안 다음 효과를 얻는다:&#10;&#10;{{W|=messages.join:&#10;=}}" />
+ <string Context="CookingRecipe ApplyEffects Popup" ID="You start to metabolize the meal, gaining the following effect for the rest of the day:&#10;&#10;{{W|=messages.join:&#10;=}}" Value="음식이 소화되면서 오늘 남은 시간 동안 다음 효과를 얻는다.&#10;&#10;{{W|=messages.join:&#10;=}}" />
  <string Context="CookingRecipeComponents Domain ingredientType display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientType=">=ingredientType= =amount|color#amountColor=인분</string>
  <string Context="CookingRecipeComponents Domain player tries to cook but doesn't have enough" ID="You don't have enough =ingredientType=.">=ingredientType|이= 부족하다.</string>
  <string Context="CookingRecipeComponents Blueprint ingredient display name" ID="=amount|color#amountColor= =amount.pluralize:serving= of =ingredientDisplayName=">=ingredientDisplayName= =amount|color#amountColor=인분</string>
@@ -5029,7 +5029,7 @@
  <string Context="BeyLah RegionName" ID="Bey Lah">베이 라</string>
  <string Context="BeyLahSurface Discovery Text" ID="You discovered the hidden village of Bey Lah.">숨겨진 마을 베이 라를 발견했다.</string>
  <string Context="BeyLahSurface Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered Bey Lah, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random= =name|이= 한때 시간의 모래 속에 묻힌 줄 알았던 베이 라를 발견했다.</string>
- <string Context="BeyLah Surface Gospel" ID="=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.">=year=년=spice:commonPhrases.allThroughout.!random=, =name|은= 꽃밭을 =spice:commonPhrases.ravaged.!random=. 그리고 시름에 잠긴 베이 라 마을에 혼란을 몰고 왔다. 그때부터 힌드렌의 =spice:commonPhrases.scourge.!random|로= 알려졌다.</string>
+ <string Context="BeyLah Surface Gospel" ID="=spice:commonPhrases.allThroughout.!random|capitalize= =year=, =name= =spice:commonPhrases.ravaged.!random= the flower fields and brought turmoil to the troubled village of Bey Lah. =player.They= became known as the Hindren =spice:commonPhrases.scourge.!random|capitalize=.">=year==spice:commonPhrases.allThroughout.!random=, =name|은= 꽃밭을 =spice:commonPhrases.ravaged.!random=. 그리고 시름에 잠긴 베이 라 마을에 혼란을 몰고 왔다. 그때부터 힌드렌의 =spice:commonPhrases.scourge.!random|로= 알려졌다.</string>
  <string Context="BeyLahTerrain DisplayName" ID="Bey Lah">베이 라</string>
  <string Context="BeyLahTerrain Description" ID="At the center of a particularly thick copse, the vegetation clears. Flower-bedecked huts huddle in the clearing within, surrounded by phalanxes of tidy watervine rows and carefully-tended lah.">유독 울창한 잡목숲 한가운데에 초목이 걷혀 있다. 그 안쪽 공터에는 꽃으로 단장한 오두막들이 옹기종기 모여 있으며, 가지런히 도열한 물덩굴 이랑과 정성껏 가꾼 라가 둘레를 에워싸고 있다.</string>
  <string Context="ChevronWall Twin Prefix Fragment" ID="anti-">반-</string>
@@ -5073,7 +5073,7 @@
  <string Context="LocationFinder Discovery Popup" ID="You discover =locName=!">=locName|을= 발견했다!</string>
  <string Context="LocationFinder Discovery Text" ID="You discovered =locName=.">=locName|을= 발견했다.</string>
  <string Context="LocationFinder Discovery Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random= =name|이= 세월의 모래 속에 묻힌 줄 알았던 =locName|을= 발견했다.</string>
- <string Context="LocationFinder Discovery Gospel" ID="In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=.">=year=년에 =name|은= 피로 물든 =locName= 전투에서 =subject.terrain.t= 출신 =hatedFaction.name= 연합군에 맞서 결정적인 승리를 거두었다.</string>
+ <string Context="LocationFinder Discovery Gospel" ID="In =year=, =name= won a decisive victory against the combined force of =hatedFaction.the.name= from =subject.terrain.t= at the bloody Battle of =locName=.">=year=에 =name|은= 피로 물든 =locName= 전투에서 =subject.terrain.t= 출신 =hatedFaction.name= 연합군에 맞서 결정적인 승리를 거두었다.</string>
  <string Context="LocationFinder Travel Popup" ID="You traveled to =locName=!">=locName|로= 이동했다!</string>
  <string Context="LocationFinder Travel Popup" ID="You traveled to =locName=.">=locName|로= 이동했다.</string>
  <string Context="LocationFinder Travel Mural" ID="=spice:commonPhrases.intrepid.!random|capitalize= =name= discovered =locName=, once thought lost to the sands of time.">=spice:commonPhrases.intrepid.!random= =name|이= 세월의 모래 속에 묻힌 줄 알았던 =locName|을= 발견했다.</string>
@@ -5134,7 +5134,7 @@
  <string Context="TerrainTravel Health Threshold Message" ID="{{R|Your health has dropped below {{C|=threshold=%}}!}} Do you want to stop travelling?">{{R|체력이 {{C|=threshold=%}} 아래로 떨어졌다!}} 이동을 멈추겠습니까?</string>
  <string Context="TerrainTravel Spore Lost Message" ID="You lose your way beneath a dense canopy of spores.">짙은 포자 장막 아래에서 길을 잃었다.</string>
  <string Context="VillageRegionSurface Visit Text" ID="You visited the village of =villageName=.">=villageName= 마을을 방문했다.</string>
- <string Context="VillageRegionSurface Mural" ID="In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=.">=year=년 =month=의 달에 =name|이= =spice:history.gospels.HumblePractice.LateSultanate.!random= 위해 =villageName= 마을을 세웠다.</string>
+ <string Context="VillageRegionSurface Mural" ID="In the month of =month= of =year=, =name= founded the village of =villageName= to =spice:history.gospels.HumblePractice.LateSultanate.!random=.">=year= =month=의 달에 =name|이= =spice:history.gospels.HumblePractice.LateSultanate.!random= 위해 =villageName= 마을을 세웠다.</string>
  <string Context="VillageRegionSurface Gospel" ID="Acting against the prohibition on the practice of =spice:elements.$domain.practices.!random=, =name= led an army to the gates of =villageName=. =name= =spice:commonPhrases.liberated.!random= its citizens, and in =player.their= honor they =spice:history.gospels.Celebration.LateSultanate.!random=.">=spice:elements.$domain.practices.!random|을= 금하는 법에 맞서, =name|은= 군대를 이끌고 =villageName=의 성문 앞에 다다랐다. =name|은= 시민들을 =spice:commonPhrases.liberated.!random|꼴:동사=. 시민들은 그 공을 기리며 =spice:history.gospels.Celebration.LateSultanate.!random=.</string>
  <string Context="VillageTerrain text terrainFragment double" ID="=terrainFragment= and =terrainFragment2=">=terrainFragment=, 그리고 =terrainFragment2=</string>
  <string Context="VillageTerrain Description" ID="=spice:villages.description.!random|capitalize=.">=spice:villages.description.!random=.</string>

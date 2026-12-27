@@ -118,6 +118,71 @@ public static class Gameplay {
     return "rows=" + rows.Count + " errors=" + rows.Values.Count(v => v.StartsWith("ERR "));
   }
 
+  // 먼저 얻은 아이템의 처리도 원작과 비교한다. 외부 모드가 이름을 바꾼 퀘스트다.
+  public static string FixtureQuest() {
+    const string id = "If, Then, Else";
+    if (QuestLoader.Loader.QuestsByID[id].Name != "A modified chime quest" || The.Game.HasQuest(id))
+      return "ERR fixture missing";
+    bool suppress = Popup.Suppress;
+    Popup.Suppress = true;
+    try {
+      The.Player.GetStat("Level").BaseValue = 30;
+      var item = GameObject.CreateUnmodified("TauChime");
+      if (!The.Player.ReceiveObject(item)) return "ERR pickup failed";
+      int xp = The.Player.GetStat("XP").BaseValue;
+      The.Game.StartQuest(id);
+      var step = item.GetPart<CompleteQuestOnTaken>().QuestStep;
+      return The.Game.HasFinishedQuestStep(id, step) + "/" + (The.Player.GetStat("XP").BaseValue - xp);
+    } finally { Popup.Suppress = suppress; }
+  }
+
+  static string ColorCheck(Type glue) {
+    var method = HarmonyLib.AccessTools.Method(glue, "HistoryText");
+    string Render(string line) => (string)method.Invoke(null, new object[]{ line });
+    // 기록 화면은 줄 단위로 색을 해석한다. 앞줄에 여는 괄호, 뒷줄에 닫는 괄호가 남으면 안 된다.
+    bool Balanced(string text) => text.Split('\n').All(line =>
+      line.Split(new[] { "{{" }, StringSplitOptions.None).Length == line.Split(new[] { "}}" }, StringSplitOptions.None).Length);
+    foreach (var outer in new[] { "", "&y", "&R", "&G" }) {
+      foreach (var item in new[] { "쓰레기", "&Y쓰레기&y", "&Y쓰레기&R", "&Y쓰레기&G" }) {
+        var line = Render(outer + "Rifling through " + item + ", you piece together clues and arrive at the following conclusion:\n\n단서");
+        if (!Balanced(line) || !line.Contains("뒤지다가 단서를") || !line.Contains("\n\n단서")) return "ERR " + line;
+      }
+      var note = Render(outer + "&W기록용 문장&y\n\nYou note this piece of information in the &WGossip and Lore&y section of your journal.");
+      if (!Balanced(note) || !note.Contains("소문과 전승") || !note.EndsWith("항목에 기록했다.")) return "ERR " + note;
+    }
+    return "ok";
+  }
+
+  public static string CacheCheck() {
+    var glue = HarmonyLib.AccessTools.TypeByName("CavesOfKod.Glue");
+    var method = glue.GetMethod("Translate");
+    var clear = HarmonyLib.AccessTools.TypeByName("CavesOfKod.Gates").GetMethod("ClearHistory");
+    string Translate(string line) => (string)method.Invoke(null, new object[]{ "log", line });
+    string original = The.Game.PlayerName;
+    try {
+      const string same = "You dust Filter.";
+      The.Game.PlayerName = "Alice";
+      string first = Translate(same);
+      The.Game.PlayerName = "Filter";
+      clear.Invoke(null, null);
+      string second = Translate(same);
+      string third = Translate("Filter tosses 강철 검 aside.");
+      The.Game.PlayerName = "Alice";
+      clear.Invoke(null, null);
+      string fourth = Translate("Filter tosses 강철 검 aside.");
+      if (!first.StartsWith("필터의 ") || !second.StartsWith("Filter의 ") ||
+          !third.StartsWith("Filter") || !fourth.StartsWith("필터"))
+        return "ERR " + first + " / " + second + " / " + third + " / " + fourth;
+      // 4096개 제한을 세 번 넘어도 동적 문장의 주어와 목적어가 그대로여야 한다.
+      for (int i = 0; i < 12289; i++) {
+        string who = "스냅조" + i;
+        string result = Translate(who + " tosses 강철 검 aside.");
+        if (!result.StartsWith(who) || !result.EndsWith("강철 검을 옆으로 내던졌다.")) return "ERR " + result;
+      }
+      return ColorCheck(glue);
+    } finally { The.Game.PlayerName = original; clear.Invoke(null, null); }
+  }
+
   // 불러온 뒤엔 표시 캐시가 없다. 같은 조건에서 여러 줄 기록을 UI에 넘긴다.
   public static string InsertHistory() {
     const string source = "Rifling through 쓰레기, you piece together clues and arrive at the following conclusion:\n\n단서";

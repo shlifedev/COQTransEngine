@@ -2045,7 +2045,7 @@
 {"k": "Items#object[The Levant Face]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
 {"k": "Items#object[The Olive Face]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
 {"k": "Items#object[The Nil Face]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
-{"k": "Items#object[Otherpearl]/part[TakenAccomplishment]@Gospel", "h": "e57e909a27", "ko": "=year=년 =month=에 부패한 행정관이 금과 유리의 거리가 펼쳐진 빛나는 도시의 대신으로 임명되었다. =spice:pronouns.subject.!random|버림=새 대신은 애가를 짓는 풍습을 법으로 금했고, =name|은= 달아날 수밖에 없었다."}
+{"k": "Items#object[Otherpearl]/part[TakenAccomplishment]@Gospel", "h": "e57e909a27", "ko": "=year= =month=에 부패한 행정관이 금과 유리의 거리가 펼쳐진 빛나는 도시의 대신으로 임명되었다. =spice:pronouns.subject.!random|버림=새 대신은 애가를 짓는 풍습을 법으로 금했고, =name|은= 달아날 수밖에 없었다."}
 {"k": "Items#object[Otherpearl]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
 {"k": "Items#object[Flange from the Great Machine]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}
 {"k": "Items#object[Sail from the Great Machine]/xtagGrammar@Proper", "h": "5ffe533b83", "ko": "true"}

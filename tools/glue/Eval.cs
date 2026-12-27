@@ -31,7 +31,11 @@ partial class Scan
             case SwitchExpressionSyntax sw: return sw.Arms.SelectMany(x => Eval(x.Expression)).Distinct().ToList();
             case BinaryExpressionSyntax b when b.IsKind(SyntaxKind.CoalesceExpression): return Union(Eval(b.Left), Eval(b.Right));
             case BinaryExpressionSyntax b when b.IsKind(SyntaxKind.AddExpression):
-                if (Numeric(b.Left.ToString()) && (Numeric(b.Right.ToString()) || b.Right.IsKind(SyntaxKind.NumericLiteralExpression))) return [Slot(e, "#")];
+                // list[index].Level + Amount는 출력 전에 계산된다. 앞의 인덱서 때문에
+                // 숫자 두 개를 따로 캡처하면 결과가 한 자릿수일 때 규칙을 찾지 못한다.
+                bool number = Numeric(b.Left.ToString()) ||
+                    b.Left is MemberAccessExpressionSyntax { Expression: ElementAccessExpressionSyntax, Name.Identifier.ValueText: "Level" };
+                if (number && (Numeric(b.Right.ToString()) || b.Right.IsKind(SyntaxKind.NumericLiteralExpression))) return [Slot(e, "#")];
                 return Join(Eval(b.Left), Eval(b.Right));
             case BinaryExpressionSyntax or PrefixUnaryExpressionSyntax: return [Slot(e, "#")];
             case InterpolatedStringExpressionSyntax i:

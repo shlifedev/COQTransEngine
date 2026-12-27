@@ -129,7 +129,7 @@
  <t at="desc" en="Hypervelocity: When powered, this weapon matches its penetration to its target's armor and penetrates creatures." ko="초고속: 동력이 공급되면 이 무기는 관통을 대상의 방어구에 맞추고 생물을 관통한다." />
  <t at="desc" en="Nanochelated: This item's metals have been replaced with carbon fiber. -1 AV or penetration, +1 DV if below zero" ko="나노킬레이트: 이 물건의 금속 성분이 탄소 섬유로 대체되었다. AV 또는 관통 -1, DV가 0 미만이면 DV +1" />
  <t at="label" en="Your psyche exploded, and its psionic bits were encoded on the holographic boundary surrounding the psyche of =a=." ko="정신이 폭발했고, 사이오닉 비트가 =a=의 정신을 둘러싼 홀로그램 경계에 부호화되었다." />
- <t at="popup" en="Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy =a= before rapidly mutating?" ko="유전체가 들뜬 상태에 돌입했다! 급속 변이하기 전에 변이 점수 {{rules|4}}를 써서 =a|을= 얻겠습니까?" />
+ <t at="popup" en="Your genome enters an excited state! Would you like to spend {{rules|4}} mutation points to buy =a= before rapidly mutating?" ko="유전체가 들뜬 상태가 되었다! 급속 변이 전에 변이 점수 {{rules|4}}점을 써서 새 =a|관사제거|을= 얻겠습니까?" />
  <t at="label" en="The scholar-sultan =a= visited Grit Gate and lectured the monastic order there on the subject of light refraction." ko="학자 술탄 =a|은= 그릿 게이트를 찾아 그곳 수도회에 빛의 굴절을 강론했다." />
  <t at="popup" en="Are you sure you want to ascend the Spindle? You know of no means to descend again.&#10;&#10;Type 'ASCEND' to confirm." ko="정말 스핀들을 오르겠습니까? 다시 내려올 방법은 알지 못합니다.&#10;&#10;확인하려면 'ASCEND'를 입력하십시오." />
  <t at="desc" en="Contains wiring enabling =a= to function as part of a power grid, conducting electrical charge between locations." ko="배선 덕분에 전력망의 일부로 작동하며 지점 간에 전력을 전달한다." />
@@ -406,8 +406,8 @@
  <t at="label" en="In the month of =a= of =b=, =c= was gifted with a divine sight older than sight." ko="=b=년 =a=의 달, =c|은= 시각보다 오래된 신성한 시야를 하사받았다." />
  <t at="popup" en="You feel a soothing tingle in your chest as your wounds start to close." ko="상처가 아물기 시작하며 가슴에 편안한 저림이 느껴진다." />
  <t at="desc" en="Integrated power: When equipped, these devices can be powered by your =a=." ko="통합 전력: 장착하면 이 장치는 =a=에서 전력을 공급받을 수 있다." />
- <t at="popup" en="Rifling through =a= =b=, =c= =v:piece= together clues and =v:arrive= at the following conclusion:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 결론에 이르렀다:&#10;&#10;=d=" />
- <t at="log" en="Rifling through =a= =b=, =c= =v:piece= together clues and =v:arrive= at the following conclusion:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 결론에 이르렀다:&#10;&#10;=d=" />
+ <t at="popup" en="Rifling through =a= =b@dir=, =c= =v:piece= together clues and =v:arrive= at the following conclusion:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 결론에 이르렀다:&#10;&#10;=d=" />
+ <t at="log" en="Rifling through =a= =b@dir=, =c= =v:piece= together clues and =v:arrive= at the following conclusion:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 결론에 이르렀다:&#10;&#10;=d=" />
  <t at="popup" en="You hear a shloop, and the world around you warps and shifts violently." ko="쭈릅 하는 소리와 함께 주위 세계가 격렬하게 뒤틀리며 어긋났다." />
  <t at="popup" en="The gates are secured shut until the threat to Omonporch is eliminated." ko="오몬포치에 닥친 위협이 사라질 때까지 대문은 굳게 잠겨 있다." />
  <t at="popup" en="You must have a long blade equipped to effectively yell out 'En garde!'" ko="'앙 가르드!'를 제대로 외치려면 장검을 장착해야 한다." />
@@ -449,8 +449,8 @@
  <t at="desc" en="Twining metallic musculature has been grotesquely merged with =a's= body." ko="서로 휘감긴 금속 근육이 몸과 기괴하게 융합되어 있다." />
  <t at="popup" en="The tonics you ingested react adversely to each other. Aaaaaaaaargh!" ko="복용한 강장제가 서로 반응해 부작용이 나타났다. 크아아아아아악!" />
  <t at="popup" en="You must wait =n#= more turn to work up the willpower to drop something!" ko="물건을 떨어뜨릴 의지를 다지려면 =n=턴 더 기다려야 한다!" />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b=, much more quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b=, much less quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b=, much more quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b=, much less quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
  <t at="log" en="Rifling through =a= to their =b=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b=에 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
  <t at="popup" en="Rifling through =a= to their =b=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b=에 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
  <t at="desc" en="You bear a tail with a stinger that delivers =a= venom to your enemies." ko="적에게 =a= 독을 주입하는 독침 달린 꼬리가 나 있다." />
@@ -508,8 +508,8 @@
  <t at="popup" en="=a=&#10;&#10;{{w|This rank}}:&#10;=b=&#10;&#10;{{w|Next rank}}:&#10;=c=&#10;&#10;{{C|You may not advance this =d's= rank yet.}}" ko="=a=&#10;&#10;{{w|현재 등급}}:&#10;=b=&#10;&#10;{{w|다음 등급}}:&#10;=c=&#10;&#10;{{C|아직 이 =d=의 등급을 올릴 수 없다.}}" />
  <t at="desc" en="Increased chance to reveal the entire map in a flash of insight" ko="번뜩이는 통찰로 지도 전체를 밝힐 확률이 높아진다" />
  <t at="desc" en="Compute power on the local lattice increases this item's range." ko="국소 격자의 연산력에 따라 이 아이템의 사거리가 늘어난다." />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b=, more quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b=, less quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b=, more quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b=, less quickly while in combat.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
  <t at="popup" en="=a= =v:open= wide, and the nacre inside =b's= shell glimmers with unseen light." ko="=a|이= 활짝 열리자, 껍데기 안의 진주층이 보이지 않는 빛으로 어른거렸다." />
  <t at="log" en="=a= =v:drop= =b=, and by sheer chance =c= quantum =v:tunnel= and fully =v:materialize= in this dimension." ko="=a|이= 떨어뜨린 =b|이= 순전한 우연으로 양자 터널링을 거쳐 이 차원에 온전히 실체화되었다." />
  <t at="log" en="You swipe your blade in the air, pushing your enemies backward." ko="허공에 검을 휘둘러 적을 뒤로 밀쳐냈다." />
@@ -579,8 +579,8 @@
  <t at="desc" en="Negative status effects wear off at thrice the normal rate." ko="해로운 상태 효과가 평소보다 3배 빠르게 풀린다." />
  <t at="desc" en="+ This =a's= rank is increased by =b= due to a metabolizing effect." ko="+ 소화 중 효과로 이 =a=의 등급이 =b= 증가한다." />
  <t at="desc" en="Small chance to reveal the entire map in a flash of insight" ko="낮은 확률로 번뜩이는 통찰이 스쳐 지도 전체를 밝힌다" />
- <t at="log" en="Rifling through =a= =b=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
- <t at="popup" en="Rifling through =a= =b=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
+ <t at="log" en="Rifling through =a= =b@dir=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
+ <t at="popup" en="Rifling through =a= =b@dir=, =c= =v:piece= together clues and =v:determine= the location of:&#10;&#10;=d=" ko="=c|이= =b= 있는 =a|을= 뒤지다가 단서를 맞춰 다음 위치를 알아냈다:&#10;&#10;=d=" />
  <t at="popup" en="This zone didn't build properly, do you wish to rebuild it?" ko="이 구역이 제대로 빌드되지 않았습니다. 다시 빌드하겠습니까?" />
  <t at="desc" en="Orthopedic: This item grants bonus move speed and no effect" ko="정형: 이 물건은 이동 속도 보너스를 부여하며, 다른 효과는 없다." />
  <t at="desc" en="{{rules|Chance of becoming lost in certain terrain increased by =n#=-=n2#=%.}}" ko="{{rules|특정 지형에서 길을 잃을 확률이 =n=-=n2=% 증가한다.}}" />
@@ -627,8 +627,8 @@
  <t at="desc" en="It takes much longer than usual for you to stop bleeding." ko="출혈이 멈추는 데 평소보다 훨씬 오래 걸린다." />
  <t at="popup" en="{{=col=|=intro=&#10;&#10;Praise be upon Nisroch, who shelters us stiltseekers.}}&#10;&#10;" ko="{{=col=|=intro=&#10;&#10;장대를 찾는 우리를 품어 주시는 니스로크께 찬양이 있기를.}}&#10;&#10;" />
  <t at="desc" en="You gain access to every schematic of high tier grenades." ko="고등급 수류탄 설계도를 모두 사용할 수 있다." />
- <t at="desc" en="{{rules|Regains charge when =a= =b=, much more quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a= =b=, much less quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b=, much more quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b=, much less quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
  <t at="desc" en="Contains =a= enabling =b= to function as part of =c=, producing =d= =e=." ko="=a|이= 들어 있어 =c=의 일부로 기능하며, =d= =e|을= 생산한다." />
  <t at="desc" en="Contains =a= enabling =b= to function as part of =c=, consuming =d= =e=." ko="=a|이= 들어 있어 =c=의 일부로 기능하며, =d= =e|을= 소비한다." />
  <t at="desc" en="{{rules|Chance of becoming lost in certain terrain reduced by =n#=-=n2#=%.}}" ko="{{rules|특정 지형에서 길을 잃을 확률이 =n=-=n2=% 감소한다.}}" />
@@ -648,8 +648,8 @@
  <t at="desc" en="You gain access to every schematic of high tier utility." ko="고등급 도구 설계도를 모두 사용할 수 있다." />
  <t at="desc" en="You gain access to every schematic of mid tier grenades." ko="중등급 수류탄 설계도를 모두 사용할 수 있다." />
  <t at="desc" en="You gain access to every schematic of low tier grenades." ko="저등급 수류탄 설계도를 모두 사용할 수 있다." />
- <t at="desc" en="{{rules|Regains charge when =a=, much more quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a=, much less quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge=, much more quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge=, much less quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 훨씬 느리게 회복한다.}}" />
  <t at="desc" en="{{rules|Regains charge when used in some indeterminate fashion =a=.}}" ko="{{rules|=a= 알 수 없는 방식으로 사용하면 전하를 회복한다.}}" />
  <t at="popup" en="One dram of {{neutronic|neutron}} flux evaporates from your inventory." ko="소지품에서 {{neutronic|중성자}} 유체 1드램이 증발했다." />
  <t at="desc" en="+2/3 DV while wielding a long blade in your primary hand" ko="주 손에 장검을 들었을 때 DV +2/3" />
@@ -751,8 +751,8 @@
  <t at="desc" en="{{rules|Satellite broadcast power is currently occluded by {{R|=a=}}.}}" ko="{{rules|현재 위성 무선 전력이 {{R|=a=}} 때문에 차단되어 있다.}}" />
  <t at="popup" en="{{=col=|=intro=&#10;&#10;Praise our argent Fathers! Wisest of all beings.}}&#10;&#10;" ko="{{=col=|=intro=&#10;&#10;우리 은빛 아버지들을 찬양하라! 모든 존재 가운데 가장 지혜로우신 분들이시다.}}&#10;&#10;" />
  <t at="popup" en="Choose a model faction for your holographic glamour." ko="홀로그램 환영의 본보기로 삼을 세력을 선택하십시오." />
- <t at="desc" en="{{rules|Regains charge when =a= =b=, more quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a= =b=, less quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b=, more quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b=, less quickly while in combat.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
  <t at="log" en="You hear a shloop and then a hitch. Nothing happens." ko="쭈릅 하는 소리가 나더니 턱 걸렸다. 아무 일도 일어나지 않았다." />
  <t at="desc" en="{{rules|Speed while traveling on the world map reduced by =n#=%.}}" ko="{{rules|세계 지도에서 이동할 때 속도가 =n=% 감소한다.}}" />
  <t at="popup" en="You cannot use disassemble all with hostiles nearby." ko="주변에 적대적인 대상이 있으면 모두 분해할 수 없다." />
@@ -769,8 +769,8 @@
  <t at="desc" en="You can only drop one set of items every 10 rounds." ko="10턴마다 물건을 한 묶음만 떨어뜨릴 수 있다." />
  <t at="desc" en="-5 to save vs. poison, disease, and cardiac arrest." ko="독, 질병, 심정지 내성 굴림 -5." />
  <t at="desc" en="Attempting to enter and failing may inflict damage." ko="들어가려다 실패하면 피해를 입을 수 있다." />
- <t at="desc" en="{{rules|Regains charge when =a=, more quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
- <t at="desc" en="{{rules|Regains charge when =a=, less quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge=, more quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 더 빠르게 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge=, less quickly while in combat.}}" ko="{{rules|=a= 상태일 때 전하를 회복하며, 전투 중에는 더 느리게 회복한다.}}" />
  <t at="log" en="{{K|You rifle through =a= to their =b=, but you find nothing.}}" ko="{{K|=b=에 있는 =a|을= 뒤졌지만 아무것도 찾지 못했다.}}" />
  <t at="desc" en="Rejuvenates health and regenerates lost body parts." ko="체력을 회복하고 잃은 신체 부위를 재생한다." />
  <t at="label" en="Puff Klanq spores at a depth of at least 20 levels." ko="지하 20층 이상 깊은 곳에서 클랭크 포자를 뿜어라." />
@@ -867,10 +867,10 @@
  <t at="desc" en="You compulsively lug around everything you can." ko="손에 닿는 것은 무엇이든 강박적으로 짊어지고 다닌다." />
  <t at="popup" en="You can't repair with hostile creatures nearby." ko="적대적인 생물이 가까이 있으면 수리할 수 없다." />
  <t at="popup" en="Do you want to spend &lt;=a=&gt; to repair =b=? You have:&#10;&#10;=c=" ko="&lt;=a=&gt; 비트를 소모해 =b|을= 수리하겠습니까? 보유 중인 비트:&#10;&#10;=c=" />
- <t at="log" en="{{r|You rip =a= out of =b= =c=, but destroy =d= in the process.}}" ko="{{r|=c= =b=에서 =a|을= 뜯어냈지만 그 과정에서 망가뜨렸다.}}" />
+ <t at="log" en="{{r|You rip =a= out of =b= =c@dir=, but destroy =d= in the process.}}" ko="{{r|=c= =b=에서 =a|을= 뜯어냈지만 그 과정에서 망가뜨렸다.}}" />
  <t at="popup" en="You have no place available to hold the result." ko="결과물을 둘 빈자리가 없다." />
  <t at="desc" en="Attempting to exit and failing inflicts damage." ko="나가려다 실패하면 피해를 입는다." />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b= not in combat.}}" ko="{{rules|비전투 중 =b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b= not in combat.}}" ko="{{rules|비전투 중 =b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
  <t at="popup" en="You're not hungry enough to bring =a= to eat that." ko="차마 먹을 만큼 배고프지 않다." />
  <t at="desc" en="=a= =b= =v:cost= =c= fewer license points than usual to install." ko="=a= =b|은= 설치하는 데 면허 점수가 보통보다 =c= 적게 든다." />
  <t at="label" en="You witnessed the rare formation of polysludge." ko="폴리곤죽이 형성되는 진귀한 광경을 목격했다." />
@@ -894,7 +894,7 @@
  <t at="popup" en="You are out of phase with =a= and cannot repair =b=." ko="=a|과= 위상이 달라 수리할 수 없다." />
  <t at="log" en="{{r|You rip =a= out of =b=, but destroy =c= in the process.}}" ko="{{r|=b=에서 =a|을= 뜯어냈지만 그 과정에서 망가뜨렸다.}}" />
  <t at="label" en="You experienced a lack of existential support." ko="존재 기반의 결핍을 겪었다." />
- <t at="popup" en="You have rapidly advanced =a= by =b= ranks to rank {{C|=c==n#=}}!" ko="=a|을= =b= 등급 급속 진화시켜 {{C|=c==n=}}등급으로 올렸다!" />
+ <t at="popup" en="You have rapidly advanced =a= by =b= ranks to rank {{C|=n#=}}!" ko="=a|이= 급속 진화해 =b=등급 올랐다! (현재 {{C|=n=}}등급)" />
  <t at="log" en="=a= =v:look= you over and =v:metabolize= the love tonic with no effect." ko="=a|이= 당신을 훑어보더니 아무 효과 없이 사랑 강장제를 대사했다." />
  <t at="desc" en="=a= =b= =v:cost= =c= fewer license point than usual to install." ko="=a= =b|은= 설치하는 데 면허 점수가 보통보다 =c= 적게 든다." />
  <t at="label" en="=a= =v:were= crushed under the weight of a thousand suns." ko="=a|이= 태양 천 개의 무게에 짓눌려 죽었다." />
@@ -959,7 +959,7 @@
  <t at="log" en="from being slammed into {{W|2}} walls by =a's= charge!" ko="=a=의 돌진으로 벽 {{W|2}}곳에 세게 부딪혀" />
  <t at="log" en="=a= =v:are= back on the ambient broadcast power grid." ko="=a|이= 주변 무선 전력망에 다시 연결되었다." />
  <t at="popup" en="You may only teleport into an empty square!" ko="빈 칸으로만 순간이동할 수 있다!" />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b= in combat.}}" ko="{{rules|전투 중 =b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b= in combat.}}" ko="{{rules|전투 중 =b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
  <t at="log" en="You step on =a= and vibrate through spacetime." ko="=a|을= 밟아 시공간을 가로질러 진동했다." />
  <t at="label" en="=a= experienced a lack of existential support." ko="=a|이= 존재 기반의 결핍을 겪었다." />
  <t at="label" en="[{{c|compiled from the notes of Sheba Hegadias}}]" ko="[{{c|셰바 헤가디아스의 기록을 모아 엮음}}]" />
@@ -988,7 +988,7 @@
  <t at="popup" en="Suddenly =a= =v:start= flailing around and battering =b=!" ko="=a|이= 갑자기 마구 날뛰며 =b|을= 두들겨 패기 시작했다!" />
  <t at="popup" en="You touch =a= and recall =b's= passcode. =c= =v:beep= warmly." ko="=a|을= 만져 암호를 떠올렸다. 따뜻한 삐 소리가 울렸다." />
  <t at="log" en="You touch =a= and recall =b's= passcode. =c= =v:beep= warmly." ko="=a|을= 만져 암호를 떠올렸다. 따뜻한 삐 소리가 울렸다." />
- <t at="log" en="{{K|You rifle through =a= =b=, but you find nothing.}}" ko="{{K|=b= 있는 =a|을= 뒤졌지만 아무것도 찾지 못했다.}}" />
+ <t at="log" en="{{K|You rifle through =a= =b@dir=, but you find nothing.}}" ko="{{K|=b= 있는 =a|을= 뒤졌지만 아무것도 찾지 못했다.}}" />
  <t at="log" en="You critically hit =a= (x=n#=) with =b= for =n2#= damage!" ko="=b|로= =a=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!" />
  <t at="popup" en="You critically hit =a= (x=n#=) with =b= for =n2#= damage!" ko="=b|로= =a=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!" />
  <t at="desc" en="{{rules|Chance of becoming lost in =a= reduced by =n#=-=n2#=%.}}" ko="{{rules|=a=에서 길을 잃을 확률이 =n=-=n2=% 감소한다.}}" />
@@ -1212,7 +1212,7 @@
  <t at="popup" en="{{=col=|=intro=&#10;&#10;Six fingers to the earthen lips.}}&#10;&#10;" ko="{{=col=|=intro=&#10;&#10;흙의 입술에 여섯 손가락을.}}&#10;&#10;" />
  <t at="popup" en="It is not =a= that you are enclosed by." ko="=a=에 갇혀 있는 것이 아니다." />
  <t at="desc" en="Attempting to enter inflicts damage." ko="들어가려 하면 피해를 입는다." />
- <t at="desc" en="{{rules|Regains charge when =a= =b= not in combat.}}" ko="{{rules|비전투 중 =b= =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b= not in combat.}}" ko="{{rules|비전투 중 =b= =a= 상태일 때 전하를 회복한다.}}" />
  <t at="popup" en="Your genome enters an excited state!" ko="유전체가 들뜬 상태에 돌입했다!" />
  <t at="log" en="=a= critically =v:hit= =b= (x=n#=) with =c= for =n2#= damage!" ko="=a|이= =c|로= =b=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!" />
  <t at="popup" en="=a= critically =v:hit= =b= (x=n#=) with =c= for =n2#= damage!" ko="=a|이= =c|로= =b=에게 치명타를 적중시켜 (x=n=) 피해를 =n2= 입혔다!" />
@@ -1255,7 +1255,7 @@
  <t at="desc" en="You gain access to the =a= skill tree." ko="=a= 스킬 트리를 이용할 수 있다." />
  <t at="desc" en="Attempting to exit inflicts damage." ko="나가려 하면 피해를 입는다." />
  <t at="desc" en="Adds 10 levels to mental mutations." ko="정신 변이 레벨을 10 높인다." />
- <t at="desc" en="{{rules|Regains charge when =a= not in combat.}}" ko="{{rules|비전투 중 =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= not in combat.}}" ko="{{rules|비전투 중 =a= 상태일 때 전하를 회복한다.}}" />
  <t at="log" en="=n#= drams of =a= discharges all over you." ko="=a= =n=드램이 온몸에 분사되었다." />
  <t at="log" en="Somebody rifles through =a= to their =b=." ko="누군가 =b=에 있는 =a|을= 뒤졌다." />
  <t at="log" en="=a's= attack passes harmlessly through =b=." ko="=a=의 공격이 아무 피해 없이 =b|을= 통과했다." />
@@ -1300,7 +1300,7 @@
  <t at="label" en="=a= =v:were= turned to stone by the gaze of =b=." ko="=a|은= =b=의 눈길에 돌로 변했다." />
  <t at="popup" en="You make some progress repairing =a=." ko="=a= 수리에 어느 정도 진전이 있었다." />
  <t at="popup" en="{{=col=|=intro=&#10;&#10;Show mercy to a weary pilgrim.}}&#10;&#10;" ko="{{=col=|=intro=&#10;&#10;지친 순례자에게 자비를 베푸소서.}}&#10;&#10;" />
- <t at="log" en="=a= =v:rip= =b= out of =c= =d=, but =v:destroy= =e= in the process." ko="=a|이= =d= =c=에서 =b|을= 뜯어냈지만 그 과정에서 망가뜨렸다." />
+ <t at="log" en="=a= =v:rip= =b= out of =c= =d@dir=, but =v:destroy= =e= in the process." ko="=a|이= =d= =c=에서 =b|을= 뜯어냈지만 그 과정에서 망가뜨렸다." />
  <t at="log" en="=a's= =b= discharges =n#= drams of =c= all over =d=." ko="=a=의 =b|이= 온몸에 =c= =n=드램을 분사했다." />
  <t at="label" en="You were cancelled from existence." ko="존재에서 말소되었다." />
  <t at="log" en="=n#= dram of =a= discharges all over you." ko="=a= =n=드램이 온몸에 분사되었다." />
@@ -1354,7 +1354,7 @@
  <t at="log" en="=a= =v:rip= =b= out of =c=, but =v:destroy= =d= in the process." ko="=a|이= =c=에서 =b|을= 뜯어냈지만 그 과정에서 망가뜨렸다." />
  <t at="log" en="=a's= =b= discharges =n#= dram of =c= all over =d=." ko="=a=의 =b|이= 온몸에 =c= =n=드램을 분사했다." />
  <t at="label" en="High-Fidelity Matter Recompositer" ko="고정밀 물질 재구성기" />
- <t at="desc" en="{{rules|Regains charge when =a= by someone =b=.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= by someone =b=.}}" ko="{{rules|=b=인 존재가 =a= 상태일 때 전하를 회복한다.}}" />
  <t at="popup" en="Some sticky goop passes through =a=." ko="끈적한 점액이 =a|을= 통과했다." />
  <t at="label" en="You cooled into a block of shale." ko="식어 셰일 덩어리로 굳었다." />
  <t at="log" en="=a= aggressively =v:swipe= =b's= blade in the air." ko="=a|이= 허공에 검을 맹렬히 휘둘렀다." />
@@ -1396,7 +1396,7 @@
  <t at="desc" en="=n#=% chance to stop cardiac arrest." ko="=n=% 확률로 심정지 상태를 해제한다." />
  <t at="label" en="Six fingers to the earthen lips." ko="흙의 입술에 여섯 손가락을." />
  <t at="popup" en="You cannot fly while engulfing =a=." ko="=a|을= 삼킨 상태에서는 날 수 없다." />
- <t at="desc" en="{{rules|Regains charge when =a= =b= in combat.}}" ko="{{rules|전투 중 =b= =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b= in combat.}}" ko="{{rules|전투 중 =b= =a= 상태일 때 전하를 회복한다.}}" />
  <t at="log" en="=n#= drams of =a= discharges all over =b=." ko="=a= =n=드램이 =b= 전체에 분사되었다." />
  <t at="popup" en="Some sticky goop mixes in with =a=." ko="끈적한 점액이 =a|과= 섞였다." />
  <t at="log" en="your mental attack has no effect" ko="정신 공격은 통하지 않았다" />
@@ -1407,7 +1407,7 @@
  <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]plasma-burned to death[ via reflected damage:reflected][ by =a=:owner]." ko="[owner?=a=의 :][accident?실수로 :][reflected?반사 피해로 :]플라스마에 타 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="log" en="The =a= catalyzes =b= into polysludge." ko="=a|이= 촉매가 되어 =b|을= 폴리곤죽으로 변화시켰다." />
  <t at="popup" en="You are out of turrets to place." ko="설치할 포탑이 더 이상 없다." />
- <t at="popup" en="You try to =a= =b=, but =c= unresponsive." ko="=b|을= =a=으려 했지만 반응이 없다." />
+ <t at="popup" en="You try to 감 =b=, but =c= unresponsive." ko="=b|을= 감으려 했지만 반응이 없다." />
  <t at="popup" en="Matching quest target not found." ko="일치하는 퀘스트 대상을 찾을 수 없다." />
  <t at="popup" en="Your Willpower is increased by {{G|=n#=}}!" ko="의지가 {{G|=n=}} 올랐다!" />
  <t at="popup" en="You have received a new quest, =a=!" ko="=a= 퀘스트를 새로 받았다!" />
@@ -1438,12 +1438,12 @@
  <t at="popup" en="You've already prowled tonight." ko="오늘 밤은 이미 야행했다." />
  <t at="popup" en="It doesn't seem to do anything." ko="아무 효과가 없는 것 같다." />
  <t at="log" en="=a= =v:melt= through the floor and =v:descend= with =b=." ko="=a|이= 바닥을 녹여 뚫고 =b|과= 함께 아래로 내려갔다." />
- <t at="desc" en="{{rules|Regains charge when =a= in combat.}}" ko="{{rules|전투 중 =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= in combat.}}" ko="{{rules|전투 중 =a= 상태일 때 전하를 회복한다.}}" />
  <t at="log" en="=n#= dram of =a= discharges all over =b=." ko="=a= =n=드램이 =b= 전체에 분사되었다." />
  <t at="popup" en="You are covered in sticky goop!" ko="끈적한 점액에 뒤덮였다!" />
  <t at="popup" en="You are unable to consume food." ko="음식을 먹을 수 없다." />
- <t at="log" en="You rifle through =a= =b=, and find =c=." ko="=b= 있는 =a|을= 뒤져 =c|을= 발견했다." />
- <t at="popup" en="You rifle through =a= =b=, and find =c=." ko="=b= 있는 =a|을= 뒤져 =c|을= 발견했다." />
+ <t at="log" en="You rifle through =a= =b@dir=, and find =c=." ko="=b= 있는 =a|을= 뒤져 =c|을= 발견했다." />
+ <t at="popup" en="You rifle through =a= =b@dir=, and find =c=." ko="=b= 있는 =a|을= 뒤져 =c|을= 발견했다." />
  <t at="desc" en="Multiple projectiles per shot: =n#=" ko="사격당 발사체 수: =n=" />
  <t at="log" en="=a= critically =v:hit= =b= (x=n#=) =c= for =n2#= damage!" ko="=a|이= =c= =b=에게 치명타로 명중해(x=n=) 피해를 =n2= 입혔다!" />
  <t at="popup" en="=a= critically =v:hit= =b= (x=n#=) =c= for =n2#= damage!" ko="=a|이= =c= =b=에게 치명타로 명중해(x=n=) 피해를 =n2= 입혔다!" />
@@ -1488,8 +1488,8 @@
  <t at="desc" en="Improves natural healing rate." ko="자연 치유 속도가 빨라진다." />
  <t at="desc" en="Can peer into the near future." ko="가까운 미래를 엿볼 수 있다." />
  <t at="label" en="=a= =v:were= resorbed into the Mass Mind." ko="=a|이= 집단 정신에 다시 흡수되었다." />
- <t at="desc" en="Does =a==n#= =b= damage per application." ko="사용할 때마다 =b= 피해를 =a==n= 입힌다." />
- <t at="desc" en="Does =a= =b= damage per application." ko="사용할 때마다 =b= 피해를 =a= 입힌다." />
+ <t at="desc" en="Does =a==n#= =b@damage= damage per application." ko="사용할 때마다 =b= 피해를 =a==n= 입힌다." />
+ <t at="desc" en="Does =a= =b@damage= damage per application." ko="사용할 때마다 =b= 피해를 =a= 입힌다." />
  <t at="log" en="=a's= clockwork tears itself apart!" ko="=a=의 태엽 장치가 스스로 산산조각 났다!" />
  <t at="popup" en="You cannot make contact with =a=." ko="=a|과= 접촉할 수 없다." />
  <t at="log" en="You don't penetrate =a's= armor. {{y|[=n#=]}}" ko="=a=의 방어구를 뚫지 못했다. {{y|[=n=]}}" />
@@ -1504,7 +1504,6 @@
  <t at="log" en="You critically hit =a= (x=n#=) with =b=!" ko="=b|로= =a=에게 치명타를 가했다(x=n=)!" />
  <t at="popup" en="You critically hit =a= (x=n#=) with =b=!" ko="=b|로= =a=에게 치명타를 가했다(x=n=)!" />
  <t at="popup" en="You lack the means to do that." ko="그렇게 할 수단이 없다." />
- <t at="label" en="=a= were accidentally killed by =b=." ko="=a|이= 실수로 =b=에게 죽었다." />
  <t at="label" en="You died in the explosion of =what=[ caused by =owner=:other]." ko="[other?=owner|이= 터뜨린 :]=what=의 폭발에 휘말려 죽었다." />
  <t at="label" en="=a= died in an explosion =it= caused." ko="=a|은= 스스로 일으킨 폭발에 휘말려 죽었다." />
  <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]illuminated to death[ via reflected damage:reflected][ by =a=:owner]." ko="[owner?=a=의 :][accident?실수로 :][reflected?반사 피해로 :]빛에 타 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
@@ -1583,7 +1582,7 @@
  <t at="label" en="[{{R|!!! {{y|Intruders detected}} !!!}}]" ko="[{{R|!!! {{y|침입자 감지}} !!!}}]" />
  <t at="label" en="You have learned no recipes." ko="배운 요리법이 없다." />
  <t at="popup" en="What would you like to name?" ko="무엇에 이름을 붙이겠습니까?" />
- <t at="popup" en="End game?&#10;&#10;Type =a= to confirm." ko="게임을 끝내겠습니까?&#10;&#10;확인하려면 =a|을= 입력하십시오." />
+ <t at="popup" en="End game?&#10;&#10;Type =a= to confirm." ko="게임을 끝내겠습니까?&#10;&#10;‘=a=’ 입력 후 완료를 누르세요." />
  <t at="popup" en="You've contracted =a= on your =b=." ko="=b|이= =a=에 감염되었다." />
  <t at="popup" en="=a= =v:share= some gossip with you.&#10;&#10;&quot;=b= =c=&quot;" ko="=a|이= 소문을 들려주었다.&#10;&#10;&quot;=b= =c=&quot;" />
  <t at="popup" en="Choose some gossip to share:" ko="나눌 소문 선택:" />
@@ -1609,7 +1608,7 @@
  <t at="popup" en="You eat =a=.&#10;=b=You are now {{|=c=}} and {{|=d=}}." ko="=a|을= 먹었다.&#10;=b=이제 {{|=c=}}, {{|=d=}} 상태다." />
  <t at="log" en="=a=[ =b=:direction] =v:are= frenzied by the scent of =c=!" ko="=a|이= [direction?=b= :]=c= 냄새를 맡고 광란에 빠졌다!" />
  <t at="log" en="something is shooting at you" ko="무언가 당신을 쏘고 있어" />
- <t at="log" en="you =a= something shooting at =b= =c=" ko="=c= 무언가 =b|을= 쏘는 것을 알아차려" />
+ <t at="log" en="you =a= something shooting at =b= =c@dir=" ko="=c= 무언가 =b|을= 쏘는 것을 알아차려" />
  <t at="desc" en="Weapon Class: Bows &amp;&amp; Rifles" ko="무기 분류: 활과 소총" />
  <t at="log" en="=a= =v:hit= you (x=n#=) with =b= for =n2#= damage!" ko="=a|이= =b|로= 당신을 맞혀(x=n=) 피해를 =n2= 입혔다!" />
  <t at="popup" en="=a= =v:hit= you (x=n#=) with =b= for =n2#= damage!" ko="=a|이= =b|로= 당신을 맞혀(x=n=) 피해를 =n2= 입혔다!" />
@@ -1719,7 +1718,7 @@
  <t at="name" en="Phase-Adaptive Projectiles" ko="위상 적응 발사체" />
  <t at="log" en="You spot a {{w|dromad}} caravan." ko="{{w|드로마드}} 상단을 발견했다." />
  <t at="log" en="=a= =v:refract= =b= into =c= additional clone." ko="=a|이= =b|을= 굴절시켜 복제체 =c=개를 더 만들어 냈다." />
- <t at="log" en="Somebody rifles through =a= =b=." ko="누군가 =b= 있는 =a|을= 뒤졌다." />
+ <t at="log" en="Somebody rifles through =a= =b@dir=." ko="누군가 =b= 있는 =a|을= 뒤졌다." />
  <t at="popup" en="Your lunge is interrupted." ko="찌르기가 중단되었다." />
  <t at="log" en="You gain =n#= mutation points!" ko="변이 점수 =n=점을 얻었다!" />
  <t at="desc" en="Weapon Class: Heavy Weapon" ko="무기 분류: 중화기" />
@@ -1737,7 +1736,7 @@
  <t at="desc" en="{{R|=a= =v:are= sentient and =b= loves you.}}" ko="{{R|=a|은= 의식이 있으며 당신을 사랑한다.}}" />
  <t at="desc" en="{{R|=a= =v:are= sentient and =b= likes you.}}" ko="{{R|=a|은= 의식이 있으며 당신을 좋아한다.}}" />
  <t at="name" en="=a= and death pilgrim of the {{Y|=b=}}" ko="{{Y|=b=}}의 죽음 순례자 =a=" />
- <t at="log" en="=a= =v:try= to =b= =c=, but =d= unresponsive." ko="=a|이= =c|을= =b=으려 했지만 반응이 없었다." />
+ <t at="log" en="=a= =v:try= to 감 =c=, but =d= unresponsive." ko="=a|이= =c|을= 감으려 했지만 반응이 없었다." />
  <t at="popup" en="Your Ego is increased by {{G|=n#=}}!" ko="자아가 {{G|=n=}} 올랐다!" />
  <t at="popup" en="Your Ego is decreased by {{R|=n#=}}!" ko="자아가 {{R|=n=}} 떨어졌다!" />
  <t at="log" en="You are stopped short by =a=." ko="=a=에 가로막혀 멈췄다." />
@@ -1858,8 +1857,8 @@
  <t at="desc" en="You thirst at half rate." ko="갈증 속도가 절반으로 줄어든다." />
  <t at="popup" en="You can't auto-equip =a=.&#10;&#10;=b=" ko="=a|을= 자동 장착할 수 없다.&#10;&#10;=b=" />
  <t at="popup" en="=a=You can't auto-equip =b=.&#10;&#10;=c=" ko="=a==b|을= 자동 장착할 수 없다.&#10;&#10;=c=" />
- <t at="log" en="Your companion, =a=, died. =b=" ko="동료 =a|이= 죽었다. =b=" />
- <t at="popup" en="Your companion, =a=, died. =b=" ko="동료 =a|이= 죽었다. =b=" />
+ <t at="log" en="Your companion, =a=, died. =b=" ko="동료 =a|관사제거|이= 죽었다. =b=" />
+ <t at="popup" en="Your companion, =a=, died. =b=" ko="동료 =a|관사제거|이= 죽었다. =b=" />
  <t at="log" en="=a= =v:hit= with =b= (x=n#=) for =n2#= damage!" ko="=a|이= =b|로= 맞혀(x=n=) 피해를 =n2= 입혔다!" />
  <t at="popup" en="You are already at the =a=." ko="이미 =a=에 있다." />
  <t at="label" en="In Contemplation of Eons" ko="영겁의 사색 속에서" />
@@ -1929,8 +1928,8 @@
  <t at="desc" en="+3 to saves vs. disease" ko="질병 내성 굴림 +3" />
  <t at="popup" en="=a= You can't auto-equip =b=.=c=" ko="=a= =b|을= 자동 장착할 수 없다.=c=" />
  <t at="popup" en="=a= You can't auto-equip =b=." ko="=a= =b|을= 자동 장착할 수 없다." />
- <t at="log" en="Your companion, =a=, died." ko="동료 =a|이= 죽었다." />
- <t at="popup" en="Your companion, =a=, died." ko="동료 =a|이= 죽었다." />
+ <t at="log" en="Your companion, =a=, died." ko="동료 =a|관사제거|이= 죽었다." />
+ <t at="popup" en="Your companion, =a=, died." ko="동료 =a|관사제거|이= 죽었다." />
  <t at="popup" en="You gain {{C|=n#=}} skill points!" ko="스킬 포인트를 {{C|=n=}} 얻었다!" />
  <t at="label" en="Companion Attack Target" ko="동료에게 대상 공격 지시" />
  <t at="log" en="you chose not to enter =a=" ko="=a=에 들어가지 않기로 해서" />
@@ -1983,12 +1982,12 @@
  <t at="log" en="=a= =v:shimmer= into existence in =b's= =c=." ko="=a|이= =b=의 =c=에 일렁이며 나타났다." />
  <t at="log" en="=a= =v:try= to get =b= into =c=, but =v:fail=." ko="=a|이= =c=에 들어가려 했지만 실패했다." />
  <t at="log" en="=a= =v:try= to engulf you, but =v:fail=." ko="=a|이= 당신을 삼키려 했지만 실패했다." />
- <t at="desc" en="{{rules|Regains charge when =a= =b=.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge= =b=.}}" ko="{{rules|=b= =a= 상태일 때 전하를 회복한다.}}" />
  <t at="popup" en="You can't repair that." ko="수리할 수 없다." />
  <t at="desc" en="{{rules|Total =a= availability: =n#= =b=}}" ko="{{rules|=a= 총 가용량: =n= =b=}}" />
  <t at="log" en="=a= =v:switch= to defensive stance." ko="=a|이= 방어 자세로 전환했다." />
  <t at="log" en="=a's= lunge is interrupted." ko="=a=의 찌르기가 중단되었다." />
- <t at="log" en="=a= =v:flinch= out of the way of =b= =c=!" ko="=a|이= =c= 급히 몸을 비켜 =b|을= 피했다!" />
+ <t at="log" en="=a= =v:flinch= out of the way of =b= =c@dir=!" ko="=a|이= =c= 급히 몸을 비켜 =b|을= 피했다!" />
  <t at="log" en="=a= critically =v:hit= you =b=! (x=n#=)" ko="=a|이= =b= 당신에게 치명타로 명중했다! (x=n=)" />
  <t at="popup" en="=a= critically =v:hit= you =b=! (x=n#=)" ko="=a|이= =b= 당신에게 치명타로 명중했다! (x=n=)" />
  <t at="log" en="Something hits =a= with =b=[, but =c=:outcome]." ko="무언가가 =b|로= =a|을= 맞혔다[outcome?. 하지만 =c=:]." />
@@ -1998,7 +1997,7 @@
  <t at="log" en="from =a's= freezing weapon!" ko="=a=의 빙결 무기로" />
  <t at="desc" en="=a= =b= =v:have= =n#= to =c's= speed penalty." ko="=a= =b|은= 속도 페널티에 =n= 보정이 있다." />
  <t at="log" en="the Canticles Chromaic" ko="크롬 찬송가" />
- <t at="label" en="=a= accidentally killed =b=." ko="=a|이= 실수로 스스로를 죽였다." />
+ <t at="label" en="=a= accidentally killed =b@self=." ko="=a|이= 실수로 스스로를 죽였다." />
  <t at="label" en="=a= died in an explosion[ caused by =owner=:other]." ko="=a|은= [other?=owner|이= 일으킨 :]폭발에 휘말려 죽었다." />
  <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]electrocuted[ via reflected damage:reflected][ by =a=:owner]." ko="[accident?실수로 :][owner?=a=에게 당해 :][reflected?반사 피해를 입어 :]감전사했[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="label" en="=a= [convinced =b= =c= :illusion][accidentally :accident]died of asphyxiation[ via reflected damage:reflected][ from =d=:owner]." ko="=a|이= [owner?=d= 때문에 :][accident?실수로 :][reflected?반사 피해로 :]질식해 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
@@ -2065,7 +2064,7 @@
  <t at="desc" en="Activated. Cooldown =n#=." ko="발동형. 재사용 대기시간 =n=턴." />
  <t at="popup" en="You are not enclosed." ko="갇혀 있지 않다." />
  <t at="popup" en="You extricate =a= from =b=." ko="=b=에서 빠져나왔다." />
- <t at="desc" en="{{rules|Regains charge when =a=.}}" ko="{{rules|=a= 상태일 때 전하를 회복한다.}}" />
+ <t at="desc" en="{{rules|Regains charge when =a@charge=.}}" ko="{{rules|=a= 상태일 때 전하를 회복한다.}}" />
  <t at="log" en="=a= =v:rifle= through =b= to their =c=." ko="=a|이= =c=에 있는 =b|을= 뒤졌다." />
  <t at="log" en="from =a's= scalding steam!" ko="=a=의 펄펄 끓는 증기로" />
  <t at="log" en="=a= =v:flinch= out of the way of =b=!" ko="=a|이= 급히 몸을 비켜 =b|을= 피했다!" />
@@ -2120,7 +2119,7 @@
  <t at="log" en="=a= =v:disable= thinking out loud." ko="=a|이= 생각 소리 내기를 비활성화했다." />
  <t at="log" en="=a= =v:enable= thinking out loud." ko="=a|이= 소리 내어 생각하기를 켰다." />
  <t at="log" en="=a=[ critically:crit] =v:hit= {{=color=|(x=pens#=)}}[ for =n#= damage:damage] barehanded. [=roll#=]" ko="=a|이= 맨손으로 [crit?급소를 :]때[damage?려 피해를 =n= 입혔다:렸다]. {{=color=|(x=pens=)}} [=roll=]" />
- <t at="log" en="{{g|You butcher =a= from =b= =c=.}}" ko="{{g|=c= =b|을= 도축해 =a|을= 꺼냈다.}}" />
+ <t at="log" en="{{g|You butcher =a= from =b= =c@dir=.}}" ko="{{g|=c= =b|을= 도축해 =a|을= 꺼냈다.}}" />
  <t at="log" en="The injection fails." ko="주사에 실패했다." />
  <t at="desc" en="You gain the skill =a=." ko="=a= 스킬을 얻는다." />
  <t at="name" en="Project Stasis Field" ko="정지장 투사" />
@@ -2420,7 +2419,6 @@
  <t at="log" en="=a= critically =v:hit= =b= =c=에서[, but =d=:outcome]." ko="=a|이= =c=에서 =b=에게 치명타로 명중했다[outcome?. 하지만 =d=:]." />
  <t at="popup" en="=a= critically =v:hit= =b= =c=에서[, but =d=:outcome]." ko="=a|이= =c=에서 =b=에게 치명타로 명중했다[outcome?. 하지만 =d=:]." />
  <t at="log" en="the Dark Calculus" ko="어둠의 계산법" />
- <t at="label" en="=a= were killed by =b=." ko="=a|이= =b=에게 죽었다." />
  <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]lased to death[ via reflected damage:reflected][ by =d=:owner]." ko="=a|이= [owner?=d=의 :][accident?실수로 :][reflected?반사 피해로 :]레이저에 꿰뚫려 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="log" en="You take =n#= damage =[why]=" ko="=why= 피해를 =n= 입었다!" />
  <t at="popup" en="You take =n#= damage =[why]=" ko="=why= 피해를 =n= 입었다!" />
@@ -2517,13 +2515,13 @@
  <t at="log" en="the stilt bazaar" ko="장대 장터" />
  <t at="log" en="the Rainbow Wood" ko="무지개 숲" />
  <t at="popup" en="=a= =v:shy= away from you." ko="=a|이= 당신을 피해 물러섰다." />
- <t at="log" en="=a= =b= =v:stare= at =c= blankly.." ko="=a|이= =c|을= 멍하니 바라보았다." />
- <t at="popup" en="=a= =b= =v:stare= at =c= blankly.." ko="=a|이= =c|을= 멍하니 바라보았다." />
+ <t at="log" en="=a= =b@same= =v:stare= at =c= blankly.." ko="=a|이= =c|을= 멍하니 바라보았다." />
+ <t at="popup" en="=a= =b@same= =v:stare= at =c= blankly.." ko="=a|이= =c|을= 멍하니 바라보았다." />
  <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]disintegrated[ via reflected damage:reflected][ by =d=:owner]." ko="=a|은= [accident?실수로 :][owner?=d=에게 당해 :][reflected?반사 피해를 입어 :]산산이 분해되었[illusion?다고 스스로 믿어 버렸다:다]." />
- <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]killed[ via reflected damage:reflected][ by =a=:owner]." ko="[accident?실수로 :][owner?=a=에게 :][reflected?반사 피해를 입어 :]목숨을 잃었[illusion?다고 스스로 믿어 버렸다:다]." />
+ <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]killed[ via reflected damage:reflected][ by colliding with =a=:owner]." ko="[accident?실수로 :][reflected?반사 피해로 :][owner?=a|과= 부딪혀 :]죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="label" en="=a= [convinced =b= =c= :illusion][accidentally :accident]died of poison[ via reflected damage:reflected][ from =d=:owner]." ko="=a|이= [owner?=d=의 :][accident?실수로 :][reflected?반사 피해로 :]독에 중독되어 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]cooked[ via reflected damage:reflected][ by =a=:owner]." ko="[accident?실수로 :][owner?=a=에게 당해 :][reflected?반사 피해를 입어 :]익어 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
- <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]killed[ via reflected damage:reflected][ by colliding with =a=:owner]." ko="[accident?실수로 :][reflected?반사 피해로 :][owner?=a|과= 부딪혀 :]죽었[illusion?다고 스스로 믿어 버렸다:다]." />
+ <t at="label" en="You [convinced yourself you :illusion]were [accidentally :accident]killed[ via reflected damage:reflected][ by =a=:owner]." ko="[accident?실수로 :][owner?=a=에게 :][reflected?반사 피해를 입어 :]목숨을 잃었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="log" en="Nothing happens." ko="아무 일도 일어나지 않는다." />
  <t at="log" en="=a= =v:start= up with a hum." ko="=a|이= 웅웅 소리를 내며 켜졌다." />
  <t at="popup" en="=a= =v:start= up with a hum." ko="=a|이= 웅웅 소리를 내며 켜졌다." />
@@ -2595,8 +2593,8 @@
  <t at="popup" en="You hit =a= with =b=[, but =c=:outcome]." ko="=b|로= =a|을= 맞혔다[outcome?. 하지만 =c=:]." />
  <t at="log" en="=a= =v:crumble= into beetles." ko="=a|이= 딱정벌레 떼로 부스러졌다." />
  <t at="log" en="double entendre" ko="야릇한 말장난" />
- <t at="log" en="=a= =b= =v:stare= at =c= blankly." ko="=a|이= =c|을= 멍하니 바라보았다." />
- <t at="popup" en="=a= =b= =v:stare= at =c= blankly." ko="=a|이= =c|을= 멍하니 바라보았다." />
+ <t at="log" en="=a= =b@same= =v:stare= at =c= blankly." ko="=a|이= =c|을= 멍하니 바라보았다." />
+ <t at="popup" en="=a= =b@same= =v:stare= at =c= blankly." ko="=a|이= =c|을= 멍하니 바라보았다." />
  <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]electrocuted[ via reflected damage:reflected][ by =d=:owner]." ko="=a|은= [accident?실수로 :][owner?=d=에게 당해 :][reflected?반사 피해를 입어 :]감전사했[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="label" en="=a= [convinced =b= =c= :illusion][accidentally :accident]bled to death[ via reflected damage:reflected][ because of =d=:owner]." ko="=a|이= [owner?=d= 때문에 :][accident?실수로 :][reflected?반사 피해로 :]피를 너무 많이 흘려 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="log" en="=a= =v:take= =n#= {{icy|cold damage}} =[why]=" ko="=a|이= =why= {{icy|냉기 피해}}를 =n= 입었다." />
@@ -2879,7 +2877,7 @@
  <t at="label" en="=a= fell apart." ko="=a|이= 부서져 내렸다." />
  <t at="log" en="=a= &amp;y=v:sniff= the air." ko="=a|이= &amp;y공기 냄새를 맡았다." />
  <t at="name" en="{{y|(flywheel: =a=)}}" ko="{{y|(플라이휠: =a=)}}" own="1" />
- <t at="log" en="=a= =v:rifle= through =b= =c=." ko="=a|이= =c= 있는 =b|을= 뒤졌다." />
+ <t at="log" en="=a= =v:rifle= through =b= =c@dir=." ko="=a|이= =c= 있는 =b|을= 뒤졌다." />
  <t at="label" en="=a= dissipated." ko="=a|이= 흩어져 사라졌다." own="1" />
  <t at="log" en="=a= =v:teleport= =b= to =c's= lair!" ko="=a|이= =b|을= 소굴로 순간이동시켰다!" />
  <t at="log" en="=a= =v:hit= you with =b=[, but =c=:outcome]." ko="=a|이= =b|로= 당신을 맞혔다[outcome?. 하지만 =c=:]." />
@@ -3051,7 +3049,7 @@
  <t at="label" en="You read =a=." ko="=a|을= 읽었다." />
  <t at="desc" en="They bear =b=" ko="새겨진 것: =b=" />
  <t at="desc" en="She bears =b=" ko="새겨진 것: =b=" />
- <t at="log" en="=a= =v:butcher= =b= from =c= =d=." ko="=a|이= =d= =c|을= 도축해 =b|을= 꺼냈다." />
+ <t at="log" en="=a= =v:butcher= =b= from =c= =d@dir=." ko="=a|이= =d= =c|을= 도축해 =b|을= 꺼냈다." />
  <t at="desc" en="{{rules|Requires:}} =a=" ko="{{rules|필요:}} =a=" own="1" />
  <t at="desc" en="power grid" ko="전력망" />
  <t at="name" en="{{y|[{{K|no cells}}]}}" ko="{{y|[{{K|전지 없음}}]}}" />
@@ -3187,9 +3185,9 @@
  <t at="name" en="{{Y|lege{{W|n}}dary}}" ko="{{Y|전{{W|설}}적인}}" />
  <t at="name" en="overbuilt" ko="과잉 보강된" />
  <t at="log" en="tall tale" ko="허풍 섞인 이야기" />
- <t at="label" en="=a= killed =b=." ko="=a|이= 스스로를 죽였다." own="1" />
- <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]killed[ via reflected damage:reflected][ by =d=:owner]." ko="=a|은= [accident?실수로 :][owner?=d=에게 :][reflected?반사 피해를 입어 :]목숨을 잃었[illusion?다고 스스로 믿어 버렸다:다]." />
+ <t at="label" en="=a= killed =b@self=." ko="=a|이= 스스로를 죽였다." own="1" />
  <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]killed[ via reflected damage:reflected][ by colliding with =d=:owner]." ko="=a|이= [accident?실수로 :][reflected?반사 피해로 :][owner?=d|과= 부딪혀 :]죽었[illusion?다고 스스로 믿어 버렸다:다]." />
+ <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]killed[ via reflected damage:reflected][ by =d=:owner]." ko="=a|은= [accident?실수로 :][owner?=d=에게 :][reflected?반사 피해를 입어 :]목숨을 잃었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="label" en="=a= [convinced =b= =c= :illusion]=v:were= [accidentally :accident]cooked[ via reflected damage:reflected][ by =d=:owner]." ko="=a|은= [accident?실수로 :][owner?=d=에게 당해 :][reflected?반사 피해를 입어 :]익어 죽었[illusion?다고 스스로 믿어 버렸다:다]." />
  <t at="log" en="&amp;K=a= steps =b=" ko="&amp;K=a|이= =b|로= 발을 내디뎠다" own="1" />
  <t at="name" en="Activate =a=" ko="=a= 활성화" own="1" />
@@ -3284,7 +3282,7 @@
  <t at="log" en="=a= =v:fall= apart." ko="=a|이= 부서져 내렸다." />
  <t at="desc" en="flywheel" ko="플라이휠" />
  <t at="desc" en="+=n#= to hit" ko="명중 +=n=" />
- <t at="log" en="=a= =v:put= =b= in =c= =d=." ko="=a|이= =b|을= =d= 있는 =c=에 넣었다." />
+ <t at="log" en="=a= =v:put= =b= in =c= =d@dir=." ko="=a|이= =b|을= =d= 있는 =c=에 넣었다." />
  <t at="log" en="=a= =v:mill= =b= into=c=." ko="=a|이= =b|을= 갈아 =c|로= 만들었다." />
  <t at="desc" en="Lay Mine" ko="지뢰 매설" />
  <t at="log" en="=a= =b= past =c=!" ko="=a|이= =c= 옆을 스쳐 지나갔다!" own="1" />
@@ -3432,7 +3430,7 @@
  <t at="desc" en="=a= =v:read=, '=b='." ko="=a|은= '=b='라고 적혀 있다." own="1" />
  <t at="log" en="=a= =v:say=, '{{|=b=}}'." ko="=a|이= '{{|=b=}}'라고 말했다." own="1" />
  <t at="name" en="Engulf" ko="삼키기" />
- <t at="log" en="=a= =v:put= =b= =c= =d= =e=." ko="=a|이= =b|을= =e= 있는 =d= =c= 두었다." own="1" />
+ <t at="log" en="=a= =v:put= =b= =c@prep= =d= =e@dir=." ko="=a|이= =b|을= =e= 있는 =d= =c= 두었다." own="1" />
  <t at="log" en="=a= =v:lunge= at =b=." ko="=a|이= =b|을= 향해 찔렀다." />
  <t at="log" en="You =v:wound= =a=." ko="=a=에게 상처를 입혔다." />
  <t at="log" en="You =v:disorient= =a=." ko="=a=의 방향 감각을 흐트러뜨렸다." />
@@ -3447,7 +3445,7 @@
  <t at="log" en="=a= =v:pick= up =b=." ko="=a|이= =b|을= 주웠다." />
  <t at="name" en="{{y|[{{R|=n#= sec}}]}}" ko="{{y|[{{R|=n=초}}]}}" own="1" />
  <t at="label" en="Apply =a=" ko="=a= 투여" own="1" />
- <t at="popup" en="You =a= =b=." ko="=b|을= =a=았다." own="1" />
+ <t at="popup" en="You 감 =b=." ko="=b|을= 감았다." own="1" />
  <t at="popup" en="medium" ko="중간 거리" />
  <t at="popup" en="Center" ko="중앙" />
  <t at="label" en="Shoot." ko="젠장." own="1" />
@@ -3500,7 +3498,7 @@
  <t at="desc" en="=a= =v:read=, '=b='" ko="=a|은= '=b='라고 적혀 있다." own="1" />
  <t at="name" en="Clone" ko="복제" />
  <t at="name" en="Prowl" ko="야행" />
- <t at="log" en="=a= =v:put= =b= =c= =d=." ko="=a|이= =b|을= =d= =c= 두었다." own="1" />
+ <t at="log" en="=a= =v:put= =b= =c@prep= =d=." ko="=a|이= =b|을= =d= =c= 두었다." own="1" />
  <t at="log" en="into=a=." ko="=a|로= 갈아냈다." own="1" />
  <t at="name" en="{{love|defib}}" ko="{{love|제세동}}" />
  <t at="name" en="defib" ko="제세동" />
@@ -3649,6 +3647,8 @@
  <t at="label" en="I-" ko="나-" own="1" />
  <t at="label" en="He" ko="헤" own="1" />
  <t at="log" en="=a=[ critically:crit] =v:hit=[ for =n#= damage:damage]" ko="=a|이= [crit?급소를 :]공격[damage?해 피해를 =n= 입혔다:했다]." own="1" />
+ <t at="label" en="=a= were accidentally killed by =b=." ko="=a|이= 실수로 =b=에게 죽었다." />
+ <t at="label" en="=a= were killed by =b=." ko="=a|이= =b=에게 죽었다." />
  <t at="label" en="Body" ko="몸" />
  <t at="label" en="Head" ko="머리" />
  <t at="label" en="Face" ko="얼굴" />

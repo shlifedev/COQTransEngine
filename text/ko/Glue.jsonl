@@ -450,7 +450,7 @@
 {"k": "Glue#XRL.World.Capabilities/PsychicGlimmer.cs:Update/8@label", "h": "95f0f6974a", "ko": "=b=년 =a=의 달, =c|은= 심령 에테르의 참모습을 꿰뚫어 보고 이름난 이차원의 존재가 되었다."}
 {"k": "Glue#XRL.World.Capabilities/PsychicGlimmer.cs:Update/9@label", "h": "55bcce07f2", "ko": "=a=의 깊은 황야에서 =b|은= 방향도 없고 순서도 매길 수 없는 공간을 발견했다. 그곳에서 이차원의 존재들과 벗이 되어, 심령의 바다라 여겼던 것이 한낱 연못에 불과함을 깨달았다."}
 {"k": "Glue#XRL.World.Capabilities/PsychicGlimmer.cs:Update/10@popup", "h": "12f9504ab3", "ko": "{{K|이차원의 감시자들에게서 몸을 숨길 방법을 알아냈다. 당장은.}}"}
-{"k": "Glue#XRL.World.Conversations.Parts/EndGame.cs:HandleEvent/1@popup", "h": "79bba90117", "ko": "게임을 끝내겠습니까?\n\n확인하려면 =a|을= 입력하십시오."}
+{"k": "Glue#XRL.World.Conversations.Parts/EndGame.cs:HandleEvent/1@popup", "h": "79bba90117", "ko": "게임을 끝내겠습니까?\n\n‘=a=’ 입력 후 완료를 누르세요."}
 {"k": "Glue#XRL.World.Conversations.Parts/EndGame.cs:HandleEvent/2@popup", "h": "df08aca7a2", "ko": "게임을 끝내겠습니까?"}
 {"k": "Glue#XRL.World.Conversations.Parts/EndGame.cs:RunCreditsAsync/1@label", "h": "3703a20343", "ko": "다른 이의 승천을 위해 스핀들을 해방하고 브라이트셰올로 건너갔다."}
 {"k": "Glue#XRL.World.Conversations.Parts/EndGame.cs:RunCreditsAsync/2@label", "h": "694ec2ab6d", "ko": "소용돌이의 역병을 종식했다."}
@@ -1918,10 +1918,10 @@
 {"k": "Glue#XRL.World.Parts/LavaSludge.cs:HandleEvent/1@log", "h": "8c7d23b452", "ko": "=a|이= 식어 셰일 덩어리로 굳었다."}
 {"k": "Glue#XRL.World.Parts/LavaSludge.cs:HandleEvent/2@label", "h": "662fd01271", "ko": "식어 셰일 덩어리로 굳었다."}
 {"k": "Glue#XRL.World.Parts/LavaSludge.cs:HandleEvent/3@label", "h": "2fa233e535", "ko": "식어 셰일 덩어리로 굳었다."}
-{"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/1@popup", "h": "b5311da3af", "ko": "유전체가 들뜬 상태에 돌입했다! 급속 변이하기 전에 변이 점수 {{rules|4}}를 써서 =a|을= 얻겠습니까?"}
+{"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/1@popup", "h": "b5311da3af", "ko": "유전체가 들뜬 상태가 되었다! 급속 변이 전에 변이 점수 {{rules|4}}점을 써서 새 =a|관사제거|을= 얻겠습니까?"}
 {"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/2@popup", "h": "3041072140", "ko": "유전체가 들뜬 상태에 돌입했다!"}
 {"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/3@popup", "h": "7323ef1343", "ko": "급속 진화시킬 신체 =a|을= 선택하십시오."}
-{"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/4@popup", "h": "728853a760", "ko": "=a|을= =b= 등급 급속 진화시켜 {{C|=c==n=}}등급으로 올렸다!"}
+{"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/4@popup", "h": "74eb5c97b8", "ko": "=a|이= 급속 진화해 =b=등급 올랐다! (현재 {{C|=n=}}등급)"}
 {"k": "Glue#XRL.World.Parts/Leveler.cs:RapidAdvancement/5@popup", "h": "80d846a7c7", "ko": "급속 진화시킬 신체 =a|이= 없다!"}
 {"k": "Glue#XRL.World.Parts/LifeGate.cs:FireEvent/1@popup", "h": "7dd0087531", "ko": "대문은 영원히 봉인되어 있다."}
 {"k": "Glue#XRL.World.Parts/LifeGate.cs:FireEvent/2@popup", "h": "7b34254bb8", "ko": "오몬포치에 닥친 위협이 사라질 때까지 대문은 굳게 잠겨 있다."}
@@ -2640,8 +2640,8 @@
 {"k": "Glue#XRL.World/GameObject.cs:Destroy/1@label", "h": "f49def4b3d", "ko": "정신이 한순간에 사라졌다."}
 {"k": "Glue#XRL.World/GameObject.cs:Destroy/2@label", "h": "ccb4c966a9", "ko": "흔적도 없이 소멸했다"}
 {"k": "Glue#XRL.World/GameObject.cs:Destroy/3@label", "h": "a1b3631e15", "ko": "파괴되었다"}
-{"k": "Glue#XRL.World/GameObject.cs:Destroy/4@log", "h": "073d06b56b", "ko": "동료 =a|이= 죽었다. =b="}
-{"k": "Glue#XRL.World/GameObject.cs:Destroy/5@log", "h": "ad13838787", "ko": "동료 =a|이= 죽었다."}
+{"k": "Glue#XRL.World/GameObject.cs:Destroy/4@log", "h": "073d06b56b", "ko": "동료 =a|관사제거|이= 죽었다. =b="}
+{"k": "Glue#XRL.World/GameObject.cs:Destroy/5@log", "h": "ad13838787", "ko": "동료 =a|관사제거|이= 죽었다."}
 {"k": "Glue#XRL.World/GameObject.cs:PullDown/2@popup", "h": "75ea6a189a", "ko": "현재 위치"}
 {"k": "Glue#XRL.World/GameObject.cs:PullDown/4@popup", "h": "a2391118c8", "ko": "중앙"}
 {"k": "Glue#XRL.World/GameObject.cs:PullDown/5@popup", "h": "84ff6a5a7d", "ko": "도착 지점"}

@@ -747,6 +747,9 @@
  <string Context="Conversation Resheph.Gibberish2.Text" ID="*READOUT*">
 *READOUT*
   </string>
+ <string Context="Conversation Resheph.Wakes.Text" ID="O...">
+오...
+  </string>
  <string Context="Conversation Resheph.Wakes2.Text" ID="OH??">
 오??
   </string>
@@ -1477,7 +1480,7 @@
  <string Context="Conversation PartialGodling.Covenant2.Text" ID="When it began, =name= had no shared helices with the Reshephs previous, making their name through works and alliances alone. The lives taken and saved by =name= were myriad, uncountable, and only partially made record. Even Nephilim, once plagues of Qud, fell before the hand of =name=.&#10;&#10;At the end of their reign, =name= called for peace with the surviving Nephilim and climbed to the top of the spire, there to end the Reshephate altogether and never be heard from again.">
 시작할 무렵 =name=에게 이전 레셰프들과 공유하는 나선은 전혀 없었고, 오직 업적과 동맹만으로 이름을 떨쳤다. =name=의 손에 거두어지고 구원받은 목숨은 헤아릴 수 없이 많았으며, 그 일부만이 기록에 남았다. 한때 쿼드의 역병이었던 네필림조차 =name=의 손 앞에 쓰러졌다.
 
-치세의 끝자락에 =name=, 그이는 살아남은 네필림에게 화평을 청하고 첨탑 꼭대기로 올라가, 그곳에서 레셰프 술탄국을 완전히 끝맺은 뒤 다시는 소식이 들리지 않았다.
+치세의 끝자락에 =name|은= 살아남은 네필림에게 화평을 청하고 첨탑 꼭대기로 올라가, 그곳에서 레셰프 술탄국을 완전히 끝맺은 뒤 다시는 소식이 들리지 않았다.
   </string>
  <string Context="Conversation PartialGodling.Covenant3.Text" ID="Word of =name='s deeds reached record only after the unheralded appearance of the Knights Liminal, and broad assumption suggests that the former established the latter. It could be that the ancient Resheph yet lives within or outside of the boundaries of the Limen, but no word escapes its borders.">
 =name=의 행적이 기록에 오른 것은 문턱의 기사단이 예고 없이 나타난 뒤의 일이며, 전자가 후자를 세웠으리라는 추측이 널리 퍼져 있다. 고대의 레셰프가 여전히 문턱의 경계 안팎에 살아 있을지도 모르나, 그 경계 너머로 새어 나오는 소식은 없다.
@@ -1536,14 +1539,14 @@
  <string Context="Conversation PartialGodling.Return2.Text" ID="When their works began, =name= had no connection to the Sultanate. The rule of these ancient leaders had ended, but not fully: a ghost of the last Sultan yet ruled over the spire, tormenting those on and under the ground with plagues. As =name= grew mighty and slew the rampaging Nephilim, they came to recognize the source of their shared conflict.&#10;&#10;Seeking freedom from its reign, =name= struck a compact with the surviving Nephilim and climbed to the top of the spire, there to confront and banish the cerulean ghost.&#10;&#10;And so it proceeded.">
 행적을 시작했을 때 =name=에게 술탄국과의 연은 전혀 없었다. 고대 지도자들의 통치는 끝났으되 완전히 끝난 것은 아니었다. 마지막 술탄의 유령이 여전히 첨탑을 지배하며 땅 위와 아래의 이들을 역병으로 괴롭히고 있었기 때문이다. =name=의 힘이 커져 날뛰는 네필림을 베어 넘기면서, 서로가 공유한 갈등의 근원을 깨닫게 되었다.
 
-그 지배에서 벗어나고자 =name=, 그이는 살아남은 네필림과 맹약을 맺고 첨탑 꼭대기로 올라가, 하늘빛 유령과 맞서 추방했다.
+그 지배에서 벗어나고자 =name|은= 살아남은 네필림과 맹약을 맺고 첨탑 꼭대기로 올라가, 하늘빛 유령과 맞서 추방했다.
 
 그리하여 일은 이루어졌다.
   </string>
  <string Context="Conversation PartialGodling.Return3.Text" ID="Upon their return, =name= participated in the dissolution and federation of all power-concentrate. Allies of the new equalizer gathered and rose, forming the Quetzal Council and other, shorter-lived managing bodies.&#10;&#10;Since then, we have lived in tenuous harmony on the dwindling land and under it.">
-돌아온 뒤 =name=, 그이는 모든 집중된 권력을 해체하고 연방화하는 일에 참여했다. 새로운 균형자의 동맹들이 모여 일어나 케찰 평의회와 그보다 수명이 짧은 여러 관리 기구를 세웠다.
+쿼드로 돌아온 =name|은= 한곳에 쏠린 권력을 해체하고 여러 세력이 연방을 이루는 데 힘을 보탰다. 새 균형자의 동맹들이 떨쳐 일어나 케찰 평의회를 세웠다. 그 밖에도 여러 통치 기구를 세웠으나 평의회만큼 오래가지는 못했다.
 
-그 이래로 우리는 줄어드는 땅 위와 아래에서 위태로운 조화를 이루며 살아왔다.
+그 뒤로 우리는 점점 좁아지는 땅 위와 그 아래에서 위태로운 조화를 지키며 살아왔다.
   </string>
  <string Context="Conversation PartialGodling.Return3.ReturnWhoChoice.Text" ID="Who are you?">
 누구지?
@@ -1767,9 +1770,9 @@
 그렇게 이야기는 흘러갔다.
   </string>
  <string Context="Conversation InheritorGodling.Return3.Text" ID="Upon their return, =name= participated in the dissolution and federation of all power-concentrate. Allies of the new equalizer gathered and rose, forming the Quetzal Council and other, shorter-lived managing bodies.&#10;&#10;Since then, we have lived in tenuous harmony on the dwindling land and under it.">
-돌아온 뒤 =name=, 그이는 모든 집중된 권력을 해체하고 연방화하는 일에 참여했다. 새로운 균형자의 동맹들이 모여 일어나 케찰 평의회와 그보다 수명이 짧은 여러 관리 기구를 세웠다.
+쿼드로 돌아온 =name|은= 한곳에 쏠린 권력을 해체하고 여러 세력이 연방을 이루는 데 힘을 보탰다. 새 균형자의 동맹들이 떨쳐 일어나 케찰 평의회를 세웠다. 그 밖에도 여러 통치 기구를 세웠으나 평의회만큼 오래가지는 못했다.
 
-그 이래로 우리는 줄어드는 땅 위와 아래에서 위태로운 조화를 이루며 살아왔다.
+그 뒤로 우리는 점점 좁아지는 땅 위와 그 아래에서 위태로운 조화를 지키며 살아왔다.
   </string>
  <string Context="Conversation InheritorGodling.Return3.ReturnWhoChoice.Text" ID="Who are you?">
 누구지?
@@ -11596,7 +11599,7 @@
 
 치졸했지. 조톰이 여기 머문 시간은 얼마 되지 않았건만, 자만하고 공격적인 비탄 탓에 몇 주처럼 느껴졌다. 하지만 아기라라면 그런 말을 하는 나를 꾸짖었을 것이다. 진정한 자각에 이르는 길이 아직 멀다는 걸, 이제야 깨닫는다.
 
-허나 내 생각에, 조톰의 길은 훨씬 더 멀다. {{emote|*BEEP*}}
+허나 내 생각에, 조톰의 길은 훨씬 더 멀다. {{emote|*삐빕*}}
   </string>
  <string Context="Conversation Vivira.ViviZothom.ViviFriendlyChoice.Text" ID="You're rather civil for a turret.">
 포탑치곤 꽤 점잖군.
@@ -11664,7 +11667,7 @@
 살아 녹슬지 않길, 비비라.
   </string>
  <string Context="Conversation Vivira.ViviTaboo.Text" ID="{{emote|*BEEP*}}&#10;&#10;Credos hath no inherent meaning that one may so simply define. So =ifplayerplural:ye know:thou knowest=: asking the meaning of a credo is considered impolite among mopango.">
-{{emote|*BEEP*}}
+{{emote|*삐빕*}}
 
 신조에는 그리 간단히 정의할 만한 고유한 뜻이 없다. =ifplayerplural:그대들도:그대도= 알아 두어라. 모팡고 사이에서는 신조의 뜻을 묻는 일을 무례로 여긴다.
   </string>
@@ -11675,10 +11678,10 @@
 말도 안 되는군.
   </string>
  <string Context="Conversation Vivira.ViviRude.Text" ID="{{emote|*BEEP*}}&#10;Better ridiculous than rude, which =ifplayerplural:ye plainly are:thou plainly art=.&#10;&#10;{{emote|*crackle*}} =ifplayerplural:Speak ye:Speakest thou= to Agyra. Ey hast more patience for rudeness than I.">
-{{emote|*BEEP*}}
+{{emote|*삐빕*}}
 무례한 것보단 말도 안 되는 편이 낫지. =ifplayerplural:그대들은 분명 무례하도다:그대는 분명 무례하도다=.
 
-{{emote|*crackle*}} 아기라에게 가서 =ifplayerplural:말하라:말하라=. 나보다 무례를 잘 참는 이다.
+{{emote|*치직*}} 아기라에게 가서 =ifplayerplural:말하라:말하라=. 나보다 무례를 잘 참는 이다.
   </string>
  <string Context="Conversation Vivira.ViviRude.EndChoice.Text" ID="Very well.">
 알았어.
@@ -14013,9 +14016,9 @@
 다른 이야기를 하자.
   </string>
  <string Context="Conversation Thah.LandingPadsCommentary.ThahDynamicCommentary" ID="I read a history once that mentioned =village.name=, taking note of their reverence for =village.sacred= and equal loathing of =village.profane=.&#10;&#10;Will my kin accept a life of =village.activity=? I will consult with them.">
-예전에 =village.name|이= 실린 역사서를 읽은 적이 있소. =village.sacred|을= 경외하는 만큼이나 =village.profane|을= 혐오한다는 대목이 눈에 띄었소.
+예전에 =village.name|이= 실린 역사서를 읽은 적이 있소. =village.sacred|이름|을= 경외하는 만큼이나 =village.profane|이름|을= 혐오한다는 대목이 눈에 띄었소.
 
-내 동족이 =village.activity=의 삶을 받아들일까? 함께 의논해 보겠소.
+우리 동족도 그들과 함께 =village.activity|동사:며= 살겠다고 할까? 함께 의논해 보겠소.
   </string>
  <string Context="Conversation Thah.LandingPadsCommentary.ThahDynamicCommentary.Dynamic.Text" ID="The village of =village.name= has agreed to accept the slynth as their own.">
 =village.name= 마을이 슬린스를 한 식구로 받아들이기로 했어.
@@ -14095,7 +14098,7 @@
 이주단은 내일 아침 달의 계단으로 떠납니다.
   </string>
  <string Context="Conversation Thah.SlynthDecision.11" ID="After some discussion and deliberation, we have come to consensus: the slynth shall become citizens of =village.name=. We shall learn the practice of =village.activity=, hold =village.sacred= dear and spurn =village.profane=.&#10;&#10;Our emigration party departs for =village.name= in the morning.">
-논의와 숙고 끝에 우리는 뜻을 모았소. 슬린스는 =village.name=의 시민이 되려 하오. 우리는 =village.activity|을= 익히고, =village.sacred|을= 귀히 여기며, =village.profane|을= 배척할 것이오.
+논의와 숙고 끝에 우리는 뜻을 모았소. 슬린스는 =village.name=의 시민이 되려 하오. 우리는 =village.activity|을= 익히고, =village.sacred|이름|을= 귀히 여기며, =village.profane|이름|을= 배척할 것이오.
 
 우리 이주단은 아침에 =village.name|로= 떠나겠소.
   </string>
@@ -14183,7 +14186,7 @@
 이제 수경원은 더욱더 마을이라 부르기 어렵게 되었지만, 원할 때면 언제든 이곳에서 쉬어가셔도 좋습니다.
   </string>
  <string Context="Conversation Thah.SlynthLeave.11" ID="Yes, I've decided to stay. I'm sure =village.name= is a good home for my kin, but I have no particular loathing for =village.profane= and even less reverence for =village.sacred=. Someone must look over the cradle, besides.&#10;&#10;The hydropon is even less a village now, but you're welcome to rest here whenever you like.">
-네, 저는 남기로 했습니다. =village.name= 땅이 동족에게 좋은 보금자리일 거라 믿습니다만, 저는 =village.profane|을= 딱히 혐오하지도 않고, =village.sacred|을= 경외하는 마음은 더더욱 없습니다. 게다가 누군가는 요람을 돌봐야 하니까요.
+네, 저는 남기로 했습니다. =village.name= 땅이 동족에게 좋은 보금자리일 거라 믿습니다만, 저는 =village.profane|이름|을= 딱히 혐오하지도 않고, =village.sacred|이름|을= 경외하는 마음은 더더욱 없습니다. 게다가 누군가는 요람을 돌봐야 하니까요.
 
 이제 수경원은 더욱더 마을이라 부르기 어렵게 되었지만, 원할 때면 언제든 이곳에서 쉬어가셔도 좋습니다.
   </string>
@@ -14347,31 +14350,31 @@
 들러볼게. 살아 마시길.
   </string>
  <string Context="Conversation DynamicVillageMayor.Welcome.Text" ID="Welcome to the village of =village.name=, =spice.commonPhrases.adventurer.!random=">
-=village.name= 마을에 오신 것을 환영하오, =spice.commonPhrases.adventurer.!random=.
+=spice:commonPhrases.adventurer.!random|꼴:여=, =village.name=에 온 걸 환영하오.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthRequest.Text" ID="Is that so? I imagine you are wondering whether =village.name= will host these slynth, to partake in =village.activity= alongside us.">
-=village.activity.청유=
+그렇소? =village.name=에서 이 슬린스들을 받아 줄지 궁금하신 게로구려. 우리와 함께 =village.activity|동사:며= 살아가도록 말이오.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthRequestAccept.Text" ID="You have done much for =village.name=, =name=, and your request befits your stature. If these slynth will join us in =village.activity= and if they can come to cherish =village.sacred= as we do, then they are welcome here.">
-=name=, 그대가 =village.name=에서 해 준 일이 얼만데 그 부탁을 마다하겠소. 이 슬린스도 우리 풍습을 따라 함께 =village.activity.함께= 우리처럼 =village.sacred.동참= 기꺼이 맞아들이겠소.
+=name=, 그대가 =village.name=에 베푼 은혜가 얼마나 크오. 그 정도 부탁이야 들어드려야지요. 이 슬린스들도 우리와 함께 =village.activity|동사:며= 우리처럼 =village.sacred|동참= 기꺼이 맞아들이겠소.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthRequestAccept.EndChoice.Text" ID="You have my thanks, friend.">
 고마워, 벗이여.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthRequestReject.Text" ID="We have not come so far from the founding of =village.name= to allow these strangers in. What if they worship =village.profane=? No, we simply cannot do such a great favor for you.">
-=village.name=에 터를 잡고 여기까지 오는 데 얼마나 걸렸는지 아시오? 낯선 이들을 선뜻 들일 순 없소. 저들이 =village.profane.우려= 어쩌겠소? 그 부탁만은 들어줄 수 없소.
+=village.name=에 터를 잡고 여기까지 오는 데 얼마나 걸렸는지 아시오? 낯선 이들을 선뜻 들일 순 없소. 저들이 =village.profane|우려= 어쩌겠소? 그 부탁만은 들어줄 수 없소.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthAbout.Text" ID="Do you have news of the slynth?">
 슬린스 소식이 있소?
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthArrived.Text" ID="Ah, =name=, the slynth are here, and it is a slow process for these plant-folk and the people of =village.name= to grow accustomed to one another. By the goodness of =village.sacred= may the slynth find their place here soon.">
-=name=, 슬린스가 도착했소. 이 식물 종족과 =village.name= 사람들이 서로 익숙해지려면 시간이 좀 걸리겠지요. =village.sacred= 앞에 부끄럽지 않게 저들을 대하겠소. 곧 자리를 잡았으면 좋겠소.
+=name=, 슬린스가 도착했소. 이 식물 종족과 =village.name= 사람들이 서로 익숙해지려면 시간이 좀 걸리겠지요. =village.sacred|이름= 앞에 부끄럽지 않게 저들을 대하겠소. 곧 자리를 잡았으면 좋겠소.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthArrived.StartChoice.Text" ID="My thanks, =subject.t=.">
 고마워, =subject.t=.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthSettled.Text" ID="Praise =village.sacred=, the slynth learn our ways and we theirs. Some do not wholly accept the depravity of =village.profane=, but their ways are born of kindness, and so =village.name= will be kind in kind.">
-=village.sacred|을= 찬미하오! 슬린스도 우리 풍습을 배우고 우리도 저들의 풍습을 배웠소. 더러는 =village.profane.이유= 뭐 그리 나쁘냐고 묻기도 하오. 그래도 저들이 좋은 뜻으로 그러니 =village.name=도 선의로 답하겠소.
+=village.sacred|이름|을= 찬미하오! 슬린스도 우리 풍습을 배우고 우리도 저들의 풍습을 배웠소. 더러는 =village.profane|이유= 뭐 그리 나쁘냐고 묻기도 하오. 그래도 저들이 좋은 뜻으로 그러니 =village.name=도 선의로 답하겠소.
   </string>
  <string Context="Conversation DynamicVillageMayor.SlynthSettled.StartChoice.Text" ID="My thanks again, =subject.t=.">
 다시 한 번 고마워, =subject.t=.

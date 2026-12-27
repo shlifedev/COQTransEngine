@@ -10,6 +10,8 @@ using XRL.Messages;
 using XRL.UI;
 using XRL.World;
 using ConsoleLib.Console;
+using UnityEngine.UI;
+using Vector2 = UnityEngine.Vector2;
 
 namespace CavesOfKod {
 [HasModSensitiveStaticCache]
@@ -29,7 +31,7 @@ public static class Gates {
       __state = pending;
       pending = null;
       try {
-        string ko = Glue.Translate("log", Message);
+        string ko = Glue.ColoredText("log", Message);
         if (ko != Message) pending = Markup.Transform(string.IsNullOrEmpty(Color) ? ko : "{{" + Color + "|" + ko + "}}");
       } catch { }
     }
@@ -91,13 +93,128 @@ public static class Gates {
     }
   }
 
+  // 입력창은 60자에서 줄을 나누고 예/아니요 창은 색 태그를 먼저 펼친다.
+  // 그 전에 안내문만 번역한다. 입력값, 확인 문자열, 버튼 명령은 건드리지 않는다.
+  [HarmonyPatch]
+  static class Prompt {
+    static IEnumerable<System.Reflection.MethodBase> TargetMethods() {
+      yield return AccessTools.Method(typeof(Popup), nameof(Popup.AskString));
+      yield return AccessTools.Method(typeof(Popup), nameof(Popup.ShowYesNo));
+      yield return AccessTools.Method(typeof(Popup), nameof(Popup.ShowYesNoCancel));
+    }
+    static void Prefix(ref string Message) {
+      Message = Glue.Translate("popup", Message);
+    }
+  }
+
   // PopupMessage.cs:485-515,563 — 제목·안내만 바꾼다. inputDefault와 콜백에 넘기는 항목은 원문이다.
   [HarmonyPatch(typeof(PopupMessage), "ShowPopup")]
   static class PopupText {
     static void Prefix(ref string message, ref string title, ref string contextTitle) {
-      message = Glue.Translate("popup", message);
+      message = Glue.ColoredText("popup", message);
       title = Glue.Translate("popup", title);
       contextTitle = Glue.Translate("popup", contextTitle);
+    }
+  }
+
+  // 요약 화면에서는 일지와 마지막 전투 기록이 한 문자열에 들어온다. 원본
+  // 점수표, 일지, 세이브에 손대지 않고 줄바꿈 직전에 각 항목의 본문만 바꾼다.
+  [HarmonyPatch(typeof(GameSummaryUI), nameof(GameSummaryUI.Show))]
+  static class SummaryText {
+    static void Prefix(ref string Details, ref string Cause) {
+      if (LanguageLoader.ActiveLanguage != "ko" || string.IsNullOrEmpty(Details)) return;
+      Cause = Glue.ColoredText("label", Cause);
+      Details = Format(Details);
+    }
+
+    internal static string Format(string details) {
+      string[] lines = details.Split('\n');
+      string bullet = "{{C|" + TextConstants.GetGlyph("ListItem").Glyph + "}} ";
+      const string log = ">^k &y";
+      for (int i = 0; i < lines.Length; ++i) {
+        string line = lines[i];
+        if (line.StartsWith(bullet, StringComparison.Ordinal)) {
+          lines[i] = bullet + Glue.ColoredText("label", line.Substring(bullet.Length));
+        } else if (line.Length > 4 && line[0] == '&' && line[2] == '^' &&
+                   line.IndexOf(log, StringComparison.Ordinal) == 4) {
+          // 한 메시지 안에도 빈 줄과 여러 문단이 있다. 다음 메시지 앞에서만 자른다.
+          int end = i + 1;
+          while (end < lines.Length && !(lines[end].Length > 4 && lines[end][0] == '&' &&
+                 lines[end][2] == '^' && lines[end].IndexOf(log, StringComparison.Ordinal) == 4)) end++;
+          int start = 4 + log.Length;
+          string entry = string.Join("\n", lines, i, end - i);
+          lines[i] = line.Substring(0, start) + Glue.HistoryText(entry.Substring(start));
+          for (int j = i + 1; j < end; j++) lines[j] = null;
+          i = end - 1;
+        }
+      }
+      // F1은 화면을 그리기 전의 Details를 저장한다. 브라이트셰올처럼 제목의
+      // Cause와 본문의 결말이 다른 경우도 있어 화면과 같은 규칙으로 본문을 읽는다.
+      return Glue.Translate("label", string.Join("\n", Array.FindAll(lines, line => line != null)));
+    }
+  }
+
+  // ‘종료된 여정’은 묘비 파일이 아닌 점수표의 원문을 팝업에 넘긴다.
+  // 선택한 기록만 같은 방식으로 표시한다. 점수표와 다른 알림은 그대로 둔다.
+  [HarmonyPatch(typeof(XRL.UI.Popup), nameof(XRL.UI.Popup.ShowAsync))]
+  static class PastSummary {
+    static void Prefix(ref string Message) {
+      if (LanguageLoader.ActiveLanguage != "ko" || string.IsNullOrEmpty(Message) ||
+          GameManager.Instance?.CurrentGameView != "ModernHighScores") return;
+      var scores = XRL.Core.Scores._Scores?.Scores;
+      if (scores == null) return;
+      foreach (var score in scores) {
+        if (!ReferenceEquals(score?.Details, Message)) continue;
+        Message = SummaryText.Format(Message);
+        break;
+      }
+    }
+  }
+
+  // 요약의 원래 레이아웃은 가장 긴 줄의 폭을 본문의 최소 너비로 삼는다.
+  // 한글에서는 좌우가 마스크 밖으로 밀려난다. 세로 스크롤은 유지하고 가로만
+  // 뷰포트에 맞춰 늘어나게 한다. 창을 닫으면 기존 설정으로 돌려놓는다.
+  [HarmonyPatch(typeof(GameSummaryScreen))]
+  static class SummaryLayout {
+    static Action restore;
+
+    [HarmonyPrefix, HarmonyPatch(nameof(GameSummaryScreen.Show))]
+    static void Open(GameSummaryScreen __instance) {
+      Restore();
+      if (LanguageLoader.ActiveLanguage != "ko") return;
+      var text = __instance.detailsText;
+      var content = __instance.summaryScroller?.scrollRect?.content;
+      if (text == null || content == null || content.anchorMin.x != 0 || content.anchorMax.x != 1) return;
+      var minimum = text.GetComponent<PreferredEqualsMinLayoutHelper>();
+      var fit = content.GetComponent<ContentSizeFitter>();
+      if (minimum == null || fit == null) return;
+      bool wrap = text.useBlockWrap, width = minimum.UseWidth;
+      var horizontal = fit.horizontalFit;
+      var size = content.sizeDelta;
+      var pivot = content.pivot;
+      var position = content.anchoredPosition;
+      restore = () => {
+        if (text != null) text.useBlockWrap = wrap;
+        if (minimum != null) minimum.UseWidth = width;
+        if (fit != null) fit.horizontalFit = horizontal;
+        if (content == null) return;
+        content.sizeDelta = size;
+        content.pivot = pivot;
+        content.anchoredPosition = position;
+      };
+      text.useBlockWrap = false;
+      minimum.UseWidth = false;
+      fit.horizontalFit = ContentSizeFitter.FitMode.Unconstrained;
+      content.sizeDelta = new Vector2(0, size.y);
+      content.pivot = new Vector2(pivot.x, 1);
+      content.anchoredPosition = Vector2.zero;
+    }
+
+    [HarmonyPostfix, HarmonyPatch(nameof(GameSummaryScreen.Hide))]
+    static void Restore() {
+      var reset = restore;
+      restore = null;
+      reset?.Invoke();
     }
   }
 
@@ -249,18 +366,32 @@ public static class Gates {
   // UITextSkin.cs:165-173,217 — SetText의 원문 비교가 끝난 뒤 Apply 동안만 바꾼다.
   [HarmonyPatch(typeof(UITextSkin), "Apply")]
   static class Label {
-    static void Prefix(UITextSkin __instance, out string __state) {
-      __state = null;
+    static void Prefix(UITextSkin __instance, out (string text, bool wrap) __state) {
+      __state = default;
       try {
         string s = __instance.text;
-        if (LanguageLoader.ActiveLanguage != "ko" || !Glue.English(s) || s == The.Game?.PlayerName) return;
+        if (LanguageLoader.ActiveLanguage != "ko" || string.IsNullOrEmpty(s)) return;
+        // 새 팝업은 SetText 직후 Start에서 Apply를 한 번 더 호출한다. 매번 본문만
+        // 글자 수 기준 줄바꿈을 끄고, 원래 문단 안에서는 화면 폭에 맞춰 나눈다.
+        if (__instance.useBlockWrap && s.StartsWith("{{y|", StringComparison.Ordinal) &&
+            __instance.GetComponentInParent<PopupMessage>(true)?.Message == __instance) {
+          foreach (char c in s) {
+            if (c < '가' || c > '힣') continue;
+            __instance.useBlockWrap = false;
+            __state.wrap = true;
+            break;
+          }
+        }
+        if (!Glue.English(s) || s == The.Game?.PlayerName) return;
         var character = __instance.GetComponentInParent<CharacterStatusScreen>();
         if (character?.nameText == __instance || __instance.GetComponentInParent<PlayerStatusBar>()?.PlayerNameText == __instance) return;
         if (__instance.GetComponentInParent<TMPro.TMP_InputField>() != null) return;
         string ko = s;
-        if (__instance.GetComponentInParent<EquipmentLine>()?.text == __instance) ko = Glue.Translate("name", s);
+        var abilities = __instance.GetComponentInParent<AbilityManagerScreen>();
+        if (__instance.GetComponentInParent<EquipmentLine>()?.text == __instance ||
+            abilities?.rightSideHeaderText == __instance) ko = Glue.Translate("name", s);
         // AbilityManagerScreen.cs:594-595, CharacterStatusScreen.cs:322-351 — 저장되는 능력 설명과 효과 원문은 그대로 둔다.
-        else if (__instance.GetComponentInParent<AbilityManagerScreen>()?.rightSideDescriptionArea == __instance ||
+        else if (abilities?.rightSideDescriptionArea == __instance ||
                  character?.mutationsDetails == __instance) ko = Glue.Translate("desc", s);
         // SelectableTextMenuItem.cs:55-69 — 선택 결과와 튜토리얼 ID는 원문을 쓴다.
         else if (__instance.GetComponentInParent<SelectableTextMenuItem>()?.item == __instance &&
@@ -273,10 +404,14 @@ public static class Gates {
           ko = s.Substring(0,start) + Glue.Translate("popup", s.Substring(start, end-start)) + s.Substring(end);
         }
         if (ko == s) ko = Glue.Translate("label", s);
-        if (ko != s) { __state = s; __instance.text = ko; }
+        if (ko.Contains("{{rules|OR}}")) ko = ko.Replace("{{rules|OR}}", "{{rules|또는}}");
+        if (ko != s) { __state.text = s; __instance.text = ko; }
       } catch { }
     }
-    static void Finalizer(UITextSkin __instance, string __state) { if (__state != null) __instance.text = __state; }
+    static void Finalizer(UITextSkin __instance, (string text, bool wrap) __state) {
+      if (__state.text != null) __instance.text = __state.text;
+      if (__state.wrap) __instance.useBlockWrap = true;
+    }
   }
 
   // AutoAct.cs:437 — 멈춘 까닭이 한국어 문장 안에 끼워지므로, 끼우기 전에 까닭부터 한국어로 바꾼다.

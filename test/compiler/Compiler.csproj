@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net$(NETCoreSdkVersion.Split('.')[0]).0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <QudManaged Condition="'$(QudManaged)' == ''">$(MSBuildProjectDirectory)/../../run/CoQ.app/Contents/Resources/Data/Managed</QudManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeAnalysis" HintPath="$(QudManaged)/Microsoft.CodeAnalysis.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp" HintPath="$(QudManaged)/Microsoft.CodeAnalysis.CSharp.dll" />
+  </ItemGroup>
+  <Target Name="CheckCompilerFiles" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(QudManaged)/Microsoft.CodeAnalysis.CSharp.dll')" Text="게임의 Managed 폴더를 찾지 못했어요. QudManaged를 지정해 주세요." />
+  </Target>
+</Project>

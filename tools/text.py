@@ -122,6 +122,12 @@ def glue_problems(en, ko):
     if ko.count('{{') - ko.count('}}') != en.count('{{') - en.count('}}'): r.append('색 괄호 짝')
     if re.search(r'은\(는\)|이\(가\)|을\(를\)|과\(와\)|\(으\)로|\(이\)', ko): r.append('조사 표기 남음')
     if en.count('\n') != ko.count('\n'): r.append('줄 수')
+    # 원작이 직접 비교하는 확인 단어는 안내문에도 그대로 있어야 한다.
+    for word in re.findall(r"Type '([A-Z]+)' to confirm", en):
+        if not re.search(rf'(?<![A-Za-z]){word}(?![A-Za-z])', ko):
+            r.append('확인 입력값 누락 ' + word)
+    if en.startswith('End game?') and '=a=' in en and 'a' not in used:
+        r.append('엔딩 확인 입력값 누락')
     return r
 def problems(en, ko, k=''):
     if k.startswith('Glue#'): return glue_problems(en, ko)
@@ -133,6 +139,20 @@ def problems(en, ko, k=''):
     if any(re.search(r'\.(does|verb)\b|^=verb:|\.(are|is|have)\b', v, re.I)
            and not (v.endswith('|버림=') and v[:-4] + '=' in a) for v in b):
         r.append('영어 동사 치환자')
+    if k.startswith(('Strings#ShevaStarshipControl Confirm Popup PC|', 'Strings#ArkCore Are You Sure Text|',
+                     'Strings#CodaSystem - Prompt to leave village|')) and '=prompt=' not in b:
+        r.append('엔딩 확인 입력값 누락')
+    # 업적 기록의 year에는 원작 달력 치환자가 연도 단위를 붙인다.
+    if '=year=년' in ko and re.search(r'gospel|mural|hagiograph', k.partition('|')[0], re.I):
+        r.append('달력 연도에 년 중복')
+    if k.startswith('Strings.Conversations#') and '=village.' in en:
+        # ExpandVillageText는 village.name 등 이름 전체를 인수로 등록한다.
+        # 마침표로 붙인 활용은 인수 이름으로 해석되므로 원본과 한 글자라도 다르면 실패한다.
+        village = lambda s: collections.Counter(re.findall(r'=village\.([^|=\n]+)(?=[|=])', s))
+        if village(en) != village(ko):
+            r.append('마을 대화 치환자 불일치')
+        if '=spice.commonPhrases.' in ko:
+            r.append('마을 인사말의 spice 경로 오류')
     if k.startswith(('HiddenObjects#object[Mechanical Golem]/', 'Creatures#object[BaseVehicleGolem]/')):
         if any(v.startswith(('=body.', '=atzmus.', '=armament.', '=hamsa', '=catalyst')) and '|' in v for v in V.findall(ko)):
             r.append('골렘 직접 치환자에 후처리기 사용')
@@ -277,6 +297,60 @@ def build():
 
 def glue_rows(): return [json.loads(l) for f in ('hand', 'hand2', 'found') for l in open(f'{R}/text/glue/{f}.jsonl', encoding='utf-8')]
 NARROW = re.compile(r'Achievement\.cs|EnergyStorage\.cs') # 업적 이름(He, Then)과 충전 상태(Full, Dark)의 한 낱말은 다른 화면의 같은 낱말을 바꾸지 않게 자기 문에서만 쓴다
+def windup_rule(row, ko, led):
+    # 태엽의 동사까지 자유 칸으로 두면 'You enter ….' 같은 다른 팝업도 태엽으로 읽는다.
+    # 본편의 Windup은 모두 같은 기본 동사를 쓴다. 다른 모드의 동사에는 적용하지 않는다.
+    verb = re.search(r'\b(\w+): _ActionVerb\b', row['hint'])
+    if not verb: raise ValueError('태엽 동사를 찾지 못했어요. ' + row['k'])
+    slot = '=' + verb[1] + '='
+    value = led['Strings#Windup default verb|wind@#', 'wind']
+    return row['en'].replace(slot, value), ko.replace(slot, value)
+
+def glue_fields(row):
+    """띄어쓰기가 들어간 이름과 구별할 수 있는 칸만 좁힌다. 원문 지문과 번역 장부는 유지한다."""
+    en, hint = row['en'], row.get('hint', '')
+    def restrict(slot, kind):
+        nonlocal en
+        en = en.replace(f'={slot}=', f'={slot}@{kind}=')
+    for field in re.findall(r'\b(\w+): Directions\.GetDirectionDescription\(', hint):
+        restrict(field, 'dir')
+    if 'a: =subject.T=, b: =subject.T=' in hint:
+        restrict('b', 'same')
+    if 'b: ParentObject.itself' in hint and en.endswith('killed =b=.'):
+        restrict('b', 'self')
+    if 'c: ParentObject.GetPart<Container>()?.Preposition' in hint:
+        restrict('c', 'prep')
+    for field in re.findall(r'\b(\w+): [\w.]+\.DescribeDirection(?:Toward|From)\(', hint):
+        # 이미 뒤에 '에서'가 붙은 투사체 메시지는 방향 이름만 온다.
+        if re.search(r'=\w+= =' + field + r'=(?!에서)', en):
+            restrict(field, 'dir')
+    if '/EquipCharge.cs:' in row['k'] and 'a: Grammar.MakeOrList(list)' in hint:
+        restrict('a', 'charge')
+    if 'b: DamageAttributes.ToLower()' in hint:
+        restrict('b', 'damage')
+    return en
+
+def ordered_glue_rows(rows):
+    fixed = lambda en: len(re.sub(r'=[^=\s]+=|\[[^\[\]]*:\w+\]|\{\{[^|{}]*\||\}\}', '', en))
+    # CheckHP의 마지막 공격자 칸은 앞에 붙는 사망 원인까지 받아들인다.
+    # 충돌, 착각, 반사 피해를 구별하는 ProcessTakeDamage 규칙부터 검사한다.
+    def fallback(row):
+        return 'b: LastDamagedBy' in row.get('hint', '') and row['en'].endswith('killed by =b=.')
+    ordered = sorted(rows, key=lambda r: (fallback(r), -fixed(r['en']), r['k']))
+    # 본문과 선택 칸이 같은 규칙끼리만 순서를 정한다. 'by colliding with …'를
+    # 먼저 인식해야 'by …'가 충돌 설명까지 가해자 이름으로 가져가지 않는다.
+    option = re.compile(r'\[([^\[\]]*?):(\w+)\]')
+    groups = collections.defaultdict(list)
+    for i, row in enumerate(ordered):
+        if option.search(row['en']):
+            groups[row['at'], option.sub(r'[:\2]', row['en'])].append(i)
+    for indices in groups.values():
+        if len(indices) < 2: continue
+        weight = lambda row: sum(fixed(body) for body, _ in option.findall(row['en']))
+        matches = sorted((ordered[i] for i in indices), key=weight, reverse=True)
+        for i, row in zip(indices, matches): ordered[i] = row
+    return ordered
+
 def glue(led):
     """코드에 박힌 영어(docs/glue.md). 고정 글자가 많은 줄부터 적어 자세한 문장이 먼저 맞게 하고, 같은 영어는 문이 달라도 번역을 같이 쓴다."""
     rows = glue_rows()
@@ -288,11 +362,14 @@ def glue(led):
         wide = {(r['at'], r['en']) for r in map(json.loads, stream)}
     for (k, en), ko in led.items():
         if k.startswith('Glue#') and not lost(en): by.setdefault(en, ko)
-    root = ET.Element('kodglue', Lang='ko', Encoding='utf-8'); fixed = lambda en: len(re.sub(r'=[^=\s]+=|\[[^\[\]]*:\w+\]|\{\{[^|{}]*\||\}\}', '', en))
-    for r in sorted(rows, key=lambda r: (-fixed(r['en']), r['k'])):
+    root = ET.Element('kodglue', Lang='ko', Encoding='utf-8')
+    for r in ordered_glue_rows(rows):
         v = led.get((r['k'], r['en']), by.get(r['en']))
         if v is None: continue
-        e = ET.SubElement(root, 't', at=r['at'], en=r['en'], ko=v)
+        en = glue_fields(r)
+        if '/Windup.cs:' in r['k'] and '_ActionVerb' in r.get('hint', ''):
+            en, v = windup_rule(r, v, led)
+        e = ET.SubElement(root, 't', at=r['at'], en=en, ko=v)
         if (r['at'], r['en']) in wide or NARROW.search(r['k']) and re.fullmatch(r"[\[*]?[A-Z][\w-]*[.!\]*]?", r['en']): e.set('own', '1')
     # 이름만 따로 떠 있는 낱말(화면 제목, 능력치, 기술, 변이, 신체 부위, 도움말 제목)은 이미 있는 번역을 가져다 쓴다
     word = {}

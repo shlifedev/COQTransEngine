@@ -2281,7 +2281,7 @@
     <part Name="Render" DisplayName="{{otherpearl|다른진주}}" />
     <part Name="Description" Short="온갖 빛깔의 진주층이 존재론적으로 완벽한 형상으로 굳어 있다. 구의 수학은 한낱 근사에 불과하다. 안쪽에는 에테르의 띠 무늬가 정지장 속에 얼어붙어 달빛 어린 풍경으로 응집되어 있으며, 그 정경은 어째서인지 이를 관측한 시공간 지점에 매여 있다. 이 짝지음의 뜻은 알 수 없으며, 영원히 알 수 없다." />
     <part Name="RulesDescription" Text="심령 미광 +40&#10;발견하는 물건이 다른 차원에서 온 것일 확률이 5배로 높아진다." />
-    <part Name="TakenAccomplishment" Text="=this.refname|을= 움켜쥐고 현실의 거울을 몸에 둘렀다." Hagiograph="아! =name|이= 이름 없는 소녀 에우독시아를 기리는 애가를 읊었을 때, 우리의 심장은 별의 잔해로 변했노라!" Gospel="=year=년 =month=에 부패한 행정관이 금과 유리의 거리가 펼쳐진 빛나는 도시의 대신으로 임명되었다. =spice:pronouns.subject.!random|버림=새 대신은 애가를 짓는 풍습을 법으로 금했고, =name|은= 달아날 수밖에 없었다." />
+    <part Name="TakenAccomplishment" Text="=this.refname|을= 움켜쥐고 현실의 거울을 몸에 둘렀다." Hagiograph="아! =name|이= 이름 없는 소녀 에우독시아를 기리는 애가를 읊었을 때, 우리의 심장은 별의 잔해로 변했노라!" Gospel="=year= =month=에 부패한 행정관이 금과 유리의 거리가 펼쳐진 빛나는 도시의 대신으로 임명되었다. =spice:pronouns.subject.!random|버림=새 대신은 애가를 짓는 풍습을 법으로 금했고, =name|은= 달아날 수밖에 없었다." />
     <xtagGrammar Proper="true" />
     <tag Name="IndefiniteArticle" Value="" />
     <tag Name="DefiniteArticle" Value="" />

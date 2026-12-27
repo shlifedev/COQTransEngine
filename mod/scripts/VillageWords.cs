@@ -111,14 +111,29 @@ public static class VillageWords {
       // 원작 XML에는 &#15; 같은 CP437 문자 참조가 있어 게임 자체 리더를 사용한다.
       using (var xml = DataManager.GetXMLStream("ObjectBlueprints/Creatures.xml", null)) {
         string bp = null;
+        var keys = new[] { "SacredThing", "ArableLand", "Activity" };
         while (xml.Read()) {
           if (xml.NodeType != XmlNodeType.Element) continue;
           if (xml.Name == "object") bp = xml.GetAttribute("Name");
           if (bp != null && xml.Name == "part" && xml.GetAttribute("Name") == "Render" &&
               xml.GetAttribute("DisplayName") is string creature) creatures[bp] = creature;
-          if (xml.Name != "xtagTextFragments" || bp == null) continue;
-          foreach (var key in new[] { "SacredThing", "ArableLand", "Activity" })
-            if (xml.GetAttribute(key) is string text) fragments[bp + "/" + key] = text;
+          if (bp == null) continue;
+          if (xml.Name == "xtagTextFragments") {
+            foreach (var key in keys)
+              if (xml.GetAttribute(key) is string text) fragments[bp + "/" + key] = text;
+          } else if (xml.Name == "mixin" && xml.GetAttribute("Name") is string mixin) {
+            // 가구 골렘의 Creature 문구는 ShallowParent에 없는 mixin을 거쳐 온다.
+            // 실제로 병합된 후보 목록이 같을 때만 원문을 연결하고 직접 지정한 값은 유지한다.
+            foreach (var key in keys) {
+              if (!fragments.TryGetValue(mixin + "/" + key, out var original) ||
+                  fragments.ContainsKey(bp + "/" + key)) continue;
+              var all = GameObjectFactory.Factory.Blueprints;
+              if (all.TryGetValue(mixin, out var donor) && all.TryGetValue(bp, out var target) &&
+                  donor.GetxTag("TextFragments", key) is string choices &&
+                  target.GetxTag("TextFragments", key) == choices)
+                fragments[bp + "/" + key] = original;
+            }
+          }
         }
       }
       var mutations = new Dictionary<string, string>();

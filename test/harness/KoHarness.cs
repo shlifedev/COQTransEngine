@@ -13,6 +13,7 @@ public class Harness : MonoBehaviour {
   void Update() { if (Time.unscaledTime < Next) return; Next = Time.unscaledTime + 0.1f; string f = Path.Combine(Dir, "cmd.txt"); if (Last < 0) Last = Time.unscaledTime; if (!File.Exists(f)) { if (Time.unscaledTime - Last > 600) System.Diagnostics.Process.GetCurrentProcess().Kill(); return; } Last = Time.unscaledTime; var ls = File.ReadAllLines(f); File.Delete(f);
     foreach (var l in ls) { string r; try { r = Run(l.Trim()); } catch (Exception e) { r = "ERR " + e; } Out(l + " => " + r); } }
   void Game(string name, Func<string> a) { GameManager.Instance.gameQueue.queueTask(delegate { string r; try { r = a(); } catch (Exception e) { r = "ERR " + e; } Out(name + " done " + r); }); }
+  static Cell EmptyNeighbor() => Enumerable.First(The.Player.CurrentCell.GetLocalAdjacentCells(), x => x.IsEmpty());
   static XRL.CharacterBuilds.EmbarkBuilder B() => XRL.CharacterBuilds.EmbarkBuilder.gameObject.GetComponent<XRL.CharacterBuilds.EmbarkBuilder>();
   string Run(string line) { int sp = line.IndexOf(' '); string op = sp < 0 ? line : line.Substring(0, sp), arg = sp < 0 ? "" : line.Substring(sp + 1);
     switch (op) { case "": return "";
@@ -35,7 +36,7 @@ public class Harness : MonoBehaviour {
       case "shot": return Shot(Path.Combine(Dir, arg));
       case "notes": Game(line, () => { var sb = new StringBuilder(); foreach (var n in Qud.API.JournalAPI.GetAllNotes()) { sb.Append(n.GetType().Name + "\t" + n.GetDisplayText().Replace("\n", "\\n") + "\n"); } File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return "ok"; }); return "queued";
       case "history": Game(line, () => { var sb = new StringBuilder(); foreach (var e in The.Game.sultanHistory.events) { if (e.eventProperties != null) foreach (var p in e.eventProperties) sb.Append(e.GetType().Name + "\t" + p.Key + "\t" + (p.Value ?? "").Replace("\n", "\\n") + "\n"); } File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return sb.Length + ""; }); return "queued";
-      case "fight": Game(line, () => { var c = The.Player.CurrentCell.GetLocalAdjacentCells().First(x => x.IsEmpty()); var e = c.AddObject(arg == "" ? "Snapjaw" : arg); for (int i = 0; i < 6 && GO.Validate(e) && e.hitpoints > 0; i++) { XRL.World.Parts.Combat.PerformMeleeAttack(The.Player, e); if (GO.Validate(e) && e.hitpoints > 0) XRL.World.Parts.Combat.PerformMeleeAttack(e, The.Player); } return "ok"; }); return "queued";
+      case "fight": Game(line, () => { var c = EmptyNeighbor(); var e = c.AddObject(arg == "" ? "Snapjaw" : arg); for (int i = 0; i < 6 && GO.Validate(e) && e.hitpoints > 0; i++) { XRL.World.Parts.Combat.PerformMeleeAttack(The.Player, e); if (GO.Validate(e) && e.hitpoints > 0) XRL.World.Parts.Combat.PerformMeleeAttack(e, The.Player); } return "ok"; }); return "queued";
       case "desc": Game(line, () => { var sb = new StringBuilder(); foreach (var bp in arg.Split(',')) { var o = GO.Create(bp);
           // 골렘은 원작의 생성 단계에서 별도의 문자열 치환을 거친다.
           if (bp == "Tortoise Golem" || bp == "Mechanical Golem") {
@@ -44,7 +45,7 @@ public class Harness : MonoBehaviour {
             XRL.World.Quests.GolemQuest.GolemQuestSelection.ProcessDescription(o);
           }
           sb.Append("== " + bp + "\n이름: " + o.DisplayName + "\n짧은 이름: " + o.ShortDisplayName + "\nthe: " + o.the + o.ShortDisplayName + "\n설명: " + XRL.UI.Look.GenerateTooltipInformation(o).LongDescription + "\n"); o.RemovePart<XRL.World.Parts.Reconstitution>(); o.Obliterate(); } File.WriteAllText(Path.Combine(Dir, "desc.txt"), sb.ToString()); return "ok"; }); return "queued";
-      case "didx": Game(line, () => { var o = The.Player.CurrentCell.GetLocalAdjacentCells().First(x => x.IsEmpty()).AddObject("Snapjaw"); The.Player.Physics.DidX("dig", "a passage down", null, null, null, The.Player); o.Physics.DidX("chirp"); o.Physics.DidXToY("toss", The.Player, "aside"); The.Player.Physics.DidXToY("dust", o); o.Obliterate(); return "ok"; }); return "queued";
+      case "didx": Game(line, () => { var o = EmptyNeighbor().AddObject("Snapjaw"); The.Player.Physics.DidX("dig", "a passage down", null, null, null, The.Player); o.Physics.DidX("chirp"); o.Physics.DidXToY("toss", The.Player, "aside"); The.Player.Physics.DidXToY("dust", o); o.Obliterate(); return "ok"; }); return "queued";
       case "glue": { int i = arg.IndexOf('¦'); if (i < 1) return "glue 문¦영어문장";
         var method = HarmonyLib.AccessTools.TypeByName("CavesOfKod.Glue")?.GetMethod("Translate");
         return (method?.Invoke(null, new object[] { arg.Substring(0, i), arg.Substring(i+1).Replace("\\n","\n") }) as string ?? arg).Replace("\n","\\n"); }
@@ -56,6 +57,18 @@ public class Harness : MonoBehaviour {
           foreach (var b in new[] { "Miner Mk I", "Miner Mk II", "Miner Mk III" }) for (int k = 0; k < 4; k++) { var o = GO.Create(b); o.GetPart<XRL.World.Parts.Miner>().SetupMinerConfiguration(); sb.Append(b + "\t" + o.DisplayName + "\n"); if (k == 3) { var q = GO.Create(b); var mp = q.GetPart<XRL.World.Parts.Miner>(); mp.MineTimer = "5"; mp.MineType = null; mp.SetupMinerConfiguration(); sb.Append(b + "\t" + q.DisplayName + "\n"); } }
           File.WriteAllText(Path.Combine(Dir, arg), sb.ToString()); return "ok"; }); return "queued";
       case "logsample": Game(line, Gameplay.InsertHistory); return "queued";
+      case "abilitysearch": {
+        var screen = Resources.FindObjectsOfTypeAll<Qud.UI.AbilityManagerScreen>().First(x => x.isActiveAndEnabled);
+        var entry = screen.leftSideItems.First(x => x.ability?.DisplayName == "Fly");
+        var previous = screen.searchText;
+        try {
+          screen.searchText = arg;
+          screen.FilterItems();
+          if (!entry.searchText.Contains(arg) || !screen.filteredItems.Contains(entry)) return "ERR search";
+          screen.HandleHighlightLeft(entry);
+          return entry.ability.DisplayName;
+        } finally { screen.searchText = previous; screen.FilterItems(); }
+      }
       case "logsearch": {
         var screen = Resources.FindObjectsOfTypeAll<Qud.UI.MessageLogStatusScreen>().First(x => x.isActiveAndEnabled);
         screen.OnSearchTextChange(arg);
@@ -75,6 +88,13 @@ public class Harness : MonoBehaviour {
         e.AddTitle("psychic thrall");
         return string.Join("/", e.DB.Titles);
       }
+      case "endui": return Endgame.UI(Dir, arg);
+      // 게임 스레드가 대화창의 입력을 기다릴 수 있다. 완료 여부는 endgame.py가 검사한다.
+      case "endgame": Endgame.CheckPath(Dir); Game(line, () => Endgame.Run(Dir, arg)); return "sent";
+      case "savequit": return Persistence.SaveQuit(Dir);
+      case "fixturequest": Game(line, Gameplay.FixtureQuest); return "queued";
+      case "cachecheck": Game(line, Gameplay.CacheCheck); return "queued";
+      case "persist": Game(line, () => Persistence.Run(Dir, arg)); return "queued";
       case "gameplay": Game(line, () => Gameplay.Dump(Path.Combine(Dir, "gameplay.tsv"), arg == "late")); return "queued";
       case "rules": return Rules.Dump(Path.Combine(Dir, arg));
       case "quest": { int xp=0,opt=0,steps=0,giver=0; foreach (var q in QuestLoader.Loader.QuestsByID.Values) { if (q.QuestGiverName != null) giver++; foreach (var st in q.StepsByID.Values) { steps++; xp += st.XP; if (st.Optional) opt++; } } return $"퀘스트 {QuestLoader.Loader.QuestsByID.Count} 단계 {steps} 경험치 합 {xp} 선택 단계 {opt} 의뢰인 {giver}"; }

@@ -8,7 +8,7 @@ using XRL.Language;
 
 namespace CavesOfKod {
 public static class Glue {
-  static readonly Regex Token = new Regex(@"=v:([^=]+)=|=\[(\w+)\]=|=(\w+)('s|#)?=|\[([^\[\]]*?):(\w+)\]");
+  static readonly Regex Token = new Regex(@"=v:([^=]+)=|=\[(\w+)\]=|=(\w+)('s|#|@dir|@same|@prep|@self|@charge|@damage)?=|\[([^\[\]]*?):(\w+)\]");
   static readonly Regex Word = new Regex("[a-zA-Z]+");
   static readonly Regex Possessive = new Regex("['’]s?$|의$");
   static readonly Regex Subject = new Regex(@"^(\{\{[^|{}]+\|)?=(\w+)\|[이은]= ");
@@ -17,6 +17,7 @@ public static class Glue {
   static readonly Dictionary<string, Table> Tables = new Dictionary<string, Table>();
   internal static readonly Dictionary<string, string> Parts = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
   static readonly object Sync = new object();
+  static string cachedPlayerName;
   static readonly string Test = Environment.GetEnvironmentVariable("QUDKO_TEST");
   static HashSet<string> missed;
 
@@ -96,6 +97,12 @@ public static class Glue {
   }
 
   class Rule {
+    // 넓은 규칙이 여러 단어로 된 이름의 뒷부분을 방향이나 동사로 오인하지 않게 한다.
+    const string Direction = @"(?:(?:북|남|동|서|북동|북서|남동|남서)쪽|위|아래|여기|어딘가|근처)에(?:서)?|" +
+      @"(?:to|from) (?:the |their |its |his |her |your )?(?:north|south|east|west|northeast|northwest|southeast|southwest)|" +
+      @"(?:from )?(?:here|somewhere|above|below|nearby)";
+    const string Charge = @"(?:worn|held in hand|carried|implanted|objects are nearby|enclosing something|containing inventory|existing)";
+    static readonly Regex ChargeTerm = new Regex(Charge);
     public int Order;
     public bool Own;
     public string Key = "", Ko, Verb, Third;
@@ -146,8 +153,19 @@ public static class Glue {
         string name = opt ? g[6].Value : g[2].Success ? g[2].Value : g[3].Value;
         string kind = opt ? "?" : g[2].Success ? "branch" : g[4].Value;
         fields[name] = kind;
-        string pattern = opt ? Parse(g[5].Value, false) : kind == "#" ? @"[+-]?\d+" :
-          kind == "'s" ? "(?i:your|our|my|its|his|her|their|.+?(?:['’]s?|의))" : ".+?";
+        string pattern = kind switch {
+          "?" => Parse(g[5].Value, false),
+          "#" => @"[+-]?\d+",
+          "'s" => "(?i:your|our|my|its|his|her|their|.+?(?:['’]s?|의))",
+          "@dir" => Direction,
+          "@same" => @"\k<a>",
+          "@self" => @"(?i:\w*(?:self|selves)|(?:\S+ )?자신|스스로)",
+          "@prep" => @"(?:in|on)",
+          // or 뒤의 두 번째 조건이 별도 속성으로 잘려 나가지 않게 목록을 한 번만 읽는다.
+          "@charge" => "(?>" + Charge + @"(?:(?:, |,? or |,? 또는 )" + Charge + @")*)",
+          "@damage" => @"[a-z]+",
+          _ => ".+?"
+        };
         bool owner = kind == "'s" && pos < en.Length && en[pos] == ' ' && pos + 1 < en.Length;
         re.Append(owner ? "(?:(?<" : "(?<").Append(name).Append('>').Append(pattern).Append(owner ? ") )?" : opt ? ")?" : ")");
         if (owner) { pos++; var next = Token.Match(en, pos); if (next.Success && next.Index == pos && next.Groups[3].Success && next.Groups[4].Value == "") owned[name] = next.Groups[3].Value; }
@@ -166,7 +184,16 @@ public static class Glue {
           string piece = Glue.Find(at, value, depth + 1);
           if (piece == null && English(value)) return null; // 이미 한국어로 들어온 까닭("산을 마셔서")은 그대로 쓴다
           value = piece ?? value;
-        } else if (field.Value == "" || field.Value == "'s") {
+        } else if (field.Value == "@prep") {
+          value = value == "on" ? "위에" : "안에";
+        } else if (field.Value == "@charge") {
+          value = ChargeTerm.Replace(value, term => Glue.Find("desc", term.Value, depth + 1, true) ?? term.Value)
+            .Replace(" or ", " 또는 ").Replace("착용한 또는 손에 든", "착용하거나 손에 든");
+        } else if (field.Value == "@damage" && value == "electric") {
+          value = "전기";
+        } else if (field.Value == "" || field.Value == "'s" || field.Value.StartsWith("@", StringComparison.Ordinal)) {
+          if (value.EndsWith(" ", StringComparison.Ordinal) && ko.Contains("=" + field.Key + "|"))
+            value = value.TrimEnd(' ');
           if (field.Value == "'s") value = m.Groups[field.Key].Success ? Possessive.Replace(value, "") : "당신";
           switch (value.ToLowerInvariant()) {
             case "you": case "your": value = "당신"; break;
@@ -183,6 +210,8 @@ public static class Glue {
       }
       // "성자의 뼈"처럼 이름 속의 "의"일 수 있다. 번역문이 주인을 쓰지 않으면 물건 이름에 되돌려 붙인다.
       foreach (var o in owned) {
+        // 원문에 소유자가 없으면 '당신의'를 만들어 넣지 않는다.
+        if (!m.Groups[o.Key].Success) ko = ko.Replace("=" + o.Key + "=의 ", "");
         string owner = m.Groups[o.Key].Value;
         if (owner.EndsWith("의", StringComparison.Ordinal) && !Pronoun.IsMatch(owner.Substring(0, owner.Length - 1)) && !Regex.IsMatch(Ko, "=" + o.Key + @"\b")) args[o.Value] = owner + " " + args[o.Value];
       }
@@ -213,7 +242,17 @@ public static class Glue {
           if (string.IsNullOrEmpty(at) || string.IsNullOrEmpty(en) || ko == null) continue;
           if (at == "part") { Parts[en] = ko; continue; }
           if (!Tables.TryGetValue(at, out var table)) Tables[at] = table = new Table();
-          try { table.Add(en, ko, xml.GetAttribute("own") != null); } catch (ArgumentException) { }
+          try {
+            bool own = xml.GetAttribute("own") != null;
+            table.Add(en, ko, own);
+            // 팝업과 저장 로그에서는 rules 색을 C로 펼친 문장도 들어온다.
+            // 고정 문장만 미리 등록해 "You gain =a=!" 같은 넓은 규칙보다 먼저 찾는다.
+            if (en.Contains("{{rules|") && !Token.IsMatch(en)) {
+              string rendered = en.Replace("{{rules|", "{{C|");
+              var dict = own ? table.Narrow : table.Exact;
+              if (!dict.ContainsKey(rendered)) dict.Add(rendered, ko);
+            }
+          } catch (ArgumentException) { }
         }
     }
   }
@@ -247,23 +286,48 @@ public static class Glue {
 
   // 저장된 로그의 맨 바깥 색은 닫는 코드가 없기도 한다. &gYou hit &r(x2)&g … 형태를 복원한다.
   static readonly Regex LogColor = new Regex(@"&([a-zA-Z])([^&\n]+)&([a-zA-Z])");
-  internal static string HistoryText(string text) {
+  internal static string HistoryText(string text) => ColoredText("log", AbilityLabels.RestoreLog(text));
+
+  internal static string ColoredText(string at, string text) {
+    if (LanguageLoader.ActiveLanguage != "ko" || !English(text)) return text;
+    // 전원 스위치가 이름 앞에 붙인 상태 표시. 첫 단어의 색이 문장 끝까지 번지지 않게 한다.
+    text = text.Replace("&KDeactivated&y ", "&K비활성화된&y ")
+               .Replace("&Kdeactivated&y ", "&K비활성화된&y ")
+               .Replace("{{K|deactivated}} ", "{{K|비활성화된}} ");
+    if (!English(text)) return text;
     if (text.Length > 2 && text[0] == '&' && char.IsLetter(text[1])) {
+      // 첫 줄에만 색이 있는 일지 알림은 &y로 이미 색을 닫았다. 첫 색으로 문단
+      // 전체를 감싸면 마지막 줄에 }}가 붙어 번역 규칙과 일치하지 않는다.
+      int newline = text.IndexOf('\n');
+      int end = newline > 0 && text[newline - 1] == '\r' ? newline - 1 : newline;
+      if (end >= 4 && text[end - 2] == '&' && text[end - 1] == 'y') {
+        string separate = Translate(at, text);
+        if (separate != text) return separate;
+      }
       char color = text[1];
       string body = text.Substring(2);
       if (body.EndsWith("&y", StringComparison.Ordinal)) body = body.Substring(0, body.Length - 2);
       body = LogColor.Replace(body, m => m.Groups[3].Value[0] == color ? "{{" + m.Groups[1].Value + "|" + m.Groups[2].Value + "}}" : m.Value);
       string wrapped = "{{" + color + "|" + body + "}}";
-      string ko = Translate("log", wrapped);
-      if (ko != wrapped) return ko;
+      string ko = Translate(at, wrapped);
+      // 메시지 창은 줄마다 따로 렌더링한다. 여러 줄에 걸친 괄호를 나누기 전에 색 코드로 펼친다.
+      if (ko != wrapped) return newline < 0 ? ko : ConsoleLib.Console.Markup.Transform(ko);
     }
-    return Translate("log", text);
+    return Translate(at, text);
   }
 
   public static string Translate(string at, string s) {
     try {
-      if (LanguageLoader.ActiveLanguage != "ko" || !English(s) || s == The.Game?.PlayerName) return s;
+      if (LanguageLoader.ActiveLanguage != "ko" || !English(s)) return s;
+      string playerName = The.Game?.PlayerName;
+      if (s == playerName) return s;
       lock (Sync) {
+        // 슬롯에 들어간 플레이어 이름은 사전에서 찾지 않는다. 이름이 달라지면 같은
+        // 문장의 결과도 달라질 수 있다. 이전 캐릭터의 결과를 그대로 쓰지 않는다.
+        if (cachedPlayerName != playerName) {
+          foreach (var table in Tables.Values) table.Cache.Clear();
+          cachedPlayerName = playerName;
+        }
         if (!s.Contains("\n")) return Line(at, s);
         if (at == "label" && Tables.TryGetValue(at, out var labels)) {
           // 여러 줄짜리 UI 문구는 전체가 일치할 때만 교체한다. 일반 빈칸이 다른 줄까지 삼키면 안 된다.
